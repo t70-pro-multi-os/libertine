@@ -43,7 +43,7 @@ set (GETTEXT_PACKAGE "libertine")
 
 intltool_update_potfile(
   UBUNTU_SDK_DEFAULTS
-  FILE_GLOBS "${CMAKE_SOURCE_DIR}/python/libertine/**/*.py;${CMAKE_SOURCE_DIR}/tools/libertine-*"
+  FILE_GLOBS "${CMAKE_SOURCE_DIR}/python/libertine/**/*.py;${CMAKE_SOURCE_DIR}/tools/libertine-*;${CMAKE_SOURCE_DIR}/qml/**/*.qml"
   FILTER "__init__.py;.bzr/*;parts/*;stage/*;prime/*"
   POTFILES_TEMPLATE POTFILES.in.in
   COPYRIGHT_HOLDER "Canonical Ltd."
