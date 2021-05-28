@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2020-02-18 16:43-0600\n"
+"POT-Creation-Date: 2021-05-13 21:43+0200\n"
 "PO-Revision-Date: 2021-05-15 18:00+0000\n"
 "Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
 "Language-Team: German <https://translate.ubports.com/projects/ubports/"
@@ -19,14 +19,25 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 3.11.3\n"
 
-#: ../python/libertine/service/container_control_client.py:43
-#, python-brace-format
-msgid "Container app '{application_name}' is not valid."
-msgstr "Container App '{application_name}' ist ungültig."
+#: ../python/libertine/launcher/config.py:128
+msgid "Launch an application natively or in a Libertine container"
+msgstr "Starte eine Anwendung nativ oder in einem Libertine Container"
 
-#: ../python/libertine/service/container.py:35
-msgid "Using AptCache not currently supported in snap environment"
-msgstr "AptCache wird aktuell innerhalb von Snap-Umgebungen nicht unterstützt"
+#: ../python/libertine/launcher/config.py:130
+msgid "Container identifier when launching containerized apps"
+msgstr "Container ID für das starten von containerisierten Apps"
+
+#: ../python/libertine/launcher/config.py:135
+msgid "Set an environment variable"
+msgstr "Setzte eine Umgebungsvariable"
+
+#: ../python/libertine/launcher/config.py:138
+msgid "exec line"
+msgstr "Exec-Zeile"
+
+#: ../python/libertine/launcher/config.py:142
+msgid "Must specify an exec line"
+msgstr "Eine exec line muss angegeben werden"
 
 #: ../python/libertine/launcher/session.py:103
 #, python-brace-format
@@ -67,148 +78,23 @@ msgstr "Beenden"
 msgid "unknown signal {signal} received"
 msgstr "Unbekanntes Signal {signal} empfangen"
 
-#: ../python/libertine/launcher/config.py:128
-msgid "Launch an application natively or in a Libertine container"
-msgstr "Starte eine Anwendung nativ oder in einem Libertine Container"
+#: ../python/libertine/service/container.py:35
+msgid "Using AptCache not currently supported in snap environment"
+msgstr "AptCache wird aktuell innerhalb von Snap-Umgebungen nicht unterstützt"
 
-#: ../python/libertine/launcher/config.py:130
-msgid "Container identifier when launching containerized apps"
-msgstr "Container ID für das starten von containerisierten Apps"
-
-#: ../python/libertine/launcher/config.py:135
-msgid "Set an environment variable"
-msgstr "Setzte eine Umgebungsvariable"
-
-#: ../python/libertine/launcher/config.py:138
-msgid "exec line"
-msgstr "Exec-Zeile"
-
-#: ../python/libertine/launcher/config.py:142
-msgid "Must specify an exec line"
-msgstr "Eine exec line muss angegeben werden"
-
-#: ../tools/libertine-shell:41
-msgid "Launch an SSH session within a lxc/lxd Libertine container"
-msgstr "Starte eine SSH Sitzung innerhalb eines lxc/lxd Libertine Container"
-
-#: ../tools/libertine-shell:43
-msgid "Container identifier"
-msgstr "Container ID"
-
-#: ../tools/libertine-shell:45
-msgid "Container username"
-msgstr "Container Benutzername"
-
-#: ../tools/libertine-shell:47
-msgid "SSH key to be used"
-msgstr "SSH Schlüssel können genutzt werden"
-
-#: ../tools/libertine-shell:50
-msgid "Assume yes to all prompts"
-msgstr "Ja für alle Anfragen"
-
-#: ../tools/libertine-shell:72
-msgid "Identity file not found at '{}'. Leave blank for default."
-msgstr "ID Datei in '{}' nicht gefunden. Wird standardmäßig leer gelassen."
-
-#: ../tools/libertine-shell:78
-msgid "Corresponding public key not found for '{}'."
-msgstr "Zugehörigen öffentlichen Schlüssel nicht gefunden '{}'."
-
-#: ../tools/libertine-shell:111
-msgid "Configured identity file or public key matching '{}' do not exist."
-msgstr ""
-"Eingestellte ID Datei or öffentlicher Schlüssel passen nicht '{}' oder "
-"existieren nicht."
-
-#: ../tools/libertine-shell:139
-msgid ""
-"It looks like no SSH keys are set up. Please generate a key and try again. "
-"You can use the following command to generate an appropriate key:\n"
-"\tssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
-msgstr ""
-"Es sieht so aus als wären keine SSH Schlüssel eingerichtet. Generier einen "
-"neuen Schlüssel und versuch es erneut. Du kannst folgenden Behfel nutzten um "
-"einen passenden Schlüssel zu generieren:\n"
-"ssh-keygen -t rsa -b 4096 -C 'deine_email@beispiel.de'"
-
-#: ../tools/libertine-shell:160
-msgid ""
-"Always use '{}' as identity file and username '{}' when connecting to '{}'? "
-"[Yn]"
-msgstr ""
-"Nutzte immer '{}' als ID Datei und den Benutzernamen '{}' zum verbinden mit "
-"'{}'? [Yn]"
-
-#: ../tools/libertine-shell:163
-msgid "Always use '{}' as identity file when connecting to '{}'? [Yn]"
-msgstr "Nutzte immer '{}' als ID Datei zur Verbindung mit '{}'? [Yn]"
-
-#: ../tools/libertine-shell:165 ../tools/libertine-shell:209
-#: ../tools/libertine-shell:243
-msgid "Y"
-msgstr "Y"
-
-#: ../tools/libertine-shell:165 ../tools/libertine-shell:209
-#: ../tools/libertine-shell:243
-msgid "y"
-msgstr "y"
-
-#: ../tools/libertine-shell:190
-msgid ""
-"No sshd found. You can install openssh with the following command:\n"
-"\tapt install openssh-client"
-msgstr ""
-"sshd nicht gefunden. Du kannst openssh mit folgendem Befehl installieren\n"
-"apt install openssh-client"
-
-#: ../tools/libertine-shell:197
-msgid ""
-"'{}' is a '{}' container. Only 'lxd' or 'lxc' containers are able to use "
-"this tool."
-msgstr ""
-"'{}' ist ein '{}' Container. Nur 'lxd' oder 'lxc' Container sind mit diesem "
-"Tool nutzbar."
-
-#: ../tools/libertine-shell:208
-msgid "openssh-server not detected in container '{}'. Install now? [Yn]"
-msgstr "openssh-server in '{}' nicht gefunden. Jetzt installieren? [Yn]"
-
-#: ../tools/libertine-shell:214
-msgid "Failed to install openssh-server"
-msgstr "Installation von openssh-server fehlgeschlagen"
-
-#: ../tools/libertine-shell:220 ../tools/libertine-shell:227
-msgid "Unable to get IP address for '{}'"
-msgstr "IP-Adresse von '{}' nicht gefunden"
-
-#: ../tools/libertine-shell:242
-msgid "OK to add public key '{}' to container '{}'? [Yn]"
-msgstr ""
-"OK um den öffentlichen Schlüssel '{}' zum Container '{}' einzufügen? [Yn]"
-
-#: ../tools/libertine-shell:244
-msgid "Public key must be added to container to continue."
-msgstr ""
-"Öffentlicher Schlüssel müss zum Container hinzugefügt werden um fortzufahren."
-
-#: ../tools/libertine-shell:248
-msgid "Failed to add public key to container's authorized keys."
-msgstr "Hinzugen des öffentlichen Schlüssels zum Container fehlgeschlagen."
-
-#: ../tools/libertine-launch:30
+#: ../python/libertine/service/container_control_client.py:43
 #, python-brace-format
-msgid "No container with id '{container_id}'"
-msgstr "Kein Container mit '{container_id}' gefunden"
+msgid "Container app '{application_name}' is not valid."
+msgstr "Container App '{application_name}' ist ungültig."
 
-#: ../tools/libertine-launch:38 ../tools/libertine-container-manager:43
+#: ../tools/libertine-container-manager:43 ../tools/libertine-launch:38
 #, python-brace-format
 msgid ""
 "Backend for container '{id}' not installed. Install 'python3-libertine-"
 "{type}' and try again."
 msgstr ""
-"Backend des Containers '{id}' nicht installiert. Installier "
-"'python3-libertine-{type}' und versuche es erneut."
+"Backend des Containers '{id}' nicht installiert. Installier 'python3-"
+"libertine-{type}' und versuche es erneut."
 
 #: ../tools/libertine-container-manager:59
 #, python-brace-format
@@ -245,10 +131,11 @@ msgid ""
 "option."
 msgstr ""
 "Die Container Distribution muss die selbe wie die des Hosts sein um chroot "
-"basierte Container nutzten zu können. Bitte nutzte '{host_distro}' or die -d/"
-"--distro Option."
+"basierte Container nutzten zu können. Bitte nutzte '{host_distro}' or die -"
+"d/--distro Option."
 
 #: ../tools/libertine-container-manager:98
+#: ../qml/common/ContainerOptionsDialog.qml:64
 msgid ""
 "Enter password for your user in the Libertine container or leave blank for "
 "no password:"
@@ -609,6 +496,7 @@ msgstr ""
 "wird. Nützlich für Drittpersonen oder Privatarchive."
 
 #: ../tools/libertine-container-manager:627
+#: ../qml/common/ManageContainer.qml:108
 msgid "Additional bind-mounts"
 msgstr "Zusätzliche bind-mounts"
 
@@ -666,23 +554,603 @@ msgstr ""
 "Starten Sie einen eingefrorenen Libertine-Container neu. Dies funktioniert "
 "nur bei LXC/LXD-Containern."
 
+#: ../tools/libertine-launch:30
+#, python-brace-format
+msgid "No container with id '{container_id}'"
+msgstr "Kein Container mit '{container_id}' gefunden"
+
+#: ../tools/libertine-shell:41
+msgid "Launch an SSH session within a lxc/lxd Libertine container"
+msgstr "Starte eine SSH Sitzung innerhalb eines lxc/lxd Libertine Container"
+
+#: ../tools/libertine-shell:43
+msgid "Container identifier"
+msgstr "Container ID"
+
+#: ../tools/libertine-shell:45
+msgid "Container username"
+msgstr "Container Benutzername"
+
+#: ../tools/libertine-shell:47
+msgid "SSH key to be used"
+msgstr "SSH Schlüssel können genutzt werden"
+
+#: ../tools/libertine-shell:50
+msgid "Assume yes to all prompts"
+msgstr "Ja für alle Anfragen"
+
+#: ../tools/libertine-shell:72
+msgid "Identity file not found at '{}'. Leave blank for default."
+msgstr "ID Datei in '{}' nicht gefunden. Wird standardmäßig leer gelassen."
+
+#: ../tools/libertine-shell:78
+msgid "Corresponding public key not found for '{}'."
+msgstr "Zugehörigen öffentlichen Schlüssel nicht gefunden '{}'."
+
+#: ../tools/libertine-shell:111
+msgid "Configured identity file or public key matching '{}' do not exist."
+msgstr ""
+"Eingestellte ID Datei or öffentlicher Schlüssel passen nicht '{}' oder "
+"existieren nicht."
+
+#: ../tools/libertine-shell:139
+msgid ""
+"It looks like no SSH keys are set up. Please generate a key and try again. "
+"You can use the following command to generate an appropriate key:\n"
+"\tssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
+msgstr ""
+"Es sieht so aus als wären keine SSH Schlüssel eingerichtet. Generier einen "
+"neuen Schlüssel und versuch es erneut. Du kannst folgenden Behfel nutzten um "
+"einen passenden Schlüssel zu generieren:\n"
+"ssh-keygen -t rsa -b 4096 -C 'deine_email@beispiel.de'"
+
+#: ../tools/libertine-shell:160
+msgid ""
+"Always use '{}' as identity file and username '{}' when connecting to '{}'? "
+"[Yn]"
+msgstr ""
+"Nutzte immer '{}' als ID Datei und den Benutzernamen '{}' zum verbinden mit "
+"'{}'? [Yn]"
+
+#: ../tools/libertine-shell:163
+msgid "Always use '{}' as identity file when connecting to '{}'? [Yn]"
+msgstr "Nutzte immer '{}' als ID Datei zur Verbindung mit '{}'? [Yn]"
+
+#: ../tools/libertine-shell:165 ../tools/libertine-shell:209
+#: ../tools/libertine-shell:243
+msgid "Y"
+msgstr "Y"
+
+#: ../tools/libertine-shell:165 ../tools/libertine-shell:209
+#: ../tools/libertine-shell:243
+msgid "y"
+msgstr "y"
+
+#: ../tools/libertine-shell:190
+msgid ""
+"No sshd found. You can install openssh with the following command:\n"
+"\tapt install openssh-client"
+msgstr ""
+"sshd nicht gefunden. Du kannst openssh mit folgendem Befehl installieren\n"
+"apt install openssh-client"
+
+#: ../tools/libertine-shell:197
+msgid ""
+"'{}' is a '{}' container. Only 'lxd' or 'lxc' containers are able to use "
+"this tool."
+msgstr ""
+"'{}' ist ein '{}' Container. Nur 'lxd' oder 'lxc' Container sind mit diesem "
+"Tool nutzbar."
+
+#: ../tools/libertine-shell:208
+msgid "openssh-server not detected in container '{}'. Install now? [Yn]"
+msgstr "openssh-server in '{}' nicht gefunden. Jetzt installieren? [Yn]"
+
+#: ../tools/libertine-shell:214
+msgid "Failed to install openssh-server"
+msgstr "Installation von openssh-server fehlgeschlagen"
+
+#: ../tools/libertine-shell:220 ../tools/libertine-shell:227
+msgid "Unable to get IP address for '{}'"
+msgstr "IP-Adresse von '{}' nicht gefunden"
+
+#: ../tools/libertine-shell:242
+msgid "OK to add public key '{}' to container '{}'? [Yn]"
+msgstr ""
+"OK um den öffentlichen Schlüssel '{}' zum Container '{}' einzufügen? [Yn]"
+
+#: ../tools/libertine-shell:244
+msgid "Public key must be added to container to continue."
+msgstr ""
+"Öffentlicher Schlüssel müss zum Container hinzugefügt werden um fortzufahren."
+
+#: ../tools/libertine-shell:248
+msgid "Failed to add public key to container's authorized keys."
+msgstr "Hinzugen des öffentlichen Schlüssels zum Container fehlgeschlagen."
+
+#: ../qml/common/AddExtraArchiveView.qml:27
+msgid "Add Archive"
+msgstr "Archiv hinzufügen"
+
+#: ../qml/common/AddExtraArchiveView.qml:44
+msgid "New archive identifier, e.g."
+msgstr "Neuer Archivbezeichner, z.B."
+
+#: ../qml/common/AddExtraArchiveView.qml:52
+msgid ""
+"multiverse\n"
+"ppa:user/repository\n"
+"deb http://myserver/repo stable repo"
+msgstr ""
+"multiverse\n"
+"ppa:user/repository\n"
+"deb http://myserver/repo stable repo"
+
+#: ../qml/common/AddExtraArchiveView.qml:75
+msgid "(Optional) Public signing key for archive"
+msgstr "(Optional) Öffentlicher Signierungsschlüssel für das Archiv"
+
+#: ../qml/common/AddExtraArchiveView.qml:92
+msgid "Add"
+msgstr "Hinzufügen"
+
+#: ../qml/common/ContainerEditView.qml:30
+msgid "%1 - All Apps"
+msgstr ""
+
+#: ../qml/common/ContainerEditView.qml:49
+#: ../qml/common/ContainerEditView.qml:133
+msgid "Install new package"
+msgstr "Neues Paket installieren"
+
+#: ../qml/common/ContainerEditView.qml:50
+msgid "Enter exact package name or full path to a Debian package file"
+msgstr ""
+"Geben Sie den genauen Paketnamen oder den vollständigen Pfad zu einer Debian-"
+"Paketdatei ein"
+
+#: ../qml/common/ContainerEditView.qml:60
+msgid "Package name or Debian package path"
+msgstr "Paketname oder Debian-Paket-Pfad"
+
+#: ../qml/common/ContainerEditView.qml:70
+#: ../qml/common/ContainerEditView.qml:122
+#: ../qml/common/ContainerEditView.qml:164
+#: ../qml/common/ContainerOptionsDialog.qml:80
+#: ../qml/common/SearchPackagesDialog.qml:45
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: ../qml/common/ContainerEditView.qml:77
+msgid "Install"
+msgstr "Installieren"
+
+#: ../qml/common/ContainerEditView.qml:87
+msgid ""
+"The %1 package is already installed. Please try a different package name."
+msgstr ""
+"Das Paket %1 ist bereits installiert. Bitte versuchen Sie einen anderen "
+"Paketnamen."
+
+#: ../qml/common/ContainerEditView.qml:104
+#, fuzzy
+#| msgid "Container Options"
+msgid "Container Actions"
+msgstr "Container-Optionen"
+
+#: ../qml/common/ContainerEditView.qml:107
+msgid "Manage Container"
+msgstr "Container verwalten"
+
+#: ../qml/common/ContainerEditView.qml:115
+msgid "Container Information"
+msgstr "Container-Information"
+
+#: ../qml/common/ContainerEditView.qml:134
+#, fuzzy
+#| msgid "Choose Debian package to install"
+msgid "Choose a package installation method"
+msgstr "Debian-Paket zum Installieren auswählen"
+
+#: ../qml/common/ContainerEditView.qml:138
+msgid "Enter package name or Debian file"
+msgstr "Paketname oder Debian-Datei eingeben"
+
+#: ../qml/common/ContainerEditView.qml:147
+msgid "Choose Debian package to install"
+msgstr "Debian-Paket zum Installieren auswählen"
+
+#: ../qml/common/ContainerEditView.qml:156
+msgid "Search archives for a package"
+msgstr "Archive nach einem Paket durchsuchen"
+
+#: ../qml/common/ContainerEditView.qml:241 ../qml/common/ContainersList.qml:67
+#: ../qml/common/ExtraArchivesView.qml:68
+msgid "installing"
+msgstr "Installiere"
+
+#: ../qml/common/ContainerEditView.qml:242 ../qml/common/ContainersList.qml:68
+#: ../qml/common/ExtraArchivesView.qml:69
+msgid "removing"
+msgstr "Entferne"
+
+#: ../qml/common/ContainerEditView.qml:254 ../qml/common/ContainersList.qml:81
+msgid "delete"
+msgstr "löschen"
+
+#: ../qml/common/ContainerEditView.qml:255
+msgid "Remove Package"
+msgstr "Paket entfernen"
+
+#: ../qml/common/ContainerEditView.qml:266 ../qml/common/ContainersList.qml:96
+msgid "info"
+msgstr "Info"
+
+#: ../qml/common/ContainerEditView.qml:267
+msgid "Package Info"
+msgstr "Paket-Info"
+
+#: ../qml/common/ContainerEditView.qml:284
+msgid "No packages are installed"
+msgstr "Es sind keine Pakete installiert"
+
+#: ../qml/common/ContainerInfoView.qml:30
+#, fuzzy
+#| msgid "Container Information"
+msgid "Container Info: %1"
+msgstr "Container-Information"
+
+#: ../qml/common/ContainerInfoView.qml:58
+msgid "ID"
+msgstr "Kennung"
+
+#: ../qml/common/ContainerInfoView.qml:66
+msgid "Name"
+msgstr "Name"
+
+#: ../qml/common/ContainerInfoView.qml:74
+msgid "Distribution"
+msgstr "Distribution"
+
+#: ../qml/common/ContainerInfoView.qml:82
+msgid "Status"
+msgstr "Status"
+
+#: ../qml/common/ContainerInfoView.qml:92
+msgid "Hide"
+msgstr ""
+
+#: ../qml/common/ContainerInfoView.qml:92
+msgid "Show"
+msgstr ""
+
+#: ../qml/common/ContainerInfoView.qml:93 ../qml/common/PackageInfoView.qml:74
+msgid "None"
+msgstr ""
+
+#: ../qml/common/ContainerInfoView.qml:99 ../qml/common/PackageInfoView.qml:80
+msgid "Operation details"
+msgstr "Einzelheiten"
+
+#: ../qml/common/ContainerInfoView.qml:159
+#: ../qml/common/PackageInfoView.qml:102
+msgid "removed"
+msgstr "Entfernt"
+
+#: ../qml/common/ContainerOptionsDialog.qml:27
+msgid "Container Options"
+msgstr "Container-Optionen"
+
+#: ../qml/common/ContainerOptionsDialog.qml:28
+msgid "Configure options for container creation."
+msgstr "Optionen für die Container-Erstellung konfigurieren."
+
+#: ../qml/common/ContainerOptionsDialog.qml:41
+#: ../qml/common/ManageContainer.qml:71
+#, fuzzy
+#| msgid "Multiarch support"
+msgid "i386 multiarch support"
+msgstr "Multiarch-Unterstützung"
+
+#: ../qml/common/ContainerOptionsDialog.qml:51
+msgid "Enter a name for the container or leave blank for default name:"
+msgstr ""
+"Geben Sie einen Namen für den Container ein oder lassen Sie das Feld für den "
+"Standardnamen leer:"
+
+#: ../qml/common/ContainerOptionsDialog.qml:57
+#, fuzzy
+#| msgid "Container username"
+msgid "container name"
+msgstr "Container Benutzername"
+
+#: ../qml/common/ContainerOptionsDialog.qml:71
+msgid "password"
+msgstr "Passwort"
+
+#: ../qml/common/ContainerOptionsDialog.qml:87
+msgid "OK"
+msgstr "OK"
+
+#: ../qml/common/ContainersList.qml:43 ../qml/common/ContainersList.qml:170
+#, fuzzy
+#| msgid "Container username"
+msgid "Container Unavailable"
+msgstr "Container Benutzername"
+
+#: ../qml/common/ContainersList.qml:43
+msgid "Container is being destroyed and is no longer editable."
+msgstr ""
+
+#: ../qml/common/ContainersList.qml:69
+#, fuzzy
+#| msgid "Install new package"
+msgid "installing packages"
+msgstr "Neues Paket installieren"
+
+#: ../qml/common/ContainersList.qml:70
+#, fuzzy
+#| msgid "Remove Package"
+msgid "removing packages"
+msgstr "Paket entfernen"
+
+#: ../qml/common/ContainersList.qml:71 ../qml/common/ContainersList.qml:108
+#: ../qml/common/ManageContainer.qml:131 ../qml/common/ManageContainer.qml:189
+msgid "updating"
+msgstr "Erneuere"
+
+#: ../qml/common/ContainersList.qml:82
+#, fuzzy
+#| msgid "My Containers"
+msgid "Delete Container"
+msgstr "Meine Container"
+
+#: ../qml/common/ContainersList.qml:97
+#, fuzzy
+#| msgid "Container Information"
+msgid "Container Info"
+msgstr "Container-Information"
+
+#: ../qml/common/ContainersList.qml:105
+msgid "edit"
+msgstr "bearbeiten"
+
+#: ../qml/common/ContainersList.qml:106
+msgid "Container Apps"
+msgstr "Container-Anwendungen"
+
+#: ../qml/common/ContainersList.qml:107 ../qml/common/ManageContainer.qml:193
+msgid "ready"
+msgstr "Fertig"
+
+#: ../qml/common/ContainersList.qml:131
+#, fuzzy
+#| msgid "Welcome to the Ubuntu Legacy Application Support Manager."
+msgid "Welcome to the Ubuntu Classic Application Manager."
+msgstr "Willkommen beim Ubuntu Legacy Application Support Manager."
+
+#: ../qml/common/ContainersList.qml:139
+#, fuzzy
+#| msgid ""
+#| "You do not have Legacy Application Support configured at this time.  "
+#| "Downloading and setting up the required environment takes some time and "
+#| "network bandwidth."
+msgid ""
+"You do not have Classic Application Support configured at this time. "
+"Downloading and setting up the required environment may take some time and "
+"network bandwidth."
+msgstr ""
+"Sie haben derzeit noch keinen Legacy Application Support konfiguriert.  Das "
+"Herunterladen und Einrichten der erforderlichen Umgebung erfordert einige "
+"Zeit und Netzwerkbandbreite."
+
+#: ../qml/common/ContainersList.qml:146
+msgid "Get started"
+msgstr ""
+
+#: ../qml/common/ContainersList.qml:171
+msgid ""
+"This container has been destroyed and is no longer valid. You have been "
+"returned to the containers overview."
+msgstr ""
+
+#: ../qml/common/DebianPackagePicker.qml:28
+msgid "Available Debian Packages to Install"
+msgstr "Zum Installieren verfügbare Debian-Pakete"
+
+#: ../qml/common/DebianPackagePicker.qml:71 ../qml/common/SearchResults.qml:63
+msgid "Install Package"
+msgstr "Paket installieren"
+
+#: ../qml/common/DebianPackagePicker.qml:88
+msgid "No Debian packages available"
+msgstr "Keine Debian-Pakete verfügbar"
+
+#: ../qml/common/ExtraArchivesView.qml:28
+#, fuzzy
+#| msgid "Additional archive support"
+msgid "Additional Archives"
+msgstr "Zusätzlicher Archiv-Support"
+
+#: ../qml/common/ExtraArchivesView.qml:32
+#: ../qml/common/ExtraBindMountsView.qml:28
+msgid "add"
+msgstr "hinzufügen"
+
+#: ../qml/common/ExtraArchivesView.qml:33
+msgid "Add a new archive"
+msgstr "Ein neues Archiv hinzufügen"
+
+#: ../qml/common/ExtraArchivesView.qml:76
+#: ../qml/common/ExtraBindMountsView.qml:64
+msgid "remove"
+msgstr "entfernen"
+
+#: ../qml/common/ExtraArchivesView.qml:77
+msgid "Remove extra archive"
+msgstr "Zusätzliches Archiv entfernen"
+
+#: ../qml/common/ExtraArchivesView.qml:94
+msgid "No additional archives and PPA's have been added"
+msgstr "Es wurden keine zusätzlichen Archive und PPAs hinzugefügt"
+
+#: ../qml/common/ExtraBindMountsView.qml:24
+msgid "Mapped Directories"
+msgstr ""
+
+#: ../qml/common/ExtraBindMountsView.qml:29
+#, fuzzy
+#| msgid "Additional bind-mounts"
+msgid "Add a new bind-mount"
+msgstr "Zusätzliche bind-mounts"
+
+#: ../qml/common/ExtraBindMountsView.qml:65
+msgid "Remove mapped directory"
+msgstr ""
+
+#: ../qml/common/ExtraBindMountsView.qml:82
+msgid ""
+"No custom bind-mounts have been added to this container.\n"
+"Adding a directory here will allow you to modify its contents within this "
+"container."
+msgstr ""
+
+#: ../qml/common/GenericErrorDialog.qml:39
+msgid "Dismiss"
+msgstr "Ablehnen"
+
+#: ../qml/common/GenericErrorDialog.qml:45
+msgid "Copy to Clipboard"
+msgstr "In die Zwischenablage kopieren"
+
+#: ../qml/common/ManageContainer.qml:29
+msgid "Manage %1"
+msgstr "%1 verwalten"
+
+#: ../qml/common/ManageContainer.qml:95
+#, fuzzy
+#| msgid "Freeze container support"
+msgid "Freeze on stop"
+msgstr "Container einfrieren Unterstützung"
+
+#: ../qml/common/ManageContainer.qml:99
+#, fuzzy
+#| msgid "Additional archive support"
+msgid "Additional archives and PPAs"
+msgstr "Zusätzlicher Archiv-Support"
+
+#: ../qml/common/ManageContainer.qml:119
+msgid "Update…"
+msgstr "Aktualisiere…"
+
+#: ../qml/common/ManageContainer.qml:134
+#, fuzzy
+#| msgid "Manage Container"
+msgid "Update container"
+msgstr "Container verwalten"
+
+#: ../qml/common/ManageContainer.qml:152
+#, fuzzy
+#| msgid "Set the default container."
+msgid "Default container"
+msgstr "Standard-Container festlegen."
+
+#: ../qml/common/PackageExistsDialog.qml:28
+#, fuzzy
+#| msgid "Package '{package_name}' is already installed."
+msgid "The %1 package is already installed."
+msgstr "Das Paket '{package_name}' ist bereits installiert."
+
+#: ../qml/common/PackageExistsDialog.qml:29
+msgid "Search again or return to search results."
+msgstr "Erneut suchen oder zu den Suchergebnissen zurückkehren."
+
+#: ../qml/common/PackageExistsDialog.qml:33
+msgid "Search again"
+msgstr "Erneut suchen"
+
+#: ../qml/common/PackageExistsDialog.qml:43
+msgid "Return to search results"
+msgstr "Zurück zu Suchergebnissen"
+
+#: ../qml/common/PackageInfoView.qml:30
+msgid "%1 - %2"
+msgstr ""
+
+#: ../qml/common/PackageInfoView.qml:35
+msgid "Obtaining package version…"
+msgstr "Paketversion wird abgerufen…"
+
+#: ../qml/common/PackageInfoView.qml:55
+msgid "Package version"
+msgstr "Paketversion"
+
+#: ../qml/common/PackageInfoView.qml:63
+msgid "Install status"
+msgstr "Installationsstatus"
+
+#: ../qml/common/PackageInfoView.qml:73
+msgid "View"
+msgstr ""
+
+#: ../qml/common/PackageInfoView.qml:113
+msgid "Unknown"
+msgstr "Unbekannt"
+
+#: ../qml/common/SearchPackagesDialog.qml:26
+#, fuzzy
+#| msgid "Search for packages"
+msgid "Search for a package"
+msgstr "Pakete suchen"
+
+#: ../qml/common/SearchPackagesDialog.qml:27
+#, fuzzy
+#| msgid "Search for packages"
+msgid "Search for a package in the archives by name"
+msgstr "Pakete suchen"
+
+#: ../qml/common/SearchPackagesDialog.qml:35
+#: ../qml/common/SearchPackagesDialog.qml:54
+#: ../qml/common/SearchResultsView.qml:34
+msgid "Search"
+msgstr "Suche"
+
+#: ../qml/common/SearchResultsView.qml:30
+msgid "Package Search Results"
+msgstr "Ergebnisse der Paketsuche"
+
+#: ../qml/common/SearchResultsView.qml:35
+msgid "Search for packages"
+msgstr "Pakete suchen"
+
+#: ../qml/common/SearchResultsView.qml:54
+msgid "No Search Results Found"
+msgstr "Keine Suchergebnisse gefunden"
+
+#: ../qml/common/SearchResultsView.qml:59
+msgid "Search Again"
+msgstr "Erneut suchen"
+
+#: ../qml/common/SearchResultsView.qml:69
+msgid "Return to Apps Page"
+msgstr "Zurück zur Anwendungsübersicht"
+
+#: ../qml/common/SearchResultsView.qml:98
+msgid "Searching for packages…"
+msgstr "Suche nach Paketen…"
+
+#: ../qml/gui/ContainersView.qml:35
+msgid "My Containers"
+msgstr "Meine Container"
+
+#: ../qml/plugin/MainSettingsPage.qml:30
+#, fuzzy
+#| msgid "Manage Container"
+msgid "Manage Libertine Containers"
+msgstr "Container verwalten"
+
 #~ msgid "new"
 #~ msgstr "Neu"
-
-#~ msgid "installing"
-#~ msgstr "Installiere"
-
-#~ msgid "ready"
-#~ msgstr "Fertig"
-
-#~ msgid "updating"
-#~ msgstr "Erneuere"
-
-#~ msgid "removing"
-#~ msgstr "Entferne"
-
-#~ msgid "removed"
-#~ msgstr "Entfernt"
 
 #~ msgid "failed"
 #~ msgstr "Fehlgeschlagen"
@@ -721,231 +1189,26 @@ msgstr ""
 #~ msgstr ""
 #~ "Der Versuch, den Container als Standard zu setzen, ist fehlgeschlagen"
 
-#~ msgid "Search again or return to search results."
-#~ msgstr "Erneut suchen oder zu den Suchergebnissen zurückkehren."
-
-#~ msgid "Search again"
-#~ msgstr "Erneut suchen"
-
-#~ msgid "Return to search results"
-#~ msgstr "Zurück zu Suchergebnissen"
-
-#~ msgid "My Containers"
-#~ msgstr "Meine Container"
-
-#~ msgid "delete"
-#~ msgstr "löschen"
-
-#~ msgid "info"
-#~ msgstr "Info"
-
-#~ msgid "edit"
-#~ msgstr "bearbeiten"
-
-#~ msgid "Container Apps"
-#~ msgstr "Container-Anwendungen"
-
-#~ msgid "Search for packages"
-#~ msgstr "Pakete suchen"
-
 #~ msgid "Search archives for packages"
 #~ msgstr "Archive nach Paketen durchsuchen"
 
 #~ msgid "search"
 #~ msgstr "suchen"
 
-#~ msgid "OK"
-#~ msgstr "OK"
-
-#~ msgid "Cancel"
-#~ msgstr "Abbrechen"
-
 #~ msgid "Information for the %1 package"
 #~ msgstr "Information für das Paket %1"
-
-#~ msgid "Obtaining package version…"
-#~ msgstr "Paketversion wird abgerufen…"
-
-#~ msgid "Package version"
-#~ msgstr "Paketversion"
-
-#~ msgid "Install status"
-#~ msgstr "Installationsstatus"
-
-#~ msgid "Operation details"
-#~ msgstr "Einzelheiten"
-
-#~ msgid "Unknown"
-#~ msgstr "Unbekannt"
-
-#~ msgid "Package Search Results"
-#~ msgstr "Ergebnisse der Paketsuche"
-
-#~ msgid "Search"
-#~ msgstr "Suche"
-
-#~ msgid "No Search Results Found"
-#~ msgstr "Keine Suchergebnisse gefunden"
-
-#~ msgid "Search Again"
-#~ msgstr "Erneut suchen"
-
-#~ msgid "Return to Apps Page"
-#~ msgstr "Zurück zur Anwendungsübersicht"
-
-#~ msgid "Searching for packages…"
-#~ msgstr "Suche nach Paketen…"
-
-#~ msgid "Install Package"
-#~ msgstr "Paket installieren"
-
-#~ msgid "Manage %1"
-#~ msgstr "%1 verwalten"
-
-#~ msgid "Update…"
-#~ msgstr "Aktualisiere…"
-
-#~ msgid "Available Debian Packages to Install"
-#~ msgstr "Zum Installieren verfügbare Debian-Pakete"
-
-#~ msgid "No Debian packages available"
-#~ msgstr "Keine Debian-Pakete verfügbar"
 
 #~ msgid "Classic Apps - %1"
 #~ msgstr "Klassische Anwendungen - %1"
 
-#~ msgid "Install new package"
-#~ msgstr "Neues Paket installieren"
-
-#~ msgid "Enter exact package name or full path to a Debian package file"
-#~ msgstr ""
-#~ "Geben Sie den genauen Paketnamen oder den vollständigen Pfad zu einer "
-#~ "Debian-Paketdatei ein"
-
-#~ msgid "Package name or Debian package path"
-#~ msgstr "Paketname oder Debian-Paket-Pfad"
-
-#~ msgid ""
-#~ "The %1 package is already installed. Please try a different package name."
-#~ msgstr ""
-#~ "Das Paket %1 ist bereits installiert. Bitte versuchen Sie einen anderen "
-#~ "Paketnamen."
-
-#~ msgid "Manage Container"
-#~ msgstr "Container verwalten"
-
-#~ msgid "Container Information"
-#~ msgstr "Container-Information"
-
 #~ msgid "Switch Container"
 #~ msgstr "Container umschalten"
-
-#~ msgid "Enter package name or Debian file"
-#~ msgstr "Paketname oder Debian-Datei eingeben"
-
-#~ msgid "Choose Debian package to install"
-#~ msgstr "Debian-Paket zum Installieren auswählen"
-
-#~ msgid "Search archives for a package"
-#~ msgstr "Archive nach einem Paket durchsuchen"
-
-#~ msgid "Remove Package"
-#~ msgstr "Paket entfernen"
-
-#~ msgid "Package Info"
-#~ msgstr "Paket-Info"
-
-#~ msgid "No packages are installed"
-#~ msgstr "Es sind keine Pakete installiert"
-
-#~ msgid "add"
-#~ msgstr "hinzufügen"
-
-#~ msgid "Add a new archive"
-#~ msgstr "Ein neues Archiv hinzufügen"
-
-#~ msgid "remove"
-#~ msgstr "entfernen"
-
-#~ msgid "Remove extra archive"
-#~ msgstr "Zusätzliches Archiv entfernen"
-
-#~ msgid "No additional archives and PPA's have been added"
-#~ msgstr "Es wurden keine zusätzlichen Archive und PPAs hinzugefügt"
 
 #~ msgid "Deleting archive failed"
 #~ msgstr "Löschen des Archivs fehlgeschlagen"
 
-#~ msgid "Copy to Clipboard"
-#~ msgstr "In die Zwischenablage kopieren"
-
-#~ msgid "Dismiss"
-#~ msgstr "Ablehnen"
-
 #~ msgid "Welcome"
 #~ msgstr "Willkommen"
 
-#~ msgid "Welcome to the Ubuntu Legacy Application Support Manager."
-#~ msgstr "Willkommen beim Ubuntu Legacy Application Support Manager."
-
-#~ msgid ""
-#~ "You do not have Legacy Application Support configured at this time.  "
-#~ "Downloading and setting up the required environment takes some time and "
-#~ "network bandwidth."
-#~ msgstr ""
-#~ "Sie haben derzeit noch keinen Legacy Application Support konfiguriert.  "
-#~ "Das Herunterladen und Einrichten der erforderlichen Umgebung erfordert "
-#~ "einige Zeit und Netzwerkbandbreite."
-
-#~ msgid "Install"
-#~ msgstr "Installieren"
-
 #~ msgid "Container information for %1"
 #~ msgstr "Container-Information für %1"
-
-#~ msgid "ID"
-#~ msgstr "Kennung"
-
-#~ msgid "Name"
-#~ msgstr "Name"
-
-#~ msgid "Distribution"
-#~ msgstr "Distribution"
-
-#~ msgid "Status"
-#~ msgstr "Status"
-
-#~ msgid "Add Archive"
-#~ msgstr "Archiv hinzufügen"
-
-#~ msgid "New archive identifier, e.g."
-#~ msgstr "Neuer Archivbezeichner, z.B."
-
-#~ msgid ""
-#~ "multiverse\n"
-#~ "ppa:user/repository\n"
-#~ "deb http://myserver/repo stable repo"
-#~ msgstr ""
-#~ "multiverse\n"
-#~ "ppa:user/repository\n"
-#~ "deb http://myserver/repo stable repo"
-
-#~ msgid "(Optional) Public signing key for archive"
-#~ msgstr "(Optional) Öffentlicher Signierungsschlüssel für das Archiv"
-
-#~ msgid "Add"
-#~ msgstr "Hinzufügen"
-
-#~ msgid "Container Options"
-#~ msgstr "Container-Optionen"
-
-#~ msgid "Configure options for container creation."
-#~ msgstr "Optionen für die Container-Erstellung konfigurieren."
-
-#~ msgid "Enter a name for the container or leave blank for default name:"
-#~ msgstr ""
-#~ "Geben Sie einen Namen für den Container ein oder lassen Sie das Feld für "
-#~ "den Standardnamen leer:"
-
-#~ msgid "password"
-#~ msgstr "Passwort"

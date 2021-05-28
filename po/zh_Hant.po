@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2020-02-18 16:43-0600\n"
+"POT-Creation-Date: 2021-05-13 21:43+0200\n"
 "PO-Revision-Date: 2021-02-21 02:14+0000\n"
 "Last-Translator: louies0623 <louies0623@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.ubports.com/projects/"
@@ -19,14 +19,25 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 3.11.3\n"
 
-#: ../python/libertine/service/container_control_client.py:43
-#, python-brace-format
-msgid "Container app '{application_name}' is not valid."
-msgstr "容器應用程式「{application_name}」為無效。"
+#: ../python/libertine/launcher/config.py:128
+msgid "Launch an application natively or in a Libertine container"
+msgstr "以當地或在 Libertine 容器中啟動應用程式"
 
-#: ../python/libertine/service/container.py:35
-msgid "Using AptCache not currently supported in snap environment"
-msgstr "在快照環境中使用當前不支援的 Apt 快取"
+#: ../python/libertine/launcher/config.py:130
+msgid "Container identifier when launching containerized apps"
+msgstr "啟動容器化的應用程式時的容器識別"
+
+#: ../python/libertine/launcher/config.py:135
+msgid "Set an environment variable"
+msgstr "設置可變環境"
+
+#: ../python/libertine/launcher/config.py:138
+msgid "exec line"
+msgstr "執行路徑"
+
+#: ../python/libertine/launcher/config.py:142
+msgid "Must specify an exec line"
+msgstr "必須指定執行路徑"
 
 #: ../python/libertine/launcher/session.py:103
 #, python-brace-format
@@ -67,136 +78,22 @@ msgstr "終止"
 msgid "unknown signal {signal} received"
 msgstr "收到未知訊號「{signal}」"
 
-#: ../python/libertine/launcher/config.py:128
-msgid "Launch an application natively or in a Libertine container"
-msgstr "以當地或在 Libertine 容器中啟動應用程式"
+#: ../python/libertine/service/container.py:35
+msgid "Using AptCache not currently supported in snap environment"
+msgstr "在快照環境中使用當前不支援的 Apt 快取"
 
-#: ../python/libertine/launcher/config.py:130
-msgid "Container identifier when launching containerized apps"
-msgstr "啟動容器化的應用程式時的容器識別"
-
-#: ../python/libertine/launcher/config.py:135
-msgid "Set an environment variable"
-msgstr "設置可變環境"
-
-#: ../python/libertine/launcher/config.py:138
-msgid "exec line"
-msgstr "執行路徑"
-
-#: ../python/libertine/launcher/config.py:142
-msgid "Must specify an exec line"
-msgstr "必須指定執行路徑"
-
-#: ../tools/libertine-shell:41
-msgid "Launch an SSH session within a lxc/lxd Libertine container"
-msgstr "在 lxc/lxd Libertine 容器內啟動 SSH 會話"
-
-#: ../tools/libertine-shell:43
-msgid "Container identifier"
-msgstr "容器識別"
-
-#: ../tools/libertine-shell:45
-msgid "Container username"
-msgstr "容器使用者名稱"
-
-#: ../tools/libertine-shell:47
-msgid "SSH key to be used"
-msgstr "要使用的 SSH 密鑰"
-
-#: ../tools/libertine-shell:50
-msgid "Assume yes to all prompts"
-msgstr "對所有提示假設為\"是\""
-
-#: ../tools/libertine-shell:72
-msgid "Identity file not found at '{}'. Leave blank for default."
-msgstr "身份檔未在「{}」中找到，留空為預設值。"
-
-#: ../tools/libertine-shell:78
-msgid "Corresponding public key not found for '{}'."
-msgstr "找不到「{}」相對應的公共密鑰。"
-
-#: ../tools/libertine-shell:111
-msgid "Configured identity file or public key matching '{}' do not exist."
-msgstr "與「{}」匹配的已設置身份文件或密鑰並不存在。"
-
-#: ../tools/libertine-shell:139
-msgid ""
-"It looks like no SSH keys are set up. Please generate a key and try again. "
-"You can use the following command to generate an appropriate key:\n"
-"\tssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
-msgstr ""
-"看起來沒有設置 SSH 密鑰。請生成密鑰並重試。您可以使用以下指令產生相應的密鑰：\n"
-"\tssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
-
-#: ../tools/libertine-shell:160
-msgid ""
-"Always use '{}' as identity file and username '{}' when connecting to '{}'? "
-"[Yn]"
-msgstr "連接到「{}」時，始終使用「 {}」作為身份文件與使用者名稱「 {}」嗎？ [Yn]"
-
-#: ../tools/libertine-shell:163
-msgid "Always use '{}' as identity file when connecting to '{}'? [Yn]"
-msgstr "連接到「{}」時，始終使用「{}」作為身份檔？[Yn]"
-
-#: ../tools/libertine-shell:165 ../tools/libertine-shell:209
-#: ../tools/libertine-shell:243
-msgid "Y"
-msgstr "Y"
-
-#: ../tools/libertine-shell:165 ../tools/libertine-shell:209
-#: ../tools/libertine-shell:243
-msgid "y"
-msgstr "y"
-
-#: ../tools/libertine-shell:190
-msgid ""
-"No sshd found. You can install openssh with the following command:\n"
-"\tapt install openssh-client"
-msgstr ""
-"找不到 sshd。 您可以使用以下命令安裝 openssh：\n"
-" apt install openssh-client"
-
-#: ../tools/libertine-shell:197
-msgid ""
-"'{}' is a '{}' container. Only 'lxd' or 'lxc' containers are able to use "
-"this tool."
-msgstr "「{}」 是一個「{}」容器。只有「lxd」或「lxc」容器才能使用此工具。"
-
-#: ../tools/libertine-shell:208
-msgid "openssh-server not detected in container '{}'. Install now? [Yn]"
-msgstr "未在容器「{}」中檢測到 openssh-server」，是否立即安裝？[Yn]"
-
-#: ../tools/libertine-shell:214
-msgid "Failed to install openssh-server"
-msgstr "無法安裝打 openssh 服器"
-
-#: ../tools/libertine-shell:220 ../tools/libertine-shell:227
-msgid "Unable to get IP address for '{}'"
-msgstr "無法取得「{}」的 IP 位址"
-
-#: ../tools/libertine-shell:242
-msgid "OK to add public key '{}' to container '{}'? [Yn]"
-msgstr "是否可以在容器「{}」中添加公開金鑰「{}」？[Yn]"
-
-#: ../tools/libertine-shell:244
-msgid "Public key must be added to container to continue."
-msgstr "必須向容器中添加到公共密鑰才能繼續。"
-
-#: ../tools/libertine-shell:248
-msgid "Failed to add public key to container's authorized keys."
-msgstr "無法將公共密鑰添加到容器的授權密鑰。"
-
-#: ../tools/libertine-launch:30
+#: ../python/libertine/service/container_control_client.py:43
 #, python-brace-format
-msgid "No container with id '{container_id}'"
-msgstr "沒有 ID 名為「{container_id}」的容器"
+msgid "Container app '{application_name}' is not valid."
+msgstr "容器應用程式「{application_name}」為無效。"
 
-#: ../tools/libertine-launch:38 ../tools/libertine-container-manager:43
+#: ../tools/libertine-container-manager:43 ../tools/libertine-launch:38
 #, python-brace-format
 msgid ""
 "Backend for container '{id}' not installed. Install 'python3-libertine-"
 "{type}' and try again."
-msgstr "未安裝容器「{id}」的後端介面，安裝「python3-libertine-{type}」，然後重試。"
+msgstr ""
+"未安裝容器「{id}」的後端介面，安裝「python3-libertine-{type}」，然後重試。"
 
 #: ../tools/libertine-container-manager:59
 #, python-brace-format
@@ -213,14 +110,16 @@ msgstr "容器 ID「{container_id}」已使用。"
 msgid ""
 "Container id '{container_id}' invalid. ID must be of form ([a-z0-9][a-"
 "z0-9+.-]+)."
-msgstr "容器 ID「{container_id}」無效。ID 必須為格式為 ([a-z0-9][a-z0-9+.-]+)。"
+msgstr ""
+"容器 ID「{container_id}」無效。ID 必須為格式為 ([a-z0-9][a-z0-9+.-]+)。"
 
 #: ../tools/libertine-container-manager:75
 #, python-brace-format
 msgid ""
 "System kernel does not support {container_type} type containers. Please "
 "either use chroot or omit the -t option."
-msgstr "系統核心不支援 {container_type} 類型的容器。請使用 chroot 或省略 -t 選項。"
+msgstr ""
+"系統核心不支援 {container_type} 類型的容器。請使用 chroot 或省略 -t 選項。"
 
 #: ../tools/libertine-container-manager:86
 #, python-brace-format
@@ -228,9 +127,12 @@ msgid ""
 "The container distribution needs to match the host distribution for chroot "
 "based containers. Please either use '{host_distro}' or omit the -d/--distro "
 "option."
-msgstr "容器發佈需要匹配基於 chroot 的容器的主機發佈。 請使用「{host_distro}」或省略 -d /-distro 選項。"
+msgstr ""
+"容器發佈需要匹配基於 chroot 的容器的主機發佈。 請使用「{host_distro}」或省略 "
+"-d /-distro 選項。"
 
 #: ../tools/libertine-container-manager:98
+#: ../qml/common/ContainerOptionsDialog.qml:64
 msgid ""
 "Enter password for your user in the Libertine container or leave blank for "
 "no password:"
@@ -316,7 +218,9 @@ msgstr "配置沒有安裝路徑的綁定安裝。有關使用方法， -- 請�
 msgid ""
 "Cannot mount {mount_path}, mount path must be in {home_dir} or /media/"
 "{username}."
-msgstr "無法安裝「{mount_path}」，安裝路徑必須在「{home_dir}」或「/media/{username}」中。"
+msgstr ""
+"無法安裝「{mount_path}」，安裝路徑必須在「{home_dir}」或「/media/{username}」"
+"中。"
 
 #: ../tools/libertine-container-manager:353
 msgid "/media mounts not currently supported in lxc."
@@ -341,7 +245,8 @@ msgstr "無法移除安裝「{mount_path}」，綁定安裝已存在。"
 msgid ""
 "Container cannot be restarted at this time.  You will need to restart the "
 "container at a later time using the 'restart' subcommand."
-msgstr "此時無法重新啟動容器。 您將需要在以後使用「 restart」子命令來恢復容器。"
+msgstr ""
+"此時無法重新啟動容器。 您將需要在以後使用「 restart」子命令來恢復容器。"
 
 #: ../tools/libertine-container-manager:387
 msgid "Configuring freeze is only valid on LXC and LXD container types."
@@ -382,7 +287,8 @@ msgstr "格式為 ([a-z0-9][a-z0-9+.-]+) 的容器識別，必填。"
 
 #: ../tools/libertine-container-manager:471
 msgid "Type of Libertine container to create. Either 'lxd', 'lxc' or 'chroot'."
-msgstr "要建立的 Libertine 容器類型。得要是\"lxd\"，\"lxc\"，或者是\"chroot\"。"
+msgstr ""
+"要建立的 Libertine 容器類型。得要是\"lxd\"，\"lxc\"，或者是\"chroot\"。"
 
 #: ../tools/libertine-container-manager:474
 msgid "Ubuntu distro series to create."
@@ -402,7 +308,9 @@ msgstr "強制安裝給定有效的 Ubuntu 發行版， 即使它不再支援。
 msgid ""
 "Add i386 support to amd64 Libertine containers.  This option has no effect "
 "when the Libertine container is i386."
-msgstr "將 i386 支援添加到 amd64  Libertine 容器中。 當 Libertine 容器為 i386 時，此選項沒有效果。"
+msgstr ""
+"將 i386 支援添加到 amd64  Libertine 容器中。 當 Libertine 容器為 i386 時，此"
+"選項沒有效果。"
 
 #: ../tools/libertine-container-manager:488
 msgid ""
@@ -429,7 +337,9 @@ msgstr "容器識別。 如果省略了預設容器，則使用原始預設容�
 
 #: ../tools/libertine-container-manager:501
 msgid "Force destroy.  Forces running containers to stop before destruction."
-msgstr "將  i386 支援添加到 amd64 Libertine 容器中。 當 Libertine 容器為 i386 時，此選項為無效。"
+msgstr ""
+"將  i386 支援添加到 amd64 Libertine 容器中。 當 Libertine 容器為 i386 時，此"
+"選項為無效。"
 
 #: ../tools/libertine-container-manager:507
 msgid "Install a package or packages in the specified Libertine container."
@@ -439,7 +349,8 @@ msgstr "在指定的 Libertine 容器中安裝一個或多個套件。"
 msgid ""
 "Name of package or full path to a Debian package. Multiple packages can be "
 "entered, separated by a space. Required."
-msgstr "套件的名稱或 Debian 套件的完整路徑。可以輸入多個套件，用空格隔開，必填。"
+msgstr ""
+"套件的名稱或 Debian 套件的完整路徑。可以輸入多個套件，用空格隔開，必填。"
 
 #: ../tools/libertine-container-manager:519
 #: ../tools/libertine-container-manager:537
@@ -471,7 +382,9 @@ msgid ""
 "Update the packages in the Libertine container.  Also updates the "
 "container's locale and installs necessary language packs if the host's "
 "locale has changed."
-msgstr "更新 Libertine 容器中的套件。   此外，如果主機的語言環境已變更，還會更新容器的當地語言，並安裝必要的語言包。"
+msgstr ""
+"更新 Libertine 容器中的套件。   此外，如果主機的語言環境已變更，還會更新容器"
+"的當地語言，並安裝必要的語言包。"
 
 #: ../tools/libertine-container-manager:566
 msgid "List all Libertine containers."
@@ -505,7 +418,9 @@ msgstr "啟用或禁用容器的多重結構支援。"
 msgid ""
 "Enables or disables i386 multiarch support for amd64 Libertine containers. "
 "This option has no effect when the Libertine container is i386."
-msgstr "啟用或禁用 i386 多重結構支援 amd64 Libertine 器。當 Libertine 容器為 i386 時，此選項是沒有效果的。"
+msgstr ""
+"啟用或禁用 i386 多重結構支援 amd64 Libertine 器。當 Libertine 容器為 i386 "
+"時，此選項是沒有效果的。"
 
 #: ../tools/libertine-container-manager:611
 msgid "Additional archive support"
@@ -538,6 +453,7 @@ msgid ""
 msgstr "包含用於簽署給定封包的密鑰檔。適用於第三方或私人封包。"
 
 #: ../tools/libertine-container-manager:627
+#: ../qml/common/ManageContainer.qml:108
 msgid "Additional bind-mounts"
 msgstr "附加綁定安裝"
 
@@ -589,23 +505,587 @@ msgid ""
 "containers."
 msgstr "重新啟動凍結的 Libertine 容器。 這僅適用於 LXC 和 LXD 類型容器。"
 
+#: ../tools/libertine-launch:30
+#, python-brace-format
+msgid "No container with id '{container_id}'"
+msgstr "沒有 ID 名為「{container_id}」的容器"
+
+#: ../tools/libertine-shell:41
+msgid "Launch an SSH session within a lxc/lxd Libertine container"
+msgstr "在 lxc/lxd Libertine 容器內啟動 SSH 會話"
+
+#: ../tools/libertine-shell:43
+msgid "Container identifier"
+msgstr "容器識別"
+
+#: ../tools/libertine-shell:45
+msgid "Container username"
+msgstr "容器使用者名稱"
+
+#: ../tools/libertine-shell:47
+msgid "SSH key to be used"
+msgstr "要使用的 SSH 密鑰"
+
+#: ../tools/libertine-shell:50
+msgid "Assume yes to all prompts"
+msgstr "對所有提示假設為\"是\""
+
+#: ../tools/libertine-shell:72
+msgid "Identity file not found at '{}'. Leave blank for default."
+msgstr "身份檔未在「{}」中找到，留空為預設值。"
+
+#: ../tools/libertine-shell:78
+msgid "Corresponding public key not found for '{}'."
+msgstr "找不到「{}」相對應的公共密鑰。"
+
+#: ../tools/libertine-shell:111
+msgid "Configured identity file or public key matching '{}' do not exist."
+msgstr "與「{}」匹配的已設置身份文件或密鑰並不存在。"
+
+#: ../tools/libertine-shell:139
+msgid ""
+"It looks like no SSH keys are set up. Please generate a key and try again. "
+"You can use the following command to generate an appropriate key:\n"
+"\tssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
+msgstr ""
+"看起來沒有設置 SSH 密鑰。請生成密鑰並重試。您可以使用以下指令產生相應的密"
+"鑰：\n"
+"\tssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
+
+#: ../tools/libertine-shell:160
+msgid ""
+"Always use '{}' as identity file and username '{}' when connecting to '{}'? "
+"[Yn]"
+msgstr ""
+"連接到「{}」時，始終使用「 {}」作為身份文件與使用者名稱「 {}」嗎？ [Yn]"
+
+#: ../tools/libertine-shell:163
+msgid "Always use '{}' as identity file when connecting to '{}'? [Yn]"
+msgstr "連接到「{}」時，始終使用「{}」作為身份檔？[Yn]"
+
+#: ../tools/libertine-shell:165 ../tools/libertine-shell:209
+#: ../tools/libertine-shell:243
+msgid "Y"
+msgstr "Y"
+
+#: ../tools/libertine-shell:165 ../tools/libertine-shell:209
+#: ../tools/libertine-shell:243
+msgid "y"
+msgstr "y"
+
+#: ../tools/libertine-shell:190
+msgid ""
+"No sshd found. You can install openssh with the following command:\n"
+"\tapt install openssh-client"
+msgstr ""
+"找不到 sshd。 您可以使用以下命令安裝 openssh：\n"
+" apt install openssh-client"
+
+#: ../tools/libertine-shell:197
+msgid ""
+"'{}' is a '{}' container. Only 'lxd' or 'lxc' containers are able to use "
+"this tool."
+msgstr "「{}」 是一個「{}」容器。只有「lxd」或「lxc」容器才能使用此工具。"
+
+#: ../tools/libertine-shell:208
+msgid "openssh-server not detected in container '{}'. Install now? [Yn]"
+msgstr "未在容器「{}」中檢測到 openssh-server」，是否立即安裝？[Yn]"
+
+#: ../tools/libertine-shell:214
+msgid "Failed to install openssh-server"
+msgstr "無法安裝打 openssh 服器"
+
+#: ../tools/libertine-shell:220 ../tools/libertine-shell:227
+msgid "Unable to get IP address for '{}'"
+msgstr "無法取得「{}」的 IP 位址"
+
+#: ../tools/libertine-shell:242
+msgid "OK to add public key '{}' to container '{}'? [Yn]"
+msgstr "是否可以在容器「{}」中添加公開金鑰「{}」？[Yn]"
+
+#: ../tools/libertine-shell:244
+msgid "Public key must be added to container to continue."
+msgstr "必須向容器中添加到公共密鑰才能繼續。"
+
+#: ../tools/libertine-shell:248
+msgid "Failed to add public key to container's authorized keys."
+msgstr "無法將公共密鑰添加到容器的授權密鑰。"
+
+#: ../qml/common/AddExtraArchiveView.qml:27
+msgid "Add Archive"
+msgstr "加入套件"
+
+#: ../qml/common/AddExtraArchiveView.qml:44
+msgid "New archive identifier, e.g."
+msgstr "新增套件識別碼，例如"
+
+#: ../qml/common/AddExtraArchiveView.qml:52
+msgid ""
+"multiverse\n"
+"ppa:user/repository\n"
+"deb http://myserver/repo stable repo"
+msgstr ""
+"多重宇宙\n"
+"ppa:user/repository\n"
+"deb HTTP://myserver/repo 穩定的存儲庫"
+
+#: ../qml/common/AddExtraArchiveView.qml:75
+msgid "(Optional) Public signing key for archive"
+msgstr "(可選) 套件的公共簽名密鑰"
+
+#: ../qml/common/AddExtraArchiveView.qml:92
+msgid "Add"
+msgstr "加入"
+
+#: ../qml/common/ContainerEditView.qml:30
+msgid "%1 - All Apps"
+msgstr ""
+
+#: ../qml/common/ContainerEditView.qml:49
+#: ../qml/common/ContainerEditView.qml:133
+msgid "Install new package"
+msgstr "安裝新的套件"
+
+#: ../qml/common/ContainerEditView.qml:50
+msgid "Enter exact package name or full path to a Debian package file"
+msgstr "輸入正確的套件名稱或 Debian 套件檔案的完整路徑"
+
+#: ../qml/common/ContainerEditView.qml:60
+msgid "Package name or Debian package path"
+msgstr "套件名稱或 Debian 套件路徑"
+
+#: ../qml/common/ContainerEditView.qml:70
+#: ../qml/common/ContainerEditView.qml:122
+#: ../qml/common/ContainerEditView.qml:164
+#: ../qml/common/ContainerOptionsDialog.qml:80
+#: ../qml/common/SearchPackagesDialog.qml:45
+msgid "Cancel"
+msgstr "取消"
+
+#: ../qml/common/ContainerEditView.qml:77
+msgid "Install"
+msgstr "安裝"
+
+#: ../qml/common/ContainerEditView.qml:87
+msgid ""
+"The %1 package is already installed. Please try a different package name."
+msgstr "套件 %1 已安裝。請嘗試其他套件名稱。"
+
+#: ../qml/common/ContainerEditView.qml:104
+#, fuzzy
+#| msgid "Container Options"
+msgid "Container Actions"
+msgstr "容器選項"
+
+#: ../qml/common/ContainerEditView.qml:107
+msgid "Manage Container"
+msgstr "管理容器"
+
+#: ../qml/common/ContainerEditView.qml:115
+msgid "Container Information"
+msgstr "容器資訊"
+
+#: ../qml/common/ContainerEditView.qml:134
+#, fuzzy
+#| msgid "Choose Debian package to install"
+msgid "Choose a package installation method"
+msgstr "選擇要安裝的 Debian 套件"
+
+#: ../qml/common/ContainerEditView.qml:138
+msgid "Enter package name or Debian file"
+msgstr "輸入套件名稱或 Debian 檔案"
+
+#: ../qml/common/ContainerEditView.qml:147
+msgid "Choose Debian package to install"
+msgstr "選擇要安裝的 Debian 套件"
+
+#: ../qml/common/ContainerEditView.qml:156
+msgid "Search archives for a package"
+msgstr "搜索套件的套件"
+
+#: ../qml/common/ContainerEditView.qml:241 ../qml/common/ContainersList.qml:67
+#: ../qml/common/ExtraArchivesView.qml:68
+msgid "installing"
+msgstr "安裝中"
+
+#: ../qml/common/ContainerEditView.qml:242 ../qml/common/ContainersList.qml:68
+#: ../qml/common/ExtraArchivesView.qml:69
+msgid "removing"
+msgstr "移除中"
+
+#: ../qml/common/ContainerEditView.qml:254 ../qml/common/ContainersList.qml:81
+msgid "delete"
+msgstr "刪除"
+
+#: ../qml/common/ContainerEditView.qml:255
+msgid "Remove Package"
+msgstr "移除套件"
+
+#: ../qml/common/ContainerEditView.qml:266 ../qml/common/ContainersList.qml:96
+msgid "info"
+msgstr "資訊"
+
+#: ../qml/common/ContainerEditView.qml:267
+msgid "Package Info"
+msgstr "套件訊息"
+
+#: ../qml/common/ContainerEditView.qml:284
+msgid "No packages are installed"
+msgstr "未安裝套件"
+
+#: ../qml/common/ContainerInfoView.qml:30
+#, fuzzy
+#| msgid "Container Information"
+msgid "Container Info: %1"
+msgstr "容器資訊"
+
+#: ../qml/common/ContainerInfoView.qml:58
+msgid "ID"
+msgstr "ID"
+
+#: ../qml/common/ContainerInfoView.qml:66
+msgid "Name"
+msgstr "名稱"
+
+#: ../qml/common/ContainerInfoView.qml:74
+msgid "Distribution"
+msgstr "分發"
+
+#: ../qml/common/ContainerInfoView.qml:82
+msgid "Status"
+msgstr "狀態"
+
+#: ../qml/common/ContainerInfoView.qml:92
+msgid "Hide"
+msgstr ""
+
+#: ../qml/common/ContainerInfoView.qml:92
+msgid "Show"
+msgstr ""
+
+#: ../qml/common/ContainerInfoView.qml:93 ../qml/common/PackageInfoView.qml:74
+msgid "None"
+msgstr ""
+
+#: ../qml/common/ContainerInfoView.qml:99 ../qml/common/PackageInfoView.qml:80
+msgid "Operation details"
+msgstr "操作細節"
+
+#: ../qml/common/ContainerInfoView.qml:159
+#: ../qml/common/PackageInfoView.qml:102
+msgid "removed"
+msgstr "已移除"
+
+#: ../qml/common/ContainerOptionsDialog.qml:27
+msgid "Container Options"
+msgstr "容器選項"
+
+#: ../qml/common/ContainerOptionsDialog.qml:28
+msgid "Configure options for container creation."
+msgstr "配置新建容器的選項。"
+
+#: ../qml/common/ContainerOptionsDialog.qml:41
+#: ../qml/common/ManageContainer.qml:71
+#, fuzzy
+#| msgid "Multiarch support"
+msgid "i386 multiarch support"
+msgstr "多重結構支援"
+
+#: ../qml/common/ContainerOptionsDialog.qml:51
+msgid "Enter a name for the container or leave blank for default name:"
+msgstr "輸入容器的名稱或留空則為預設名稱："
+
+#: ../qml/common/ContainerOptionsDialog.qml:57
+#, fuzzy
+#| msgid "Container username"
+msgid "container name"
+msgstr "容器使用者名稱"
+
+#: ../qml/common/ContainerOptionsDialog.qml:71
+msgid "password"
+msgstr "密碼"
+
+#: ../qml/common/ContainerOptionsDialog.qml:87
+msgid "OK"
+msgstr "確定"
+
+#: ../qml/common/ContainersList.qml:43 ../qml/common/ContainersList.qml:170
+#, fuzzy
+#| msgid "Container username"
+msgid "Container Unavailable"
+msgstr "容器使用者名稱"
+
+#: ../qml/common/ContainersList.qml:43
+msgid "Container is being destroyed and is no longer editable."
+msgstr ""
+
+#: ../qml/common/ContainersList.qml:69
+#, fuzzy
+#| msgid "Install new package"
+msgid "installing packages"
+msgstr "安裝新的套件"
+
+#: ../qml/common/ContainersList.qml:70
+#, fuzzy
+#| msgid "Remove Package"
+msgid "removing packages"
+msgstr "移除套件"
+
+#: ../qml/common/ContainersList.qml:71 ../qml/common/ContainersList.qml:108
+#: ../qml/common/ManageContainer.qml:131 ../qml/common/ManageContainer.qml:189
+msgid "updating"
+msgstr "更新中"
+
+#: ../qml/common/ContainersList.qml:82
+#, fuzzy
+#| msgid "My Containers"
+msgid "Delete Container"
+msgstr "我的容器"
+
+#: ../qml/common/ContainersList.qml:97
+#, fuzzy
+#| msgid "Container Information"
+msgid "Container Info"
+msgstr "容器資訊"
+
+#: ../qml/common/ContainersList.qml:105
+msgid "edit"
+msgstr "編輯"
+
+#: ../qml/common/ContainersList.qml:106
+msgid "Container Apps"
+msgstr "容器應用程式"
+
+#: ../qml/common/ContainersList.qml:107 ../qml/common/ManageContainer.qml:193
+msgid "ready"
+msgstr "準備"
+
+#: ../qml/common/ContainersList.qml:131
+#, fuzzy
+#| msgid "Welcome to the Ubuntu Legacy Application Support Manager."
+msgid "Welcome to the Ubuntu Classic Application Manager."
+msgstr "歡迎來到 Ubuntu 舊版應用程式支援管理器。"
+
+#: ../qml/common/ContainersList.qml:139
+#, fuzzy
+#| msgid ""
+#| "You do not have Legacy Application Support configured at this time.  "
+#| "Downloading and setting up the required environment takes some time and "
+#| "network bandwidth."
+msgid ""
+"You do not have Classic Application Support configured at this time. "
+"Downloading and setting up the required environment may take some time and "
+"network bandwidth."
+msgstr ""
+"您目前尚未配置舊版應用程式支持。 下載和設置所需的環境需要網絡和一些時間。"
+
+#: ../qml/common/ContainersList.qml:146
+msgid "Get started"
+msgstr ""
+
+#: ../qml/common/ContainersList.qml:171
+msgid ""
+"This container has been destroyed and is no longer valid. You have been "
+"returned to the containers overview."
+msgstr ""
+
+#: ../qml/common/DebianPackagePicker.qml:28
+msgid "Available Debian Packages to Install"
+msgstr "可用的 Debian 套件"
+
+#: ../qml/common/DebianPackagePicker.qml:71 ../qml/common/SearchResults.qml:63
+msgid "Install Package"
+msgstr "安裝套件"
+
+#: ../qml/common/DebianPackagePicker.qml:88
+msgid "No Debian packages available"
+msgstr "沒有可用的 Debian 套件"
+
+#: ../qml/common/ExtraArchivesView.qml:28
+#, fuzzy
+#| msgid "Additional archive support"
+msgid "Additional Archives"
+msgstr "額外封包支援"
+
+#: ../qml/common/ExtraArchivesView.qml:32
+#: ../qml/common/ExtraBindMountsView.qml:28
+msgid "add"
+msgstr "加入"
+
+#: ../qml/common/ExtraArchivesView.qml:33
+msgid "Add a new archive"
+msgstr "加入新的套件"
+
+#: ../qml/common/ExtraArchivesView.qml:76
+#: ../qml/common/ExtraBindMountsView.qml:64
+msgid "remove"
+msgstr "移除"
+
+#: ../qml/common/ExtraArchivesView.qml:77
+msgid "Remove extra archive"
+msgstr "移除多餘的套件"
+
+#: ../qml/common/ExtraArchivesView.qml:94
+msgid "No additional archives and PPA's have been added"
+msgstr "沒有已加入的附加套件和PPA"
+
+#: ../qml/common/ExtraBindMountsView.qml:24
+msgid "Mapped Directories"
+msgstr ""
+
+#: ../qml/common/ExtraBindMountsView.qml:29
+#, fuzzy
+#| msgid "Additional bind-mounts"
+msgid "Add a new bind-mount"
+msgstr "附加綁定安裝"
+
+#: ../qml/common/ExtraBindMountsView.qml:65
+msgid "Remove mapped directory"
+msgstr ""
+
+#: ../qml/common/ExtraBindMountsView.qml:82
+msgid ""
+"No custom bind-mounts have been added to this container.\n"
+"Adding a directory here will allow you to modify its contents within this "
+"container."
+msgstr ""
+
+#: ../qml/common/GenericErrorDialog.qml:39
+msgid "Dismiss"
+msgstr "忽略"
+
+#: ../qml/common/GenericErrorDialog.qml:45
+msgid "Copy to Clipboard"
+msgstr "複製到剪貼簿"
+
+#: ../qml/common/ManageContainer.qml:29
+msgid "Manage %1"
+msgstr "管理 %1"
+
+#: ../qml/common/ManageContainer.qml:95
+#, fuzzy
+#| msgid "Freeze container support"
+msgid "Freeze on stop"
+msgstr "凍結容器支援"
+
+#: ../qml/common/ManageContainer.qml:99
+#, fuzzy
+#| msgid "Additional archive support"
+msgid "Additional archives and PPAs"
+msgstr "額外封包支援"
+
+#: ../qml/common/ManageContainer.qml:119
+msgid "Update…"
+msgstr "更新…"
+
+#: ../qml/common/ManageContainer.qml:134
+#, fuzzy
+#| msgid "Manage Container"
+msgid "Update container"
+msgstr "管理容器"
+
+#: ../qml/common/ManageContainer.qml:152
+#, fuzzy
+#| msgid "Set the default container."
+msgid "Default container"
+msgstr "設置預設容器。"
+
+#: ../qml/common/PackageExistsDialog.qml:28
+#, fuzzy
+#| msgid "Package '{package_name}' is already installed."
+msgid "The %1 package is already installed."
+msgstr "套件「{package_name}」已安裝。"
+
+#: ../qml/common/PackageExistsDialog.qml:29
+msgid "Search again or return to search results."
+msgstr "再次搜尋或返回搜尋結果。"
+
+#: ../qml/common/PackageExistsDialog.qml:33
+msgid "Search again"
+msgstr "再次搜尋"
+
+#: ../qml/common/PackageExistsDialog.qml:43
+msgid "Return to search results"
+msgstr "返回搜尋結果"
+
+#: ../qml/common/PackageInfoView.qml:30
+msgid "%1 - %2"
+msgstr ""
+
+#: ../qml/common/PackageInfoView.qml:35
+msgid "Obtaining package version…"
+msgstr "取得套件版本…"
+
+#: ../qml/common/PackageInfoView.qml:55
+msgid "Package version"
+msgstr "套件版本"
+
+#: ../qml/common/PackageInfoView.qml:63
+msgid "Install status"
+msgstr "安裝狀態"
+
+#: ../qml/common/PackageInfoView.qml:73
+msgid "View"
+msgstr ""
+
+#: ../qml/common/PackageInfoView.qml:113
+msgid "Unknown"
+msgstr "未知"
+
+#: ../qml/common/SearchPackagesDialog.qml:26
+#, fuzzy
+#| msgid "Search for packages"
+msgid "Search for a package"
+msgstr "搜尋套件"
+
+#: ../qml/common/SearchPackagesDialog.qml:27
+#, fuzzy
+#| msgid "Search for packages"
+msgid "Search for a package in the archives by name"
+msgstr "搜尋套件"
+
+#: ../qml/common/SearchPackagesDialog.qml:35
+#: ../qml/common/SearchPackagesDialog.qml:54
+#: ../qml/common/SearchResultsView.qml:34
+msgid "Search"
+msgstr "搜尋"
+
+#: ../qml/common/SearchResultsView.qml:30
+msgid "Package Search Results"
+msgstr "套件搜尋結果"
+
+#: ../qml/common/SearchResultsView.qml:35
+msgid "Search for packages"
+msgstr "搜尋套件"
+
+#: ../qml/common/SearchResultsView.qml:54
+msgid "No Search Results Found"
+msgstr "找不到搜尋結果"
+
+#: ../qml/common/SearchResultsView.qml:59
+msgid "Search Again"
+msgstr "再次搜尋"
+
+#: ../qml/common/SearchResultsView.qml:69
+msgid "Return to Apps Page"
+msgstr "返回應用程式頁面"
+
+#: ../qml/common/SearchResultsView.qml:98
+msgid "Searching for packages…"
+msgstr "正在搜尋套件…"
+
+#: ../qml/gui/ContainersView.qml:35
+msgid "My Containers"
+msgstr "我的容器"
+
+#: ../qml/plugin/MainSettingsPage.qml:30
+#, fuzzy
+#| msgid "Manage Container"
+msgid "Manage Libertine Containers"
+msgstr "管理容器"
+
 #~ msgid "new"
 #~ msgstr "新增"
-
-#~ msgid "installing"
-#~ msgstr "安裝中"
-
-#~ msgid "ready"
-#~ msgstr "準備"
-
-#~ msgid "updating"
-#~ msgstr "更新中"
-
-#~ msgid "removing"
-#~ msgstr "移除中"
-
-#~ msgid "removed"
-#~ msgstr "已移除"
 
 #~ msgid "failed"
 #~ msgstr "失敗"
@@ -643,223 +1123,26 @@ msgstr "重新啟動凍結的 Libertine 容器。 這僅適用於 LXC 和 LXD �
 #~ msgid "Attempt to set container as default failed"
 #~ msgstr "嘗試將容器設為預設值失敗"
 
-#~ msgid "Search again or return to search results."
-#~ msgstr "再次搜尋或返回搜尋結果。"
-
-#~ msgid "Search again"
-#~ msgstr "再次搜尋"
-
-#~ msgid "Return to search results"
-#~ msgstr "返回搜尋結果"
-
-#~ msgid "My Containers"
-#~ msgstr "我的容器"
-
-#~ msgid "delete"
-#~ msgstr "刪除"
-
-#~ msgid "info"
-#~ msgstr "資訊"
-
-#~ msgid "edit"
-#~ msgstr "編輯"
-
-#~ msgid "Container Apps"
-#~ msgstr "容器應用程式"
-
-#~ msgid "Search for packages"
-#~ msgstr "搜尋套件"
-
 #~ msgid "Search archives for packages"
 #~ msgstr "搜尋套件的套件"
 
 #~ msgid "search"
 #~ msgstr "搜尋"
 
-#~ msgid "OK"
-#~ msgstr "確定"
-
-#~ msgid "Cancel"
-#~ msgstr "取消"
-
 #~ msgid "Information for the %1 package"
 #~ msgstr "套件 %1 的資訊"
-
-#~ msgid "Obtaining package version…"
-#~ msgstr "取得套件版本…"
-
-#~ msgid "Package version"
-#~ msgstr "套件版本"
-
-#~ msgid "Install status"
-#~ msgstr "安裝狀態"
-
-#~ msgid "Operation details"
-#~ msgstr "操作細節"
-
-#~ msgid "Unknown"
-#~ msgstr "未知"
-
-#~ msgid "Package Search Results"
-#~ msgstr "套件搜尋結果"
-
-#~ msgid "Search"
-#~ msgstr "搜尋"
-
-#~ msgid "No Search Results Found"
-#~ msgstr "找不到搜尋結果"
-
-#~ msgid "Search Again"
-#~ msgstr "再次搜尋"
-
-#~ msgid "Return to Apps Page"
-#~ msgstr "返回應用程式頁面"
-
-#~ msgid "Searching for packages…"
-#~ msgstr "正在搜尋套件…"
-
-#~ msgid "Install Package"
-#~ msgstr "安裝套件"
-
-#~ msgid "Manage %1"
-#~ msgstr "管理 %1"
-
-#~ msgid "Update…"
-#~ msgstr "更新…"
-
-#~ msgid "Available Debian Packages to Install"
-#~ msgstr "可用的 Debian 套件"
-
-#~ msgid "No Debian packages available"
-#~ msgstr "沒有可用的 Debian 套件"
 
 #~ msgid "Classic Apps - %1"
 #~ msgstr "經典應用程式 - %1"
 
-#~ msgid "Install new package"
-#~ msgstr "安裝新的套件"
-
-#~ msgid "Enter exact package name or full path to a Debian package file"
-#~ msgstr "輸入正確的套件名稱或 Debian 套件檔案的完整路徑"
-
-#~ msgid "Package name or Debian package path"
-#~ msgstr "套件名稱或 Debian 套件路徑"
-
-#~ msgid ""
-#~ "The %1 package is already installed. Please try a different package name."
-#~ msgstr "套件 %1 已安裝。請嘗試其他套件名稱。"
-
-#~ msgid "Manage Container"
-#~ msgstr "管理容器"
-
-#~ msgid "Container Information"
-#~ msgstr "容器資訊"
-
 #~ msgid "Switch Container"
 #~ msgstr "切換容器"
-
-#~ msgid "Enter package name or Debian file"
-#~ msgstr "輸入套件名稱或 Debian 檔案"
-
-#~ msgid "Choose Debian package to install"
-#~ msgstr "選擇要安裝的 Debian 套件"
-
-#~ msgid "Search archives for a package"
-#~ msgstr "搜索套件的套件"
-
-#~ msgid "Remove Package"
-#~ msgstr "移除套件"
-
-#~ msgid "Package Info"
-#~ msgstr "套件訊息"
-
-#~ msgid "No packages are installed"
-#~ msgstr "未安裝套件"
-
-#~ msgid "add"
-#~ msgstr "加入"
-
-#~ msgid "Add a new archive"
-#~ msgstr "加入新的套件"
-
-#~ msgid "remove"
-#~ msgstr "移除"
-
-#~ msgid "Remove extra archive"
-#~ msgstr "移除多餘的套件"
-
-#~ msgid "No additional archives and PPA's have been added"
-#~ msgstr "沒有已加入的附加套件和PPA"
 
 #~ msgid "Deleting archive failed"
 #~ msgstr "刪除套件失敗"
 
-#~ msgid "Copy to Clipboard"
-#~ msgstr "複製到剪貼簿"
-
-#~ msgid "Dismiss"
-#~ msgstr "忽略"
-
 #~ msgid "Welcome"
 #~ msgstr "歡迎"
 
-#~ msgid "Welcome to the Ubuntu Legacy Application Support Manager."
-#~ msgstr "歡迎來到 Ubuntu 舊版應用程式支援管理器。"
-
-#~ msgid ""
-#~ "You do not have Legacy Application Support configured at this time.  "
-#~ "Downloading and setting up the required environment takes some time and "
-#~ "network bandwidth."
-#~ msgstr ""
-#~ "您目前尚未配置舊版應用程式支持。 下載和設置所需的環境需要網絡和一些時間。"
-
-#~ msgid "Install"
-#~ msgstr "安裝"
-
 #~ msgid "Container information for %1"
 #~ msgstr "%1 的容器資訊"
-
-#~ msgid "ID"
-#~ msgstr "ID"
-
-#~ msgid "Name"
-#~ msgstr "名稱"
-
-#~ msgid "Distribution"
-#~ msgstr "分發"
-
-#~ msgid "Status"
-#~ msgstr "狀態"
-
-#~ msgid "Add Archive"
-#~ msgstr "加入套件"
-
-#~ msgid "New archive identifier, e.g."
-#~ msgstr "新增套件識別碼，例如"
-
-#~ msgid ""
-#~ "multiverse\n"
-#~ "ppa:user/repository\n"
-#~ "deb http://myserver/repo stable repo"
-#~ msgstr ""
-#~ "多重宇宙\n"
-#~ "ppa:user/repository\n"
-#~ "deb HTTP://myserver/repo 穩定的存儲庫"
-
-#~ msgid "(Optional) Public signing key for archive"
-#~ msgstr "(可選) 套件的公共簽名密鑰"
-
-#~ msgid "Add"
-#~ msgstr "加入"
-
-#~ msgid "Container Options"
-#~ msgstr "容器選項"
-
-#~ msgid "Configure options for container creation."
-#~ msgstr "配置新建容器的選項。"
-
-#~ msgid "Enter a name for the container or leave blank for default name:"
-#~ msgstr "輸入容器的名稱或留空則為預設名稱："
-
-#~ msgid "password"
-#~ msgstr "密碼"

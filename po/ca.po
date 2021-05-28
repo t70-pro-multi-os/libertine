@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2020-02-18 16:43-0600\n"
+"POT-Creation-Date: 2021-05-13 21:43+0200\n"
 "PO-Revision-Date: 2020-03-01 20:22+0000\n"
 "Last-Translator: Joan CiberSheep <cibersheep@gmail.com>\n"
 "Language-Team: Catalan <https://translate.ubports.com/projects/ubports/"
@@ -20,14 +20,25 @@ msgstr ""
 "X-Generator: Weblate 3.8\n"
 "X-Launchpad-Export-Date: 2017-03-19 06:49+0000\n"
 
-#: ../python/libertine/service/container_control_client.py:43
-#, python-brace-format
-msgid "Container app '{application_name}' is not valid."
-msgstr "L'app contenidor «{application_name}» no és vàlida."
+#: ../python/libertine/launcher/config.py:128
+msgid "Launch an application natively or in a Libertine container"
+msgstr "Engegueu una aplicació de forma nativa o a un contenidor Libertine"
 
-#: ../python/libertine/service/container.py:35
-msgid "Using AptCache not currently supported in snap environment"
-msgstr "L'ús de l'AptCache a un entorn «snap» encara no està suportat"
+#: ../python/libertine/launcher/config.py:130
+msgid "Container identifier when launching containerized apps"
+msgstr "Identificador del contenidor quan s'han engegat les apps contingudes"
+
+#: ../python/libertine/launcher/config.py:135
+msgid "Set an environment variable"
+msgstr "Assigna una variable d'entorn"
+
+#: ../python/libertine/launcher/config.py:138
+msgid "exec line"
+msgstr "línia exec"
+
+#: ../python/libertine/launcher/config.py:142
+msgid "Must specify an exec line"
+msgstr "S'ha d'especificar una línia exec"
 
 #: ../python/libertine/launcher/session.py:103
 #, python-brace-format
@@ -68,149 +79,23 @@ msgstr "acaba"
 msgid "unknown signal {signal} received"
 msgstr "s'ha rebut un senyal desconegut: {signal}"
 
-#: ../python/libertine/launcher/config.py:128
-msgid "Launch an application natively or in a Libertine container"
-msgstr "Engegueu una aplicació de forma nativa o a un contenidor Libertine"
+#: ../python/libertine/service/container.py:35
+msgid "Using AptCache not currently supported in snap environment"
+msgstr "L'ús de l'AptCache a un entorn «snap» encara no està suportat"
 
-#: ../python/libertine/launcher/config.py:130
-msgid "Container identifier when launching containerized apps"
-msgstr "Identificador del contenidor quan s'han engegat les apps contingudes"
-
-#: ../python/libertine/launcher/config.py:135
-msgid "Set an environment variable"
-msgstr "Assigna una variable d'entorn"
-
-#: ../python/libertine/launcher/config.py:138
-msgid "exec line"
-msgstr "línia exec"
-
-#: ../python/libertine/launcher/config.py:142
-msgid "Must specify an exec line"
-msgstr "S'ha d'especificar una línia exec"
-
-#: ../tools/libertine-shell:41
-msgid "Launch an SSH session within a lxc/lxd Libertine container"
-msgstr "Engega una sessió SSH al contenidor Libertine lxc/lxd"
-
-#: ../tools/libertine-shell:43
-msgid "Container identifier"
-msgstr "Identificador del contenidor"
-
-#: ../tools/libertine-shell:45
-msgid "Container username"
-msgstr "Nom d'usuari del contenidor"
-
-#: ../tools/libertine-shell:47
-msgid "SSH key to be used"
-msgstr "clau SSH a usar"
-
-#: ../tools/libertine-shell:50
-msgid "Assume yes to all prompts"
-msgstr "Respon «sí» a totes les preguntes"
-
-#: ../tools/libertine-shell:72
-msgid "Identity file not found at '{}'. Leave blank for default."
-msgstr ""
-"Identifica un fitxer no trobar a «{}». Deixeu-ho buit per usar el per "
-"defecte."
-
-#: ../tools/libertine-shell:78
-msgid "Corresponding public key not found for '{}'."
-msgstr "No s'ha trobat la clau pública corresponent per «{}»."
-
-#: ../tools/libertine-shell:111
-msgid "Configured identity file or public key matching '{}' do not exist."
-msgstr ""
-"El fitxer d'identitat configurat o la clau pública coincident «{}» no "
-"existeix."
-
-#: ../tools/libertine-shell:139
-msgid ""
-"It looks like no SSH keys are set up. Please generate a key and try again. "
-"You can use the following command to generate an appropriate key:\n"
-"\tssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
-msgstr ""
-"Sembla que no hi ha cap clau SSH configurada. Genereu-ne una i torneu-ho a "
-"provar. Podeu utilitzar la següent comanda per generar una clau adequada:\n"
-"\tssh-keygen -t rsa -b 4096 -C 'el_vostre_email@exemple.com'"
-
-#: ../tools/libertine-shell:160
-msgid ""
-"Always use '{}' as identity file and username '{}' when connecting to '{}'? "
-"[Yn]"
-msgstr ""
-"Voleu usar sempre «{}» com a fitxer d'identificació i usuari «{}» al "
-"connectar a «{}»? [Sn]"
-
-#: ../tools/libertine-shell:163
-msgid "Always use '{}' as identity file when connecting to '{}'? [Yn]"
-msgstr "Voleu usar «{}» com identificador en connectar a «{}»? [Sn]"
-
-#: ../tools/libertine-shell:165 ../tools/libertine-shell:209
-#: ../tools/libertine-shell:243
-msgid "Y"
-msgstr "S"
-
-#: ../tools/libertine-shell:165 ../tools/libertine-shell:209
-#: ../tools/libertine-shell:243
-msgid "y"
-msgstr "s"
-
-#: ../tools/libertine-shell:190
-msgid ""
-"No sshd found. You can install openssh with the following command:\n"
-"\tapt install openssh-client"
-msgstr ""
-"No s'ha trobat el sshd. Podeu instal·lar openssh amb la següent comanda:\n"
-"\tapt install openssh-client"
-
-#: ../tools/libertine-shell:197
-msgid ""
-"'{}' is a '{}' container. Only 'lxd' or 'lxc' containers are able to use "
-"this tool."
-msgstr ""
-"«{}» és un contenidor «{}». Només els contenidors «lxd» i «lxc» poden usar "
-"aquesta eina."
-
-#: ../tools/libertine-shell:208
-msgid "openssh-server not detected in container '{}'. Install now? [Yn]"
-msgstr ""
-"no s'ha detectat l'openssh-server al contenidor «{}». Voleu instal·lar-ho "
-"ara? [Sn]"
-
-#: ../tools/libertine-shell:214
-msgid "Failed to install openssh-server"
-msgstr "La instal·lació de l'openssh-server ha fallat"
-
-#: ../tools/libertine-shell:220 ../tools/libertine-shell:227
-msgid "Unable to get IP address for '{}'"
-msgstr "No s'ha pogut obtindre l'adreça IP per «{}»"
-
-#: ../tools/libertine-shell:242
-msgid "OK to add public key '{}' to container '{}'? [Yn]"
-msgstr "Voleu afegir la clau pública «{}» al contenidor «{}»? [Sn]"
-
-#: ../tools/libertine-shell:244
-msgid "Public key must be added to container to continue."
-msgstr "S'ha d'afegir la clau pública al contenidor per continuar."
-
-#: ../tools/libertine-shell:248
-msgid "Failed to add public key to container's authorized keys."
-msgstr "No s'ha pogut afegir la clau pública a les autoritzades del contenidor."
-
-#: ../tools/libertine-launch:30
+#: ../python/libertine/service/container_control_client.py:43
 #, python-brace-format
-msgid "No container with id '{container_id}'"
-msgstr "No hi ha cap contenidor amb l'identificador «{container_id}»"
+msgid "Container app '{application_name}' is not valid."
+msgstr "L'app contenidor «{application_name}» no és vàlida."
 
-#: ../tools/libertine-launch:38 ../tools/libertine-container-manager:43
+#: ../tools/libertine-container-manager:43 ../tools/libertine-launch:38
 #, python-brace-format
 msgid ""
 "Backend for container '{id}' not installed. Install 'python3-libertine-"
 "{type}' and try again."
 msgstr ""
-"El backend del contenidor «{id}» no està instal·lat. Instal·leu "
-"«'python3-libertine-{type}» i torneu-ho a provar."
+"El backend del contenidor «{id}» no està instal·lat. Instal·leu «'python3-"
+"libertine-{type}» i torneu-ho a provar."
 
 #: ../tools/libertine-container-manager:59
 #, python-brace-format
@@ -237,8 +122,8 @@ msgid ""
 "System kernel does not support {container_type} type containers. Please "
 "either use chroot or omit the -t option."
 msgstr ""
-"El nucli del sistema no té suport pels contenidors de tipus {container_type}"
-". Useu chroot o omitiu l'opció -t."
+"El nucli del sistema no té suport pels contenidors de tipus "
+"{container_type}. Useu chroot o omitiu l'opció -t."
 
 #: ../tools/libertine-container-manager:86
 #, python-brace-format
@@ -252,6 +137,7 @@ msgstr ""
 "-d/--distro."
 
 #: ../tools/libertine-container-manager:98
+#: ../qml/common/ContainerOptionsDialog.qml:64
 msgid ""
 "Enter password for your user in the Libertine container or leave blank for "
 "no password:"
@@ -428,7 +314,8 @@ msgstr ""
 
 #: ../tools/libertine-container-manager:471
 msgid "Type of Libertine container to create. Either 'lxd', 'lxc' or 'chroot'."
-msgstr "Tipus de contenidor Libertine a crear. Pot ser «lxd», «lxc» o «chroot»."
+msgstr ""
+"Tipus de contenidor Libertine a crear. Pot ser «lxd», «lxc» o «chroot»."
 
 #: ../tools/libertine-container-manager:474
 msgid "Ubuntu distro series to create."
@@ -607,6 +494,7 @@ msgstr ""
 "tercers o privats."
 
 #: ../tools/libertine-container-manager:627
+#: ../qml/common/ManageContainer.qml:108
 msgid "Additional bind-mounts"
 msgstr "Punts de muntatge lligats addicionals"
 
@@ -665,23 +553,604 @@ msgstr ""
 "Reinicia un contenidor Libertine congelat. Només funciona a contenidors de "
 "tipus lxc o lxd."
 
+#: ../tools/libertine-launch:30
+#, python-brace-format
+msgid "No container with id '{container_id}'"
+msgstr "No hi ha cap contenidor amb l'identificador «{container_id}»"
+
+#: ../tools/libertine-shell:41
+msgid "Launch an SSH session within a lxc/lxd Libertine container"
+msgstr "Engega una sessió SSH al contenidor Libertine lxc/lxd"
+
+#: ../tools/libertine-shell:43
+msgid "Container identifier"
+msgstr "Identificador del contenidor"
+
+#: ../tools/libertine-shell:45
+msgid "Container username"
+msgstr "Nom d'usuari del contenidor"
+
+#: ../tools/libertine-shell:47
+msgid "SSH key to be used"
+msgstr "clau SSH a usar"
+
+#: ../tools/libertine-shell:50
+msgid "Assume yes to all prompts"
+msgstr "Respon «sí» a totes les preguntes"
+
+#: ../tools/libertine-shell:72
+msgid "Identity file not found at '{}'. Leave blank for default."
+msgstr ""
+"Identifica un fitxer no trobar a «{}». Deixeu-ho buit per usar el per "
+"defecte."
+
+#: ../tools/libertine-shell:78
+msgid "Corresponding public key not found for '{}'."
+msgstr "No s'ha trobat la clau pública corresponent per «{}»."
+
+#: ../tools/libertine-shell:111
+msgid "Configured identity file or public key matching '{}' do not exist."
+msgstr ""
+"El fitxer d'identitat configurat o la clau pública coincident «{}» no "
+"existeix."
+
+#: ../tools/libertine-shell:139
+msgid ""
+"It looks like no SSH keys are set up. Please generate a key and try again. "
+"You can use the following command to generate an appropriate key:\n"
+"\tssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
+msgstr ""
+"Sembla que no hi ha cap clau SSH configurada. Genereu-ne una i torneu-ho a "
+"provar. Podeu utilitzar la següent comanda per generar una clau adequada:\n"
+"\tssh-keygen -t rsa -b 4096 -C 'el_vostre_email@exemple.com'"
+
+#: ../tools/libertine-shell:160
+msgid ""
+"Always use '{}' as identity file and username '{}' when connecting to '{}'? "
+"[Yn]"
+msgstr ""
+"Voleu usar sempre «{}» com a fitxer d'identificació i usuari «{}» al "
+"connectar a «{}»? [Sn]"
+
+#: ../tools/libertine-shell:163
+msgid "Always use '{}' as identity file when connecting to '{}'? [Yn]"
+msgstr "Voleu usar «{}» com identificador en connectar a «{}»? [Sn]"
+
+#: ../tools/libertine-shell:165 ../tools/libertine-shell:209
+#: ../tools/libertine-shell:243
+msgid "Y"
+msgstr "S"
+
+#: ../tools/libertine-shell:165 ../tools/libertine-shell:209
+#: ../tools/libertine-shell:243
+msgid "y"
+msgstr "s"
+
+#: ../tools/libertine-shell:190
+msgid ""
+"No sshd found. You can install openssh with the following command:\n"
+"\tapt install openssh-client"
+msgstr ""
+"No s'ha trobat el sshd. Podeu instal·lar openssh amb la següent comanda:\n"
+"\tapt install openssh-client"
+
+#: ../tools/libertine-shell:197
+msgid ""
+"'{}' is a '{}' container. Only 'lxd' or 'lxc' containers are able to use "
+"this tool."
+msgstr ""
+"«{}» és un contenidor «{}». Només els contenidors «lxd» i «lxc» poden usar "
+"aquesta eina."
+
+#: ../tools/libertine-shell:208
+msgid "openssh-server not detected in container '{}'. Install now? [Yn]"
+msgstr ""
+"no s'ha detectat l'openssh-server al contenidor «{}». Voleu instal·lar-ho "
+"ara? [Sn]"
+
+#: ../tools/libertine-shell:214
+msgid "Failed to install openssh-server"
+msgstr "La instal·lació de l'openssh-server ha fallat"
+
+#: ../tools/libertine-shell:220 ../tools/libertine-shell:227
+msgid "Unable to get IP address for '{}'"
+msgstr "No s'ha pogut obtindre l'adreça IP per «{}»"
+
+#: ../tools/libertine-shell:242
+msgid "OK to add public key '{}' to container '{}'? [Yn]"
+msgstr "Voleu afegir la clau pública «{}» al contenidor «{}»? [Sn]"
+
+#: ../tools/libertine-shell:244
+msgid "Public key must be added to container to continue."
+msgstr "S'ha d'afegir la clau pública al contenidor per continuar."
+
+#: ../tools/libertine-shell:248
+msgid "Failed to add public key to container's authorized keys."
+msgstr ""
+"No s'ha pogut afegir la clau pública a les autoritzades del contenidor."
+
+#: ../qml/common/AddExtraArchiveView.qml:27
+msgid "Add Archive"
+msgstr "Afegeix dipòsit"
+
+#: ../qml/common/AddExtraArchiveView.qml:44
+msgid "New archive identifier, e.g."
+msgstr "Nou identificador del dipòsit, p. ex."
+
+#: ../qml/common/AddExtraArchiveView.qml:52
+msgid ""
+"multiverse\n"
+"ppa:user/repository\n"
+"deb http://myserver/repo stable repo"
+msgstr ""
+"multiverse\n"
+"ppa:user/repository\n"
+"deb http://myserver/repo stable repo"
+
+#: ../qml/common/AddExtraArchiveView.qml:75
+msgid "(Optional) Public signing key for archive"
+msgstr "Clau pública de signat pel dipòsit (opcional)"
+
+#: ../qml/common/AddExtraArchiveView.qml:92
+msgid "Add"
+msgstr "Afegeix"
+
+#: ../qml/common/ContainerEditView.qml:30
+msgid "%1 - All Apps"
+msgstr ""
+
+#: ../qml/common/ContainerEditView.qml:49
+#: ../qml/common/ContainerEditView.qml:133
+msgid "Install new package"
+msgstr "Instal·la un nou paquet"
+
+#: ../qml/common/ContainerEditView.qml:50
+msgid "Enter exact package name or full path to a Debian package file"
+msgstr ""
+"Introduïu el nom exacte o la ruta completa a l'arxiu del paquet del Debian"
+
+#: ../qml/common/ContainerEditView.qml:60
+msgid "Package name or Debian package path"
+msgstr "Nom del paquet o ruta al paquet del Debian"
+
+#: ../qml/common/ContainerEditView.qml:70
+#: ../qml/common/ContainerEditView.qml:122
+#: ../qml/common/ContainerEditView.qml:164
+#: ../qml/common/ContainerOptionsDialog.qml:80
+#: ../qml/common/SearchPackagesDialog.qml:45
+msgid "Cancel"
+msgstr "Cancel·la"
+
+#: ../qml/common/ContainerEditView.qml:77
+msgid "Install"
+msgstr "Instal·la"
+
+#: ../qml/common/ContainerEditView.qml:87
+msgid ""
+"The %1 package is already installed. Please try a different package name."
+msgstr "El paquet %1 ja està instal·lat. Proveu-ho amb un altre nom de paquet."
+
+#: ../qml/common/ContainerEditView.qml:104
+#, fuzzy
+#| msgid "Container Options"
+msgid "Container Actions"
+msgstr "Opcions del contenidor"
+
+#: ../qml/common/ContainerEditView.qml:107
+msgid "Manage Container"
+msgstr "Gestiona el contenidor"
+
+#: ../qml/common/ContainerEditView.qml:115
+msgid "Container Information"
+msgstr "Info del contenidor"
+
+#: ../qml/common/ContainerEditView.qml:134
+#, fuzzy
+#| msgid "Choose Debian package to install"
+msgid "Choose a package installation method"
+msgstr "Escolliu un paquet del Debian per instal·lar"
+
+#: ../qml/common/ContainerEditView.qml:138
+msgid "Enter package name or Debian file"
+msgstr "Introduïu nom del paquet o arxiu del Debian"
+
+#: ../qml/common/ContainerEditView.qml:147
+msgid "Choose Debian package to install"
+msgstr "Escolliu un paquet del Debian per instal·lar"
+
+#: ../qml/common/ContainerEditView.qml:156
+msgid "Search archives for a package"
+msgstr "Cercau dispòsits per un paquet"
+
+#: ../qml/common/ContainerEditView.qml:241 ../qml/common/ContainersList.qml:67
+#: ../qml/common/ExtraArchivesView.qml:68
+msgid "installing"
+msgstr "instal·lant"
+
+#: ../qml/common/ContainerEditView.qml:242 ../qml/common/ContainersList.qml:68
+#: ../qml/common/ExtraArchivesView.qml:69
+msgid "removing"
+msgstr "eliminant"
+
+#: ../qml/common/ContainerEditView.qml:254 ../qml/common/ContainersList.qml:81
+msgid "delete"
+msgstr "elimina"
+
+#: ../qml/common/ContainerEditView.qml:255
+msgid "Remove Package"
+msgstr "Elimina el paquet"
+
+#: ../qml/common/ContainerEditView.qml:266 ../qml/common/ContainersList.qml:96
+msgid "info"
+msgstr "info"
+
+#: ../qml/common/ContainerEditView.qml:267
+msgid "Package Info"
+msgstr "Info del paquet"
+
+#: ../qml/common/ContainerEditView.qml:284
+msgid "No packages are installed"
+msgstr "Cap paquet instal·lat"
+
+#: ../qml/common/ContainerInfoView.qml:30
+#, fuzzy
+#| msgid "Container Information"
+msgid "Container Info: %1"
+msgstr "Info del contenidor"
+
+#: ../qml/common/ContainerInfoView.qml:58
+msgid "ID"
+msgstr "Identificador"
+
+#: ../qml/common/ContainerInfoView.qml:66
+msgid "Name"
+msgstr "Nom"
+
+#: ../qml/common/ContainerInfoView.qml:74
+msgid "Distribution"
+msgstr "Distribució"
+
+#: ../qml/common/ContainerInfoView.qml:82
+msgid "Status"
+msgstr "Estat"
+
+#: ../qml/common/ContainerInfoView.qml:92
+msgid "Hide"
+msgstr ""
+
+#: ../qml/common/ContainerInfoView.qml:92
+msgid "Show"
+msgstr ""
+
+#: ../qml/common/ContainerInfoView.qml:93 ../qml/common/PackageInfoView.qml:74
+msgid "None"
+msgstr ""
+
+#: ../qml/common/ContainerInfoView.qml:99 ../qml/common/PackageInfoView.qml:80
+msgid "Operation details"
+msgstr "Detalls de l'operació"
+
+#: ../qml/common/ContainerInfoView.qml:159
+#: ../qml/common/PackageInfoView.qml:102
+msgid "removed"
+msgstr "eliminat"
+
+#: ../qml/common/ContainerOptionsDialog.qml:27
+msgid "Container Options"
+msgstr "Opcions del contenidor"
+
+#: ../qml/common/ContainerOptionsDialog.qml:28
+msgid "Configure options for container creation."
+msgstr "Configureu les opcions de creació del contenidor."
+
+#: ../qml/common/ContainerOptionsDialog.qml:41
+#: ../qml/common/ManageContainer.qml:71
+#, fuzzy
+#| msgid "Multiarch support"
+msgid "i386 multiarch support"
+msgstr "Suport multiarquitectura"
+
+#: ../qml/common/ContainerOptionsDialog.qml:51
+msgid "Enter a name for the container or leave blank for default name:"
+msgstr ""
+"Introduïu un nom pel contenidor o deixau-ho en blanc per fer servir el nom "
+"per defecte:"
+
+#: ../qml/common/ContainerOptionsDialog.qml:57
+#, fuzzy
+#| msgid "Container username"
+msgid "container name"
+msgstr "Nom d'usuari del contenidor"
+
+#: ../qml/common/ContainerOptionsDialog.qml:71
+msgid "password"
+msgstr "contrasenya"
+
+#: ../qml/common/ContainerOptionsDialog.qml:87
+msgid "OK"
+msgstr "D'acord"
+
+#: ../qml/common/ContainersList.qml:43 ../qml/common/ContainersList.qml:170
+#, fuzzy
+#| msgid "Container username"
+msgid "Container Unavailable"
+msgstr "Nom d'usuari del contenidor"
+
+#: ../qml/common/ContainersList.qml:43
+msgid "Container is being destroyed and is no longer editable."
+msgstr ""
+
+#: ../qml/common/ContainersList.qml:69
+#, fuzzy
+#| msgid "Install new package"
+msgid "installing packages"
+msgstr "Instal·la un nou paquet"
+
+#: ../qml/common/ContainersList.qml:70
+#, fuzzy
+#| msgid "Remove Package"
+msgid "removing packages"
+msgstr "Elimina el paquet"
+
+#: ../qml/common/ContainersList.qml:71 ../qml/common/ContainersList.qml:108
+#: ../qml/common/ManageContainer.qml:131 ../qml/common/ManageContainer.qml:189
+msgid "updating"
+msgstr "actualitzant"
+
+#: ../qml/common/ContainersList.qml:82
+#, fuzzy
+#| msgid "My Containers"
+msgid "Delete Container"
+msgstr "Els meus contenidors"
+
+#: ../qml/common/ContainersList.qml:97
+#, fuzzy
+#| msgid "Container Information"
+msgid "Container Info"
+msgstr "Info del contenidor"
+
+#: ../qml/common/ContainersList.qml:105
+msgid "edit"
+msgstr "edita"
+
+#: ../qml/common/ContainersList.qml:106
+msgid "Container Apps"
+msgstr "Apps del contenidor"
+
+#: ../qml/common/ContainersList.qml:107 ../qml/common/ManageContainer.qml:193
+msgid "ready"
+msgstr "llest"
+
+#: ../qml/common/ContainersList.qml:131
+#, fuzzy
+#| msgid "Welcome to the Ubuntu Legacy Application Support Manager."
+msgid "Welcome to the Ubuntu Classic Application Manager."
+msgstr ""
+"Us donem la benvinguda al gestor de suport d'aplicacions heretades de "
+"l'Ubuntu."
+
+#: ../qml/common/ContainersList.qml:139
+#, fuzzy
+#| msgid ""
+#| "You do not have Legacy Application Support configured at this time.  "
+#| "Downloading and setting up the required environment takes some time and "
+#| "network bandwidth."
+msgid ""
+"You do not have Classic Application Support configured at this time. "
+"Downloading and setting up the required environment may take some time and "
+"network bandwidth."
+msgstr ""
+"No teniu configurat el suport de les aplicacions heredades de l'Ubuntu. La "
+"descàrrega i configuració de l'entorn necessari requereix de cert temps i "
+"ample de banda."
+
+#: ../qml/common/ContainersList.qml:146
+msgid "Get started"
+msgstr ""
+
+#: ../qml/common/ContainersList.qml:171
+msgid ""
+"This container has been destroyed and is no longer valid. You have been "
+"returned to the containers overview."
+msgstr ""
+
+#: ../qml/common/DebianPackagePicker.qml:28
+msgid "Available Debian Packages to Install"
+msgstr "Paquests del Debian disponibles per instal·lar"
+
+#: ../qml/common/DebianPackagePicker.qml:71 ../qml/common/SearchResults.qml:63
+msgid "Install Package"
+msgstr "Instal·la el paquet"
+
+#: ../qml/common/DebianPackagePicker.qml:88
+msgid "No Debian packages available"
+msgstr "Cap paquet del Debian disponible"
+
+#: ../qml/common/ExtraArchivesView.qml:28
+#, fuzzy
+#| msgid "Additional archive support"
+msgid "Additional Archives"
+msgstr "Dipòsits d'arxiu addicionals"
+
+#: ../qml/common/ExtraArchivesView.qml:32
+#: ../qml/common/ExtraBindMountsView.qml:28
+msgid "add"
+msgstr "afegeix"
+
+#: ../qml/common/ExtraArchivesView.qml:33
+msgid "Add a new archive"
+msgstr "Afegeix un dipòsit nou"
+
+#: ../qml/common/ExtraArchivesView.qml:76
+#: ../qml/common/ExtraBindMountsView.qml:64
+msgid "remove"
+msgstr "Elimina"
+
+#: ../qml/common/ExtraArchivesView.qml:77
+msgid "Remove extra archive"
+msgstr "Elimina el dipòsit addicional"
+
+#: ../qml/common/ExtraArchivesView.qml:94
+msgid "No additional archives and PPA's have been added"
+msgstr "No s'ha afegit cap PPA ni dipòsit addicional"
+
+#: ../qml/common/ExtraBindMountsView.qml:24
+msgid "Mapped Directories"
+msgstr ""
+
+#: ../qml/common/ExtraBindMountsView.qml:29
+#, fuzzy
+#| msgid "Additional bind-mounts"
+msgid "Add a new bind-mount"
+msgstr "Punts de muntatge lligats addicionals"
+
+#: ../qml/common/ExtraBindMountsView.qml:65
+msgid "Remove mapped directory"
+msgstr ""
+
+#: ../qml/common/ExtraBindMountsView.qml:82
+msgid ""
+"No custom bind-mounts have been added to this container.\n"
+"Adding a directory here will allow you to modify its contents within this "
+"container."
+msgstr ""
+
+#: ../qml/common/GenericErrorDialog.qml:39
+msgid "Dismiss"
+msgstr "Descarta"
+
+#: ../qml/common/GenericErrorDialog.qml:45
+msgid "Copy to Clipboard"
+msgstr "Copia al portapapers"
+
+#: ../qml/common/ManageContainer.qml:29
+msgid "Manage %1"
+msgstr "Gestiona %1"
+
+#: ../qml/common/ManageContainer.qml:95
+#, fuzzy
+#| msgid "Freeze container support"
+msgid "Freeze on stop"
+msgstr "Congela el suport del contenidor"
+
+#: ../qml/common/ManageContainer.qml:99
+#, fuzzy
+#| msgid "Additional archive support"
+msgid "Additional archives and PPAs"
+msgstr "Dipòsits d'arxiu addicionals"
+
+#: ../qml/common/ManageContainer.qml:119
+msgid "Update…"
+msgstr "Actualitza…"
+
+#: ../qml/common/ManageContainer.qml:134
+#, fuzzy
+#| msgid "Manage Container"
+msgid "Update container"
+msgstr "Gestiona el contenidor"
+
+#: ../qml/common/ManageContainer.qml:152
+#, fuzzy
+#| msgid "Set the default container."
+msgid "Default container"
+msgstr "Estableix el contenidor per defecte."
+
+#: ../qml/common/PackageExistsDialog.qml:28
+#, fuzzy
+#| msgid "Package '{package_name}' is already installed."
+msgid "The %1 package is already installed."
+msgstr "El paquet «{package_name}» ja està instal·lat."
+
+#: ../qml/common/PackageExistsDialog.qml:29
+msgid "Search again or return to search results."
+msgstr "Feu una altra cerca o torneu als resultats."
+
+#: ../qml/common/PackageExistsDialog.qml:33
+msgid "Search again"
+msgstr "Torna a cercar"
+
+#: ../qml/common/PackageExistsDialog.qml:43
+msgid "Return to search results"
+msgstr "Torna als resultats de la cerca"
+
+#: ../qml/common/PackageInfoView.qml:30
+msgid "%1 - %2"
+msgstr ""
+
+#: ../qml/common/PackageInfoView.qml:35
+msgid "Obtaining package version…"
+msgstr "Obtenint la versió del paquet"
+
+#: ../qml/common/PackageInfoView.qml:55
+msgid "Package version"
+msgstr "Versió del paquet"
+
+#: ../qml/common/PackageInfoView.qml:63
+msgid "Install status"
+msgstr "Estat de la instal·lació"
+
+#: ../qml/common/PackageInfoView.qml:73
+msgid "View"
+msgstr ""
+
+#: ../qml/common/PackageInfoView.qml:113
+msgid "Unknown"
+msgstr "Desconegut"
+
+#: ../qml/common/SearchPackagesDialog.qml:26
+#, fuzzy
+#| msgid "Search for packages"
+msgid "Search for a package"
+msgstr "Cerca paquets"
+
+#: ../qml/common/SearchPackagesDialog.qml:27
+#, fuzzy
+#| msgid "Search for packages"
+msgid "Search for a package in the archives by name"
+msgstr "Cerca paquets"
+
+#: ../qml/common/SearchPackagesDialog.qml:35
+#: ../qml/common/SearchPackagesDialog.qml:54
+#: ../qml/common/SearchResultsView.qml:34
+msgid "Search"
+msgstr "Cerca"
+
+#: ../qml/common/SearchResultsView.qml:30
+msgid "Package Search Results"
+msgstr "Resultats de la cerca de paquets"
+
+#: ../qml/common/SearchResultsView.qml:35
+msgid "Search for packages"
+msgstr "Cerca paquets"
+
+#: ../qml/common/SearchResultsView.qml:54
+msgid "No Search Results Found"
+msgstr "No s'han trobat resultats"
+
+#: ../qml/common/SearchResultsView.qml:59
+msgid "Search Again"
+msgstr "Torna a cercar"
+
+#: ../qml/common/SearchResultsView.qml:69
+msgid "Return to Apps Page"
+msgstr "Torna a la pàgina d'apps"
+
+#: ../qml/common/SearchResultsView.qml:98
+msgid "Searching for packages…"
+msgstr "Cercant els paquets…"
+
+#: ../qml/gui/ContainersView.qml:35
+msgid "My Containers"
+msgstr "Els meus contenidors"
+
+#: ../qml/plugin/MainSettingsPage.qml:30
+#, fuzzy
+#| msgid "Manage Container"
+msgid "Manage Libertine Containers"
+msgstr "Gestiona el contenidor"
+
 #~ msgid "new"
 #~ msgstr "nou"
-
-#~ msgid "installing"
-#~ msgstr "instal·lant"
-
-#~ msgid "ready"
-#~ msgstr "llest"
-
-#~ msgid "updating"
-#~ msgstr "actualitzant"
-
-#~ msgid "removing"
-#~ msgstr "eliminant"
-
-#~ msgid "removed"
-#~ msgstr "eliminat"
 
 #~ msgid "failed"
 #~ msgstr "ha fallat"
@@ -719,231 +1188,26 @@ msgstr ""
 #~ msgid "Attempt to set container as default failed"
 #~ msgstr "No s'ha pogut establir el contenidor per defecte"
 
-#~ msgid "Search again or return to search results."
-#~ msgstr "Feu una altra cerca o torneu als resultats."
-
-#~ msgid "Search again"
-#~ msgstr "Torna a cercar"
-
-#~ msgid "Return to search results"
-#~ msgstr "Torna als resultats de la cerca"
-
-#~ msgid "My Containers"
-#~ msgstr "Els meus contenidors"
-
-#~ msgid "delete"
-#~ msgstr "elimina"
-
-#~ msgid "info"
-#~ msgstr "info"
-
-#~ msgid "edit"
-#~ msgstr "edita"
-
-#~ msgid "Container Apps"
-#~ msgstr "Apps del contenidor"
-
-#~ msgid "Search for packages"
-#~ msgstr "Cerca paquets"
-
 #~ msgid "Search archives for packages"
 #~ msgstr "Cerca paquets al dipòsit"
 
 #~ msgid "search"
 #~ msgstr "cerca"
 
-#~ msgid "OK"
-#~ msgstr "D'acord"
-
-#~ msgid "Cancel"
-#~ msgstr "Cancel·la"
-
 #~ msgid "Information for the %1 package"
 #~ msgstr "Informació del paquet %1"
-
-#~ msgid "Obtaining package version…"
-#~ msgstr "Obtenint la versió del paquet"
-
-#~ msgid "Package version"
-#~ msgstr "Versió del paquet"
-
-#~ msgid "Install status"
-#~ msgstr "Estat de la instal·lació"
-
-#~ msgid "Operation details"
-#~ msgstr "Detalls de l'operació"
-
-#~ msgid "Unknown"
-#~ msgstr "Desconegut"
-
-#~ msgid "Package Search Results"
-#~ msgstr "Resultats de la cerca de paquets"
-
-#~ msgid "Search"
-#~ msgstr "Cerca"
-
-#~ msgid "No Search Results Found"
-#~ msgstr "No s'han trobat resultats"
-
-#~ msgid "Search Again"
-#~ msgstr "Torna a cercar"
-
-#~ msgid "Return to Apps Page"
-#~ msgstr "Torna a la pàgina d'apps"
-
-#~ msgid "Searching for packages…"
-#~ msgstr "Cercant els paquets…"
-
-#~ msgid "Install Package"
-#~ msgstr "Instal·la el paquet"
-
-#~ msgid "Manage %1"
-#~ msgstr "Gestiona %1"
-
-#~ msgid "Update…"
-#~ msgstr "Actualitza…"
-
-#~ msgid "Available Debian Packages to Install"
-#~ msgstr "Paquests del Debian disponibles per instal·lar"
-
-#~ msgid "No Debian packages available"
-#~ msgstr "Cap paquet del Debian disponible"
 
 #~ msgid "Classic Apps - %1"
 #~ msgstr "Apps clàssiques - %1"
 
-#~ msgid "Install new package"
-#~ msgstr "Instal·la un nou paquet"
-
-#~ msgid "Enter exact package name or full path to a Debian package file"
-#~ msgstr ""
-#~ "Introduïu el nom exacte o la ruta completa a l'arxiu del paquet del Debian"
-
-#~ msgid "Package name or Debian package path"
-#~ msgstr "Nom del paquet o ruta al paquet del Debian"
-
-#~ msgid ""
-#~ "The %1 package is already installed. Please try a different package name."
-#~ msgstr ""
-#~ "El paquet %1 ja està instal·lat. Proveu-ho amb un altre nom de paquet."
-
-#~ msgid "Manage Container"
-#~ msgstr "Gestiona el contenidor"
-
-#~ msgid "Container Information"
-#~ msgstr "Info del contenidor"
-
 #~ msgid "Switch Container"
 #~ msgstr "Canvia de contenidor"
-
-#~ msgid "Enter package name or Debian file"
-#~ msgstr "Introduïu nom del paquet o arxiu del Debian"
-
-#~ msgid "Choose Debian package to install"
-#~ msgstr "Escolliu un paquet del Debian per instal·lar"
-
-#~ msgid "Search archives for a package"
-#~ msgstr "Cercau dispòsits per un paquet"
-
-#~ msgid "Remove Package"
-#~ msgstr "Elimina el paquet"
-
-#~ msgid "Package Info"
-#~ msgstr "Info del paquet"
-
-#~ msgid "No packages are installed"
-#~ msgstr "Cap paquet instal·lat"
-
-#~ msgid "add"
-#~ msgstr "afegeix"
-
-#~ msgid "Add a new archive"
-#~ msgstr "Afegeix un dipòsit nou"
-
-#~ msgid "remove"
-#~ msgstr "Elimina"
-
-#~ msgid "Remove extra archive"
-#~ msgstr "Elimina el dipòsit addicional"
-
-#~ msgid "No additional archives and PPA's have been added"
-#~ msgstr "No s'ha afegit cap PPA ni dipòsit addicional"
 
 #~ msgid "Deleting archive failed"
 #~ msgstr "L'eliminació del dipòsit ha fallat"
 
-#~ msgid "Copy to Clipboard"
-#~ msgstr "Copia al portapapers"
-
-#~ msgid "Dismiss"
-#~ msgstr "Descarta"
-
 #~ msgid "Welcome"
 #~ msgstr "Benvinguda"
 
-#~ msgid "Welcome to the Ubuntu Legacy Application Support Manager."
-#~ msgstr ""
-#~ "Us donem la benvinguda al gestor de suport d'aplicacions heretades de "
-#~ "l'Ubuntu."
-
-#~ msgid ""
-#~ "You do not have Legacy Application Support configured at this time.  "
-#~ "Downloading and setting up the required environment takes some time and "
-#~ "network bandwidth."
-#~ msgstr ""
-#~ "No teniu configurat el suport de les aplicacions heredades de l'Ubuntu. "
-#~ "La descàrrega i configuració de l'entorn necessari requereix de cert "
-#~ "temps i ample de banda."
-
-#~ msgid "Install"
-#~ msgstr "Instal·la"
-
 #~ msgid "Container information for %1"
 #~ msgstr "Info del contenidor %1"
-
-#~ msgid "ID"
-#~ msgstr "Identificador"
-
-#~ msgid "Name"
-#~ msgstr "Nom"
-
-#~ msgid "Distribution"
-#~ msgstr "Distribució"
-
-#~ msgid "Status"
-#~ msgstr "Estat"
-
-#~ msgid "Add Archive"
-#~ msgstr "Afegeix dipòsit"
-
-#~ msgid "New archive identifier, e.g."
-#~ msgstr "Nou identificador del dipòsit, p. ex."
-
-#~ msgid ""
-#~ "multiverse\n"
-#~ "ppa:user/repository\n"
-#~ "deb http://myserver/repo stable repo"
-#~ msgstr ""
-#~ "multiverse\n"
-#~ "ppa:user/repository\n"
-#~ "deb http://myserver/repo stable repo"
-
-#~ msgid "(Optional) Public signing key for archive"
-#~ msgstr "Clau pública de signat pel dipòsit (opcional)"
-
-#~ msgid "Add"
-#~ msgstr "Afegeix"
-
-#~ msgid "Container Options"
-#~ msgstr "Opcions del contenidor"
-
-#~ msgid "Configure options for container creation."
-#~ msgstr "Configureu les opcions de creació del contenidor."
-
-#~ msgid "Enter a name for the container or leave blank for default name:"
-#~ msgstr ""
-#~ "Introduïu un nom pel contenidor o deixau-ho en blanc per fer servir el "
-#~ "nom per defecte:"
-
-#~ msgid "password"
-#~ msgstr "contrasenya"
