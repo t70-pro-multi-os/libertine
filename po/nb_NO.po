@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-05-13 21:43+0200\n"
-"PO-Revision-Date: 2020-10-26 15:10+0000\n"
+"PO-Revision-Date: 2021-05-29 02:42+0000\n"
 "Last-Translator: Allan Nordhøy <epost@anotheragency.no>\n"
 "Language-Team: Norwegian Bokmål <https://translate.ubports.com/projects/"
 "ubports/libertine/nb_NO/>\n"
@@ -667,7 +667,7 @@ msgstr "Pakkekildenavn"
 
 #: ../qml/common/AddExtraArchiveView.qml:44
 msgid "New archive identifier, e.g."
-msgstr ""
+msgstr "Ny arkivindifikator, f.eks."
 
 #: ../qml/common/AddExtraArchiveView.qml:52
 msgid ""
@@ -682,16 +682,16 @@ msgstr ""
 
 #: ../qml/common/AddExtraArchiveView.qml:92
 msgid "Add"
-msgstr ""
+msgstr "Legg til"
 
 #: ../qml/common/ContainerEditView.qml:30
 msgid "%1 - All Apps"
-msgstr ""
+msgstr "%1 - Alle programmer"
 
 #: ../qml/common/ContainerEditView.qml:49
 #: ../qml/common/ContainerEditView.qml:133
 msgid "Install new package"
-msgstr ""
+msgstr "Installer en ny pakke"
 
 #: ../qml/common/ContainerEditView.qml:50
 msgid "Enter exact package name or full path to a Debian package file"
@@ -707,16 +707,16 @@ msgstr ""
 #: ../qml/common/ContainerOptionsDialog.qml:80
 #: ../qml/common/SearchPackagesDialog.qml:45
 msgid "Cancel"
-msgstr ""
+msgstr "Avbryt"
 
 #: ../qml/common/ContainerEditView.qml:77
 msgid "Install"
-msgstr ""
+msgstr "Installer"
 
 #: ../qml/common/ContainerEditView.qml:87
 msgid ""
 "The %1 package is already installed. Please try a different package name."
-msgstr ""
+msgstr "%1-pakken er allerede installert. Prøv et annet pakkenavn."
 
 #: ../qml/common/ContainerEditView.qml:104
 #, fuzzy
@@ -738,19 +738,19 @@ msgstr "Beholder ID"
 
 #: ../qml/common/ContainerEditView.qml:134
 msgid "Choose a package installation method"
-msgstr ""
+msgstr "Velg en pakkeinstallasjonsmetode"
 
 #: ../qml/common/ContainerEditView.qml:138
 msgid "Enter package name or Debian file"
-msgstr ""
+msgstr "Skriv inn pakkenavn eller Debian-fil"
 
 #: ../qml/common/ContainerEditView.qml:147
 msgid "Choose Debian package to install"
-msgstr ""
+msgstr "Velg Debian-pakke å installere"
 
 #: ../qml/common/ContainerEditView.qml:156
 msgid "Search archives for a package"
-msgstr ""
+msgstr "Søk etter en pakke i arkivene"
 
 #: ../qml/common/ContainerEditView.qml:241 ../qml/common/ContainersList.qml:67
 #: ../qml/common/ExtraArchivesView.qml:68
@@ -772,11 +772,11 @@ msgstr ""
 
 #: ../qml/common/ContainerEditView.qml:266 ../qml/common/ContainersList.qml:96
 msgid "info"
-msgstr ""
+msgstr "info"
 
 #: ../qml/common/ContainerEditView.qml:267
 msgid "Package Info"
-msgstr ""
+msgstr "Pakkeinfo"
 
 #: ../qml/common/ContainerEditView.qml:284
 #, fuzzy
@@ -792,40 +792,40 @@ msgstr "Beholder ID"
 
 #: ../qml/common/ContainerInfoView.qml:58
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #: ../qml/common/ContainerInfoView.qml:66
 msgid "Name"
-msgstr ""
+msgstr "Navn"
 
 #: ../qml/common/ContainerInfoView.qml:74
 msgid "Distribution"
-msgstr ""
+msgstr "Distribusjon"
 
 #: ../qml/common/ContainerInfoView.qml:82
 msgid "Status"
-msgstr ""
+msgstr "Status"
 
 #: ../qml/common/ContainerInfoView.qml:92
 msgid "Hide"
-msgstr ""
+msgstr "Skjul"
 
 #: ../qml/common/ContainerInfoView.qml:92
 msgid "Show"
-msgstr ""
+msgstr "Vis"
 
 #: ../qml/common/ContainerInfoView.qml:93 ../qml/common/PackageInfoView.qml:74
 msgid "None"
-msgstr ""
+msgstr "Ingen"
 
 #: ../qml/common/ContainerInfoView.qml:99 ../qml/common/PackageInfoView.qml:80
 msgid "Operation details"
-msgstr ""
+msgstr "Operasjonsdetaljer"
 
 #: ../qml/common/ContainerInfoView.qml:159
 #: ../qml/common/PackageInfoView.qml:102
 msgid "removed"
-msgstr ""
+msgstr "fjernet"
 
 #: ../qml/common/ContainerOptionsDialog.qml:27
 #, fuzzy
@@ -862,11 +862,11 @@ msgstr "Beholder-brukernavn"
 
 #: ../qml/common/ContainerOptionsDialog.qml:71
 msgid "password"
-msgstr ""
+msgstr "passord"
 
 #: ../qml/common/ContainerOptionsDialog.qml:87
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #: ../qml/common/ContainersList.qml:43 ../qml/common/ContainersList.qml:170
 #, fuzzy
@@ -905,7 +905,7 @@ msgstr "Beholder ID"
 
 #: ../qml/common/ContainersList.qml:105
 msgid "edit"
-msgstr ""
+msgstr "rediger"
 
 #: ../qml/common/ContainersList.qml:106
 #, fuzzy
@@ -915,7 +915,7 @@ msgstr "Beholder ID"
 
 #: ../qml/common/ContainersList.qml:107 ../qml/common/ManageContainer.qml:193
 msgid "ready"
-msgstr ""
+msgstr "klar"
 
 #: ../qml/common/ContainersList.qml:131
 msgid "Welcome to the Ubuntu Classic Application Manager."
@@ -944,11 +944,11 @@ msgstr ""
 
 #: ../qml/common/DebianPackagePicker.qml:71 ../qml/common/SearchResults.qml:63
 msgid "Install Package"
-msgstr ""
+msgstr "Installer pakke"
 
 #: ../qml/common/DebianPackagePicker.qml:88
 msgid "No Debian packages available"
-msgstr ""
+msgstr "Ingen Debian-pakker tilgjengelig"
 
 #: ../qml/common/ExtraArchivesView.qml:28
 #, fuzzy
@@ -959,20 +959,20 @@ msgstr "Støtte for ekstra pakkekilde"
 #: ../qml/common/ExtraArchivesView.qml:32
 #: ../qml/common/ExtraBindMountsView.qml:28
 msgid "add"
-msgstr ""
+msgstr "legg til"
 
 #: ../qml/common/ExtraArchivesView.qml:33
 msgid "Add a new archive"
-msgstr ""
+msgstr "Legg til et nytt arkiv"
 
 #: ../qml/common/ExtraArchivesView.qml:76
 #: ../qml/common/ExtraBindMountsView.qml:64
 msgid "remove"
-msgstr ""
+msgstr "fjern"
 
 #: ../qml/common/ExtraArchivesView.qml:77
 msgid "Remove extra archive"
-msgstr ""
+msgstr "Fjern ekstra arkiv"
 
 #: ../qml/common/ExtraArchivesView.qml:94
 msgid "No additional archives and PPA's have been added"
@@ -1005,11 +1005,11 @@ msgstr ""
 
 #: ../qml/common/GenericErrorDialog.qml:45
 msgid "Copy to Clipboard"
-msgstr ""
+msgstr "Kopier til utklippstavle"
 
 #: ../qml/common/ManageContainer.qml:29
 msgid "Manage %1"
-msgstr ""
+msgstr "Håndter %1"
 
 #: ../qml/common/ManageContainer.qml:95
 #, fuzzy
@@ -1025,7 +1025,7 @@ msgstr "Støtte for ekstra pakkekilde"
 
 #: ../qml/common/ManageContainer.qml:119
 msgid "Update…"
-msgstr ""
+msgstr "Oppdater …"
 
 #: ../qml/common/ManageContainer.qml:134
 #, fuzzy
@@ -1051,11 +1051,11 @@ msgstr ""
 
 #: ../qml/common/PackageExistsDialog.qml:33
 msgid "Search again"
-msgstr ""
+msgstr "Søk igjen"
 
 #: ../qml/common/PackageExistsDialog.qml:43
 msgid "Return to search results"
-msgstr ""
+msgstr "Returner til søkeresultater"
 
 #: ../qml/common/PackageInfoView.qml:30
 msgid "%1 - %2"
@@ -1071,29 +1071,29 @@ msgstr ""
 
 #: ../qml/common/PackageInfoView.qml:63
 msgid "Install status"
-msgstr ""
+msgstr "Installasjonsstatus"
 
 #: ../qml/common/PackageInfoView.qml:73
 msgid "View"
-msgstr ""
+msgstr "Vis"
 
 #: ../qml/common/PackageInfoView.qml:113
 msgid "Unknown"
-msgstr ""
+msgstr "Ukjent"
 
 #: ../qml/common/SearchPackagesDialog.qml:26
 msgid "Search for a package"
-msgstr ""
+msgstr "Søk etter en pakke"
 
 #: ../qml/common/SearchPackagesDialog.qml:27
 msgid "Search for a package in the archives by name"
-msgstr ""
+msgstr "Søk etter pakkenavn i arkivene"
 
 #: ../qml/common/SearchPackagesDialog.qml:35
 #: ../qml/common/SearchPackagesDialog.qml:54
 #: ../qml/common/SearchResultsView.qml:34
 msgid "Search"
-msgstr ""
+msgstr "Søk"
 
 #: ../qml/common/SearchResultsView.qml:30
 msgid "Package Search Results"
@@ -1105,19 +1105,19 @@ msgstr ""
 
 #: ../qml/common/SearchResultsView.qml:54
 msgid "No Search Results Found"
-msgstr ""
+msgstr "Resultatløst"
 
 #: ../qml/common/SearchResultsView.qml:59
 msgid "Search Again"
-msgstr ""
+msgstr "Søk igjen"
 
 #: ../qml/common/SearchResultsView.qml:69
 msgid "Return to Apps Page"
-msgstr ""
+msgstr "Gå tilbake til programsiden"
 
 #: ../qml/common/SearchResultsView.qml:98
 msgid "Searching for packages…"
-msgstr ""
+msgstr "Søker etter pakker …"
 
 #: ../qml/gui/ContainersView.qml:35
 #, fuzzy

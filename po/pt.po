@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-05-13 21:43+0200\n"
-"PO-Revision-Date: 2020-04-20 13:07+0000\n"
+"PO-Revision-Date: 2021-06-01 14:51+0000\n"
 "Last-Translator: Ivo Xavier <ivofernandes12@gmail.com>\n"
 "Language-Team: Portuguese <https://translate.ubports.com/projects/ubports/"
 "libertine/pt/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 3.8\n"
+"X-Generator: Weblate 3.11.3\n"
 "X-Launchpad-Export-Date: 2017-03-19 06:49+0000\n"
 
 #: ../python/libertine/launcher/config.py:128
@@ -696,7 +696,7 @@ msgstr "Adicionar"
 
 #: ../qml/common/ContainerEditView.qml:30
 msgid "%1 - All Apps"
-msgstr ""
+msgstr "%1 - Todas as aplicações"
 
 #: ../qml/common/ContainerEditView.qml:49
 #: ../qml/common/ContainerEditView.qml:133
@@ -731,10 +731,8 @@ msgid ""
 msgstr "O pacote %1 já está instalado. Por favor, tente com um nome diferente."
 
 #: ../qml/common/ContainerEditView.qml:104
-#, fuzzy
-#| msgid "Container Options"
 msgid "Container Actions"
-msgstr "Opções dos recipientes"
+msgstr "Ações dos contentores"
 
 #: ../qml/common/ContainerEditView.qml:107
 msgid "Manage Container"
@@ -816,15 +814,15 @@ msgstr "Estado"
 
 #: ../qml/common/ContainerInfoView.qml:92
 msgid "Hide"
-msgstr ""
+msgstr "Esconder"
 
 #: ../qml/common/ContainerInfoView.qml:92
 msgid "Show"
-msgstr ""
+msgstr "Mostrar"
 
 #: ../qml/common/ContainerInfoView.qml:93 ../qml/common/PackageInfoView.qml:74
 msgid "None"
-msgstr ""
+msgstr "Nenhum"
 
 #: ../qml/common/ContainerInfoView.qml:99 ../qml/common/PackageInfoView.qml:80
 msgid "Operation details"
@@ -877,7 +875,7 @@ msgstr "Nome do contentor"
 
 #: ../qml/common/ContainersList.qml:43
 msgid "Container is being destroyed and is no longer editable."
-msgstr ""
+msgstr "O contentor está a ser destruído e não pode ser mais modificado."
 
 #: ../qml/common/ContainersList.qml:69
 #, fuzzy
@@ -942,13 +940,15 @@ msgstr ""
 
 #: ../qml/common/ContainersList.qml:146
 msgid "Get started"
-msgstr ""
+msgstr "Começar"
 
 #: ../qml/common/ContainersList.qml:171
 msgid ""
 "This container has been destroyed and is no longer valid. You have been "
 "returned to the containers overview."
 msgstr ""
+"Este contentor foi destruído e não está válido. Você foi redirecionado para "
+"a vista dos contentores."
 
 #: ../qml/common/DebianPackagePicker.qml:28
 msgid "Available Debian Packages to Install"
@@ -992,7 +992,7 @@ msgstr "Sem arquivos adicionais e PPA's acrescentados"
 
 #: ../qml/common/ExtraBindMountsView.qml:24
 msgid "Mapped Directories"
-msgstr ""
+msgstr "Diretórios mapeados"
 
 #: ../qml/common/ExtraBindMountsView.qml:29
 #, fuzzy
@@ -1002,7 +1002,7 @@ msgstr "Montagens de ligação adicionais"
 
 #: ../qml/common/ExtraBindMountsView.qml:65
 msgid "Remove mapped directory"
-msgstr ""
+msgstr "Remover diretórios mapeados"
 
 #: ../qml/common/ExtraBindMountsView.qml:82
 msgid ""
@@ -1010,6 +1010,9 @@ msgid ""
 "Adding a directory here will allow you to modify its contents within this "
 "container."
 msgstr ""
+"Não foram adicionados montagens de ligação a este contentor.\n"
+"Adicionar um diretório aqui irá permitir que modifique os conteúdos deste "
+"contentor."
 
 #: ../qml/common/GenericErrorDialog.qml:39
 msgid "Dismiss"
@@ -1071,7 +1074,7 @@ msgstr "Voltar aos resultados da pesquisa"
 
 #: ../qml/common/PackageInfoView.qml:30
 msgid "%1 - %2"
-msgstr ""
+msgstr "%1 - %2"
 
 #: ../qml/common/PackageInfoView.qml:35
 msgid "Obtaining package version…"
@@ -1087,7 +1090,7 @@ msgstr "Estado da instalação"
 
 #: ../qml/common/PackageInfoView.qml:73
 msgid "View"
-msgstr ""
+msgstr "Ver"
 
 #: ../qml/common/PackageInfoView.qml:113
 msgid "Unknown"

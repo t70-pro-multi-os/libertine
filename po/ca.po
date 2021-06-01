@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-05-13 21:43+0200\n"
-"PO-Revision-Date: 2020-03-01 20:22+0000\n"
+"PO-Revision-Date: 2021-05-29 10:50+0000\n"
 "Last-Translator: Joan CiberSheep <cibersheep@gmail.com>\n"
 "Language-Team: Catalan <https://translate.ubports.com/projects/ubports/"
 "libertine/ca/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 3.8\n"
+"X-Generator: Weblate 3.11.3\n"
 "X-Launchpad-Export-Date: 2017-03-19 06:49+0000\n"
 
 #: ../python/libertine/launcher/config.py:128
@@ -697,7 +697,7 @@ msgstr "Afegeix"
 
 #: ../qml/common/ContainerEditView.qml:30
 msgid "%1 - All Apps"
-msgstr ""
+msgstr "%1 - Totes les aplicacions"
 
 #: ../qml/common/ContainerEditView.qml:49
 #: ../qml/common/ContainerEditView.qml:133
@@ -731,10 +731,8 @@ msgid ""
 msgstr "El paquet %1 ja està instal·lat. Proveu-ho amb un altre nom de paquet."
 
 #: ../qml/common/ContainerEditView.qml:104
-#, fuzzy
-#| msgid "Container Options"
 msgid "Container Actions"
-msgstr "Opcions del contenidor"
+msgstr "Accions del contenidor"
 
 #: ../qml/common/ContainerEditView.qml:107
 msgid "Manage Container"
@@ -745,10 +743,8 @@ msgid "Container Information"
 msgstr "Info del contenidor"
 
 #: ../qml/common/ContainerEditView.qml:134
-#, fuzzy
-#| msgid "Choose Debian package to install"
 msgid "Choose a package installation method"
-msgstr "Escolliu un paquet del Debian per instal·lar"
+msgstr "Trieu un mètode d'instal·lació de paquets"
 
 #: ../qml/common/ContainerEditView.qml:138
 msgid "Enter package name or Debian file"
@@ -793,10 +789,8 @@ msgid "No packages are installed"
 msgstr "Cap paquet instal·lat"
 
 #: ../qml/common/ContainerInfoView.qml:30
-#, fuzzy
-#| msgid "Container Information"
 msgid "Container Info: %1"
-msgstr "Info del contenidor"
+msgstr "Info del contenidor: %1"
 
 #: ../qml/common/ContainerInfoView.qml:58
 msgid "ID"
@@ -816,15 +810,15 @@ msgstr "Estat"
 
 #: ../qml/common/ContainerInfoView.qml:92
 msgid "Hide"
-msgstr ""
+msgstr "Amaga"
 
 #: ../qml/common/ContainerInfoView.qml:92
 msgid "Show"
-msgstr ""
+msgstr "Mostra"
 
 #: ../qml/common/ContainerInfoView.qml:93 ../qml/common/PackageInfoView.qml:74
 msgid "None"
-msgstr ""
+msgstr "Cap"
 
 #: ../qml/common/ContainerInfoView.qml:99 ../qml/common/PackageInfoView.qml:80
 msgid "Operation details"
@@ -845,10 +839,8 @@ msgstr "Configureu les opcions de creació del contenidor."
 
 #: ../qml/common/ContainerOptionsDialog.qml:41
 #: ../qml/common/ManageContainer.qml:71
-#, fuzzy
-#| msgid "Multiarch support"
 msgid "i386 multiarch support"
-msgstr "Suport multiarquitectura"
+msgstr "Suport multiarquitectura i386"
 
 #: ../qml/common/ContainerOptionsDialog.qml:51
 msgid "Enter a name for the container or leave blank for default name:"
@@ -857,10 +849,8 @@ msgstr ""
 "per defecte:"
 
 #: ../qml/common/ContainerOptionsDialog.qml:57
-#, fuzzy
-#| msgid "Container username"
 msgid "container name"
-msgstr "Nom d'usuari del contenidor"
+msgstr "Nom del contenidor"
 
 #: ../qml/common/ContainerOptionsDialog.qml:71
 msgid "password"
@@ -871,26 +861,20 @@ msgid "OK"
 msgstr "D'acord"
 
 #: ../qml/common/ContainersList.qml:43 ../qml/common/ContainersList.qml:170
-#, fuzzy
-#| msgid "Container username"
 msgid "Container Unavailable"
-msgstr "Nom d'usuari del contenidor"
+msgstr "Contenidor no disponible"
 
 #: ../qml/common/ContainersList.qml:43
 msgid "Container is being destroyed and is no longer editable."
-msgstr ""
+msgstr "S'està destruint el contenidor i ja no es pot editar."
 
 #: ../qml/common/ContainersList.qml:69
-#, fuzzy
-#| msgid "Install new package"
 msgid "installing packages"
-msgstr "Instal·la un nou paquet"
+msgstr "instal·lant paquets"
 
 #: ../qml/common/ContainersList.qml:70
-#, fuzzy
-#| msgid "Remove Package"
 msgid "removing packages"
-msgstr "Elimina el paquet"
+msgstr "eliminant paquets"
 
 #: ../qml/common/ContainersList.qml:71 ../qml/common/ContainersList.qml:108
 #: ../qml/common/ManageContainer.qml:131 ../qml/common/ManageContainer.qml:189
@@ -898,14 +882,10 @@ msgid "updating"
 msgstr "actualitzant"
 
 #: ../qml/common/ContainersList.qml:82
-#, fuzzy
-#| msgid "My Containers"
 msgid "Delete Container"
-msgstr "Els meus contenidors"
+msgstr "Elimina el contenidor"
 
 #: ../qml/common/ContainersList.qml:97
-#, fuzzy
-#| msgid "Container Information"
 msgid "Container Info"
 msgstr "Info del contenidor"
 
@@ -922,37 +902,30 @@ msgid "ready"
 msgstr "llest"
 
 #: ../qml/common/ContainersList.qml:131
-#, fuzzy
-#| msgid "Welcome to the Ubuntu Legacy Application Support Manager."
 msgid "Welcome to the Ubuntu Classic Application Manager."
-msgstr ""
-"Us donem la benvinguda al gestor de suport d'aplicacions heretades de "
-"l'Ubuntu."
+msgstr "Us donem la benvinguda al gestor d'aplicacions clàssic de l'Ubuntu."
 
 #: ../qml/common/ContainersList.qml:139
-#, fuzzy
-#| msgid ""
-#| "You do not have Legacy Application Support configured at this time.  "
-#| "Downloading and setting up the required environment takes some time and "
-#| "network bandwidth."
 msgid ""
 "You do not have Classic Application Support configured at this time. "
 "Downloading and setting up the required environment may take some time and "
 "network bandwidth."
 msgstr ""
-"No teniu configurat el suport de les aplicacions heredades de l'Ubuntu. La "
+"No teniu configurat el suport de les aplicacions clàssic de l'Ubuntu. La "
 "descàrrega i configuració de l'entorn necessari requereix de cert temps i "
 "ample de banda."
 
 #: ../qml/common/ContainersList.qml:146
 msgid "Get started"
-msgstr ""
+msgstr "Introducció"
 
 #: ../qml/common/ContainersList.qml:171
 msgid ""
 "This container has been destroyed and is no longer valid. You have been "
 "returned to the containers overview."
 msgstr ""
+"S'ha destruït aquest contenidor i ja no és vàlid. Heu de tornar a la vista "
+"general de contenidors."
 
 #: ../qml/common/DebianPackagePicker.qml:28
 msgid "Available Debian Packages to Install"
@@ -967,8 +940,6 @@ msgid "No Debian packages available"
 msgstr "Cap paquet del Debian disponible"
 
 #: ../qml/common/ExtraArchivesView.qml:28
-#, fuzzy
-#| msgid "Additional archive support"
 msgid "Additional Archives"
 msgstr "Dipòsits d'arxiu addicionals"
 
@@ -996,17 +967,15 @@ msgstr "No s'ha afegit cap PPA ni dipòsit addicional"
 
 #: ../qml/common/ExtraBindMountsView.qml:24
 msgid "Mapped Directories"
-msgstr ""
+msgstr "Directoris mapats"
 
 #: ../qml/common/ExtraBindMountsView.qml:29
-#, fuzzy
-#| msgid "Additional bind-mounts"
 msgid "Add a new bind-mount"
-msgstr "Punts de muntatge lligats addicionals"
+msgstr "Afegeix un punt de muntatge lligat nou"
 
 #: ../qml/common/ExtraBindMountsView.qml:65
 msgid "Remove mapped directory"
-msgstr ""
+msgstr "Elimina el directori mapat"
 
 #: ../qml/common/ExtraBindMountsView.qml:82
 msgid ""
@@ -1014,6 +983,9 @@ msgid ""
 "Adding a directory here will allow you to modify its contents within this "
 "container."
 msgstr ""
+"No s'ha afegeix cap punt de muntatge lligat a aquest contenidor\n"
+"Afegint aquí un directori us permetrà modificar el contingut d'aquest "
+"contenidor."
 
 #: ../qml/common/GenericErrorDialog.qml:39
 msgid "Dismiss"
@@ -1028,38 +1000,28 @@ msgid "Manage %1"
 msgstr "Gestiona %1"
 
 #: ../qml/common/ManageContainer.qml:95
-#, fuzzy
-#| msgid "Freeze container support"
 msgid "Freeze on stop"
-msgstr "Congela el suport del contenidor"
+msgstr "Congela en aturar"
 
 #: ../qml/common/ManageContainer.qml:99
-#, fuzzy
-#| msgid "Additional archive support"
 msgid "Additional archives and PPAs"
-msgstr "Dipòsits d'arxiu addicionals"
+msgstr "Dipòsits d'arxiu addicionals i PPA"
 
 #: ../qml/common/ManageContainer.qml:119
 msgid "Update…"
 msgstr "Actualitza…"
 
 #: ../qml/common/ManageContainer.qml:134
-#, fuzzy
-#| msgid "Manage Container"
 msgid "Update container"
-msgstr "Gestiona el contenidor"
+msgstr "Actualitza el contenidor"
 
 #: ../qml/common/ManageContainer.qml:152
-#, fuzzy
-#| msgid "Set the default container."
 msgid "Default container"
-msgstr "Estableix el contenidor per defecte."
+msgstr "Contenidor per defecte"
 
 #: ../qml/common/PackageExistsDialog.qml:28
-#, fuzzy
-#| msgid "Package '{package_name}' is already installed."
 msgid "The %1 package is already installed."
-msgstr "El paquet «{package_name}» ja està instal·lat."
+msgstr "El paquet «%1» ja està instal·lat."
 
 #: ../qml/common/PackageExistsDialog.qml:29
 msgid "Search again or return to search results."
@@ -1075,7 +1037,7 @@ msgstr "Torna als resultats de la cerca"
 
 #: ../qml/common/PackageInfoView.qml:30
 msgid "%1 - %2"
-msgstr ""
+msgstr "%1 - %2"
 
 #: ../qml/common/PackageInfoView.qml:35
 msgid "Obtaining package version…"
@@ -1091,23 +1053,19 @@ msgstr "Estat de la instal·lació"
 
 #: ../qml/common/PackageInfoView.qml:73
 msgid "View"
-msgstr ""
+msgstr "Visualitza"
 
 #: ../qml/common/PackageInfoView.qml:113
 msgid "Unknown"
 msgstr "Desconegut"
 
 #: ../qml/common/SearchPackagesDialog.qml:26
-#, fuzzy
-#| msgid "Search for packages"
 msgid "Search for a package"
-msgstr "Cerca paquets"
+msgstr "Cerca un paquet"
 
 #: ../qml/common/SearchPackagesDialog.qml:27
-#, fuzzy
-#| msgid "Search for packages"
 msgid "Search for a package in the archives by name"
-msgstr "Cerca paquets"
+msgstr "Cerca per nom un paquet als dipòsits"
 
 #: ../qml/common/SearchPackagesDialog.qml:35
 #: ../qml/common/SearchPackagesDialog.qml:54
@@ -1144,10 +1102,8 @@ msgid "My Containers"
 msgstr "Els meus contenidors"
 
 #: ../qml/plugin/MainSettingsPage.qml:30
-#, fuzzy
-#| msgid "Manage Container"
 msgid "Manage Libertine Containers"
-msgstr "Gestiona el contenidor"
+msgstr "Gestiona els contenidors del Libertine"
 
 #~ msgid "new"
 #~ msgstr "nou"
