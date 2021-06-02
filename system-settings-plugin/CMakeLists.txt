@@ -1,9 +1,9 @@
-set(PLUGIN_MANIFEST_DIR_BASE share/ubuntu/settings/system)
-set(PLUGIN_MODULE_DIR_BASE ubuntu-system-settings)
+set(PLUGIN_MANIFEST_DIR_BASE share/lomiri/settings/system)
+set(PLUGIN_MODULE_DIR_BASE lomiri-system-settings)
 
 set(PLUGIN_MANIFEST_DIR "${CMAKE_INSTALL_PREFIX}/${PLUGIN_MANIFEST_DIR_BASE}")
 set(PLUGIN_MODULE_DIR "${CMAKE_INSTALL_PREFIX}/${CMAKE_INSTALL_LIBDIR}/${PLUGIN_MODULE_DIR_BASE}")
-set(PLUGIN_QML_DIR "${CMAKE_INSTALL_PREFIX}/share/ubuntu/settings/system/qml-plugins/libertine")
+set(PLUGIN_QML_DIR "${CMAKE_INSTALL_PREFIX}/share/lomiri/settings/system/qml-plugins/libertine")
 
 SET(CMAKE_INSTALL_RPATH "${PLUGIN_MODULE_DIR}")
 
@@ -20,7 +20,7 @@ set (CMAKE_AUTOMOC ON)
 # add /usr/include to the include directories when using automoc here.
 set (CMAKE_AUTOMOC_MOC_OPTIONS -I/usr/include)
 
-pkg_check_modules(SYSTEM_SETTINGS REQUIRED SystemSettings)
+pkg_check_modules(SYSTEM_SETTINGS REQUIRED LomiriSystemSettings)
 
 file(GLOB_RECURSE PLUGIN_QML_SRC
      ${CMAKE_SOURCE_DIR}/qml/common/*.qml
