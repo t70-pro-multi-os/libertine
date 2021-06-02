@@ -135,7 +135,7 @@ class LibertineChroot(BaseContainer):
         self.run_in_container('apt-key add /tmp/ubports.key')
         with open(os.path.join(self.root_path, 'etc', 'apt', 'sources.list.d', 'ubports.list'), 'w+') as fd:
             fd.write('\n\n# UBports repo to match rootfs\n')
-            fd.write('deb https://repo.ubports.com {} main\n'.format(self.installed_release))
+            fd.write('deb https://repo2.ubports.com {} main\n'.format(self.installed_release))
         self.update_packages()
 
         # Check if the container was created as root and chown the user directories as necessary
