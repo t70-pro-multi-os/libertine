@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-05-13 21:43+0200\n"
-"PO-Revision-Date: 2021-06-01 14:51+0000\n"
+"PO-Revision-Date: 2021-06-02 09:38+0000\n"
 "Last-Translator: Ivo Xavier <ivofernandes12@gmail.com>\n"
 "Language-Team: Portuguese <https://translate.ubports.com/projects/ubports/"
 "libertine/pt/>\n"
@@ -743,10 +743,8 @@ msgid "Container Information"
 msgstr "Informação sobre o recipiente"
 
 #: ../qml/common/ContainerEditView.qml:134
-#, fuzzy
-#| msgid "Choose Debian package to install"
 msgid "Choose a package installation method"
-msgstr "Escolha pacote Debian para instalar"
+msgstr "Escolha um método de instalação de pacotes"
 
 #: ../qml/common/ContainerEditView.qml:138
 msgid "Enter package name or Debian file"
@@ -791,10 +789,8 @@ msgid "No packages are installed"
 msgstr "Sem pacotes instalados"
 
 #: ../qml/common/ContainerInfoView.qml:30
-#, fuzzy
-#| msgid "Container Information"
 msgid "Container Info: %1"
-msgstr "Informação sobre o recipiente"
+msgstr "Informação sobre o contentor: %1"
 
 #: ../qml/common/ContainerInfoView.qml:58
 msgid "ID"
@@ -843,10 +839,8 @@ msgstr "Configure as opções para a criação de recipientes."
 
 #: ../qml/common/ContainerOptionsDialog.qml:41
 #: ../qml/common/ManageContainer.qml:71
-#, fuzzy
-#| msgid "Multiarch support"
 msgid "i386 multiarch support"
-msgstr "Suporta multiarch"
+msgstr "Suporta multiarch i386"
 
 #: ../qml/common/ContainerOptionsDialog.qml:51
 msgid "Enter a name for the container or leave blank for default name:"
@@ -854,10 +848,8 @@ msgstr ""
 "Introduza um nome para o recipiente ou deixe em branco para nome padrão:"
 
 #: ../qml/common/ContainerOptionsDialog.qml:57
-#, fuzzy
-#| msgid "Container username"
 msgid "container name"
-msgstr "Nome do contentor"
+msgstr "nome do contentor"
 
 #: ../qml/common/ContainerOptionsDialog.qml:71
 msgid "password"
@@ -868,26 +860,20 @@ msgid "OK"
 msgstr "Ok"
 
 #: ../qml/common/ContainersList.qml:43 ../qml/common/ContainersList.qml:170
-#, fuzzy
-#| msgid "Container username"
 msgid "Container Unavailable"
-msgstr "Nome do contentor"
+msgstr "Contentor indisponível"
 
 #: ../qml/common/ContainersList.qml:43
 msgid "Container is being destroyed and is no longer editable."
 msgstr "O contentor está a ser destruído e não pode ser mais modificado."
 
 #: ../qml/common/ContainersList.qml:69
-#, fuzzy
-#| msgid "Install new package"
 msgid "installing packages"
-msgstr "Instalar novo pacote"
+msgstr "A instalar pacotes"
 
 #: ../qml/common/ContainersList.qml:70
-#, fuzzy
-#| msgid "Remove Package"
 msgid "removing packages"
-msgstr "Remover pacote"
+msgstr "A remover pacotes"
 
 #: ../qml/common/ContainersList.qml:71 ../qml/common/ContainersList.qml:108
 #: ../qml/common/ManageContainer.qml:131 ../qml/common/ManageContainer.qml:189
@@ -895,16 +881,12 @@ msgid "updating"
 msgstr "a atualizar"
 
 #: ../qml/common/ContainersList.qml:82
-#, fuzzy
-#| msgid "My Containers"
 msgid "Delete Container"
-msgstr "Os meus recipientes"
+msgstr "Eliminar contentor"
 
 #: ../qml/common/ContainersList.qml:97
-#, fuzzy
-#| msgid "Container Information"
 msgid "Container Info"
-msgstr "Informação sobre o recipiente"
+msgstr "Informação sobre o contentor"
 
 #: ../qml/common/ContainersList.qml:105
 msgid "edit"
@@ -919,24 +901,17 @@ msgid "ready"
 msgstr "pronto"
 
 #: ../qml/common/ContainersList.qml:131
-#, fuzzy
-#| msgid "Welcome to the Ubuntu Legacy Application Support Manager."
 msgid "Welcome to the Ubuntu Classic Application Manager."
-msgstr "Bem-vindo (a) ao gestor de aplicações Ubuntu Legacy."
+msgstr "Bem-vindo(a) ao gestor de aplicações clássicas do Ubuntu."
 
 #: ../qml/common/ContainersList.qml:139
-#, fuzzy
-#| msgid ""
-#| "You do not have Legacy Application Support configured at this time.  "
-#| "Downloading and setting up the required environment takes some time and "
-#| "network bandwidth."
 msgid ""
 "You do not have Classic Application Support configured at this time. "
 "Downloading and setting up the required environment may take some time and "
 "network bandwidth."
 msgstr ""
-"De momento, não tem configurado o suporte a aplicações Legacy. Transferir e "
-"configurar leva algum tempo e consome banda larga."
+"De momento, não tem configurado o suporte a aplicações clássicas. Transferir "
+"e configurar leva algum tempo e consome banda larga."
 
 #: ../qml/common/ContainersList.qml:146
 msgid "Get started"
@@ -963,10 +938,8 @@ msgid "No Debian packages available"
 msgstr "Sem pacotes Debian disponíveis"
 
 #: ../qml/common/ExtraArchivesView.qml:28
-#, fuzzy
-#| msgid "Additional archive support"
 msgid "Additional Archives"
-msgstr "Suporte de arquivos adicionais"
+msgstr "Arquivos adicionais"
 
 #: ../qml/common/ExtraArchivesView.qml:32
 #: ../qml/common/ExtraBindMountsView.qml:28
@@ -995,10 +968,8 @@ msgid "Mapped Directories"
 msgstr "Diretórios mapeados"
 
 #: ../qml/common/ExtraBindMountsView.qml:29
-#, fuzzy
-#| msgid "Additional bind-mounts"
 msgid "Add a new bind-mount"
-msgstr "Montagens de ligação adicionais"
+msgstr "Adicionar uma montagen de ligação"
 
 #: ../qml/common/ExtraBindMountsView.qml:65
 msgid "Remove mapped directory"
@@ -1027,38 +998,28 @@ msgid "Manage %1"
 msgstr "Gerir %1"
 
 #: ../qml/common/ManageContainer.qml:95
-#, fuzzy
-#| msgid "Freeze container support"
 msgid "Freeze on stop"
-msgstr "Congelar o suporte ao contentor"
+msgstr "Congelar ao parar"
 
 #: ../qml/common/ManageContainer.qml:99
-#, fuzzy
-#| msgid "Additional archive support"
 msgid "Additional archives and PPAs"
-msgstr "Suporte de arquivos adicionais"
+msgstr "Arquivos adicionais e PPAs"
 
 #: ../qml/common/ManageContainer.qml:119
 msgid "Update…"
 msgstr "Atualizar…"
 
 #: ../qml/common/ManageContainer.qml:134
-#, fuzzy
-#| msgid "Manage Container"
 msgid "Update container"
-msgstr "Gerir recipientes"
+msgstr "Atualizar contentor"
 
 #: ../qml/common/ManageContainer.qml:152
-#, fuzzy
-#| msgid "Set the default container."
 msgid "Default container"
-msgstr "Definir o contentor por defeito."
+msgstr "Contentor padrão."
 
 #: ../qml/common/PackageExistsDialog.qml:28
-#, fuzzy
-#| msgid "Package '{package_name}' is already installed."
 msgid "The %1 package is already installed."
-msgstr "O pacote '{package_name}' já está instalado."
+msgstr "O pacote %1 já está instalado."
 
 #: ../qml/common/PackageExistsDialog.qml:29
 msgid "Search again or return to search results."
@@ -1097,16 +1058,12 @@ msgid "Unknown"
 msgstr "Desconhecido"
 
 #: ../qml/common/SearchPackagesDialog.qml:26
-#, fuzzy
-#| msgid "Search for packages"
 msgid "Search for a package"
-msgstr "Procurar por pacotes"
+msgstr "Procurar por um pacote"
 
 #: ../qml/common/SearchPackagesDialog.qml:27
-#, fuzzy
-#| msgid "Search for packages"
 msgid "Search for a package in the archives by name"
-msgstr "Procurar por pacotes"
+msgstr "Procurar por um pacote nos arquivos por nome"
 
 #: ../qml/common/SearchPackagesDialog.qml:35
 #: ../qml/common/SearchPackagesDialog.qml:54
@@ -1143,10 +1100,8 @@ msgid "My Containers"
 msgstr "Os meus recipientes"
 
 #: ../qml/plugin/MainSettingsPage.qml:30
-#, fuzzy
-#| msgid "Manage Container"
 msgid "Manage Libertine Containers"
-msgstr "Gerir recipientes"
+msgstr "Gerir contentores Libertine"
 
 #~ msgid "new"
 #~ msgstr "novo"
