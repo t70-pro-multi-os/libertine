@@ -436,10 +436,6 @@ class LibertineContainerManager(object):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=utils._("Classic X application support for Unity 8"))
 
-    if not os.geteuid():
-        utils.get_logger().error(utils._("Please do not run '{program_name}' using sudo").format(program_name=parser.prog))
-        sys.exit(1)
-
     container_manager = LibertineContainerManager()
 
     parser.add_argument('-q', '--quiet',
@@ -679,6 +675,10 @@ if __name__ == '__main__':
 
     # Actually parse the args
     args = parser.parse_args()
+
+    if not os.geteuid() and args.type != 'lxc':
+        utils.get_logger().error(utils._("Please do not run '{program_name}' using sudo").format(program_name=parser.prog))
+        sys.exit(1)
 
     utils.set_environmental_verbosity(args.verbosity)
 
