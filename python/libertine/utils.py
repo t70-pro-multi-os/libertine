@@ -149,17 +149,6 @@ def get_libertine_lxc_pulse_socket_path():
     return os.path.join(get_libertine_runtime_dir(), 'pulse_socket')
 
 
-def refresh_libertine_scope():
-    scopes_object_path = "/com/canonical/unity/scopes"
-    invalidate_signal = "com.canonical.unity.scopes.InvalidateResults"
-    libertine_scope_id = "libertine-scope.ubuntu_libertine-scope"
-
-    gdbus_cmd = ("gdbus emit --session --object-path %s --signal %s %s" %
-                 (scopes_object_path, invalidate_signal, libertine_scope_id))
-
-    subprocess.Popen(shlex.split(gdbus_cmd), stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-
-
 def set_session_dbus_env_var():
     dbus_session_set = 'SESSION' in os.environ
 
