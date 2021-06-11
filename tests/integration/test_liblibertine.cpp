@@ -37,7 +37,7 @@ protected:
     dbus_test_task_set_wait_finished(DBUS_TEST_TASK(process), FALSE);
 
     wait = dbus_test_task_new();
-    dbus_test_task_set_wait_for(wait, "com.canonical.libertine.Service");
+    dbus_test_task_set_wait_for(wait, "com.lomiri.libertine.Service");
 
     service = dbus_test_service_new(nullptr);
     dbus_test_service_add_task(service, DBUS_TEST_TASK(process));

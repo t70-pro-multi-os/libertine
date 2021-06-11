@@ -9,13 +9,13 @@ grade: devel
 slots:
   libertined:
     interface: dbus
-    name: com.canonical.libertine.Service
+    name: com.lomiri.libertine.Service
     bus: session
 
 plugs:
   libertined-client:
     interface: dbus
-    name: com.canonical.libertine.Service
+    name: com.lomiri.libertine.Service
     bus: session
 
 apps:
