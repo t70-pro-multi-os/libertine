@@ -17,7 +17,7 @@ SERVICE_NAME                 = "com.lomiri.libertine.Service"
 OPERATIONS_INTERFACE         = "com.lomiri.libertine.Service.Operations"
 OPERATIONS_OBJECT            = "/com/lomiri/libertine/Service/Operations"
 
-DOWNLOAD_INTERFACE           = "com.canonical.applications.Service.Download"
+DOWNLOAD_INTERFACE           = "com.lomiri.applications.Service.Download"
 DOWNLOAD_OBJECT              = "/com/lomiri/libertine/Service/Download/%s"
 
 OPERATIONS_MONITOR_INTERFACE = "com.lomiri.libertine.Service.OperationsMonitor"
