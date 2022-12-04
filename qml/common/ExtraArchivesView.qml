@@ -91,7 +91,7 @@ Page {
         wrapMode: Text.Wrap
         width: parent.width
         horizontalAlignment: Text.AlignHCenter
-        text: i18n.tr("No additional archives and PPA's have been added")
+        text: i18n.tr("No additional archives or PPAs have been added")
     }
 
     function deleteArchive(archive) {
