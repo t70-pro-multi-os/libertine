@@ -923,7 +923,8 @@ msgstr "prêt"
 
 #: ../qml/common/ContainersList.qml:131
 msgid "Welcome to the Ubuntu Classic Application Manager."
-msgstr "Bienvenue dans le gestionnaire des applications classiques pour Ubuntu."
+msgstr ""
+"Bienvenue dans le gestionnaire des applications classiques pour Ubuntu."
 
 #: ../qml/common/ContainersList.qml:139
 msgid ""
