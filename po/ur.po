@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-05-13 21:43+0200\n"
-"PO-Revision-Date: 2023-01-04 00:10+0000\n"
+"PO-Revision-Date: 2023-01-05 10:29+0000\n"
 "Last-Translator: Muhammad <muhammad23012009@hotmail.com>\n"
 "Language-Team: Urdu <https://hosted.weblate.org/projects/lomiri/libertine/ur/"
 ">\n"
@@ -712,7 +712,7 @@ msgstr ""
 
 #: ../qml/common/ContainerInfoView.qml:66
 msgid "Name"
-msgstr ""
+msgstr "نام"
 
 #: ../qml/common/ContainerInfoView.qml:74
 msgid "Distribution"
@@ -732,7 +732,7 @@ msgstr ""
 
 #: ../qml/common/ContainerInfoView.qml:93 ../qml/common/PackageInfoView.qml:74
 msgid "None"
-msgstr ""
+msgstr "کچھ بھی نہیں"
 
 #: ../qml/common/ContainerInfoView.qml:99 ../qml/common/PackageInfoView.qml:80
 msgid "Operation details"
