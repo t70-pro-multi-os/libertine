@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-05-13 21:43+0200\n"
-"PO-Revision-Date: 2021-05-29 02:42+0000\n"
+"PO-Revision-Date: 2023-01-05 10:29+0000\n"
 "Last-Translator: Allan Nordhøy <epost@anotheragency.no>\n"
-"Language-Team: Norwegian Bokmål <https://translate.ubports.com/projects/"
-"ubports/libertine/nb_NO/>\n"
+"Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/lomiri/"
+"libertine/nb_NO/>\n"
 "Language: nb_NO\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 3.11.3\n"
+"X-Generator: Weblate 4.15.1-dev\n"
 
 #: ../python/libertine/launcher/config.py:128
 msgid "Launch an application natively or in a Libertine container"
@@ -670,15 +670,19 @@ msgid "New archive identifier, e.g."
 msgstr "Ny arkivindifikator, f.eks."
 
 #: ../qml/common/AddExtraArchiveView.qml:52
+#, fuzzy
 msgid ""
 "multiverse\n"
 "ppa:user/repository\n"
 "deb http://myserver/repo stable repo"
 msgstr ""
+"multiverse\n"
+"ppa:bruker/pakkebrønn\n"
+"deb https://mintjener/pakkebrønn stable pakkebrønn"
 
 #: ../qml/common/AddExtraArchiveView.qml:75
 msgid "(Optional) Public signing key for archive"
-msgstr ""
+msgstr "(Valgfri) Offentlig signeringsnøkkel for arkiv"
 
 #: ../qml/common/AddExtraArchiveView.qml:92
 msgid "Add"
@@ -695,11 +699,11 @@ msgstr "Installer en ny pakke"
 
 #: ../qml/common/ContainerEditView.qml:50
 msgid "Enter exact package name or full path to a Debian package file"
-msgstr ""
+msgstr "Skriv inn nøyaktig pakkenavn, eller full sti til en Debian-pakkefil"
 
 #: ../qml/common/ContainerEditView.qml:60
 msgid "Package name or Debian package path"
-msgstr ""
+msgstr "Pakkenavn eller Debian-pakkesti"
 
 #: ../qml/common/ContainerEditView.qml:70
 #: ../qml/common/ContainerEditView.qml:122
@@ -754,21 +758,23 @@ msgstr "Søk etter en pakke i arkivene"
 
 #: ../qml/common/ContainerEditView.qml:241 ../qml/common/ContainersList.qml:67
 #: ../qml/common/ExtraArchivesView.qml:68
+#, fuzzy
 msgid "installing"
-msgstr ""
+msgstr "installasjon"
 
 #: ../qml/common/ContainerEditView.qml:242 ../qml/common/ContainersList.qml:68
 #: ../qml/common/ExtraArchivesView.qml:69
+#, fuzzy
 msgid "removing"
-msgstr ""
+msgstr "fjerning"
 
 #: ../qml/common/ContainerEditView.qml:254 ../qml/common/ContainersList.qml:81
 msgid "delete"
-msgstr ""
+msgstr "slett"
 
 #: ../qml/common/ContainerEditView.qml:255
 msgid "Remove Package"
-msgstr ""
+msgstr "Fjern pakke"
 
 #: ../qml/common/ContainerEditView.qml:266 ../qml/common/ContainersList.qml:96
 msgid "info"
@@ -835,7 +841,7 @@ msgstr "Beholder ID"
 
 #: ../qml/common/ContainerOptionsDialog.qml:28
 msgid "Configure options for container creation."
-msgstr ""
+msgstr "Sett opp alternativer for beholder-opprettelse."
 
 #: ../qml/common/ContainerOptionsDialog.qml:41
 #: ../qml/common/ManageContainer.qml:71
@@ -876,20 +882,20 @@ msgstr "Beholder-brukernavn"
 
 #: ../qml/common/ContainersList.qml:43
 msgid "Container is being destroyed and is no longer editable."
-msgstr ""
+msgstr "Beholderen destrueres og kan ikke redigeres."
 
 #: ../qml/common/ContainersList.qml:69
 msgid "installing packages"
-msgstr ""
+msgstr "installasjon av pakker"
 
 #: ../qml/common/ContainersList.qml:70
 msgid "removing packages"
-msgstr ""
+msgstr "fjerning av pakker"
 
 #: ../qml/common/ContainersList.qml:71 ../qml/common/ContainersList.qml:108
 #: ../qml/common/ManageContainer.qml:131 ../qml/common/ManageContainer.qml:189
 msgid "updating"
-msgstr ""
+msgstr "oppdatering"
 
 #: ../qml/common/ContainersList.qml:82
 #, fuzzy
@@ -919,7 +925,7 @@ msgstr "klar"
 
 #: ../qml/common/ContainersList.qml:131
 msgid "Welcome to the Ubuntu Classic Application Manager."
-msgstr ""
+msgstr "Velkommen til klassisk Ubuntu-programhåndterer."
 
 #: ../qml/common/ContainersList.qml:139
 msgid ""
@@ -927,20 +933,26 @@ msgid ""
 "Downloading and setting up the required environment may take some time and "
 "network bandwidth."
 msgstr ""
+"Du har ikke klassisk programstøtte oppsatt. Laster ned og setter opp "
+"påkrevde miljø tar litt tid og bruker litt data."
 
 #: ../qml/common/ContainersList.qml:146
 msgid "Get started"
-msgstr ""
+msgstr "Begynn"
 
 #: ../qml/common/ContainersList.qml:171
+#, fuzzy
 msgid ""
 "This container has been destroyed and is no longer valid. You have been "
 "returned to the containers overview."
 msgstr ""
+"Beholderen har blitt ødelagt, og er ikke gyldig. Du har blitt sendt tilbake "
+"til beholderoversikten."
 
 #: ../qml/common/DebianPackagePicker.qml:28
+#, fuzzy
 msgid "Available Debian Packages to Install"
-msgstr ""
+msgstr "Tilgjengelige Debian-pakker å installere"
 
 #: ../qml/common/DebianPackagePicker.qml:71 ../qml/common/SearchResults.qml:63
 msgid "Install Package"
@@ -975,12 +987,14 @@ msgid "Remove extra archive"
 msgstr "Fjern ekstra arkiv"
 
 #: ../qml/common/ExtraArchivesView.qml:94
+#, fuzzy
 msgid "No additional archives and PPA's have been added"
-msgstr ""
+msgstr "Ingen ytterligere arkiver eller PPA-er har blitt lagt til"
 
 #: ../qml/common/ExtraBindMountsView.qml:24
+#, fuzzy
 msgid "Mapped Directories"
-msgstr ""
+msgstr "Tilknyttede mapper"
 
 #: ../qml/common/ExtraBindMountsView.qml:29
 #, fuzzy
@@ -989,19 +1003,24 @@ msgid "Add a new bind-mount"
 msgstr "Ytterligere monteringspunkter"
 
 #: ../qml/common/ExtraBindMountsView.qml:65
+#, fuzzy
 msgid "Remove mapped directory"
-msgstr ""
+msgstr "Fjern tilknyttet mappe"
 
 #: ../qml/common/ExtraBindMountsView.qml:82
+#, fuzzy
 msgid ""
 "No custom bind-mounts have been added to this container.\n"
 "Adding a directory here will allow you to modify its contents within this "
 "container."
 msgstr ""
+"Ingen egendefinerte bind-monteringer har blitt lagt til for denne beholderen."
+"\n"
+"Å legge til en mappe her vil la deg endre dens innhold med denne beholderen."
 
 #: ../qml/common/GenericErrorDialog.qml:39
 msgid "Dismiss"
-msgstr ""
+msgstr "Avslå"
 
 #: ../qml/common/GenericErrorDialog.qml:45
 msgid "Copy to Clipboard"
@@ -1047,7 +1066,7 @@ msgstr "Pakken '{package_name}' er allerede installert."
 
 #: ../qml/common/PackageExistsDialog.qml:29
 msgid "Search again or return to search results."
-msgstr ""
+msgstr "Søk igjen eller gå tilbake til søkeresultatene."
 
 #: ../qml/common/PackageExistsDialog.qml:33
 msgid "Search again"
@@ -1058,16 +1077,17 @@ msgid "Return to search results"
 msgstr "Returner til søkeresultater"
 
 #: ../qml/common/PackageInfoView.qml:30
+#, fuzzy
 msgid "%1 - %2"
-msgstr ""
+msgstr "%1 – %2"
 
 #: ../qml/common/PackageInfoView.qml:35
 msgid "Obtaining package version…"
-msgstr ""
+msgstr "Henter pakkeversjon …"
 
 #: ../qml/common/PackageInfoView.qml:55
 msgid "Package version"
-msgstr ""
+msgstr "Pakkeversjon"
 
 #: ../qml/common/PackageInfoView.qml:63
 msgid "Install status"
@@ -1097,11 +1117,11 @@ msgstr "Søk"
 
 #: ../qml/common/SearchResultsView.qml:30
 msgid "Package Search Results"
-msgstr ""
+msgstr "Resultat av pakkesøk"
 
 #: ../qml/common/SearchResultsView.qml:35
 msgid "Search for packages"
-msgstr ""
+msgstr "Søk etter pakker"
 
 #: ../qml/common/SearchResultsView.qml:54
 msgid "No Search Results Found"
