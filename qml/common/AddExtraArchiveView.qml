@@ -49,7 +49,7 @@ Page {
         }
 
         TextEdit {
-            text: i18n.tr("multiverse\nppa:user/repository\ndeb http://myserver/repo stable repo")
+            text: i18n.tr("multiverse\nppa:user/repository\ndeb https://myserver/repo stable repo")
             anchors {
                 left: parent.left
                 right: parent.right
@@ -72,7 +72,7 @@ Page {
         }
 
         Label {
-            text: i18n.tr("(Optional) Public signing key for archive")
+            text: i18n.tr("(Optional) Public signing-key for archive")
             anchors {
                 left: parent.left
                 right: parent.right
