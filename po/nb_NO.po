@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-05-13 21:43+0200\n"
-"PO-Revision-Date: 2023-01-05 10:29+0000\n"
+"PO-Revision-Date: 2023-01-07 02:49+0000\n"
 "Last-Translator: Allan Nordhøy <epost@anotheragency.no>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/lomiri/"
 "libertine/nb_NO/>\n"
@@ -723,22 +723,16 @@ msgid ""
 msgstr "%1-pakken er allerede installert. Prøv et annet pakkenavn."
 
 #: ../qml/common/ContainerEditView.qml:104
-#, fuzzy
-#| msgid "Container id"
 msgid "Container Actions"
-msgstr "Beholder ID"
+msgstr "Beholderhandlinger"
 
 #: ../qml/common/ContainerEditView.qml:107
-#, fuzzy
-#| msgid "Container id"
 msgid "Manage Container"
-msgstr "Beholder ID"
+msgstr "Håndter beholder"
 
 #: ../qml/common/ContainerEditView.qml:115
-#, fuzzy
-#| msgid "Container id"
 msgid "Container Information"
-msgstr "Beholder ID"
+msgstr "Beholder-info"
 
 #: ../qml/common/ContainerEditView.qml:134
 msgid "Choose a package installation method"
@@ -791,10 +785,8 @@ msgid "No packages are installed"
 msgstr "Pakken '{package_name}' er allerede installert."
 
 #: ../qml/common/ContainerInfoView.qml:30
-#, fuzzy
-#| msgid "Container id"
 msgid "Container Info: %1"
-msgstr "Beholder ID"
+msgstr "Beholder-info: %1"
 
 #: ../qml/common/ContainerInfoView.qml:58
 msgid "ID"
@@ -834,10 +826,8 @@ msgid "removed"
 msgstr "fjernet"
 
 #: ../qml/common/ContainerOptionsDialog.qml:27
-#, fuzzy
-#| msgid "Container id"
 msgid "Container Options"
-msgstr "Beholder ID"
+msgstr "Beholder-alternativer"
 
 #: ../qml/common/ContainerOptionsDialog.qml:28
 msgid "Configure options for container creation."
@@ -845,26 +835,16 @@ msgstr "Sett opp alternativer for beholder-opprettelse."
 
 #: ../qml/common/ContainerOptionsDialog.qml:41
 #: ../qml/common/ManageContainer.qml:71
-#, fuzzy
-#| msgid "Multiarch support"
 msgid "i386 multiarch support"
-msgstr "Multiarch-støtte"
+msgstr "i386-multiarchstøtte"
 
 #: ../qml/common/ContainerOptionsDialog.qml:51
-#, fuzzy
-#| msgid ""
-#| "Enter password for your user in the Libertine container or leave blank "
-#| "for no password:"
 msgid "Enter a name for the container or leave blank for default name:"
-msgstr ""
-"Angi passord for din bruker i Libertine beholderen, eller la stå blankt hvis "
-"du ikke ønsker passord:"
+msgstr "Skriv inn et navn på beholderen, eller la stå tomt for forvalgt navn:"
 
 #: ../qml/common/ContainerOptionsDialog.qml:57
-#, fuzzy
-#| msgid "Container username"
 msgid "container name"
-msgstr "Beholder-brukernavn"
+msgstr "beholder-navn"
 
 #: ../qml/common/ContainerOptionsDialog.qml:71
 msgid "password"
@@ -875,10 +855,8 @@ msgid "OK"
 msgstr "OK"
 
 #: ../qml/common/ContainersList.qml:43 ../qml/common/ContainersList.qml:170
-#, fuzzy
-#| msgid "Container username"
 msgid "Container Unavailable"
-msgstr "Beholder-brukernavn"
+msgstr "Beholder utilgjengelig"
 
 #: ../qml/common/ContainersList.qml:43
 msgid "Container is being destroyed and is no longer editable."
@@ -898,26 +876,20 @@ msgid "updating"
 msgstr "oppdatering"
 
 #: ../qml/common/ContainersList.qml:82
-#, fuzzy
-#| msgid "Container id"
 msgid "Delete Container"
-msgstr "Beholder ID"
+msgstr "Slett beholder"
 
 #: ../qml/common/ContainersList.qml:97
-#, fuzzy
-#| msgid "Container id"
 msgid "Container Info"
-msgstr "Beholder ID"
+msgstr "Beholder-info"
 
 #: ../qml/common/ContainersList.qml:105
 msgid "edit"
 msgstr "rediger"
 
 #: ../qml/common/ContainersList.qml:106
-#, fuzzy
-#| msgid "Container id"
 msgid "Container Apps"
-msgstr "Beholder ID"
+msgstr "Beholder-programmer"
 
 #: ../qml/common/ContainersList.qml:107 ../qml/common/ManageContainer.qml:193
 msgid "ready"
