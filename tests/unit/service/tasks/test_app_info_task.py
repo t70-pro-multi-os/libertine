@@ -24,7 +24,7 @@ class TestAppInfoTask(TestCase):
         self.config     = unittest.mock.create_autospec(ContainersConfig)
         self.cache      = unittest.mock.create_autospec(apt.AptCache)
         self.monitor    = unittest.mock.create_autospec(operations_monitor.OperationsMonitor)
-        self.monitor.new_operation.return_value = "/com/canonical/libertine/Service/Download/123456"
+        self.monitor.new_operation.return_value = "/com/lomiri/libertine/Service/Download/123456"
 
     def test_app_not_found_causes_error(self):
         self.called_with = None

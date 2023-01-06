@@ -5,6 +5,7 @@ Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
 Build-Depends: cmake,
                cmake-extras,
                debhelper (>= 9),
+               dh-python,
                dh-translations,
                gobject-introspection,
                intltool,
@@ -13,7 +14,7 @@ Build-Depends: cmake,
                libgirepository1.0-dev,
                libglib2.0-dev,
                libgtest-dev,
-               libsystemsettings-dev,
+               liblomirisystemsettings-dev,
                libx11-dev,
                lsb-release,
                pkg-config,
@@ -57,14 +58,14 @@ Description: transitional dummy package for libertine-manager-app
  This is a transitional package to rename libertine as libertine-manager-app.
  It can safely be removed.
 
-Package: ubuntu-system-settings-libertine
+Package: lomiri-system-settings-libertine
 Architecture: any
 Depends: libertine-qt-common,
          libertine-tools,
          python3-libertine-chroot | python3-libertine-lxd,
          ${misc:Depends},
          ${shlibs:Depends}
-Enhances: ubuntu-system-settings
+Enhances: lomiri-system-settings
 Description: system settings plugin for managing container-based applications
  System Settings graphical interface to assist in the maintenance of legacy
  deb-packaged applications generally based around the X11 display manager on
@@ -74,7 +75,7 @@ Package: libertine-qt-common
 Architecture: any
 Depends: qml-module-qtquick2,
          qml-module-qtquick-dialogs,
-         qtdeclarative5-ubuntu-ui-toolkit-plugin | qtdeclarative5-ubuntu-ui-toolkit-plugin-gles,
+         qml-module-lomiri-components,
          ${misc:Depends},
          ${shlibs:Depends}
 Description: common files for qt-based libertine applications

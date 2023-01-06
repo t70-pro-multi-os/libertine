@@ -29,11 +29,11 @@
 namespace
 {
 
-constexpr auto SERVICE_INTERFACE            = "com.canonical.libertine.Service";
-constexpr auto OPERATIONS_INTERFACE         = "com.canonical.libertine.Service.Operations";
-constexpr auto OPERATIONS_OBJECT            = "/com/canonical/libertine/Service/Operations";
-constexpr auto OPERATIONS_MONITOR_INTERFACE = "com.canonical.libertine.Service.OperationsMonitor";
-constexpr auto OPERATIONS_MONITOR_OBJECT    = "/com/canonical/libertine/Service/OperationsMonitor";
+constexpr auto SERVICE_INTERFACE            = "com.lomiri.libertine.Service";
+constexpr auto OPERATIONS_INTERFACE         = "com.lomiri.libertine.Service.Operations";
+constexpr auto OPERATIONS_OBJECT            = "/com/lomiri/libertine/Service/Operations";
+constexpr auto OPERATIONS_MONITOR_INTERFACE = "com.lomiri.libertine.Service.OperationsMonitor";
+constexpr auto OPERATIONS_MONITOR_OBJECT    = "/com/lomiri/libertine/Service/OperationsMonitor";
 
 static QVariantList
 dbusCall(QDBusConnection const& bus, QString const& iface, QString const& path,

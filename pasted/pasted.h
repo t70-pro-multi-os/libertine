@@ -27,10 +27,10 @@
 #include <QMimeData>
 #include <QString>
 
-#include <com/ubuntu/content/hub.h>
+#include <com/lomiri/content/hub.h>
 #include <X11/Xlib.h>
 
-namespace cuc = com::ubuntu::content;
+namespace cuc = com::lomiri::content;
 
 
 class XEventWorker

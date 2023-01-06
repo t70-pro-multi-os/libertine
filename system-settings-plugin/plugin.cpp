@@ -27,9 +27,9 @@
 #include <QQmlEngine>
 #include <QQmlContext>
 #include <QFileSystemWatcher>
-#include <SystemSettings/ItemBase>
+#include <LomiriSystemSettings/ItemBase>
 
-using namespace SystemSettings;
+using namespace LomiriSystemSettings;
 
 class LibertineItem: public ItemBase
 {

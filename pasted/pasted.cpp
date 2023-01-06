@@ -30,9 +30,9 @@ namespace
 {
 
 constexpr auto MIR_WM_PERSISTENT_ID = "_MIR_WM_PERSISTENT_ID";
-constexpr auto UNITY_FOCUSINFO_SERVICE = "com.canonical.Unity.FocusInfo";
-constexpr auto UNITY_FOCUSINFO_PATH = "/com/canonical/Unity/FocusInfo";
-constexpr auto UNITY_FOCUSINFO_INTERFACE = "com.canonical.Unity.FocusInfo";
+constexpr auto UNITY_FOCUSINFO_SERVICE = "com.lomiri.Unity.FocusInfo";
+constexpr auto UNITY_FOCUSINFO_PATH = "/com/lomiri/Unity/FocusInfo";
+constexpr auto UNITY_FOCUSINFO_INTERFACE = "com.lomiri.Unity.FocusInfo";
 constexpr auto UNITY_FOCUSINFO_METHOD = "isSurfaceFocused";
 
 
