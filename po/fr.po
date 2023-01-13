@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-05-13 21:43+0200\n"
-"PO-Revision-Date: 2021-05-30 11:11+0000\n"
-"Last-Translator: Anne Onyme <anneonyme017@netcourrier.com>\n"
-"Language-Team: French <https://translate.ubports.com/projects/ubports/"
-"libertine/fr/>\n"
+"PO-Revision-Date: 2023-01-15 18:51+0000\n"
+"Last-Translator: Timothy G. <22472919+GTimothy@users.noreply.github.com>\n"
+"Language-Team: French <https://hosted.weblate.org/projects/lomiri/libertine/"
+"fr/>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 3.11.3\n"
+"X-Generator: Weblate 4.15.1-dev\n"
 "X-Launchpad-Export-Date: 2017-03-19 06:49+0000\n"
 
 #: ../python/libertine/launcher/config.py:128
@@ -878,7 +878,7 @@ msgstr "Mot de passe"
 
 #: ../qml/common/ContainerOptionsDialog.qml:87
 msgid "OK"
-msgstr "Valider"
+msgstr "OK"
 
 #: ../qml/common/ContainersList.qml:43 ../qml/common/ContainersList.qml:170
 msgid "Container Unavailable"
