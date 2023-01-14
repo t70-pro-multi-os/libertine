@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-05-13 21:43+0200\n"
-"PO-Revision-Date: 2023-01-11 15:55+0000\n"
+"PO-Revision-Date: 2023-01-15 18:51+0000\n"
 "Last-Translator: Dan <denqwerta@gmail.com>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/"
 "libertine/uk/>\n"
@@ -771,7 +771,7 @@ msgstr ""
 
 #: ../qml/common/ContainerOptionsDialog.qml:87
 msgid "OK"
-msgstr ""
+msgstr "ОК"
 
 #: ../qml/common/ContainersList.qml:43 ../qml/common/ContainersList.qml:170
 msgid "Container Unavailable"
@@ -976,7 +976,7 @@ msgstr ""
 #: ../qml/common/SearchPackagesDialog.qml:54
 #: ../qml/common/SearchResultsView.qml:34
 msgid "Search"
-msgstr ""
+msgstr "Пошук"
 
 #: ../qml/common/SearchResultsView.qml:30
 msgid "Package Search Results"
