@@ -59,9 +59,9 @@ class HostInfo(object):
     def get_distro_codename(self, distro):
         ubuntu_distro_info = UbuntuDistroInfo()
 
-        for row in ubuntu_distro_info._rows:
-            if row['series'] == distro:
-                return row['codename']
+        for release in ubuntu_distro_info._releases:
+            if release.series == distro:
+                return release.codename
 
         return None
 
