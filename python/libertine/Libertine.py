@@ -297,7 +297,7 @@ class BaseContainer(metaclass=abc.ABCMeta):
             self.install_package("apt-transport-https")
 
         retcode = self.run_in_container("add-apt-repository -y " + archive)
-        if retcode is 0 and public_key_file is not None:
+        if retcode == 0 and public_key_file is not None:
             with open(public_key_file, 'r') as keyfile:
                 return self.run_in_container("bash -c 'echo \"%s\" | apt-key add -'" % keyfile.read())
 
