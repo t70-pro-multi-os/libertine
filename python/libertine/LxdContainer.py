@@ -409,7 +409,7 @@ class LibertineLXD(Libertine.BaseContainer):
         create = subprocess.Popen(shlex.split('lxc launch ubuntu-daily:{distro} {id} --profile '
                                               'default --profile libertine'.format(
                                               distro=self.installed_release, id=self.container_id)))
-        if create.wait() is not 0:
+        if create.wait() != 0:
             utils.get_logger().error(utils._("Creating container '{container_id}' failed with code '{error_code}'")
                                        .format(container_id=self.container_id, error_code=create.returncode))
             return False

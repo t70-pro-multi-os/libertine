@@ -230,7 +230,7 @@ class LibertineContainerManager(object):
         container_id = self.containers_config.check_container_id(args.id)
         container = self._container(container_id)
 
-        if container.search_package_cache(args.search_string) is not 0:
+        if container.search_package_cache(args.search_string) != 0:
             utils.get_logger().error(utils._("Search for '{query_string}' in container '{container_id}' exited with non-zero status")
                                                .format(container_id=args.id, query_string=args.search_string))
             sys.exit(1)
@@ -272,7 +272,7 @@ class LibertineContainerManager(object):
     def delete_archive_by_name(self, container, archive_name):
         if self.containers_config.get_archive_install_status(container.container_id, archive_name) == 'installed':
             self.containers_config.update_archive_install_status(container.container_id, archive_name, 'removing')
-            if container.configure_remove_archive("\"" + archive_name + "\"") is not 0:
+            if container.configure_remove_archive("\"" + archive_name + "\"") != 0:
                 self.containers_config.update_archive_install_status(container.container_id, archive_name, 'installed')
                 return False
 
@@ -293,7 +293,7 @@ class LibertineContainerManager(object):
                 utils.get_logger().error(utils._("i386 multiarch support is already {enabled_or_disabled}").format(enabled_or_disabled=multiarch))
                 sys.exit(1)
 
-            if container.configure_multiarch(args.multiarch) is not 0:
+            if container.configure_multiarch(args.multiarch) != 0:
                 sys.exit(1)
 
             self.containers_config.update_container_multiarch_support(container_id, multiarch)
@@ -313,7 +313,7 @@ class LibertineContainerManager(object):
 
                 self.containers_config.add_container_archive(container_id, archive_name)
                 self.containers_config.update_archive_install_status(container_id, archive_name, 'installing')
-                if container.configure_add_archive(archive_name_esc, args.public_key_file) is not 0:
+                if container.configure_add_archive(archive_name_esc, args.public_key_file) != 0:
                     self.containers_config.delete_container_archive(container_id, archive_name)
                     sys.exit(1)
 
