@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-05-13 21:43+0200\n"
-"PO-Revision-Date: 2023-01-17 07:48+0000\n"
+"PO-Revision-Date: 2023-01-24 18:49+0000\n"
 "Last-Translator: Allan Nordhøy <epost@anotheragency.no>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/lomiri/"
 "libertine/nb_NO/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.15.1-dev\n"
+"X-Generator: Weblate 4.16-dev\n"
 
 #: ../python/libertine/launcher/config.py:128
 msgid "Launch an application natively or in a Libertine container"
@@ -935,10 +935,8 @@ msgid "No Debian packages available"
 msgstr "Ingen Debian-pakker tilgjengelig"
 
 #: ../qml/common/ExtraArchivesView.qml:28
-#, fuzzy
-#| msgid "Additional archive support"
 msgid "Additional Archives"
-msgstr "Støtte for ekstra pakkekilde"
+msgstr "Ytterligere arkiv"
 
 #: ../qml/common/ExtraArchivesView.qml:32
 #: ../qml/common/ExtraBindMountsView.qml:28
@@ -1025,16 +1023,12 @@ msgid "Update container"
 msgstr "Klarte ikke å lage beholderen"
 
 #: ../qml/common/ManageContainer.qml:152
-#, fuzzy
-#| msgid "Set the default container."
 msgid "Default container"
-msgstr "Angi forvalgt beholder."
+msgstr "Forvalgt beholder"
 
 #: ../qml/common/PackageExistsDialog.qml:28
-#, fuzzy
-#| msgid "Package '{package_name}' is already installed."
 msgid "The %1 package is already installed."
-msgstr "Pakken '{package_name}' er allerede installert."
+msgstr "%1-pakken er allerede installert."
 
 #: ../qml/common/PackageExistsDialog.qml:29
 msgid "Search again or return to search results."
@@ -1112,13 +1106,9 @@ msgid "Searching for packages…"
 msgstr "Søker etter pakker …"
 
 #: ../qml/gui/ContainersView.qml:35
-#, fuzzy
-#| msgid "Container id"
 msgid "My Containers"
-msgstr "Beholder ID"
+msgstr "Mine beholdere"
 
 #: ../qml/plugin/MainSettingsPage.qml:30
-#, fuzzy
-#| msgid "List all Libertine containers."
 msgid "Manage Libertine Containers"
-msgstr "List opp alle Libertine-beholdere."
+msgstr "Håndter Libertine-beholdere"
