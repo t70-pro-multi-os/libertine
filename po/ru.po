@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-05-13 21:43+0200\n"
-"PO-Revision-Date: 2023-01-17 07:48+0000\n"
+"PO-Revision-Date: 2023-01-24 18:49+0000\n"
 "Last-Translator: Sergii Horichenko <m@sgg.im>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/lomiri/libertine/"
 "ru/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 4.15.1-dev\n"
+"X-Generator: Weblate 4.16-dev\n"
 "X-Launchpad-Export-Date: 2017-03-19 06:49+0000\n"
 
 #: ../python/libertine/launcher/config.py:128
@@ -27,7 +27,7 @@ msgstr "Запустить приложение напрямую или в ко�
 
 #: ../python/libertine/launcher/config.py:130
 msgid "Container identifier when launching containerized apps"
-msgstr "Идентификатор  контейнера для запускаемых в нём приложений"
+msgstr "Идентификатор контейнера для запускаемых в нём приложений"
 
 #: ../python/libertine/launcher/config.py:135
 msgid "Set an environment variable"
@@ -170,7 +170,7 @@ msgstr "Пакет '{package_name}' уже установлен."
 msgid ""
 "Package '{package_name}' failed to install in container '{container_id}'"
 msgstr ""
-"Пакет '{package_name}'  не удалось установить в контейнер  '{container_id}'"
+"Пакет '{package_name}' не удалось установить в контейнер '{container_id}'"
 
 #: ../tools/libertine-container-manager:220
 #, python-brace-format
@@ -182,7 +182,7 @@ msgstr "Пакет '{package_name}' не установлен."
 msgid ""
 "Package '{package_name}' failed to be removed from container '{container_id}'"
 msgstr ""
-"Пакет '{package_name}' не удалось удалить из контейнера  '{container_id}'"
+"Пакет '{package_name}' не удалось удалить из контейнера '{container_id}'"
 
 #: ../tools/libertine-container-manager:240
 #, python-brace-format
@@ -227,9 +227,8 @@ msgid ""
 "Configure bind-mounts called without mount path. See configure --help for "
 "usage"
 msgstr ""
-"Попытка конфигурирования точки монтирования без указания соответствующих "
-"директорий.  Запустите команду с ключом --help для справки и примеров "
-"использования"
+"Настройте монтирование bind-mounts, вызываемое без пути монтирования. См. "
+"инструкцию \"configure --help\""
 
 #: ../tools/libertine-container-manager:347
 #, python-brace-format
@@ -237,8 +236,8 @@ msgid ""
 "Cannot mount {mount_path}, mount path must be in {home_dir} or /media/"
 "{username}."
 msgstr ""
-"Нельзя смонтировать  {mount_path}, монтируемая директория должна находиться "
-"в  {home_dir} или в /media/{username}."
+"Нельзя смонтировать {mount_path}, — монтируемая директория должна находиться "
+"в {home_dir} или в /media/{username}."
 
 #: ../tools/libertine-container-manager:353
 msgid "/media mounts not currently supported in lxc."
@@ -249,8 +248,8 @@ msgstr ""
 #, python-brace-format
 msgid "Cannot mount '{mount_path}', mount path must be an existing directory."
 msgstr ""
-"Не получается смонтировать  '{mount_path}', указанный путь должен вести в "
-"существующую папку."
+"Невозможно смонтировать '{mount_path}', — указанный путь должен быть "
+"существующей папкой."
 
 #: ../tools/libertine-container-manager:364
 #, python-brace-format
@@ -284,7 +283,7 @@ msgstr ""
 
 #: ../tools/libertine-container-manager:434
 msgid "The restart subcommand is only valid for LXC and LXD type containers."
-msgstr "Подкоманда restart работает только с  LXC- и LXD-контейнерами."
+msgstr "Подкоманда restart работает только с LXC- и LXD-контейнерами."
 
 #: ../tools/libertine-container-manager:443
 msgid "Classic X application support for Unity 8"
@@ -611,7 +610,7 @@ msgid ""
 "Always use '{}' as identity file and username '{}' when connecting to '{}'? "
 "[Yn]"
 msgstr ""
-"Всегда использовать идентификатор файла '{}' и имя пользователя '{}'  при "
+"Всегда использовать идентификатор файла '{}' и имя пользователя '{}' при "
 "подсоединении к '{}'? [Да/нет]"
 
 #: ../tools/libertine-shell:163
@@ -700,7 +699,7 @@ msgstr "Добавить"
 
 #: ../qml/common/ContainerEditView.qml:30
 msgid "%1 - All Apps"
-msgstr ""
+msgstr "%1 - Все приложения"
 
 #: ../qml/common/ContainerEditView.qml:49
 #: ../qml/common/ContainerEditView.qml:133
@@ -733,10 +732,8 @@ msgid ""
 msgstr "Пакет %1 уже установлен. Попробуйте указать другое имя пакета."
 
 #: ../qml/common/ContainerEditView.qml:104
-#, fuzzy
-#| msgid "Container Options"
 msgid "Container Actions"
-msgstr "Параметры контейнера"
+msgstr "Действия с контейнерами"
 
 #: ../qml/common/ContainerEditView.qml:107
 msgid "Manage Container"
@@ -747,10 +744,8 @@ msgid "Container Information"
 msgstr "Информация о контейнере"
 
 #: ../qml/common/ContainerEditView.qml:134
-#, fuzzy
-#| msgid "Choose Debian package to install"
 msgid "Choose a package installation method"
-msgstr "Выберите пакет Debian для установки"
+msgstr "Выберите метод установки пакета"
 
 #: ../qml/common/ContainerEditView.qml:138
 msgid "Enter package name or Debian file"
@@ -795,10 +790,8 @@ msgid "No packages are installed"
 msgstr "Пакеты не установлены"
 
 #: ../qml/common/ContainerInfoView.qml:30
-#, fuzzy
-#| msgid "Container Information"
 msgid "Container Info: %1"
-msgstr "Информация о контейнере"
+msgstr "Информация о контейнере: %1"
 
 #: ../qml/common/ContainerInfoView.qml:58
 msgid "ID"
@@ -818,15 +811,15 @@ msgstr "Статус"
 
 #: ../qml/common/ContainerInfoView.qml:92
 msgid "Hide"
-msgstr ""
+msgstr "Скрыть"
 
 #: ../qml/common/ContainerInfoView.qml:92
 msgid "Show"
-msgstr ""
+msgstr "Показать"
 
 #: ../qml/common/ContainerInfoView.qml:93 ../qml/common/PackageInfoView.qml:74
 msgid "None"
-msgstr ""
+msgstr "Нічого"
 
 #: ../qml/common/ContainerInfoView.qml:99 ../qml/common/PackageInfoView.qml:80
 msgid "Operation details"
@@ -847,20 +840,16 @@ msgstr "Настройте параметры для создания конте
 
 #: ../qml/common/ContainerOptionsDialog.qml:41
 #: ../qml/common/ManageContainer.qml:71
-#, fuzzy
-#| msgid "Multiarch support"
 msgid "i386 multiarch support"
-msgstr "Поддержка мультиархитектурности"
+msgstr "поддержка i386 multiarch"
 
 #: ../qml/common/ContainerOptionsDialog.qml:51
 msgid "Enter a name for the container or leave blank for default name:"
 msgstr "Введите имя для контейнера или оставьте пустым для имени по умолчанию:"
 
 #: ../qml/common/ContainerOptionsDialog.qml:57
-#, fuzzy
-#| msgid "Container username"
 msgid "container name"
-msgstr "Название контейнера"
+msgstr "название контейнера"
 
 #: ../qml/common/ContainerOptionsDialog.qml:71
 msgid "password"
@@ -871,26 +860,20 @@ msgid "OK"
 msgstr "OK"
 
 #: ../qml/common/ContainersList.qml:43 ../qml/common/ContainersList.qml:170
-#, fuzzy
-#| msgid "Container username"
 msgid "Container Unavailable"
-msgstr "Название контейнера"
+msgstr "Контейнер недоступен"
 
 #: ../qml/common/ContainersList.qml:43
 msgid "Container is being destroyed and is no longer editable."
-msgstr ""
+msgstr "Контейнер уничтожается и больше не может быть изменён."
 
 #: ../qml/common/ContainersList.qml:69
-#, fuzzy
-#| msgid "Install new package"
 msgid "installing packages"
-msgstr "Установить новый пакет"
+msgstr "установка пакетов"
 
 #: ../qml/common/ContainersList.qml:70
-#, fuzzy
-#| msgid "Remove Package"
 msgid "removing packages"
-msgstr "Удалить пакет"
+msgstr "удаление пакетов"
 
 #: ../qml/common/ContainersList.qml:71 ../qml/common/ContainersList.qml:108
 #: ../qml/common/ManageContainer.qml:131 ../qml/common/ManageContainer.qml:189
@@ -898,14 +881,10 @@ msgid "updating"
 msgstr "обновление"
 
 #: ../qml/common/ContainersList.qml:82
-#, fuzzy
-#| msgid "My Containers"
 msgid "Delete Container"
-msgstr "Мои контейнеры"
+msgstr "Удалить контейнер"
 
 #: ../qml/common/ContainersList.qml:97
-#, fuzzy
-#| msgid "Container Information"
 msgid "Container Info"
 msgstr "Информация о контейнере"
 
@@ -922,35 +901,30 @@ msgid "ready"
 msgstr "готово"
 
 #: ../qml/common/ContainersList.qml:131
-#, fuzzy
-#| msgid "Welcome to the Ubuntu Legacy Application Support Manager."
 msgid "Welcome to the Ubuntu Classic Application Manager."
-msgstr "Добро пожаловать в менеджер поддержки приложений Ubuntu Legacy."
+msgstr "Добро пожаловать в менеджер приложений Ubuntu Classic."
 
 #: ../qml/common/ContainersList.qml:139
-#, fuzzy
-#| msgid ""
-#| "You do not have Legacy Application Support configured at this time.  "
-#| "Downloading and setting up the required environment takes some time and "
-#| "network bandwidth."
 msgid ""
 "You do not have Classic Application Support configured at this time. "
 "Downloading and setting up the required environment may take some time and "
 "network bandwidth."
 msgstr ""
-"В настоящее время у вас не настроена поддержка устаревших приложений. "
-"Загрузка и настройка требуемой среды требует некоторого времени и пропускной "
-"способности сети."
+"На данный момент у Вас не настроена поддержка классических приложений. "
+"Загрузка и настройка необходимой среды может занять некоторое время и "
+"потребует нагрузку на сеть."
 
 #: ../qml/common/ContainersList.qml:146
 msgid "Get started"
-msgstr ""
+msgstr "Приступить к работе"
 
 #: ../qml/common/ContainersList.qml:171
 msgid ""
 "This container has been destroyed and is no longer valid. You have been "
 "returned to the containers overview."
 msgstr ""
+"Этот контейнер был уничтожен и больше не действителен. Вы вернулись к обзору "
+"контейнеров."
 
 #: ../qml/common/DebianPackagePicker.qml:28
 msgid "Available Debian Packages to Install"
@@ -965,10 +939,8 @@ msgid "No Debian packages available"
 msgstr "Нет доступных пакетов Debian"
 
 #: ../qml/common/ExtraArchivesView.qml:28
-#, fuzzy
-#| msgid "Additional archive support"
 msgid "Additional Archives"
-msgstr "Поддержка дополнительных архивов"
+msgstr "Дополнительные архивы"
 
 #: ../qml/common/ExtraArchivesView.qml:32
 #: ../qml/common/ExtraBindMountsView.qml:28
@@ -994,17 +966,15 @@ msgstr "Никаких дополнительных архивов и PPA не �
 
 #: ../qml/common/ExtraBindMountsView.qml:24
 msgid "Mapped Directories"
-msgstr ""
+msgstr "Сопоставленные каталоги"
 
 #: ../qml/common/ExtraBindMountsView.qml:29
-#, fuzzy
-#| msgid "Additional bind-mounts"
 msgid "Add a new bind-mount"
-msgstr "Дополнительная точка монитирования"
+msgstr "Добавьте новую привязку"
 
 #: ../qml/common/ExtraBindMountsView.qml:65
 msgid "Remove mapped directory"
-msgstr ""
+msgstr "Удалить сопоставленный каталог"
 
 #: ../qml/common/ExtraBindMountsView.qml:82
 msgid ""
@@ -1012,6 +982,10 @@ msgid ""
 "Adding a directory here will allow you to modify its contents within this "
 "container."
 msgstr ""
+"В этот контейнер не были добавлены пользовательские сопоставления bind-"
+"mounts.\n"
+"Добавление сюда каталога позволит Вам изменять его содержимое в этом "
+"контейнере."
 
 #: ../qml/common/GenericErrorDialog.qml:39
 msgid "Dismiss"
@@ -1026,38 +1000,28 @@ msgid "Manage %1"
 msgstr "Управление %1"
 
 #: ../qml/common/ManageContainer.qml:95
-#, fuzzy
-#| msgid "Freeze container support"
 msgid "Freeze on stop"
-msgstr "Поддержка \"заморозки\" контейнеров"
+msgstr "Замораживать при остановке"
 
 #: ../qml/common/ManageContainer.qml:99
-#, fuzzy
-#| msgid "Additional archive support"
 msgid "Additional archives and PPAs"
-msgstr "Поддержка дополнительных архивов"
+msgstr "Дополнительные архивы и PPA"
 
 #: ../qml/common/ManageContainer.qml:119
 msgid "Update…"
 msgstr "Обновить…"
 
 #: ../qml/common/ManageContainer.qml:134
-#, fuzzy
-#| msgid "Manage Container"
 msgid "Update container"
-msgstr "Управление контейнером"
+msgstr "Обновить контейнер"
 
 #: ../qml/common/ManageContainer.qml:152
-#, fuzzy
-#| msgid "Set the default container."
 msgid "Default container"
-msgstr "Установить контейнер по умолчанию."
+msgstr "Контейнер по умолчанию"
 
 #: ../qml/common/PackageExistsDialog.qml:28
-#, fuzzy
-#| msgid "Package '{package_name}' is already installed."
 msgid "The %1 package is already installed."
-msgstr "Пакет '{package_name}' уже установлен."
+msgstr "Пакет %1 уже установлен."
 
 #: ../qml/common/PackageExistsDialog.qml:29
 msgid "Search again or return to search results."
@@ -1073,7 +1037,7 @@ msgstr "Вернуться к результатам поиска"
 
 #: ../qml/common/PackageInfoView.qml:30
 msgid "%1 - %2"
-msgstr ""
+msgstr "%1 - %2"
 
 #: ../qml/common/PackageInfoView.qml:35
 msgid "Obtaining package version…"
@@ -1089,23 +1053,19 @@ msgstr "Статус установки"
 
 #: ../qml/common/PackageInfoView.qml:73
 msgid "View"
-msgstr ""
+msgstr "Вид"
 
 #: ../qml/common/PackageInfoView.qml:113
 msgid "Unknown"
 msgstr "Неизвестно"
 
 #: ../qml/common/SearchPackagesDialog.qml:26
-#, fuzzy
-#| msgid "Search for packages"
 msgid "Search for a package"
-msgstr "Поиск пакетов"
+msgstr "Поиск пакета"
 
 #: ../qml/common/SearchPackagesDialog.qml:27
-#, fuzzy
-#| msgid "Search for packages"
 msgid "Search for a package in the archives by name"
-msgstr "Поиск пакетов"
+msgstr "Поиск пакета в архивах по названию"
 
 #: ../qml/common/SearchPackagesDialog.qml:35
 #: ../qml/common/SearchPackagesDialog.qml:54
@@ -1142,10 +1102,8 @@ msgid "My Containers"
 msgstr "Мои контейнеры"
 
 #: ../qml/plugin/MainSettingsPage.qml:30
-#, fuzzy
-#| msgid "Manage Container"
 msgid "Manage Libertine Containers"
-msgstr "Управление контейнером"
+msgstr "Управление контейнерами Libertine"
 
 #~ msgid "new"
 #~ msgstr "новый"
