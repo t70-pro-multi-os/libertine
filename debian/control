@@ -191,10 +191,10 @@ Package: python3-libertine-chroot
 Architecture: any
 Section: python
 Multi-Arch: allowed
-Depends: debootstrap,
+Depends: bubblewrap,
+         debootstrap,
          fakechroot,
          fakeroot,
-         proot [amd64 arm64 armhf i386],
          python3-libertine,
          ${misc:Depends},
          ${python3:Depends}

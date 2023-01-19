@@ -95,6 +95,8 @@ class BaseContainer(metaclass=abc.ABCMeta):
                                  'maliit-inputcontext-gtk2',
                                  'maliit-inputcontext-gtk3',
                                  'maliit-framework']
+        self.apt_command_prefix = _apt_command_prefix()
+        self.dpkg_command_prefix = 'dpkg '
 
     def _get_language_from_locale(self):
         language = None
@@ -135,7 +137,7 @@ class BaseContainer(metaclass=abc.ABCMeta):
         if not self._binary_exists('check-language-support'):
             self.install_package('language-selector-common', update_cache=False)
 
-        self.run_in_container("bash -c \"{} install $(check-language-support -l {})\"".format(_apt_command_prefix(), self.language))
+        self.run_in_container("bash -c \"{} install $(check-language-support -l {})\"".format(self.apt_command_prefix, self.language))
 
     def update_locale(self):
         self.run_in_container("locale-gen {}".format(self.locale))
@@ -209,7 +211,7 @@ class BaseContainer(metaclass=abc.ABCMeta):
         """
         Updates the apt cache in the container.
         """
-        return self.run_in_container(_apt_command_prefix() + 'update')
+        return self.run_in_container(self.apt_command_prefix + 'update')
 
     def update_packages(self, new_locale=None):
         """
@@ -223,7 +225,7 @@ class BaseContainer(metaclass=abc.ABCMeta):
             self.update_locale()
             self.install_base_language_packs()
 
-        return self.run_in_container(_apt_command_prefix() + '--force-yes dist-upgrade') == 0
+        return self.run_in_container(self.apt_command_prefix + '--force-yes dist-upgrade') == 0
 
     def install_package(self, package_name, no_dialog=False, update_cache=True):
         """
@@ -243,8 +245,8 @@ class BaseContainer(metaclass=abc.ABCMeta):
             dest = os.path.join('/', 'tmp', package_name.split('/')[-1])
             file_created = self.copy_file_to_container(package_name, dest)
 
-            self.run_in_container('dpkg -i {}'.format(dest))
-            ret = self.run_in_container(_apt_command_prefix() + " install -f") == 0
+            self.run_in_container(self.dpkg_command_prefix + ' -i {}'.format(dest))
+            ret = self.run_in_container(self.apt_command_prefix + " install -f") == 0
 
             if file_created:
                 self.delete_file_in_container(dest)
@@ -253,7 +255,7 @@ class BaseContainer(metaclass=abc.ABCMeta):
 
         if no_dialog:
             os.environ['DEBIAN_FRONTEND'] = 'teletype'
-        ret = self.run_in_container(_apt_command_prefix() + " install '" + package_name + "'") == 0
+        ret = self.run_in_container(self.apt_command_prefix + " install '" + package_name + "'") == 0
 
         self.check_language_support()
 
@@ -265,9 +267,9 @@ class BaseContainer(metaclass=abc.ABCMeta):
 
         :param package_name: The name of the package to be removed.
         """
-        if self.run_in_container(_apt_command_prefix() + " purge '" + package_name + "'") != 0:
+        if self.run_in_container(self.apt_command_prefix + " purge '" + package_name + "'") != 0:
             return False
-        return self.run_in_container(_apt_command_prefix() + "autoremove --purge") == 0
+        return self.run_in_container(self.apt_command_prefix + "autoremove --purge") == 0
 
     def configure_multiarch(self, should_enable):
         """
@@ -276,13 +278,13 @@ class BaseContainer(metaclass=abc.ABCMeta):
         :param should_enable: Whether or not to enable multiarch support.
         """
         if should_enable:
-            ret = self.run_in_container("dpkg --add-architecture i386")
+            ret = self.run_in_container(self.dpkg_command_prefix + " --add-architecture i386")
             if ret or ret == 0:
                 self.update_apt_cache()
             return ret
         else:
-            self.run_in_container(_apt_command_prefix() + "purge \".*:i386\"")
-            return self.run_in_container("dpkg --remove-architecture i386")
+            self.run_in_container(self.apt_command_prefix + "purge \".*:i386\"")
+            return self.run_in_container(self.dpkg_command_prefix + " --remove-architecture i386")
 
     def configure_add_archive(self, archive, public_key_file):
         """
