@@ -24,16 +24,40 @@
 #include <QJsonDocument>
 #include <QJsonArray>
 #include <QJsonObject>
+#include <QMutex>
+#include <QMutexLocker>
 
 
 namespace
 {
-
 constexpr auto SERVICE_INTERFACE            = "com.lomiri.libertine.Service";
 constexpr auto OPERATIONS_INTERFACE         = "com.lomiri.libertine.Service.Operations";
 constexpr auto OPERATIONS_OBJECT            = "/com/lomiri/libertine/Service/Operations";
 constexpr auto OPERATIONS_MONITOR_INTERFACE = "com.lomiri.libertine.Service.OperationsMonitor";
 constexpr auto OPERATIONS_MONITOR_OBJECT    = "/com/lomiri/libertine/Service/OperationsMonitor";
+constexpr auto SESSION_DBUS_ENV_VAR         = "DBUS_SESSION_BUS_ADDRESS";
+constexpr auto SERVICE_NAME                 = "libertined";
+
+
+static QDBusConnection sessionBus()
+{
+  /* NOTE: Must get the envvar each time or Qt caches that too */
+  static QString dbusAddress = QString(getenv(SESSION_DBUS_ENV_VAR));
+  static QDBusConnection connection = QDBusConnection::connectToBus(dbusAddress, SERVICE_NAME);
+  static QMutex mutex;
+  QMutexLocker locker(&mutex);
+
+  // check if D-Bus address has changed since static vars were initialized
+  QString currentDbusAddress = QString(getenv(SESSION_DBUS_ENV_VAR));
+  if (dbusAddress != currentDbusAddress) {
+    QDBusConnection::disconnectFromBus(SERVICE_NAME);
+    connection = QDBusConnection::connectToBus(dbusAddress, SERVICE_NAME);
+    currentDbusAddress = dbusAddress;
+  }
+
+  return connection;
+};
+
 
 static QVariantList
 dbusCall(QDBusConnection const& bus, QString const& iface, QString const& path,
@@ -124,7 +148,7 @@ waitForFinish(QDBusConnection const& bus, QString const& path)
 QString
 container_info(char const* container_id, QString const& key)
 {
-  auto bus = QDBusConnection::sessionBus();
+  auto bus = sessionBus();
   auto path = call(bus, "container_info", QVariantList{QVariant(container_id)});
 
   if (!waitForFinish(bus, path))
@@ -147,7 +171,7 @@ container_info(char const* container_id, QString const& key)
 QJsonArray
 libertined_list()
 {
-  auto bus = QDBusConnection::sessionBus();
+  auto bus = sessionBus();
   auto path = call(bus, "list", QVariantList());
 
   if (!waitForFinish(bus, path))
@@ -168,7 +192,7 @@ libertined_list()
 QJsonArray
 libertined_list_app_ids(char const* container_id)
 {
-  auto bus = QDBusConnection::sessionBus();
+  auto bus = sessionBus();
   auto path = call(bus, "list_app_ids", QVariantList{QVariant(container_id)});
 
   if (!waitForFinish(bus, path))
