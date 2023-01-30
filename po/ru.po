@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-05-13 21:43+0200\n"
-"PO-Revision-Date: 2023-01-24 18:49+0000\n"
+"PO-Revision-Date: 2023-01-31 13:36+0000\n"
 "Last-Translator: Sergii Horichenko <m@sgg.im>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/lomiri/libertine/"
 "ru/>\n"
@@ -720,7 +720,7 @@ msgstr "Имя пакета или путь к пакету Debian"
 #: ../qml/common/ContainerOptionsDialog.qml:80
 #: ../qml/common/SearchPackagesDialog.qml:45
 msgid "Cancel"
-msgstr "Отменить"
+msgstr "Отмена"
 
 #: ../qml/common/ContainerEditView.qml:77
 msgid "Install"
