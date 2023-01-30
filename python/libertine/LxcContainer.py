@@ -1,4 +1,5 @@
 # Copyright 2015-2017 Canonical Ltd.
+# Copyright 2021 UBPorts foundation.
 #
 # This program is free software: you can redistribute it and/or modify it
 # under the terms of the GNU General Public License version 3, as published
@@ -19,12 +20,13 @@ import os
 import psutil
 import shlex
 import subprocess
+import shutil
 import sys
 import tempfile
 
 from .Libertine import BaseContainer
 from . import utils, HostInfo
-
+from libertine.ContainersConfig import ContainersConfig
 
 home_path = os.environ['HOME']
 
@@ -101,11 +103,6 @@ def lxc_start(container):
         utils.get_logger().error(utils._("Container failed to enter the RUNNING state."))
         return False
 
-    if not container.get_ips(timeout=30):
-        lxc_stop(container)
-        utils.get_logger().error(utils._("Not able to connect to the network."))
-        return False
-
     return True
 
 
@@ -130,7 +127,7 @@ def lxc_stop(container, freeze_on_stop=False):
 class EnvLxcSettings(contextlib.ExitStack):
     """
     Helper object providing a way to set the proxies for testing
-
+    
     When running smoke tests on Jenkins, LXC create operations need the proxies
     set, but subsequent apt operations cannot have the proxies set.  This will
     set the proxies when called and unset the proxies when the context is
@@ -211,9 +208,6 @@ class LibertineLXC(BaseContainer):
             return fd.read().strip('\n') != self.host_info.get_host_timezone()
 
     def start_container(self):
-        if not self._service.container_operation_start(self.container_id):
-            return False
-
         if self.container.state == 'RUNNING':
             return True
 
@@ -267,7 +261,7 @@ class LibertineLXC(BaseContainer):
 
         return super().update_packages(update_locale)
 
-    def destroy_libertine_container(self, force):
+    def destroy_libertine_container(self, force=True):
         if not self.container.defined:
             return False
 
@@ -320,7 +314,7 @@ class LibertineLXC(BaseContainer):
             lxc_logfile = get_logfile(self.container)
             if not self.container.create("download", 0,
                                          {"dist": "ubuntu",
-                                          "release": self.installed_release,
+                                          "release": "focal",
                                           "arch": self.architecture}):
                 utils.get_logger().error(utils._("Failed to create container"))
                 _dump_lxc_log(lxc_logfile)
@@ -336,9 +330,21 @@ class LibertineLXC(BaseContainer):
         self.update_locale()
 
         self.run_in_container("userdel -r ubuntu")
-        self.run_in_container("useradd -u {} -p {} -G sudo {}".format(
-                str(user_id), crypt.crypt(password), str(username)))
+        self.run_in_container("useradd -u 32011 -p {} -G sudo phablet".format(crypt.crypt(password)))
+                
+        # Paranoid android workaround
+        self.run_in_container("groupadd -g 3003 inet")
+        self.run_in_container("usermod -a -G inet root")
+        self.run_in_container("usermod -a -G inet phablet")
 
+        # Fix nameserver
+        # TODO: some more user friendly dns selection
+        self.run_in_container("rm /etc/resolv.conf")
+        self.run_in_container("bash -c \'echo \"nameserver 8.8.8.8\" >/etc/resolv.conf\'")
+        
+        #Fix apt
+        self.run_in_container("userdel _apt")
+        
         if multiarch and self.architecture == 'amd64':
             utils.get_logger().info(utils._("Adding i386 multiarch support..."))
             self.run_in_container("dpkg --add-architecture i386")
@@ -386,6 +392,7 @@ class LibertineLXC(BaseContainer):
         self.container.append_config_item("lxc.mount.entry", run_user_entry)
 
         self.container.append_config_item("lxc.include", "/usr/share/libertine/libertine-lxc.conf")
+        self.container.append_config_item("lxc.mount.entry", "/run/user/32011/ host_run none bind,create=dir 0 0")
 
         # Dump it all to disk
         self.container.save_config()
@@ -394,13 +401,18 @@ class LibertineLXC(BaseContainer):
         os.environ.clear()
         os.environ.update(environ)
 
+        # Set up env for wayland app
+        self.run_in_container("mkdir /run/user/32011")
+        self.run_in_container("chown phablet:phablet /run/user/32011")
+        self.run_in_container("ln -s /host_run/wayland-0 /run/user/32011/")
+        
         if not self.start_container():
             self._service.container_stopped(self.container_id)
             return
 
         self._app_name = app_exec_line[0]
 
-        app_launch_cmd = "sudo -E -u " + os.environ['USER'] + " env PATH=" + os.environ['PATH']
+        app_launch_cmd = "sudo -E -u " + "phablet" + " env QT_QPA_PLATFORM=wayland XDG_RUNTIME_DIR=/host_run WAYLAND_DISPLAY=wayland-0 DESKTOP_FILE_HINT=unity8.desktop PATH=/usr/bin"
         cmd = shlex.split(app_launch_cmd)
         app = self.container.attach(lxc.attach_run_command,
                                     cmd + app_exec_line)
