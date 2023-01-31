@@ -4,6 +4,8 @@ cmake_policy(SET CMP0048 NEW)
 project(libertine
         VERSION 1.7)
 
+set(GETTEXT_PACKAGE ${PROJECT_NAME})
+
 set(CMAKE_MODULE_PATH "${CMAKE_SOURCE_DIR}/cmake" "${CMAKE_MODULE_PATH}")
 
 set(DESKTOP_FILE "${PROJECT_NAME}-manager-app.desktop")

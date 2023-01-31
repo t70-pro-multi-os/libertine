@@ -45,7 +45,7 @@ python/libertine/service/tasks/list_task.py
 python/libertine/service/tasks/remove_task.py
 python/libertine/service/tasks/search_task.py
 python/libertine/service/tasks/update_task.py
-python/libertine/utils.py
+python/libertine/utils.py.in
 qml/common/AddBindMountDialog.qml
 qml/common/AddExtraArchiveView.qml
 qml/common/ContainerEditView.qml
@@ -70,7 +70,7 @@ snap/plugins/utils.py
 snap/plugins/x-libertine-deps.py
 snap/plugins/x-libertine.py
 system-settings-plugin/plugin.cpp
-tools/libertine-container-manager
-tools/libertine-launch
-tools/libertine-shell
-tools/libertined
+tools/libertine-container-manager.in
+tools/libertine-launch.in
+tools/libertine-shell.in
+tools/libertined.in

@@ -23,10 +23,13 @@ import os
 import sys
 import re
 
+import gettext
+gettext.textdomain('@GETTEXT_PACKAGE@')
+_ = gettext.gettext
+
 from libertine import ContainerRunning, LibertineContainer, utils
 from libertine.ContainersConfig import ContainersConfig
 from libertine.HostInfo import HostInfo
-
 
 class LibertineContainerManager(object):
 
