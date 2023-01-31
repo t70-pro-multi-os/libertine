@@ -13,7 +13,7 @@
 # with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 import locale
-import lsb_release
+from . import lsb_release
 import os
 import platform
 import subprocess
