@@ -6,6 +6,8 @@ project(libertine
 
 set(CMAKE_MODULE_PATH "${CMAKE_SOURCE_DIR}/cmake" "${CMAKE_MODULE_PATH}")
 
+set(DESKTOP_FILE "${PROJECT_NAME}-manager-app.desktop")
+
 find_package(PkgConfig REQUIRED)
 include(GNUInstallDirs)
 include(CheckIncludeFile)
