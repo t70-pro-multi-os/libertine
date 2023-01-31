@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-05-13 21:43+0200\n"
-"PO-Revision-Date: 2023-01-24 18:49+0000\n"
-"Last-Translator: Daniel Frost <one@frostinfo.de>\n"
+"PO-Revision-Date: 2023-02-01 07:32+0000\n"
+"Last-Translator: Mike Gabriel <mike.gabriel@das-netzwerkteam.de>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/lomiri/libertine/"
 "de/>\n"
 "Language: de\n"
@@ -25,7 +25,7 @@ msgstr "Starte eine Anwendung nativ oder in einem Libertine Container"
 
 #: ../python/libertine/launcher/config.py:130
 msgid "Container identifier when launching containerized apps"
-msgstr "Container ID für das starten von containerisierten Apps"
+msgstr "Container-ID für das Starten von containerisierten Anwendungen"
 
 #: ../python/libertine/launcher/config.py:135
 msgid "Set an environment variable"
@@ -37,7 +37,7 @@ msgstr "Exec-Zeile"
 
 #: ../python/libertine/launcher/config.py:142
 msgid "Must specify an exec line"
-msgstr "Eine exec line muss angegeben werden"
+msgstr "Eine Exec-Zeile muss angegeben werden"
 
 #: ../python/libertine/launcher/session.py:103
 #, python-brace-format
@@ -71,7 +71,7 @@ msgstr "SIGTERM empfangen"
 
 #: ../python/libertine/launcher/session.py:340
 msgid "terminate"
-msgstr "Beenden"
+msgstr "beenden"
 
 #: ../python/libertine/launcher/session.py:342
 #, python-brace-format
@@ -104,7 +104,7 @@ msgstr "Ungültige Distribution {distro}"
 #: ../tools/libertine-container-manager:63
 #, python-brace-format
 msgid "Container id '{container_id}' is already used."
-msgstr "Container ID '{container_id}' ist schon vergeben."
+msgstr "Container-ID '{container_id}' ist schon vergeben."
 
 #: ../tools/libertine-container-manager:66
 #, python-brace-format
@@ -112,7 +112,7 @@ msgid ""
 "Container id '{container_id}' invalid. ID must be of form ([a-z0-9][a-"
 "z0-9+.-]+)."
 msgstr ""
-"Container ID '{container_id}' ungültig. ID-Format ([a-z0-9][a-z0-9+.-]+)."
+"Container-ID '{container_id}' ungültig. ID-Format ([a-z0-9][a-z0-9+.-]+)."
 
 #: ../tools/libertine-container-manager:75
 #, python-brace-format
@@ -120,8 +120,8 @@ msgid ""
 "System kernel does not support {container_type} type containers. Please "
 "either use chroot or omit the -t option."
 msgstr ""
-"Der System Kernel unterstützt nicht {container_type} Typ Container. Bitte "
-"nutzte chroot oder die -t Option."
+"Der System-Kernel unterstützt den {container_type} Container-Typ nicht. "
+"Bitte nutze Chroot oder die -t Option."
 
 #: ../tools/libertine-container-manager:86
 #, python-brace-format
@@ -130,9 +130,9 @@ msgid ""
 "based containers. Please either use '{host_distro}' or omit the -d/--distro "
 "option."
 msgstr ""
-"Die Container Distribution muss die selbe wie die des Hosts sein um chroot "
-"basierte Container nutzten zu können. Bitte nutzte '{host_distro}' or die -"
-"d/--distro Option."
+"Die Distribution des Containers muss dieselbe wie die des Hosts sein um "
+"Chroot basierte Container nutzen zu können. Bitte verwende '{host_distro}' "
+"or die -d/--distro Option."
 
 #: ../tools/libertine-container-manager:98
 #: ../qml/common/ContainerOptionsDialog.qml:64
@@ -141,7 +141,7 @@ msgid ""
 "no password:"
 msgstr ""
 "Passwort für den Benutzer im Libertine Container eingeben, oder leer lassen "
-"um kein Passwort zu setzten:"
+"um kein Passwort zu setzen:"
 
 #: ../tools/libertine-container-manager:116
 msgid "Failed to create container"
@@ -150,7 +150,7 @@ msgstr "Containererstellung fehlgeschlagen"
 #: ../tools/libertine-container-manager:123
 #, python-brace-format
 msgid "Failed to create container: '{error}'"
-msgstr "Erstellung vom Container fehlgeschlagen: '{error}'"
+msgstr "Erstellung des Containers fehlgeschlagen: '{error}'"
 
 #: ../tools/libertine-container-manager:167
 #, python-brace-format
@@ -200,8 +200,8 @@ msgid ""
 "Configure archive called with no archive name. See configure --help for "
 "usage."
 msgstr ""
-"'Archiv konfigurieren' wurde ohne Archivnamen aufgerufen. Siehe configure --"
-"help für Informationen zur Nutzung."
+"'Archiv konfigurieren' wurde ohne Archivnamen aufgerufen. Siehe \"configure "
+"--help\" für Informationen zur Nutzung."
 
 #: ../tools/libertine-container-manager:317
 #, python-brace-format
@@ -238,7 +238,7 @@ msgstr ""
 
 #: ../tools/libertine-container-manager:353
 msgid "/media mounts not currently supported in lxc."
-msgstr "Einhängung von /media ist aktuell nicht unterstützt in LXC."
+msgstr "Einhängen von /media ist aktuell nicht unterstützt in LXC."
 
 #: ../tools/libertine-container-manager:356
 #, python-brace-format
@@ -273,18 +273,18 @@ msgstr ""
 #: ../tools/libertine-container-manager:393
 msgid "Configure called with no subcommand. See configure --help for usage."
 msgstr ""
-"Einstellung wurde ohne Unterkommando aufgerufen. Seihe configure --help zur "
-"Nutzung."
+"Einstellung wurde ohne Unterkommando aufgerufen. Seihe \"configure --help\" "
+"zur Nutzung."
 
 #: ../tools/libertine-container-manager:434
 msgid "The restart subcommand is only valid for LXC and LXD type containers."
 msgstr ""
-"Der 'Neustarten'-Unterbefehl  ist nur für Container des Typs LXC und LXD "
+"Der 'Neustarten'-Unterbefehl ist nur für Container des Typs LXC und LXD "
 "gültig."
 
 #: ../tools/libertine-container-manager:443
 msgid "Classic X application support for Unity 8"
-msgstr "Klassische X Anwendung Unterstützung für Unity 8"
+msgstr "Klassische X Anwendung Unterstützung für Lomiri"
 
 #: ../tools/libertine-container-manager:446
 #, python-brace-format
@@ -908,19 +908,14 @@ msgid "Welcome to the Ubuntu Classic Application Manager."
 msgstr "Willkommen bei der Ubuntu Desktop App Verwaltung."
 
 #: ../qml/common/ContainersList.qml:139
-#, fuzzy
-#| msgid ""
-#| "You do not have Legacy Application Support configured at this time.  "
-#| "Downloading and setting up the required environment takes some time and "
-#| "network bandwidth."
 msgid ""
 "You do not have Classic Application Support configured at this time. "
 "Downloading and setting up the required environment may take some time and "
 "network bandwidth."
 msgstr ""
-"Sie haben derzeit noch keinen Legacy Application Support konfiguriert.  Das "
-"Herunterladen und Einrichten der erforderlichen Umgebung erfordert einige "
-"Zeit und Netzwerkbandbreite."
+"Sie haben derzeit noch keine Unterstütztung für klassische X Anwendungen "
+"konfiguriert. Das Herunterladen und Einrichten der erforderlichen Umgebung "
+"erfordert einige Zeit und Netzwerkbandbreite."
 
 #: ../qml/common/ContainersList.qml:146
 msgid "Get started"
@@ -974,7 +969,7 @@ msgstr "Es wurden keine zusätzlichen Archive und PPAs hinzugefügt"
 
 #: ../qml/common/ExtraBindMountsView.qml:24
 msgid "Mapped Directories"
-msgstr ""
+msgstr "Verknüpfte Verzeichnisse"
 
 #: ../qml/common/ExtraBindMountsView.qml:29
 msgid "Add a new bind-mount"
@@ -982,7 +977,7 @@ msgstr "Einen neuen \"bind-mount\" hinzufügen"
 
 #: ../qml/common/ExtraBindMountsView.qml:65
 msgid "Remove mapped directory"
-msgstr ""
+msgstr "Verknüpfte Verzeichnisse entfernen"
 
 #: ../qml/common/ExtraBindMountsView.qml:82
 msgid ""
@@ -990,6 +985,10 @@ msgid ""
 "Adding a directory here will allow you to modify its contents within this "
 "container."
 msgstr ""
+"Es sind keine benutzerdefinierten Bind-Mounts diesem Container hinzugefügt "
+"worden.\n"
+"Fügen Sie ein Verzeichnis hier hinzu, wird dies es Ihnen ermöglichen seinen "
+"Inhalt von innerhalb des Containers zu ändern."
 
 #: ../qml/common/GenericErrorDialog.qml:39
 msgid "Dismiss"
