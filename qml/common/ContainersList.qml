@@ -19,8 +19,8 @@
 import Libertine 1.0
 import QtQuick 2.4
 import QtQuick.Layouts 1.0
-import Ubuntu.Components 1.3
-import Ubuntu.Components.Popups 1.3
+import Lomiri.Components 1.3
+import Lomiri.Components.Popups 1.3
 
 
 /**
@@ -30,7 +30,7 @@ import Ubuntu.Components.Popups 1.3
 Item {
     property string currentContainer
 
-    UbuntuListView {
+    LomiriListView {
         id: containersList
         anchors {
             fill: parent
@@ -128,7 +128,7 @@ Item {
             wrapMode: Text.Wrap
             horizontalAlignment: Text.AlignHCenter
 
-            text: i18n.tr("Welcome to the Ubuntu Classic Application Manager.")
+            text: i18n.tr("Welcome to the Lomiri Classic Application Manager.")
         }
 
         Label {
