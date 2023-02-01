@@ -1,5 +1,4 @@
-Libertine
-=========
+# Libertine
 
 An app managing support for legacy Ubuntu applications in a Snappy Personal
 environment.
@@ -9,8 +8,7 @@ sandboxed chroot-style environment that supports DEB packages and an X11 socket.
 One or more of these environments can be configured, and each environment can
 container one or more installed applications.
 
-Logging
--------
+## Logging
 
 On Ubuntu Touch, most Libertine logs are printed to the Upstart job folder, `~/.cache/upstart/`. They are contained in a file matching the pattern `application-legacy-[container-id]_[executable-name]_0.0-.log`.
 
