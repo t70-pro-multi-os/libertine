@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2021-05-13 21:43+0200\n"
+"POT-Creation-Date: 2023-01-31 22:31+0000\n"
 "PO-Revision-Date: 2021-05-29 00:03+0000\n"
 "Last-Translator: Milan Korecký <milan.korecky@gmail.com>\n"
 "Language-Team: Czech <https://translate.ubports.com/projects/ubports/"
@@ -19,75 +19,921 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Generator: Weblate 3.11.3\n"
 
-#: ../python/libertine/launcher/config.py:128
+#: data/libertine-manager-app.desktop.in:4
+#, fuzzy
+#| msgid "Manage Libertine Containers"
+msgid "Libertine Manager"
+msgstr "Spravovat Libertine kontejnery"
+
+#: data/libertine-manager-app.desktop.in:5
+msgid "Legacy Application Sandbox"
+msgstr ""
+
+#: data/libertine-manager-app.desktop.in:11
+msgid "Application Sandbox"
+msgstr ""
+
+#: common/ContainerManager.cpp:26
+msgid "%1 failed to start"
+msgstr "%1 spuštění selhalo"
+
+#: common/ContainerManager.cpp:27
+#, fuzzy
+#| msgid "Installation of package %1 failed"
+msgid "Installation of packages failed"
+msgstr "Instalace balíčku %1 selhaha"
+
+#: common/ContainerManager.cpp:28
+#, fuzzy
+#| msgid "Removal of package %1 failed"
+msgid "Removal of packages failed"
+msgstr "Odstranění balíčku %1 selhalo"
+
+#: common/ContainerManager.cpp:29
+msgid "Searching for query %1 failed"
+msgstr "Zadané vyhledání %1 selhalo"
+
+#: common/ContainerManager.cpp:30
+msgid "Updating container %1 failed"
+msgstr "Aktualizace kontejneru %1 selhala"
+
+#: common/ContainerManager.cpp:31
+msgid "Creating container %1 failed"
+msgstr "Vytvoření kontejneru %1 selhalo"
+
+#: common/ContainerManager.cpp:32
+msgid "Destroying container %1 failed"
+msgstr "Odstranění kontejneru %1 selhalo"
+
+#: common/ContainerManager.cpp:33
+msgid "Running command %1 failed"
+msgstr "Spuštění příkazu %1 selhalo"
+
+#: common/ContainerManager.cpp:34
+msgid "Attempt to configure container %1 failed"
+msgstr "Pokus o nastavení kontejneru %1 selhal"
+
+#: common/ContainerManager.cpp:35
+msgid "Attempt to set container as default failed"
+msgstr "Pokus o nastavení containeru jako výchozí selhal"
+
+#: common/ContainerManager.cpp:36
+msgid "An error occurred"
+msgstr ""
+
+#: common/ContainersConfig.cpp:25
+msgid "new"
+msgstr "nový"
+
+#: common/ContainersConfig.cpp:26 qml/common/ContainerEditView.qml:241
+#: qml/common/ContainersList.qml:67 qml/common/ExtraArchivesView.qml:68
+msgid "installing"
+msgstr "instaluji"
+
+#: common/ContainersConfig.cpp:27
+msgid "installed"
+msgstr "instalováno"
+
+#: common/ContainersConfig.cpp:28 qml/common/ContainersList.qml:69
+msgid "installing packages"
+msgstr "instalace balíčků"
+
+#: common/ContainersConfig.cpp:29 qml/common/ContainersList.qml:70
+msgid "removing packages"
+msgstr "odebírání balíčků"
+
+#: common/ContainersConfig.cpp:30
+#, fuzzy
+#| msgid "updating"
+msgid "starting"
+msgstr "aktualizuji"
+
+#: common/ContainersConfig.cpp:31
+msgid "running"
+msgstr ""
+
+#: common/ContainersConfig.cpp:32
+msgid "stopping"
+msgstr ""
+
+#: common/ContainersConfig.cpp:33
+msgid "stopped"
+msgstr ""
+
+#: common/ContainersConfig.cpp:34
+msgid "freezing"
+msgstr ""
+
+#: common/ContainersConfig.cpp:35
+msgid "frozen"
+msgstr ""
+
+#: common/ContainersConfig.cpp:36 qml/common/ContainersList.qml:107
+#: qml/common/ManageContainer.qml:193
+msgid "ready"
+msgstr "hotovo"
+
+#: common/ContainersConfig.cpp:37 qml/common/ContainersList.qml:71
+#: qml/common/ContainersList.qml:108 qml/common/ManageContainer.qml:131
+#: qml/common/ManageContainer.qml:189
+msgid "updating"
+msgstr "aktualizuji"
+
+#: common/ContainersConfig.cpp:38 qml/common/ContainerEditView.qml:242
+#: qml/common/ContainersList.qml:68 qml/common/ExtraArchivesView.qml:69
+msgid "removing"
+msgstr "odstraňuji"
+
+#: common/ContainersConfig.cpp:39 qml/common/ContainerInfoView.qml:159
+#: qml/common/PackageInfoView.qml:102
+msgid "removed"
+msgstr "odstraněno"
+
+#: common/ContainersConfig.cpp:40
+#, fuzzy
+#| msgid "Unknown"
+msgid "unknown"
+msgstr "Neznámé"
+
+#: python/libertine/ChrootContainer.py:93 python/libertine/LxcContainer.py:319
+#: tools/libertine-container-manager:116
+msgid "Failed to create container"
+msgstr "Kontejner se nepodařilo vytvořit"
+
+#: python/libertine/ChrootContainer.py:98
+msgid "Fixing chroot symlinks..."
+msgstr ""
+
+#: python/libertine/ChrootContainer.py:121
+msgid "Updating chroot's sources.list entries..."
+msgstr ""
+
+#: python/libertine/ChrootContainer.py:133 python/libertine/LxcContainer.py:349
+#, fuzzy
+#| msgid "i386 multiarch support"
+msgid "Adding i386 multiarch support..."
+msgstr "Podpora i386 multiarch"
+
+#: python/libertine/ChrootContainer.py:136 python/libertine/LxcContainer.py:352
+#, fuzzy
+#| msgid "Configure options for container creation."
+msgid "Updating the contents of the container after creation..."
+msgstr "Nastavit varianty k vytvoření kontejneru."
+
+#: python/libertine/ChrootContainer.py:141 python/libertine/LxcContainer.py:357
+#: python/libertine/LxdContainer.py:446
+#, python-brace-format
+msgid "Failure installing '{package_name}' during container creation"
+msgstr ""
+
+#: python/libertine/ChrootContainer.py:178
+msgid "executable bwrap not found"
+msgstr ""
+
+#: python/libertine/ContainerControlClient.py:41
+msgid "Libertine service libraries not installed."
+msgstr ""
+
+#: python/libertine/ContainerControlClient.py:43
+#, python-brace-format
+msgid "Exception raised while discovering d-bus service: {error}"
+msgstr ""
+
+#: python/libertine/ContainersConfig.py:252
+#, fuzzy, python-brace-format
+#| msgid "Container id '{container_id}' is already used."
+msgid "Container id '{container_id}' does not exist."
+msgstr "Identifikátor kontejneru „{container_id}“ už je používán."
+
+#: python/libertine/ContainersConfig.py:257
+#, fuzzy
+#| msgid "Container Unavailable"
+msgid "No default container available."
+msgstr "Kontejner není k dispozici"
+
+#: python/libertine/ContainersConfig.py:301
+#, fuzzy
+#| msgid "Public key must be added to container to continue."
+msgid "Unable to delete container. No containers defined."
+msgstr "Chcete-li pokračovat, je třeba do kontejneru přidat veřejný klíč."
+
+#: python/libertine/HostInfo.py:76
+msgid "Failed to determine the local architecture."
+msgstr ""
+
+#: python/libertine/launcher/config.py:128
 msgid "Launch an application natively or in a Libertine container"
 msgstr "Spusťte aplikaci nativně nebo v Libertine kontejneru"
 
-#: ../python/libertine/launcher/config.py:130
+#: python/libertine/launcher/config.py:130
 msgid "Container identifier when launching containerized apps"
 msgstr "Identifikátor kontejneru při spouštění kontejnerových aplikací"
 
-#: ../python/libertine/launcher/config.py:135
+#: python/libertine/launcher/config.py:135
 msgid "Set an environment variable"
 msgstr "Nastavte proměnnou prostředí"
 
-#: ../python/libertine/launcher/config.py:138
+#: python/libertine/launcher/config.py:138
 msgid "exec line"
 msgstr "spouštěcí řádek"
 
-#: ../python/libertine/launcher/config.py:142
+#: python/libertine/launcher/config.py:142
 msgid "Must specify an exec line"
 msgstr "Je třeba zadat spouštěcí řádek"
 
-#: ../python/libertine/launcher/session.py:103
+#: python/libertine/launcher/session.py:103
 #, python-brace-format
 msgid "close detected on {socket}"
 msgstr "na {socket} zjištěno zavření"
 
-#: ../python/libertine/launcher/session.py:172
+#: python/libertine/launcher/session.py:172
 #, python-brace-format
 msgid "launching {launch_task}"
 msgstr "spouštětní {launch_task}"
 
-#: ../python/libertine/launcher/session.py:332
+#: python/libertine/launcher/session.py:332
 msgid "SIGCHLD received"
 msgstr "obdržen signál SIGCHLD"
 
-#: ../python/libertine/launcher/session.py:334
+#: python/libertine/launcher/session.py:334
 msgid "launched program exited"
 msgstr "spuštěný program byl ukončen"
 
-#: ../python/libertine/launcher/session.py:336
+#: python/libertine/launcher/session.py:336
 msgid "SIGINT received"
 msgstr "obdržen signál SIGINT"
 
-#: ../python/libertine/launcher/session.py:337
+#: python/libertine/launcher/session.py:337
 msgid "keyboard interrupt"
 msgstr "přerušení z klávesnice"
 
-#: ../python/libertine/launcher/session.py:339
+#: python/libertine/launcher/session.py:339
 msgid "SIGTERM received"
 msgstr "obdržen signál SIGTERM"
 
-#: ../python/libertine/launcher/session.py:340
+#: python/libertine/launcher/session.py:340
 msgid "terminate"
 msgstr "ukončit"
 
-#: ../python/libertine/launcher/session.py:342
+#: python/libertine/launcher/session.py:342
 #, python-brace-format
 msgid "unknown signal {signal} received"
 msgstr "obdržen neznámý signál {signal}"
 
-#: ../python/libertine/service/container.py:35
-msgid "Using AptCache not currently supported in snap environment"
-msgstr "Použití AptCache není zatím v prostředí snap podporováno"
+#: python/libertine/Libertine.py:242
+#, fuzzy, python-brace-format
+#| msgid "{package_name} does not exist."
+msgid "File '{package_name}' does not exist."
+msgstr "{package_name} neexistuje."
 
-#: ../python/libertine/service/container_control_client.py:43
+#: python/libertine/Libertine.py:383 python/libertine/LxcContainer.py:95
+#, fuzzy
+#| msgid "%1 failed to start"
+msgid "Container failed to start."
+msgstr "%1 spuštění selhalo"
+
+#: python/libertine/Libertine.py:418
+#, fuzzy, python-brace-format
+#| msgid "No container with id '{container_id}'"
+msgid "Unsupported container type '{container_type}'"
+msgstr "Žádný kontejner s identifikátorem „{container_id}“"
+
+#: python/libertine/LxcContainer.py:74
+#, python-brace-format
+msgid "Could not open LXC log file: {logfile}"
+msgstr ""
+
+#: python/libertine/LxcContainer.py:99
+#, fuzzy
+#| msgid "Container identifier"
+msgid "Container failed to unfreeze."
+msgstr "Identifikátor kontejneru"
+
+#: python/libertine/LxcContainer.py:103
+msgid "Container failed to enter the RUNNING state."
+msgstr ""
+
+#: python/libertine/LxcContainer.py:116
+msgid "Container failed to enter the FROZEN state."
+msgstr ""
+
+#: python/libertine/LxcContainer.py:121
+msgid "Container failed to enter the STOPPED state."
+msgstr ""
+
+#: python/libertine/LxcContainer.py:243 python/libertine/LxdContainer.py:562
+#, fuzzy, python-brace-format
+#| msgid "Container id '{container_id}' is already used."
+msgid "Container '{container_id}' is not frozen. Cannot restart."
+msgstr "Identifikátor kontejneru „{container_id}“ už je používán."
+
+#: python/libertine/LxcContainer.py:269 python/libertine/LxdContainer.py:485
+msgid ""
+"Canceling destruction due to running container. Use --force to override."
+msgstr ""
+
+#: python/libertine/LxcContainer.py:273
+#, fuzzy
+#| msgid ""
+#| "Force destroy.  Forces running containers to stop before destruction."
+msgid "Failed to force container to stop. Canceling destruction."
+msgstr "Vynutit smazání. Vynutí ukončení procesů kontejnerů před likvidací."
+
+#: python/libertine/LxcContainer.py:325
+#, fuzzy
+#| msgid "List all Libertine containers."
+msgid "starting container ..."
+msgstr "Seznam všech Libertine kontejnerů."
+
+#: python/libertine/LxcContainer.py:363
+#, fuzzy
+#| msgid "Destroying container %1 failed"
+msgid "stopping container ..."
+msgstr "Odstranění kontejneru %1 selhalo"
+
+#: python/libertine/LxdContainer.py:65
+msgid ""
+"Snapped libertine detected, you may need to run `sudo lxd init` manually."
+msgstr ""
+
+#: python/libertine/LxdContainer.py:95
+msgid "Creating mount update shell script"
+msgstr ""
+
+#: python/libertine/LxdContainer.py:140
+#, fuzzy, python-brace-format
+#| msgid "Container id '{container_id}' is already used."
+msgid "Container '{container_id}' failed to start"
+msgstr "Identifikátor kontejneru „{container_id}“ už je používán."
+
+#: python/libertine/LxdContainer.py:159
+#, fuzzy, python-brace-format
+#| msgid "Container id '{container_id}' is already used."
+msgid "Container '{container_id}' failed to freeze"
+msgstr "Identifikátor kontejneru „{container_id}“ už je používán."
+
+#: python/libertine/LxdContainer.py:162
+#, fuzzy, python-brace-format
+#| msgid "Container id '{container_id}' is already used."
+msgid "Container '{container_id}' failed to stop"
+msgstr "Identifikátor kontejneru „{container_id}“ už je používán."
+
+#: python/libertine/LxdContainer.py:181
+#, python-brace-format
+msgid "Syncing applications directory: {sync_path}"
+msgstr ""
+
+#: python/libertine/LxdContainer.py:197
+#, python-brace-format
+msgid "Syncing file: {container_path}:{host_path}"
+msgstr ""
+
+#: python/libertine/LxdContainer.py:233
+msgid "Link mismatch while trying to fix symbolic links."
+msgstr ""
+
+#: python/libertine/LxdContainer.py:248
+#, python-brace-format
+msgid "Error during symlink copy of {container_path}: {error}"
+msgstr ""
+
+#: python/libertine/LxdContainer.py:262
+msgid "Finding local files to remove failed."
+msgstr ""
+
+#: python/libertine/LxdContainer.py:275
+msgid "Checking for missing files failed."
+msgstr ""
+
+#: python/libertine/LxdContainer.py:282
+#, python-brace-format
+msgid "Error while trying to remove local file {filepath}: {error}"
+msgstr ""
+
+#: python/libertine/LxdContainer.py:288
+msgid "Looking for local empty directories failed."
+msgstr ""
+
+#: python/libertine/LxdContainer.py:334
+#, fuzzy, python-brace-format
+#| msgid "Cannot remove mount '{mount_path}', bind-mount does not exist."
+msgid "Bind-mount path '{mount_path}' does not exist."
+msgstr "Nedaří se odebrat připojení „{mount_path}“ – bind-mount neexistuje."
+
+#: python/libertine/LxdContainer.py:353
+#, fuzzy, python-brace-format
+#| msgid "Container id '{container_id}' is already used."
+msgid "Saving bind mounts for container '{container_id}' raised:"
+msgstr "Identifikátor kontejneru „{container_id}“ už je používán."
+
+#: python/libertine/LxdContainer.py:372
+#, fuzzy
+#| msgid "Updating container %1 failed"
+msgid "Updating existing lxd profile."
+msgstr "Aktualizace kontejneru %1 selhala"
+
+#: python/libertine/LxdContainer.py:376
+msgid "Saving libertine lxd profile raised:"
+msgstr ""
+
+#: python/libertine/LxdContainer.py:378
+#, fuzzy
+#| msgid "Creating container %1 failed"
+msgid "Creating libertine lxd profile."
+msgstr "Vytvoření kontejneru %1 selhalo"
+
+#: python/libertine/LxdContainer.py:402
+#, fuzzy
+#| msgid "Container Unavailable"
+msgid "Container already exists"
+msgstr "Kontejner není k dispozici"
+
+#: python/libertine/LxdContainer.py:407
+#, fuzzy, python-brace-format
+#| msgid "No container with id '{container_id}'"
+msgid "Creating container '{container_id}' with distro '{container_distro}'"
+msgstr "Žádný kontejner s identifikátorem „{container_id}“"
+
+#: python/libertine/LxdContainer.py:413
+#, fuzzy, python-brace-format
+#| msgid ""
+#| "Search for '{query_string}' in container '{container_id}' exited with non-"
+#| "zero status"
+msgid "Creating container '{container_id}' failed with code '{error_code}'"
+msgstr ""
+"Hledání „{query_string}“ v kontejneru „{container_id}“ bylo ukončeno s "
+"nenulovým stavem"
+
+#: python/libertine/LxdContainer.py:437
+#, fuzzy, python-brace-format
+#| msgid "i386 multiarch support is already {enabled_or_disabled}"
+msgid "Adding i386 multiarch support to container '{container_id}'"
+msgstr "Podpora multiarch i386 je už {enabled_or_disabled}"
+
+#: python/libertine/LxdContainer.py:443
+#, fuzzy, python-brace-format
+#| msgid ""
+#| "Package '{package_name}' failed to install in container '{container_id}'"
+msgid "Installing package '{package_name}' in container '{container_id}'"
+msgstr ""
+"Balíček „{package_name}“ se nepodařilo nainstalovat do kontejneru "
+"„{container_id}“"
+
+#: python/libertine/LxdContainer.py:468
+msgid "Re-syncing timezones"
+msgstr ""
+
+#: python/libertine/LxdContainer.py:481
+#, fuzzy, python-brace-format
+#| msgid "No container with id '{container_id}'"
+msgid "No such container '{container_id}'"
+msgstr "Žádný kontejner s identifikátorem „{container_id}“"
+
+#: python/libertine/LxdContainer.py:533
+#, fuzzy, python-brace-format
+#| msgid "No container with id '{container_id}'"
+msgid "Network unavailable in container '{container_id}'"
+msgstr "Žádný kontejner s identifikátorem „{container_id}“"
+
+#: python/libertine/LxdContainer.py:572
+#, fuzzy, python-brace-format
+#| msgid "No container with id '{container_id}'"
+msgid "Could not get container '{container_id}'"
+msgstr "Žádný kontejner s identifikátorem „{container_id}“"
+
+#: python/libertine/service/container_control_client.py:43
 #, python-brace-format
 msgid "Container app '{application_name}' is not valid."
 msgstr "Kontejnerová aplikace „{application_name}“ není platná."
 
-#: ../tools/libertine-container-manager:43 ../tools/libertine-launch:38
+#: python/libertine/service/container.py:35
+msgid "Using AptCache not currently supported in snap environment"
+msgstr "Použití AptCache není zatím v prostředí snap podporováno"
+
+#: python/libertine/utils.py:170
+#, python-brace-format
+msgid "Exception caught while setting session dbus address: {error}"
+msgstr ""
+
+#: qml/common/AddExtraArchiveView.qml:27
+msgid "Add Archive"
+msgstr "Přidat složku"
+
+#: qml/common/AddExtraArchiveView.qml:44
+msgid "New archive identifier, e.g."
+msgstr "Nový identifikátor složky, např."
+
+#: qml/common/AddExtraArchiveView.qml:52
+#, fuzzy
+#| msgid ""
+#| "multiverse\n"
+#| "ppa:user/repository\n"
+#| "deb http://myserver/repo stable repo"
+msgid ""
+"multiverse\n"
+"ppa:user/repository\n"
+"deb http(s)://myserver/repo stable repo"
+msgstr ""
+"multiverse\n"
+"ppa:uživatel/repositář\n"
+"deb http://myserver/repo stable repo"
+
+#: qml/common/AddExtraArchiveView.qml:75
+#, fuzzy
+#| msgid "(Optional) Public signing key for archive"
+msgid "(Optional) Public signing-key for archive"
+msgstr "(Volitelné) Veřejný podpisový klíč pro složku"
+
+#: qml/common/AddExtraArchiveView.qml:92
+msgid "Add"
+msgstr "Přidat"
+
+#: qml/common/ContainerEditView.qml:30
+msgid "%1 - All Apps"
+msgstr "%1 - Všechny aplikace"
+
+#: qml/common/ContainerEditView.qml:49 qml/common/ContainerEditView.qml:133
+msgid "Install new package"
+msgstr "Instalovat nový balíček"
+
+#: qml/common/ContainerEditView.qml:50
+msgid "Enter exact package name or full path to a Debian package file"
+msgstr "Zadejte přesný název balíčku nebo přesnou cestu k Debian"
+
+#: qml/common/ContainerEditView.qml:60
+msgid "Package name or Debian package path"
+msgstr "Název balíčku anebo relativní cesta  k balíčku"
+
+#: qml/common/ContainerEditView.qml:70 qml/common/ContainerEditView.qml:122
+#: qml/common/ContainerEditView.qml:164
+#: qml/common/ContainerOptionsDialog.qml:80
+#: qml/common/SearchPackagesDialog.qml:45
+msgid "Cancel"
+msgstr "Zrušit"
+
+#: qml/common/ContainerEditView.qml:77
+msgid "Install"
+msgstr "Instalovat"
+
+#: qml/common/ContainerEditView.qml:87
+msgid ""
+"The %1 package is already installed. Please try a different package name."
+msgstr "Balíček %1 je již nainstalován. Zkuste balíček s jiným názvem."
+
+#: qml/common/ContainerEditView.qml:104
+msgid "Container Actions"
+msgstr "Akce kontejneru"
+
+#: qml/common/ContainerEditView.qml:107
+msgid "Manage Container"
+msgstr "Spravovat kontejner"
+
+#: qml/common/ContainerEditView.qml:115
+msgid "Container Information"
+msgstr "Údaje o kontejneru"
+
+#: qml/common/ContainerEditView.qml:134
+msgid "Choose a package installation method"
+msgstr "Vyberte způsob instalace balíčku"
+
+#: qml/common/ContainerEditView.qml:138
+msgid "Enter package name or Debian file"
+msgstr "Zadejte název balíčku nebo soubor Debian"
+
+#: qml/common/ContainerEditView.qml:147
+msgid "Choose Debian package to install"
+msgstr "Vyberte Debian balíček k instalaci"
+
+#: qml/common/ContainerEditView.qml:156
+msgid "Search archives for a package"
+msgstr "Hledat balíček ve složkách"
+
+#: qml/common/ContainerEditView.qml:254 qml/common/ContainersList.qml:81
+msgid "delete"
+msgstr "Odstranit"
+
+#: qml/common/ContainerEditView.qml:255
+msgid "Remove Package"
+msgstr "Odstranit balíček"
+
+#: qml/common/ContainerEditView.qml:266 qml/common/ContainersList.qml:96
+msgid "info"
+msgstr "Info"
+
+#: qml/common/ContainerEditView.qml:267
+msgid "Package Info"
+msgstr "Údaje o balíčku"
+
+#: qml/common/ContainerEditView.qml:284
+msgid "No packages are installed"
+msgstr "Žádný balíček nainstalován"
+
+#: qml/common/ContainerInfoView.qml:30
+msgid "Container Info: %1"
+msgstr "Údaje o kontejneru: %1"
+
+#: qml/common/ContainerInfoView.qml:58
+msgid "ID"
+msgstr "ID"
+
+#: qml/common/ContainerInfoView.qml:66
+msgid "Name"
+msgstr "Název"
+
+#: qml/common/ContainerInfoView.qml:74
+msgid "Distribution"
+msgstr "Distribuce"
+
+#: qml/common/ContainerInfoView.qml:82
+msgid "Status"
+msgstr "Stav"
+
+#: qml/common/ContainerInfoView.qml:92
+msgid "Hide"
+msgstr "Skrýt"
+
+#: qml/common/ContainerInfoView.qml:92
+msgid "Show"
+msgstr "Ukázat"
+
+#: qml/common/ContainerInfoView.qml:93 qml/common/PackageInfoView.qml:74
+msgid "None"
+msgstr "Žádný"
+
+#: qml/common/ContainerInfoView.qml:99 qml/common/PackageInfoView.qml:80
+msgid "Operation details"
+msgstr "Detaily operace"
+
+#: qml/common/ContainerOptionsDialog.qml:27
+msgid "Container Options"
+msgstr "Možnosti kontejneru"
+
+#: qml/common/ContainerOptionsDialog.qml:28
+msgid "Configure options for container creation."
+msgstr "Nastavit varianty k vytvoření kontejneru."
+
+#: qml/common/ContainerOptionsDialog.qml:41 qml/common/ManageContainer.qml:71
+msgid "i386 multiarch support"
+msgstr "Podpora i386 multiarch"
+
+#: qml/common/ContainerOptionsDialog.qml:51
+msgid "Enter a name for the container or leave blank for default name:"
+msgstr ""
+"Zadejte název kontejneru anebo ponechte pole prázdné pro přednastavený název:"
+
+#: qml/common/ContainerOptionsDialog.qml:57
+msgid "container name"
+msgstr "název kontejneru"
+
+#: qml/common/ContainerOptionsDialog.qml:64
+#: tools/libertine-container-manager:98
+msgid ""
+"Enter password for your user in the Libertine container or leave blank for "
+"no password:"
+msgstr ""
+"Zadejte heslo pro uživatele Libertine kontejneru, nebo ponechte kolonku "
+"prázdnou a bude bez hesla:"
+
+#: qml/common/ContainerOptionsDialog.qml:71
+msgid "password"
+msgstr "heslo"
+
+#: qml/common/ContainerOptionsDialog.qml:87
+msgid "OK"
+msgstr "Přijmout"
+
+#: qml/common/ContainersList.qml:43 qml/common/ContainersList.qml:170
+msgid "Container Unavailable"
+msgstr "Kontejner není k dispozici"
+
+#: qml/common/ContainersList.qml:43
+msgid "Container is being destroyed and is no longer editable."
+msgstr "Kontejner se ničí a již jej nelze upravovat."
+
+#: qml/common/ContainersList.qml:82
+msgid "Delete Container"
+msgstr "Odstranit kontejner"
+
+#: qml/common/ContainersList.qml:97
+msgid "Container Info"
+msgstr "Údaje o kontejneru"
+
+#: qml/common/ContainersList.qml:105
+msgid "edit"
+msgstr "editovat"
+
+#: qml/common/ContainersList.qml:106
+msgid "Container Apps"
+msgstr "Aplikace containeru"
+
+#: qml/common/ContainersList.qml:131
+msgid "Welcome to the Ubuntu Classic Application Manager."
+msgstr "Vítejte ve správci původních Ubuntu aplikací."
+
+#: qml/common/ContainersList.qml:139
+msgid ""
+"You do not have Classic Application Support configured at this time. "
+"Downloading and setting up the required environment may take some time and "
+"network bandwidth."
+msgstr ""
+"Dosud nemáte nastavenu podporu pro klasické aplikace.  Stažení a nastavení "
+"příslušného prostředí chvilku potrvá a vyžaduje internetové široko-pásmové "
+"připojení."
+
+#: qml/common/ContainersList.qml:146
+msgid "Get started"
+msgstr "Začínáme"
+
+#: qml/common/ContainersList.qml:171
+msgid ""
+"This container has been destroyed and is no longer valid. You have been "
+"returned to the containers overview."
+msgstr ""
+"Tento kontejner byl zničen a již není platný. Byli jste vráceni do přehledu "
+"kontejnerů."
+
+#: qml/common/DebianPackagePicker.qml:28
+msgid "Available Debian Packages to Install"
+msgstr "Jsou k dispozici Debian balíčky k instalaci"
+
+#: qml/common/DebianPackagePicker.qml:71 qml/common/SearchResults.qml:63
+msgid "Install Package"
+msgstr "Instalovat balíček"
+
+#: qml/common/DebianPackagePicker.qml:88
+msgid "No Debian packages available"
+msgstr "Nedostupné Debian balíčky"
+
+#: qml/common/ExtraArchivesView.qml:28
+msgid "Additional Archives"
+msgstr "Další archivy"
+
+#: qml/common/ExtraArchivesView.qml:32 qml/common/ExtraBindMountsView.qml:28
+msgid "add"
+msgstr "přidat"
+
+#: qml/common/ExtraArchivesView.qml:33
+msgid "Add a new archive"
+msgstr "Přidat novou složku"
+
+#: qml/common/ExtraArchivesView.qml:76 qml/common/ExtraBindMountsView.qml:64
+msgid "remove"
+msgstr "odstranit"
+
+#: qml/common/ExtraArchivesView.qml:77
+msgid "Remove extra archive"
+msgstr "Odstranit dodatečnou složku"
+
+#: qml/common/ExtraArchivesView.qml:94
+#, fuzzy
+#| msgid "No additional archives and PPA's have been added"
+msgid "No additional archives or PPAs have been added"
+msgstr "Nebyly přidány žádné dodatečné složky ani PPA"
+
+#: qml/common/ExtraBindMountsView.qml:24
+msgid "Mapped Directories"
+msgstr "Mapované adresáře"
+
+#: qml/common/ExtraBindMountsView.qml:29
+msgid "Add a new bind-mount"
+msgstr "Přidejte nové připojení vazby"
+
+#: qml/common/ExtraBindMountsView.qml:65
+msgid "Remove mapped directory"
+msgstr "Odebrat namapovaný adresář"
+
+#: qml/common/ExtraBindMountsView.qml:82
+msgid ""
+"No custom bind-mounts have been added to this container.\n"
+"Adding a directory here will allow you to modify its contents within this "
+"container."
+msgstr ""
+"Do tohoto kontejneru nebyly přidány žádné vlastní vazby.\n"
+" Pokud sem přidáte adresář, budete moci upravit jeho obsah v tomto "
+"kontejneru."
+
+#: qml/common/GenericErrorDialog.qml:39
+msgid "Dismiss"
+msgstr "Zamítnout"
+
+#: qml/common/GenericErrorDialog.qml:45
+msgid "Copy to Clipboard"
+msgstr "Zkopírovat do schránky"
+
+#: qml/common/ManageContainer.qml:29
+msgid "Manage %1"
+msgstr "Spravovat 1%"
+
+#: qml/common/ManageContainer.qml:95
+msgid "Freeze on stop"
+msgstr "Zastavit při zastavení"
+
+#: qml/common/ManageContainer.qml:99
+msgid "Additional archives and PPAs"
+msgstr "Další archivy a PPA"
+
+#: qml/common/ManageContainer.qml:108 tools/libertine-container-manager:617
+msgid "Additional bind-mounts"
+msgstr "Dodatečné bind-mounts složky"
+
+#: qml/common/ManageContainer.qml:119
+msgid "Update…"
+msgstr "Aktualizovat…"
+
+#: qml/common/ManageContainer.qml:134
+msgid "Update container"
+msgstr "Aktualizovat kontejner"
+
+#: qml/common/ManageContainer.qml:152
+msgid "Default container"
+msgstr "Výchozí kontejner"
+
+#: qml/common/PackageExistsDialog.qml:28
+msgid "The %1 package is already installed."
+msgstr "Balíček %1 je již nainstalován."
+
+#: qml/common/PackageExistsDialog.qml:29
+msgid "Search again or return to search results."
+msgstr "Vyhledat znovu nebo se vrátit zpět k vyhledaným výsledkům."
+
+#: qml/common/PackageExistsDialog.qml:33
+msgid "Search again"
+msgstr "Vyhledat znovu"
+
+#: qml/common/PackageExistsDialog.qml:43
+msgid "Return to search results"
+msgstr "Zpět k vyhledaným výsledkům"
+
+#: qml/common/PackageInfoView.qml:30
+msgid "%1 - %2"
+msgstr "%1 - %2"
+
+#: qml/common/PackageInfoView.qml:35
+msgid "Obtaining package version…"
+msgstr "Získávám verzi balíčku…"
+
+#: qml/common/PackageInfoView.qml:55
+msgid "Package version"
+msgstr "Verze balíčku"
+
+#: qml/common/PackageInfoView.qml:63
+msgid "Install status"
+msgstr "Stav instalace"
+
+#: qml/common/PackageInfoView.qml:73
+msgid "View"
+msgstr "Přehled"
+
+#: qml/common/PackageInfoView.qml:113
+msgid "Unknown"
+msgstr "Neznámé"
+
+#: qml/common/SearchPackagesDialog.qml:26
+msgid "Search for a package"
+msgstr "Vyhledat balíček"
+
+#: qml/common/SearchPackagesDialog.qml:27
+msgid "Search for a package in the archives by name"
+msgstr "Vyhledat balíček v archivech podle názvu"
+
+#: qml/common/SearchPackagesDialog.qml:35
+#: qml/common/SearchPackagesDialog.qml:54 qml/common/SearchResultsView.qml:34
+msgid "Search"
+msgstr "Hledat"
+
+#: qml/common/SearchResultsView.qml:30
+msgid "Package Search Results"
+msgstr "Výsledky vyhledání balíčku"
+
+#: qml/common/SearchResultsView.qml:35
+msgid "Search for packages"
+msgstr "Hledat balíčky"
+
+#: qml/common/SearchResultsView.qml:54
+msgid "No Search Results Found"
+msgstr "Žádné výsledky hledání"
+
+#: qml/common/SearchResultsView.qml:59
+msgid "Search Again"
+msgstr "Hledat znovu"
+
+#: qml/common/SearchResultsView.qml:69
+msgid "Return to Apps Page"
+msgstr "Zpět na stránku aplikací"
+
+#: qml/common/SearchResultsView.qml:98
+msgid "Searching for packages…"
+msgstr "Vyhledáváni balíčků…"
+
+#: qml/gui/ContainersView.qml:35
+msgid "My Containers"
+msgstr "Mé containery"
+
+#: qml/plugin/MainSettingsPage.qml:30
+msgid "Manage Libertine Containers"
+msgstr "Spravovat Libertine kontejnery"
+
+#: tools/libertine-container-manager:43 tools/libertine-launch:38
 #, python-brace-format
 msgid ""
 "Backend for container '{id}' not installed. Install 'python3-libertine-"
@@ -96,17 +942,17 @@ msgstr ""
 "Podpůrná vrstva pro kontejner „{id}“ není nainstalována.  Nainstalujte "
 "„python3-libertine- {type}“ a zkuste to znovu."
 
-#: ../tools/libertine-container-manager:59
+#: tools/libertine-container-manager:59
 #, python-brace-format
 msgid "Invalid distro {distro}"
 msgstr "Neplatná distribuce {distro}"
 
-#: ../tools/libertine-container-manager:63
+#: tools/libertine-container-manager:63
 #, python-brace-format
 msgid "Container id '{container_id}' is already used."
 msgstr "Identifikátor kontejneru „{container_id}“ už je používán."
 
-#: ../tools/libertine-container-manager:66
+#: tools/libertine-container-manager:66
 #, python-brace-format
 msgid ""
 "Container id '{container_id}' invalid. ID must be of form ([a-z0-9][a-"
@@ -115,7 +961,7 @@ msgstr ""
 "Identifikátor kontejneru „{container_id}“ není platný. Je třeba, aby měl "
 "podobu ([a-z0-9] [a-z0-9 + .-] +)."
 
-#: ../tools/libertine-container-manager:75
+#: tools/libertine-container-manager:75
 #, python-brace-format
 msgid ""
 "System kernel does not support {container_type} type containers. Please "
@@ -124,7 +970,7 @@ msgstr ""
 "Jádro systému nepodporuje kontejnery typu {container_type}. Použijte prosím "
 "chroot nebo vynechejte volbu -t."
 
-#: ../tools/libertine-container-manager:86
+#: tools/libertine-container-manager:86
 #, python-brace-format
 msgid ""
 "The container distribution needs to match the host distribution for chroot "
@@ -135,35 +981,22 @@ msgstr ""
 "stejná jako distribuce na hostiteli.  Použijte prosím „{host_distro}“ nebo "
 "vynechejte volbu -d/--distro option."
 
-#: ../tools/libertine-container-manager:98
-#: ../qml/common/ContainerOptionsDialog.qml:64
-msgid ""
-"Enter password for your user in the Libertine container or leave blank for "
-"no password:"
-msgstr ""
-"Zadejte heslo pro uživatele Libertine kontejneru, nebo ponechte kolonku "
-"prázdnou a bude bez hesla:"
-
-#: ../tools/libertine-container-manager:116
-msgid "Failed to create container"
-msgstr "Kontejner se nepodařilo vytvořit"
-
-#: ../tools/libertine-container-manager:123
+#: tools/libertine-container-manager:123
 #, python-brace-format
 msgid "Failed to create container: '{error}'"
 msgstr "Kontejner se nepodařilo vytvořit: „{error}“"
 
-#: ../tools/libertine-container-manager:167
+#: tools/libertine-container-manager:165
 #, python-brace-format
 msgid "{package_name} does not exist."
 msgstr "{package_name} neexistuje."
 
-#: ../tools/libertine-container-manager:175
+#: tools/libertine-container-manager:173
 #, python-brace-format
 msgid "Package '{package_name}' is already installed."
 msgstr "Balíček '{package_name}' je již nainstalován."
 
-#: ../tools/libertine-container-manager:183
+#: tools/libertine-container-manager:181
 #, python-brace-format
 msgid ""
 "Package '{package_name}' failed to install in container '{container_id}'"
@@ -171,19 +1004,19 @@ msgstr ""
 "Balíček „{package_name}“ se nepodařilo nainstalovat do kontejneru "
 "„{container_id}“"
 
-#: ../tools/libertine-container-manager:220
+#: tools/libertine-container-manager:216
 #, python-brace-format
 msgid "Package '{package_name}' is not installed."
 msgstr "Balíček „{package_name}“ není nainstalovaný."
 
-#: ../tools/libertine-container-manager:225
+#: tools/libertine-container-manager:221
 #, python-brace-format
 msgid ""
 "Package '{package_name}' failed to be removed from container '{container_id}'"
 msgstr ""
 "Balíček „{package_name}“ se nepodařilo odebrat z kontejneru „{container_id}“"
 
-#: ../tools/libertine-container-manager:240
+#: tools/libertine-container-manager:234
 #, python-brace-format
 msgid ""
 "Search for '{query_string}' in container '{container_id}' exited with non-"
@@ -192,12 +1025,12 @@ msgstr ""
 "Hledání „{query_string}“ v kontejneru „{container_id}“ bylo ukončeno s "
 "nenulovým stavem"
 
-#: ../tools/libertine-container-manager:299
+#: tools/libertine-container-manager:293
 #, python-brace-format
 msgid "i386 multiarch support is already {enabled_or_disabled}"
 msgstr "Podpora multiarch i386 je už {enabled_or_disabled}"
 
-#: ../tools/libertine-container-manager:309
+#: tools/libertine-container-manager:303
 msgid ""
 "Configure archive called with no archive name. See configure --help for "
 "usage."
@@ -205,22 +1038,22 @@ msgstr ""
 "Nastavte archiv s názvem bez názvu archivu.  Nápověda k použití viz "
 "configure --help."
 
-#: ../tools/libertine-container-manager:317
+#: tools/libertine-container-manager:311
 #, python-brace-format
 msgid "{archive_name} already added in container."
 msgstr "{archive_name} už bylo přidáno do kontejneru."
 
-#: ../tools/libertine-container-manager:330
+#: tools/libertine-container-manager:324
 #, python-brace-format
 msgid "{archive_name} is not added in container."
 msgstr "{archive_name} nebyl přidán do kontejneru."
 
-#: ../tools/libertine-container-manager:335
+#: tools/libertine-container-manager:329
 #, python-brace-format
 msgid "{archive_name} was not properly deleted."
 msgstr "{archive_name} nebyl řádně smazán."
 
-#: ../tools/libertine-container-manager:340
+#: tools/libertine-container-manager:334
 msgid ""
 "Configure bind-mounts called without mount path. See configure --help for "
 "usage"
@@ -228,7 +1061,7 @@ msgstr ""
 "Nastavte vazby typu mount-mount nazvané bez popisu umístění pro připojení. "
 "Nápověda viz configure --help"
 
-#: ../tools/libertine-container-manager:347
+#: tools/libertine-container-manager:341
 #, python-brace-format
 msgid ""
 "Cannot mount {mount_path}, mount path must be in {home_dir} or /media/"
@@ -237,28 +1070,28 @@ msgstr ""
 "Není možné připojit {mount_path} – je třeba, aby popis umístění byl v "
 "{home_dir} nebo /media/{username}."
 
-#: ../tools/libertine-container-manager:353
+#: tools/libertine-container-manager:347
 msgid "/media mounts not currently supported in lxc."
 msgstr "připojení v /media není aktuálně podporováno v lxc."
 
-#: ../tools/libertine-container-manager:356
+#: tools/libertine-container-manager:350
 #, python-brace-format
 msgid "Cannot mount '{mount_path}', mount path must be an existing directory."
 msgstr ""
 "Není možné připojit „{mount_path}“ – je třeba, aby popis umístění připojení "
 "byla existující složka."
 
-#: ../tools/libertine-container-manager:364
+#: tools/libertine-container-manager:358
 #, python-brace-format
 msgid "Cannot add mount '{mount_path}', bind-mount already exists."
 msgstr "Není možné přidat připojení „{mount_path}“ – bind-mount už existuje."
 
-#: ../tools/libertine-container-manager:370
+#: tools/libertine-container-manager:364
 #, python-brace-format
 msgid "Cannot remove mount '{mount_path}', bind-mount does not exist."
 msgstr "Nedaří se odebrat připojení „{mount_path}“ – bind-mount neexistuje."
 
-#: ../tools/libertine-container-manager:380
+#: tools/libertine-container-manager:374
 msgid ""
 "Container cannot be restarted at this time.  You will need to restart the "
 "container at a later time using the 'restart' subcommand."
@@ -266,68 +1099,65 @@ msgstr ""
 "V tuto chvíli nelze kontejner restartovat. Bude třeba restartovat kontejner "
 "později pomocí dílčího příkazu „restart“."
 
-#: ../tools/libertine-container-manager:387
+#: tools/libertine-container-manager:381
 msgid "Configuring freeze is only valid on LXC and LXD container types."
 msgstr "Zmrazení nastavení platí pouze pro kontejnery typů LXC a LXD."
 
-#: ../tools/libertine-container-manager:393
+#: tools/libertine-container-manager:387
 msgid "Configure called with no subcommand. See configure --help for usage."
 msgstr ""
 "Configure zavoláno bez dílčích příkazů. Nápověda k použití viz configure --"
 "help."
 
-#: ../tools/libertine-container-manager:434
+#: tools/libertine-container-manager:428
 msgid "The restart subcommand is only valid for LXC and LXD type containers."
 msgstr "Dílčí příkaz restart je platný pouze pro kontejnery typu LXC a LXD."
 
-#: ../tools/libertine-container-manager:443
-msgid "Classic X application support for Unity 8"
+#: tools/libertine-container-manager:437
+#, fuzzy
+#| msgid "Classic X application support for Unity 8"
+msgid "Classic X application support for Lomiri"
 msgstr "Podpora aplikací Classic X pro Lomiri"
 
-#: ../tools/libertine-container-manager:446
-#, python-brace-format
-msgid "Please do not run '{program_name}' using sudo"
-msgstr "Nespouštějte „{program_name}“ pomocí sudo"
-
-#: ../tools/libertine-container-manager:453
+#: tools/libertine-container-manager:443 tools/libertined:36
 msgid "disables all non-vital output"
 msgstr "zakáže veškerý neživotně důležitý výstup"
 
-#: ../tools/libertine-container-manager:456
+#: tools/libertine-container-manager:446 tools/libertined:39
 msgid "enables debug output"
 msgstr "zapíná výstup ladících informací"
 
-#: ../tools/libertine-container-manager:464
+#: tools/libertine-container-manager:454
 msgid "Create a new Libertine container."
 msgstr "Vytvořte nový Libertine kontejner."
 
-#: ../tools/libertine-container-manager:468
+#: tools/libertine-container-manager:458
 msgid "Container identifier of form ([a-z0-9][a-z0-9+.-]+). Required."
 msgstr ""
 "Identifikátor kontejneru ve formátu ([a-z0-9] [a-z0-9 + .-] +). Požadováno."
 
-#: ../tools/libertine-container-manager:471
+#: tools/libertine-container-manager:461
 msgid "Type of Libertine container to create. Either 'lxd', 'lxc' or 'chroot'."
 msgstr ""
 "Typ kontejneru Libertine, který chcete vytvořit.  Buď „lxd'“, „lxc“ nebo "
 "„chroot“."
 
-#: ../tools/libertine-container-manager:474
+#: tools/libertine-container-manager:464
 msgid "Ubuntu distro series to create."
 msgstr "Série distribuce Ubuntu, se kterou vytvořit."
 
-#: ../tools/libertine-container-manager:477
+#: tools/libertine-container-manager:467
 msgid "User friendly container name."
 msgstr "Uživatelsky přívětivý název kontejneru."
 
-#: ../tools/libertine-container-manager:480
+#: tools/libertine-container-manager:470
 msgid ""
 "Force the installation of the given valid Ubuntu distro even if it is no "
 "longer supported."
 msgstr ""
 "Vynutit instalaci dané platné distribuce Ubuntu, i když už není podporována."
 
-#: ../tools/libertine-container-manager:484
+#: tools/libertine-container-manager:474
 msgid ""
 "Add i386 support to amd64 Libertine containers.  This option has no effect "
 "when the Libertine container is i386."
@@ -335,7 +1165,7 @@ msgstr ""
 "Přidat podporu i386 do kontejnerů libertine amd64. Tato volba nemá žádný "
 "účinek, pokud je Libertine kontejnerem i386."
 
-#: ../tools/libertine-container-manager:488
+#: tools/libertine-container-manager:478
 msgid ""
 "Pass in the user's password when creating an LXC container.  This is "
 "intended for testing only and is very insecure."
@@ -343,33 +1173,28 @@ msgstr ""
 "Při vytváření kontejneru LXC předat heslo uživatele. Určeno pouze pro "
 "testování a je velmi nezabezpečené."
 
-#: ../tools/libertine-container-manager:495
+#: tools/libertine-container-manager:485
 msgid "Destroy any existing environment entirely."
 msgstr "Zcela smazat existující prostředí."
 
-#: ../tools/libertine-container-manager:498
-#: ../tools/libertine-container-manager:516
-#: ../tools/libertine-container-manager:534
-#: ../tools/libertine-container-manager:550
-#: ../tools/libertine-container-manager:560
-#: ../tools/libertine-container-manager:575
-#: ../tools/libertine-container-manager:589
-#: ../tools/libertine-container-manager:601
-#: ../tools/libertine-container-manager:670
-#: ../tools/libertine-container-manager:683
+#: tools/libertine-container-manager:488 tools/libertine-container-manager:506
+#: tools/libertine-container-manager:524 tools/libertine-container-manager:540
+#: tools/libertine-container-manager:550 tools/libertine-container-manager:565
+#: tools/libertine-container-manager:579 tools/libertine-container-manager:591
+#: tools/libertine-container-manager:660 tools/libertine-container-manager:673
 msgid "Container identifier.  Default container is used if omitted."
 msgstr ""
 "Identifikátor kontejneru. Pokud není použit, použije se výchozí kontejner."
 
-#: ../tools/libertine-container-manager:501
+#: tools/libertine-container-manager:491
 msgid "Force destroy.  Forces running containers to stop before destruction."
 msgstr "Vynutit smazání. Vynutí ukončení procesů kontejnerů před likvidací."
 
-#: ../tools/libertine-container-manager:507
+#: tools/libertine-container-manager:497
 msgid "Install a package or packages in the specified Libertine container."
 msgstr "Nainstalovat balíček nebo balíčky do určeného kontejneru Libertine."
 
-#: ../tools/libertine-container-manager:512
+#: tools/libertine-container-manager:502
 msgid ""
 "Name of package or full path to a Debian package. Multiple packages can be "
 "entered, separated by a space. Required."
@@ -377,17 +1202,16 @@ msgstr ""
 "Název balíčku nebo úplný popis umístění Debian balíčku. Lze zadat více "
 "balíčků oddělených mezerou. Požadováno."
 
-#: ../tools/libertine-container-manager:519
-#: ../tools/libertine-container-manager:537
+#: tools/libertine-container-manager:509 tools/libertine-container-manager:527
 msgid "No dialog mode. Use text-based frontend during debconf interactions."
 msgstr ""
 "Žádný dialogový režim. Během interakcí debconf použít textové rozhraní."
 
-#: ../tools/libertine-container-manager:525
+#: tools/libertine-container-manager:515
 msgid "Remove a package in the specified Libertine container."
 msgstr "Odstranit balíček z určeného Libertine kontejneru."
 
-#: ../tools/libertine-container-manager:530
+#: tools/libertine-container-manager:520
 msgid ""
 "Name of package to remove. Multiple packages can be entered, separated by a "
 "space. Required."
@@ -395,7 +1219,7 @@ msgstr ""
 "Název balíčku, který má být odebrán. Lze zadat více balíčků oddělených "
 "mezerou. Požadováno."
 
-#: ../tools/libertine-container-manager:543
+#: tools/libertine-container-manager:533
 msgid ""
 "Search for packages based on the search string in the specified Libertine "
 "container."
@@ -403,11 +1227,11 @@ msgstr ""
 "Vyhledat balíčky na základě vyhledávacího řetězce v daném Libertine "
 "kontejneru."
 
-#: ../tools/libertine-container-manager:547
+#: tools/libertine-container-manager:537
 msgid "String to search for in the package cache. Required."
 msgstr "Řetězec, který hledat v mezipaměti balíčků. Požadováno."
 
-#: ../tools/libertine-container-manager:556
+#: tools/libertine-container-manager:546
 msgid ""
 "Update the packages in the Libertine container.  Also updates the "
 "container's locale and installs necessary language packs if the host's "
@@ -417,35 +1241,35 @@ msgstr ""
 "prostředí kontejneru a nainstaluje potřebné jazykové balíčky, pokud se "
 "národní prostředí hostitele změnilo."
 
-#: ../tools/libertine-container-manager:566
+#: tools/libertine-container-manager:556
 msgid "List all Libertine containers."
 msgstr "Seznam všech Libertine kontejnerů."
 
-#: ../tools/libertine-container-manager:572
+#: tools/libertine-container-manager:562
 msgid "List available app launchers in a container."
 msgstr "Vypsat dostupné spouštěče aplikací v kontejneru."
 
-#: ../tools/libertine-container-manager:579
+#: tools/libertine-container-manager:569
 msgid "use JSON output format."
 msgstr "použít výstupní formát JSON."
 
-#: ../tools/libertine-container-manager:592
+#: tools/libertine-container-manager:582
 msgid "The command to run in the specified container."
 msgstr "Příkaz, který se má spustit v daném kontejneru."
 
-#: ../tools/libertine-container-manager:598
+#: tools/libertine-container-manager:588
 msgid "Configure various options in the specified Libertine container."
 msgstr "Nastavit různé možnosti v daném Libertine kontejneru."
 
-#: ../tools/libertine-container-manager:602
+#: tools/libertine-container-manager:592
 msgid "Multiarch support"
 msgstr "Podpora multiarch"
 
-#: ../tools/libertine-container-manager:603
+#: tools/libertine-container-manager:593
 msgid "Enable or disable multiarch support for a container."
 msgstr "Povolit nebo zakázat podporu multiarch v kontejneru."
 
-#: ../tools/libertine-container-manager:607
+#: tools/libertine-container-manager:597
 msgid ""
 "Enables or disables i386 multiarch support for amd64 Libertine containers. "
 "This option has no effect when the Libertine container is i386."
@@ -454,31 +1278,31 @@ msgstr ""
 "kontejnery. Tato volba nemá žádný účinek, pokud je Libertine kontejnerem "
 "i386."
 
-#: ../tools/libertine-container-manager:611
+#: tools/libertine-container-manager:601
 msgid "Additional archive support"
 msgstr "Další podpora archivu"
 
-#: ../tools/libertine-container-manager:612
+#: tools/libertine-container-manager:602
 msgid "Add or delete an additional archive (PPA)."
 msgstr "Přidat nebo odstranit dodatečný archiv (PPA)."
 
-#: ../tools/libertine-container-manager:616
+#: tools/libertine-container-manager:606
 msgid "Adds or removes an archive (PPA) in the specified Libertine container."
 msgstr "Přidá nebo odebere archiv (PPA) z daného Libertine kontejneru."
 
-#: ../tools/libertine-container-manager:619
+#: tools/libertine-container-manager:609
 msgid "Archive name"
 msgstr "Název archivu"
 
-#: ../tools/libertine-container-manager:620
+#: tools/libertine-container-manager:610
 msgid "Archive name to be added or removed."
 msgstr "Název archivu, který chcete přidat nebo odebrat."
 
-#: ../tools/libertine-container-manager:623
+#: tools/libertine-container-manager:613
 msgid "Public key file"
 msgstr "Soubor s veřejným klíčem"
 
-#: ../tools/libertine-container-manager:624
+#: tools/libertine-container-manager:614
 msgid ""
 "File containing the key used to sign the given archive. Useful for third-"
 "party or private archives."
@@ -486,37 +1310,32 @@ msgstr ""
 "Soubor obsahující klíč použitý k podepsání daného archivu. Užitečné pro "
 "archivy třetích stran nebo soukromé archivy."
 
-#: ../tools/libertine-container-manager:627
-#: ../qml/common/ManageContainer.qml:108
-msgid "Additional bind-mounts"
-msgstr "Dodatečné bind-mounts složky"
-
-#: ../tools/libertine-container-manager:628
+#: tools/libertine-container-manager:618
 msgid "Add or delete an additional bind-mount."
 msgstr "Přidat nebo odstranit dodatečné bind-mounts složky."
 
-#: ../tools/libertine-container-manager:632
+#: tools/libertine-container-manager:622
 msgid "Adds or removes a bind-mount in the specified Libertine container."
 msgstr "Přidá nebo odebere bind-mount složky v určeném kontejneru Libertine."
 
-#: ../tools/libertine-container-manager:635
+#: tools/libertine-container-manager:625
 msgid "Mount path"
 msgstr "Popis umístění pro připojení"
 
-#: ../tools/libertine-container-manager:636
+#: tools/libertine-container-manager:626
 msgid "The absolute host path to bind-mount."
 msgstr "Úplný popis umístění hostitel k bind-mount složce."
 
-#: ../tools/libertine-container-manager:638
+#: tools/libertine-container-manager:628
 msgid "Freeze container support"
 msgstr "Podpora zmrazení kontejneru"
 
-#: ../tools/libertine-container-manager:639
+#: tools/libertine-container-manager:629
 msgid "Enable or disable freezing LXC/LXD containers when not in use."
 msgstr ""
 "Povolit nebo zakázat zmrazení kontejnerů LXC / LXD, pokud se nepoužívají."
 
-#: ../tools/libertine-container-manager:643
+#: tools/libertine-container-manager:633
 msgid ""
 "Enables or disables freezing of LXC/LXD containers when not in use. When "
 "disabled, the container will stop."
@@ -524,19 +1343,19 @@ msgstr ""
 "Povolí nebo zakáže zmrazení kontejnerů LXC / LXD, pokud se nepoužívají.  "
 "Pokud je zakázáno, kontejner se zastaví."
 
-#: ../tools/libertine-container-manager:666
+#: tools/libertine-container-manager:656
 msgid "Set the default container."
 msgstr "Nastavit výchozí kontejner."
 
-#: ../tools/libertine-container-manager:669
+#: tools/libertine-container-manager:659
 msgid "Container id"
 msgstr "Identif. kontejneru"
 
-#: ../tools/libertine-container-manager:673
+#: tools/libertine-container-manager:663
 msgid "Clear the default container."
 msgstr "Zrušit výchozí kontejner."
 
-#: ../tools/libertine-container-manager:679
+#: tools/libertine-container-manager:669
 msgid ""
 "Restart a frozen Libertine container.  This only works on LXC and LXD type "
 "containers."
@@ -544,46 +1363,51 @@ msgstr ""
 "Restartovat zmrazený Libertine kontejner. Funguje pouze na kontejnerech typu "
 "LXC a LXD."
 
-#: ../tools/libertine-launch:30
+#: tools/libertine-container-manager:680
+#, python-brace-format
+msgid "Please do not run '{program_name}' using sudo"
+msgstr "Nespouštějte „{program_name}“ pomocí sudo"
+
+#: tools/libertine-launch:30
 #, python-brace-format
 msgid "No container with id '{container_id}'"
 msgstr "Žádný kontejner s identifikátorem „{container_id}“"
 
-#: ../tools/libertine-shell:41
+#: tools/libertine-shell:41
 msgid "Launch an SSH session within a lxc/lxd Libertine container"
 msgstr "Spusťte SSH relaci v rámci Libertine lxc/lxd kontejneru"
 
-#: ../tools/libertine-shell:43
+#: tools/libertine-shell:43
 msgid "Container identifier"
 msgstr "Identifikátor kontejneru"
 
-#: ../tools/libertine-shell:45
+#: tools/libertine-shell:45
 msgid "Container username"
 msgstr "Uživatelské jméno kontejneru"
 
-#: ../tools/libertine-shell:47
+#: tools/libertine-shell:47
 msgid "SSH key to be used"
 msgstr "Použít SSH klíč"
 
-#: ../tools/libertine-shell:50
+#: tools/libertine-shell:50
 msgid "Assume yes to all prompts"
 msgstr "Předpokládat ano u všech výzev"
 
-#: ../tools/libertine-shell:72
+#: tools/libertine-shell:72
 msgid "Identity file not found at '{}'. Leave blank for default."
 msgstr ""
 "Soubor s identitou nebyl v „{}“ nelezen.  Jako výchozí ponechte prázdné."
 
-#: ../tools/libertine-shell:78
+#: tools/libertine-shell:78
 msgid "Corresponding public key not found for '{}'."
 msgstr "Pro „{}“ nebyl nalezen odpovídající veřejný klíč."
 
-#: ../tools/libertine-shell:111
+#: tools/libertine-shell:111
 msgid "Configured identity file or public key matching '{}' do not exist."
 msgstr ""
 "Nastavený soubor s identitou nebo veřejný klíč odpovídající „{}“ neexistuje."
 
-#: ../tools/libertine-shell:139
+#: tools/libertine-shell:139
 msgid ""
 "It looks like no SSH keys are set up. Please generate a key and try again. "
 "You can use the following command to generate an appropriate key:\n"
@@ -593,7 +1417,7 @@ msgstr ""
 "znovu. K vytvoření můžete použít následující příkaz:\n"
 " ssh-keygen -t rsa -b 4096 -C 'vas_email@example.com'"
 
-#: ../tools/libertine-shell:160
+#: tools/libertine-shell:160
 msgid ""
 "Always use '{}' as identity file and username '{}' when connecting to '{}'? "
 "[Yn]"
@@ -601,21 +1425,21 @@ msgstr ""
 "Pro připojení k „{}“ vždy použít „{}“ jako soubor identity a uživatelské "
 "jméno „{}“?  [Yn]"
 
-#: ../tools/libertine-shell:163
+#: tools/libertine-shell:163
 msgid "Always use '{}' as identity file when connecting to '{}'? [Yn]"
 msgstr "Pro připojení k „{}“ vždy použít „{}“ jako soubor identity?  [Yn]"
 
-#: ../tools/libertine-shell:165 ../tools/libertine-shell:209
-#: ../tools/libertine-shell:243
+#: tools/libertine-shell:165 tools/libertine-shell:209
+#: tools/libertine-shell:243
 msgid "Y"
 msgstr "Y"
 
-#: ../tools/libertine-shell:165 ../tools/libertine-shell:209
-#: ../tools/libertine-shell:243
+#: tools/libertine-shell:165 tools/libertine-shell:209
+#: tools/libertine-shell:243
 msgid "y"
 msgstr "y"
 
-#: ../tools/libertine-shell:190
+#: tools/libertine-shell:190
 msgid ""
 "No sshd found. You can install openssh with the following command:\n"
 "\tapt install openssh-client"
@@ -624,7 +1448,7 @@ msgstr ""
 "nainstalovat pomocí následujícího příkazu:\n"
 " apt install openssh-client"
 
-#: ../tools/libertine-shell:197
+#: tools/libertine-shell:197
 msgid ""
 "'{}' is a '{}' container. Only 'lxd' or 'lxc' containers are able to use "
 "this tool."
@@ -632,503 +1456,58 @@ msgstr ""
 "„{}“ je kontejner „{}“.  Tento nástroj mohou používat pouze kontejnery „lxd“ "
 "nebo „lxc“."
 
-#: ../tools/libertine-shell:208
+#: tools/libertine-shell:208
 msgid "openssh-server not detected in container '{}'. Install now? [Yn]"
 msgstr ""
 "v kontejneru „{}“ nebyl zjištěn openssh-server. Nainstalovat nyní?  [Yn]"
 
-#: ../tools/libertine-shell:214
+#: tools/libertine-shell:214
 msgid "Failed to install openssh-server"
 msgstr "Instalace openssh-server se nezdařila"
 
-#: ../tools/libertine-shell:220 ../tools/libertine-shell:227
+#: tools/libertine-shell:220 tools/libertine-shell:227
 msgid "Unable to get IP address for '{}'"
 msgstr "Nedaří se získat IP adresu pro „{}“"
 
-#: ../tools/libertine-shell:242
+#: tools/libertine-shell:242
 msgid "OK to add public key '{}' to container '{}'? [Yn]"
 msgstr "OK, chcete-li přidat veřejný klíč „{}“ do kontejneru „{}“?  [Yn]"
 
-#: ../tools/libertine-shell:244
+#: tools/libertine-shell:244
 msgid "Public key must be added to container to continue."
 msgstr "Chcete-li pokračovat, je třeba do kontejneru přidat veřejný klíč."
 
-#: ../tools/libertine-shell:248
+#: tools/libertine-shell:248
 msgid "Failed to add public key to container's authorized keys."
 msgstr "Nepodařilo se přidat veřejný klíč kontejneru mezi pověřené klíče."
 
-#: ../qml/common/AddExtraArchiveView.qml:27
-msgid "Add Archive"
-msgstr "Přidat složku"
-
-#: ../qml/common/AddExtraArchiveView.qml:44
-msgid "New archive identifier, e.g."
-msgstr "Nový identifikátor složky, např."
-
-#: ../qml/common/AddExtraArchiveView.qml:52
-msgid ""
-"multiverse\n"
-"ppa:user/repository\n"
-"deb http://myserver/repo stable repo"
+#: tools/libertined:33
+msgid "Libertine Store service"
 msgstr ""
-"multiverse\n"
-"ppa:uživatel/repositář\n"
-"deb http://myserver/repo stable repo"
 
-#: ../qml/common/AddExtraArchiveView.qml:75
-msgid "(Optional) Public signing key for archive"
-msgstr "(Volitelné) Veřejný podpisový klíč pro složku"
-
-#: ../qml/common/AddExtraArchiveView.qml:92
-msgid "Add"
-msgstr "Přidat"
-
-#: ../qml/common/ContainerEditView.qml:30
-msgid "%1 - All Apps"
-msgstr "%1 - Všechny aplikace"
-
-#: ../qml/common/ContainerEditView.qml:49
-#: ../qml/common/ContainerEditView.qml:133
-msgid "Install new package"
-msgstr "Instalovat nový balíček"
-
-#: ../qml/common/ContainerEditView.qml:50
-msgid "Enter exact package name or full path to a Debian package file"
-msgstr "Zadejte přesný název balíčku nebo přesnou cestu k Debian"
-
-#: ../qml/common/ContainerEditView.qml:60
-msgid "Package name or Debian package path"
-msgstr "Název balíčku anebo relativní cesta  k balíčku"
-
-#: ../qml/common/ContainerEditView.qml:70
-#: ../qml/common/ContainerEditView.qml:122
-#: ../qml/common/ContainerEditView.qml:164
-#: ../qml/common/ContainerOptionsDialog.qml:80
-#: ../qml/common/SearchPackagesDialog.qml:45
-msgid "Cancel"
-msgstr "Zrušit"
-
-#: ../qml/common/ContainerEditView.qml:77
-msgid "Install"
-msgstr "Instalovat"
-
-#: ../qml/common/ContainerEditView.qml:87
-msgid ""
-"The %1 package is already installed. Please try a different package name."
-msgstr "Balíček %1 je již nainstalován. Zkuste balíček s jiným názvem."
-
-#: ../qml/common/ContainerEditView.qml:104
-msgid "Container Actions"
-msgstr "Akce kontejneru"
-
-#: ../qml/common/ContainerEditView.qml:107
-msgid "Manage Container"
-msgstr "Spravovat kontejner"
-
-#: ../qml/common/ContainerEditView.qml:115
-msgid "Container Information"
-msgstr "Údaje o kontejneru"
-
-#: ../qml/common/ContainerEditView.qml:134
-msgid "Choose a package installation method"
-msgstr "Vyberte způsob instalace balíčku"
-
-#: ../qml/common/ContainerEditView.qml:138
-msgid "Enter package name or Debian file"
-msgstr "Zadejte název balíčku nebo soubor Debian"
-
-#: ../qml/common/ContainerEditView.qml:147
-msgid "Choose Debian package to install"
-msgstr "Vyberte Debian balíček k instalaci"
-
-#: ../qml/common/ContainerEditView.qml:156
-msgid "Search archives for a package"
-msgstr "Hledat balíček ve složkách"
-
-#: ../qml/common/ContainerEditView.qml:241 ../qml/common/ContainersList.qml:67
-#: ../qml/common/ExtraArchivesView.qml:68
-msgid "installing"
-msgstr "instaluji"
-
-#: ../qml/common/ContainerEditView.qml:242 ../qml/common/ContainersList.qml:68
-#: ../qml/common/ExtraArchivesView.qml:69
-msgid "removing"
-msgstr "odstraňuji"
-
-#: ../qml/common/ContainerEditView.qml:254 ../qml/common/ContainersList.qml:81
-msgid "delete"
-msgstr "Odstranit"
-
-#: ../qml/common/ContainerEditView.qml:255
-msgid "Remove Package"
-msgstr "Odstranit balíček"
-
-#: ../qml/common/ContainerEditView.qml:266 ../qml/common/ContainersList.qml:96
-msgid "info"
-msgstr "Info"
-
-#: ../qml/common/ContainerEditView.qml:267
-msgid "Package Info"
-msgstr "Údaje o balíčku"
-
-#: ../qml/common/ContainerEditView.qml:284
-msgid "No packages are installed"
-msgstr "Žádný balíček nainstalován"
-
-#: ../qml/common/ContainerInfoView.qml:30
-msgid "Container Info: %1"
-msgstr "Údaje o kontejneru: %1"
-
-#: ../qml/common/ContainerInfoView.qml:58
-msgid "ID"
-msgstr "ID"
-
-#: ../qml/common/ContainerInfoView.qml:66
-msgid "Name"
-msgstr "Název"
-
-#: ../qml/common/ContainerInfoView.qml:74
-msgid "Distribution"
-msgstr "Distribuce"
-
-#: ../qml/common/ContainerInfoView.qml:82
-msgid "Status"
-msgstr "Stav"
-
-#: ../qml/common/ContainerInfoView.qml:92
-msgid "Hide"
-msgstr "Skrýt"
-
-#: ../qml/common/ContainerInfoView.qml:92
-msgid "Show"
-msgstr "Ukázat"
-
-#: ../qml/common/ContainerInfoView.qml:93 ../qml/common/PackageInfoView.qml:74
-msgid "None"
-msgstr "Žádný"
-
-#: ../qml/common/ContainerInfoView.qml:99 ../qml/common/PackageInfoView.qml:80
-msgid "Operation details"
-msgstr "Detaily operace"
-
-#: ../qml/common/ContainerInfoView.qml:159
-#: ../qml/common/PackageInfoView.qml:102
-msgid "removed"
-msgstr "odstraněno"
-
-#: ../qml/common/ContainerOptionsDialog.qml:27
-msgid "Container Options"
-msgstr "Možnosti kontejneru"
-
-#: ../qml/common/ContainerOptionsDialog.qml:28
-msgid "Configure options for container creation."
-msgstr "Nastavit varianty k vytvoření kontejneru."
-
-#: ../qml/common/ContainerOptionsDialog.qml:41
-#: ../qml/common/ManageContainer.qml:71
-msgid "i386 multiarch support"
-msgstr "Podpora i386 multiarch"
-
-#: ../qml/common/ContainerOptionsDialog.qml:51
-msgid "Enter a name for the container or leave blank for default name:"
+#: tools/libertined:57
+msgid "shutting service down"
 msgstr ""
-"Zadejte název kontejneru anebo ponechte pole prázdné pro přednastavený název:"
 
-#: ../qml/common/ContainerOptionsDialog.qml:57
-msgid "container name"
-msgstr "název kontejneru"
-
-#: ../qml/common/ContainerOptionsDialog.qml:71
-msgid "password"
-msgstr "heslo"
-
-#: ../qml/common/ContainerOptionsDialog.qml:87
-msgid "OK"
-msgstr "Přijmout"
-
-#: ../qml/common/ContainersList.qml:43 ../qml/common/ContainersList.qml:170
-msgid "Container Unavailable"
-msgstr "Kontejner není k dispozici"
-
-#: ../qml/common/ContainersList.qml:43
-msgid "Container is being destroyed and is no longer editable."
-msgstr "Kontejner se ničí a již jej nelze upravovat."
-
-#: ../qml/common/ContainersList.qml:69
-msgid "installing packages"
-msgstr "instalace balíčků"
-
-#: ../qml/common/ContainersList.qml:70
-msgid "removing packages"
-msgstr "odebírání balíčků"
-
-#: ../qml/common/ContainersList.qml:71 ../qml/common/ContainersList.qml:108
-#: ../qml/common/ManageContainer.qml:131 ../qml/common/ManageContainer.qml:189
-msgid "updating"
-msgstr "aktualizuji"
-
-#: ../qml/common/ContainersList.qml:82
-msgid "Delete Container"
-msgstr "Odstranit kontejner"
-
-#: ../qml/common/ContainersList.qml:97
-msgid "Container Info"
-msgstr "Údaje o kontejneru"
-
-#: ../qml/common/ContainersList.qml:105
-msgid "edit"
-msgstr "editovat"
-
-#: ../qml/common/ContainersList.qml:106
-msgid "Container Apps"
-msgstr "Aplikace containeru"
-
-#: ../qml/common/ContainersList.qml:107 ../qml/common/ManageContainer.qml:193
-msgid "ready"
-msgstr "hotovo"
-
-#: ../qml/common/ContainersList.qml:131
-msgid "Welcome to the Ubuntu Classic Application Manager."
-msgstr "Vítejte ve správci původních Ubuntu aplikací."
-
-#: ../qml/common/ContainersList.qml:139
-msgid ""
-"You do not have Classic Application Support configured at this time. "
-"Downloading and setting up the required environment may take some time and "
-"network bandwidth."
+#: tools/libertined:68
+msgid "Initializing libertined..."
 msgstr ""
-"Dosud nemáte nastavenu podporu pro klasické aplikace.  Stažení a nastavení "
-"příslušného prostředí chvilku potrvá a vyžaduje internetové široko-pásmové "
-"připojení."
 
-#: ../qml/common/ContainersList.qml:146
-msgid "Get started"
-msgstr "Začínáme"
-
-#: ../qml/common/ContainersList.qml:171
-msgid ""
-"This container has been destroyed and is no longer valid. You have been "
-"returned to the containers overview."
+#: tools/libertined:76
+msgid "service is already running"
 msgstr ""
-"Tento kontejner byl zničen a již není platný. Byli jste vráceni do přehledu "
-"kontejnerů."
 
-#: ../qml/common/DebianPackagePicker.qml:28
-msgid "Available Debian Packages to Install"
-msgstr "Jsou k dispozici Debian balíčky k instalaci"
-
-#: ../qml/common/DebianPackagePicker.qml:71 ../qml/common/SearchResults.qml:63
-msgid "Install Package"
-msgstr "Instalovat balíček"
-
-#: ../qml/common/DebianPackagePicker.qml:88
-msgid "No Debian packages available"
-msgstr "Nedostupné Debian balíčky"
-
-#: ../qml/common/ExtraArchivesView.qml:28
-msgid "Additional Archives"
-msgstr "Další archivy"
-
-#: ../qml/common/ExtraArchivesView.qml:32
-#: ../qml/common/ExtraBindMountsView.qml:28
-msgid "add"
-msgstr "přidat"
-
-#: ../qml/common/ExtraArchivesView.qml:33
-msgid "Add a new archive"
-msgstr "Přidat novou složku"
-
-#: ../qml/common/ExtraArchivesView.qml:76
-#: ../qml/common/ExtraBindMountsView.qml:64
-msgid "remove"
-msgstr "odstranit"
-
-#: ../qml/common/ExtraArchivesView.qml:77
-msgid "Remove extra archive"
-msgstr "Odstranit dodatečnou složku"
-
-#: ../qml/common/ExtraArchivesView.qml:94
-msgid "No additional archives and PPA's have been added"
-msgstr "Nebyly přidány žádné dodatečné složky ani PPA"
-
-#: ../qml/common/ExtraBindMountsView.qml:24
-msgid "Mapped Directories"
-msgstr "Mapované adresáře"
-
-#: ../qml/common/ExtraBindMountsView.qml:29
-msgid "Add a new bind-mount"
-msgstr "Přidejte nové připojení vazby"
-
-#: ../qml/common/ExtraBindMountsView.qml:65
-msgid "Remove mapped directory"
-msgstr "Odebrat namapovaný adresář"
-
-#: ../qml/common/ExtraBindMountsView.qml:82
-msgid ""
-"No custom bind-mounts have been added to this container.\n"
-"Adding a directory here will allow you to modify its contents within this "
-"container."
+#: tools/libertined:84
+msgid "libertined ready"
 msgstr ""
-"Do tohoto kontejneru nebyly přidány žádné vlastní vazby.\n"
-" Pokud sem přidáte adresář, budete moci upravit jeho obsah v tomto "
-"kontejneru."
 
-#: ../qml/common/GenericErrorDialog.qml:39
-msgid "Dismiss"
-msgstr "Zamítnout"
-
-#: ../qml/common/GenericErrorDialog.qml:45
-msgid "Copy to Clipboard"
-msgstr "Zkopírovat do schránky"
-
-#: ../qml/common/ManageContainer.qml:29
-msgid "Manage %1"
-msgstr "Spravovat 1%"
-
-#: ../qml/common/ManageContainer.qml:95
-msgid "Freeze on stop"
-msgstr "Zastavit při zastavení"
-
-#: ../qml/common/ManageContainer.qml:99
-msgid "Additional archives and PPAs"
-msgstr "Další archivy a PPA"
-
-#: ../qml/common/ManageContainer.qml:119
-msgid "Update…"
-msgstr "Aktualizovat…"
-
-#: ../qml/common/ManageContainer.qml:134
-msgid "Update container"
-msgstr "Aktualizovat kontejner"
-
-#: ../qml/common/ManageContainer.qml:152
-msgid "Default container"
-msgstr "Výchozí kontejner"
-
-#: ../qml/common/PackageExistsDialog.qml:28
-msgid "The %1 package is already installed."
-msgstr "Balíček %1 je již nainstalován."
-
-#: ../qml/common/PackageExistsDialog.qml:29
-msgid "Search again or return to search results."
-msgstr "Vyhledat znovu nebo se vrátit zpět k vyhledaným výsledkům."
-
-#: ../qml/common/PackageExistsDialog.qml:33
-msgid "Search again"
-msgstr "Vyhledat znovu"
-
-#: ../qml/common/PackageExistsDialog.qml:43
-msgid "Return to search results"
-msgstr "Zpět k vyhledaným výsledkům"
-
-#: ../qml/common/PackageInfoView.qml:30
-msgid "%1 - %2"
-msgstr "%1 - %2"
-
-#: ../qml/common/PackageInfoView.qml:35
-msgid "Obtaining package version…"
-msgstr "Získávám verzi balíčku…"
-
-#: ../qml/common/PackageInfoView.qml:55
-msgid "Package version"
-msgstr "Verze balíčku"
-
-#: ../qml/common/PackageInfoView.qml:63
-msgid "Install status"
-msgstr "Stav instalace"
-
-#: ../qml/common/PackageInfoView.qml:73
-msgid "View"
-msgstr "Přehled"
-
-#: ../qml/common/PackageInfoView.qml:113
-msgid "Unknown"
-msgstr "Neznámé"
-
-#: ../qml/common/SearchPackagesDialog.qml:26
-msgid "Search for a package"
-msgstr "Vyhledat balíček"
-
-#: ../qml/common/SearchPackagesDialog.qml:27
-msgid "Search for a package in the archives by name"
-msgstr "Vyhledat balíček v archivech podle názvu"
-
-#: ../qml/common/SearchPackagesDialog.qml:35
-#: ../qml/common/SearchPackagesDialog.qml:54
-#: ../qml/common/SearchResultsView.qml:34
-msgid "Search"
-msgstr "Hledat"
-
-#: ../qml/common/SearchResultsView.qml:30
-msgid "Package Search Results"
-msgstr "Výsledky vyhledání balíčku"
-
-#: ../qml/common/SearchResultsView.qml:35
-msgid "Search for packages"
-msgstr "Hledat balíčky"
-
-#: ../qml/common/SearchResultsView.qml:54
-msgid "No Search Results Found"
-msgstr "Žádné výsledky hledání"
-
-#: ../qml/common/SearchResultsView.qml:59
-msgid "Search Again"
-msgstr "Hledat znovu"
-
-#: ../qml/common/SearchResultsView.qml:69
-msgid "Return to Apps Page"
-msgstr "Zpět na stránku aplikací"
-
-#: ../qml/common/SearchResultsView.qml:98
-msgid "Searching for packages…"
-msgstr "Vyhledáváni balíčků…"
-
-#: ../qml/gui/ContainersView.qml:35
-msgid "My Containers"
-msgstr "Mé containery"
-
-#: ../qml/plugin/MainSettingsPage.qml:30
-msgid "Manage Libertine Containers"
-msgstr "Spravovat Libertine kontejnery"
-
-#~ msgid "new"
-#~ msgstr "nový"
+#: tools/libertined:89
+#, python-brace-format
+msgid "Unexpected exception occurred: '{error}'"
+msgstr ""
 
 #~ msgid "failed"
 #~ msgstr "selhala"
-
-#~ msgid "installed"
-#~ msgstr "instalováno"
-
-#~ msgid "%1 failed to start"
-#~ msgstr "%1 spuštění selhalo"
-
-#~ msgid "Installation of package %1 failed"
-#~ msgstr "Instalace balíčku %1 selhaha"
-
-#~ msgid "Removal of package %1 failed"
-#~ msgstr "Odstranění balíčku %1 selhalo"
-
-#~ msgid "Searching for query %1 failed"
-#~ msgstr "Zadané vyhledání %1 selhalo"
-
-#~ msgid "Updating container %1 failed"
-#~ msgstr "Aktualizace kontejneru %1 selhala"
-
-#~ msgid "Creating container %1 failed"
-#~ msgstr "Vytvoření kontejneru %1 selhalo"
-
-#~ msgid "Destroying container %1 failed"
-#~ msgstr "Odstranění kontejneru %1 selhalo"
-
-#~ msgid "Running command %1 failed"
-#~ msgstr "Spuštění příkazu %1 selhalo"
-
-#~ msgid "Attempt to configure container %1 failed"
-#~ msgstr "Pokus o nastavení kontejneru %1 selhal"
-
-#~ msgid "Attempt to set container as default failed"
-#~ msgstr "Pokus o nastavení containeru jako výchozí selhal"
 
 #~ msgid "Search archives for packages"
 #~ msgstr "Hledat balíčky v adresářích"
