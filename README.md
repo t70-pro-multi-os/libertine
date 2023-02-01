@@ -1,9 +1,9 @@
 # Libertine
 
-An app managing support for legacy Ubuntu applications in a Snappy Personal
+An app managing support for X11 applications in a snappy personal
 environment.
 
-Legacy application support is performed through containers which provide a
+Classical X11 application support is performed through containers which provide a
 sandboxed chroot-style environment that supports DEB packages and an X11 socket.
 One or more of these environments can be configured, and each environment can
 container one or more installed applications.
