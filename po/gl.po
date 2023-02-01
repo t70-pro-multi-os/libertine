@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-01-31 22:31+0000\n"
+"POT-Creation-Date: 2023-02-01 11:13+0000\n"
 "PO-Revision-Date: 2021-05-20 01:09+0000\n"
 "Last-Translator: Davidrebolomaga <davidre345@hotmail.com>\n"
 "Language-Team: Galician <https://translate.ubports.com/projects/ubports/"
@@ -154,7 +154,7 @@ msgid "unknown"
 msgstr ""
 
 #: python/libertine/ChrootContainer.py:93 python/libertine/LxcContainer.py:319
-#: tools/libertine-container-manager:116
+#: tools/libertine-container-manager.in:119
 msgid "Failed to create container"
 msgstr "Fallou ao crear o recipiente"
 
@@ -187,12 +187,12 @@ msgid "executable bwrap not found"
 msgstr ""
 
 #: python/libertine/ContainerControlClient.py:41
-msgid "Libertine service libraries not installed."
+msgid "Libraries required by the the \"libertine\" service are not installed."
 msgstr ""
 
 #: python/libertine/ContainerControlClient.py:43
 #, python-brace-format
-msgid "Exception raised while discovering d-bus service: {error}"
+msgid "Exception raised while discovering D-Bus service: {error}"
 msgstr ""
 
 #: python/libertine/ContainersConfig.py:252
@@ -506,7 +506,7 @@ msgstr "O recipiente do aplicativo '{application_name}'non é válida."
 msgid "Using AptCache not currently supported in snap environment"
 msgstr "O uso do AptCache non é actualmente compatible no ambiente snap"
 
-#: python/libertine/utils.py:170
+#: python/libertine/utils.py.in:170
 #, python-brace-format
 msgid "Exception caught while setting session dbus address: {error}"
 msgstr ""
@@ -695,7 +695,7 @@ msgid "container name"
 msgstr "Nome do recipiente"
 
 #: qml/common/ContainerOptionsDialog.qml:64
-#: tools/libertine-container-manager:98
+#: tools/libertine-container-manager.in:101
 msgid ""
 "Enter password for your user in the Libertine container or leave blank for "
 "no password:"
@@ -849,7 +849,7 @@ msgstr "Conxelar o soporte ao recipiente"
 msgid "Additional archives and PPAs"
 msgstr "Soporte de arquivos engadidos"
 
-#: qml/common/ManageContainer.qml:108 tools/libertine-container-manager:617
+#: qml/common/ManageContainer.qml:108 tools/libertine-container-manager.in:620
 msgid "Additional bind-mounts"
 msgstr "Montaxes de ligazón engadidos"
 
@@ -960,7 +960,7 @@ msgstr "ID do recipiente"
 msgid "Manage Libertine Containers"
 msgstr "Listar todos os recipientes Libertine."
 
-#: tools/libertine-container-manager:43 tools/libertine-launch:38
+#: tools/libertine-container-manager.in:46 tools/libertine-launch.in:42
 #, python-brace-format
 msgid ""
 "Backend for container '{id}' not installed. Install 'python3-libertine-"
@@ -969,17 +969,17 @@ msgstr ""
 "A infra-estrutura do recipiente{id}' non está instalada. Instale 'python3-"
 "libertine- {type}' e inténteo de novo."
 
-#: tools/libertine-container-manager:59
+#: tools/libertine-container-manager.in:62
 #, python-brace-format
 msgid "Invalid distro {distro}"
 msgstr "Distro inválida {distro}"
 
-#: tools/libertine-container-manager:63
+#: tools/libertine-container-manager.in:66
 #, python-brace-format
 msgid "Container id '{container_id}' is already used."
 msgstr "O id do recipiente '{container_id}' xa está a ser usado."
 
-#: tools/libertine-container-manager:66
+#: tools/libertine-container-manager.in:69
 #, python-brace-format
 msgid ""
 "Container id '{container_id}' invalid. ID must be of form ([a-z0-9][a-"
@@ -988,7 +988,7 @@ msgstr ""
 "O id do recipiente '{container_id}' é inválido. O ID debe ter a forma ([a-"
 "z0-9] [a-z0-9 + .-] +)."
 
-#: tools/libertine-container-manager:75
+#: tools/libertine-container-manager.in:78
 #, python-brace-format
 msgid ""
 "System kernel does not support {container_type} type containers. Please "
@@ -997,7 +997,7 @@ msgstr ""
 "Kernel do sistema non soporta o tipo de recipientes {container_type}. Por "
 "favor, use chroot ou omita a opción -t."
 
-#: tools/libertine-container-manager:86
+#: tools/libertine-container-manager.in:89
 #, python-brace-format
 msgid ""
 "The container distribution needs to match the host distribution for chroot "
@@ -1008,34 +1008,34 @@ msgstr ""
 "anfitrión para recipientes baseados en chroot. Por favor, use "
 "'{host_distro}' ou omita a opción -d / --distro."
 
-#: tools/libertine-container-manager:123
+#: tools/libertine-container-manager.in:126
 #, python-brace-format
 msgid "Failed to create container: '{error}'"
 msgstr "Fallou ao crear o recipiente: '{error}'"
 
-#: tools/libertine-container-manager:165
+#: tools/libertine-container-manager.in:168
 #, python-brace-format
 msgid "{package_name} does not exist."
 msgstr "{package_name} non existe."
 
-#: tools/libertine-container-manager:173
+#: tools/libertine-container-manager.in:176
 #, python-brace-format
 msgid "Package '{package_name}' is already installed."
 msgstr "O paquete {package_name} xa está instalado."
 
-#: tools/libertine-container-manager:181
+#: tools/libertine-container-manager.in:184
 #, python-brace-format
 msgid ""
 "Package '{package_name}' failed to install in container '{container_id}'"
 msgstr ""
 "O paquete '{package_name}' non foi instalado no recipiente '{container_id}'"
 
-#: tools/libertine-container-manager:216
+#: tools/libertine-container-manager.in:219
 #, python-brace-format
 msgid "Package '{package_name}' is not installed."
 msgstr "O paquete '{package_name}' non está instalado."
 
-#: tools/libertine-container-manager:221
+#: tools/libertine-container-manager.in:224
 #, python-brace-format
 msgid ""
 "Package '{package_name}' failed to be removed from container '{container_id}'"
@@ -1043,7 +1043,7 @@ msgstr ""
 "O paquete '{package_name}' non se puido eliminar do recipiente "
 "'{container_id}'"
 
-#: tools/libertine-container-manager:234
+#: tools/libertine-container-manager.in:237
 #, python-brace-format
 msgid ""
 "Search for '{query_string}' in container '{container_id}' exited with non-"
@@ -1052,34 +1052,34 @@ msgstr ""
 "A busca por '{query_string}' no recipiente '{container_id}' saiu con status "
 "diferente de cero"
 
-#: tools/libertine-container-manager:293
+#: tools/libertine-container-manager.in:296
 #, python-brace-format
 msgid "i386 multiarch support is already {enabled_or_disabled}"
 msgstr "O soporte a multiarch do i386 xa está {enabled_or_disabled}"
 
-#: tools/libertine-container-manager:303
+#: tools/libertine-container-manager.in:306
 msgid ""
 "Configure archive called with no archive name. See configure --help for "
 "usage."
 msgstr ""
 "Configure o arquivo chamado sen nome. Vexa configurar --axudar para uso."
 
-#: tools/libertine-container-manager:311
+#: tools/libertine-container-manager.in:314
 #, python-brace-format
 msgid "{archive_name} already added in container."
 msgstr "{archive_name} xa está incluído no recipiente."
 
-#: tools/libertine-container-manager:324
+#: tools/libertine-container-manager.in:327
 #, python-brace-format
 msgid "{archive_name} is not added in container."
 msgstr "{archive_name} non está engadido no recipiente."
 
-#: tools/libertine-container-manager:329
+#: tools/libertine-container-manager.in:332
 #, python-brace-format
 msgid "{archive_name} was not properly deleted."
 msgstr "{archive_name} non foi eliminado correctamente."
 
-#: tools/libertine-container-manager:334
+#: tools/libertine-container-manager.in:337
 msgid ""
 "Configure bind-mounts called without mount path. See configure --help for "
 "usage"
@@ -1087,7 +1087,7 @@ msgstr ""
 "Configure as montaxes de coller chamadas sen camiño de montaxe. Consulte "
 "configurar --axudar para uso"
 
-#: tools/libertine-container-manager:341
+#: tools/libertine-container-manager.in:344
 #, python-brace-format
 msgid ""
 "Cannot mount {mount_path}, mount path must be in {home_dir} or /media/"
@@ -1096,32 +1096,32 @@ msgstr ""
 "Non é posible montar {mount_path}, a ruta da montaxe debe estar en "
 "{home_dir} ou en / media / {username}."
 
-#: tools/libertine-container-manager:347
+#: tools/libertine-container-manager.in:350
 msgid "/media mounts not currently supported in lxc."
 msgstr "/media soporte non soportado no lxc."
 
-#: tools/libertine-container-manager:350
+#: tools/libertine-container-manager.in:353
 #, python-brace-format
 msgid "Cannot mount '{mount_path}', mount path must be an existing directory."
 msgstr ""
 "Non é posible montar '{mount_path}', a ruta da montaxe debe ser un "
 "directorio existente."
 
-#: tools/libertine-container-manager:358
+#: tools/libertine-container-manager.in:361
 #, python-brace-format
 msgid "Cannot add mount '{mount_path}', bind-mount already exists."
 msgstr ""
 "Non é posible engadir a montaxe '{mount_path}', a montaxe de chamar xa "
 "existe."
 
-#: tools/libertine-container-manager:364
+#: tools/libertine-container-manager.in:367
 #, python-brace-format
 msgid "Cannot remove mount '{mount_path}', bind-mount does not exist."
 msgstr ""
 "Non é posible eliminar a montaxe '{mount_path}', a montaxe de chamar non "
 "existe."
 
-#: tools/libertine-container-manager:374
+#: tools/libertine-container-manager.in:377
 msgid ""
 "Container cannot be restarted at this time.  You will need to restart the "
 "container at a later time using the 'restart' subcommand."
@@ -1129,57 +1129,57 @@ msgstr ""
 "O recipiente non pode ser reiniciado no momento. Precisará de reiniciar o "
 "recipiente posteriormente, usando o subcomando 'restart'."
 
-#: tools/libertine-container-manager:381
+#: tools/libertine-container-manager.in:384
 msgid "Configuring freeze is only valid on LXC and LXD container types."
 msgstr ""
 "A configuración do conxelamento é válida só nos tipos de recipientes LXC e "
 "LXD."
 
-#: tools/libertine-container-manager:387
+#: tools/libertine-container-manager.in:390
 msgid "Configure called with no subcommand. See configure --help for usage."
 msgstr "Configurar chamado sen subcomando. Vexa configurar --axudar para uso."
 
-#: tools/libertine-container-manager:428
+#: tools/libertine-container-manager.in:431
 msgid "The restart subcommand is only valid for LXC and LXD type containers."
 msgstr "O subcomando restart é válido só para recipientes do tipo LXC e LXD."
 
-#: tools/libertine-container-manager:437
+#: tools/libertine-container-manager.in:440
 #, fuzzy
 #| msgid "Classic X application support for Unity 8"
 msgid "Classic X application support for Lomiri"
 msgstr "Soporte a aplicativos Clásicas X para Unity 8"
 
-#: tools/libertine-container-manager:443 tools/libertined:36
+#: tools/libertine-container-manager.in:446 tools/libertined.in:39
 msgid "disables all non-vital output"
 msgstr "desactiva toda saída non vital"
 
-#: tools/libertine-container-manager:446 tools/libertined:39
+#: tools/libertine-container-manager.in:449 tools/libertined.in:42
 msgid "enables debug output"
 msgstr "permite saída de depuración"
 
-#: tools/libertine-container-manager:454
+#: tools/libertine-container-manager.in:457
 msgid "Create a new Libertine container."
 msgstr "Cre un novo recipiente Libertine."
 
-#: tools/libertine-container-manager:458
+#: tools/libertine-container-manager.in:461
 msgid "Container identifier of form ([a-z0-9][a-z0-9+.-]+). Required."
 msgstr ""
 "Identificador do recipiente do formulario ([a-z0-9] [a-z0-9 + .-] +). "
 "Requiridos."
 
-#: tools/libertine-container-manager:461
+#: tools/libertine-container-manager.in:464
 msgid "Type of Libertine container to create. Either 'lxd', 'lxc' or 'chroot'."
 msgstr "Tipo de recipiente Libertine a ser creado. 'Lxd', 'lxc' ou 'chroot'."
 
-#: tools/libertine-container-manager:464
+#: tools/libertine-container-manager.in:467
 msgid "Ubuntu distro series to create."
 msgstr "Serie de distribución do Ubuntu para crear."
 
-#: tools/libertine-container-manager:467
+#: tools/libertine-container-manager.in:470
 msgid "User friendly container name."
 msgstr "Nome de recipiente amigable."
 
-#: tools/libertine-container-manager:470
+#: tools/libertine-container-manager.in:473
 msgid ""
 "Force the installation of the given valid Ubuntu distro even if it is no "
 "longer supported."
@@ -1187,7 +1187,7 @@ msgstr ""
 "Force a instalación da distribución Ubuntu válida fornecida, mesmo que ela "
 "non sexa máis soportada."
 
-#: tools/libertine-container-manager:474
+#: tools/libertine-container-manager.in:477
 msgid ""
 "Add i386 support to amd64 Libertine containers.  This option has no effect "
 "when the Libertine container is i386."
@@ -1195,7 +1195,7 @@ msgstr ""
 "Engade o soporte i386 aosrecipientes amd64 Libertine. Esta opción ten efecto "
 "cando o recipiente Libertine é i386."
 
-#: tools/libertine-container-manager:478
+#: tools/libertine-container-manager.in:481
 msgid ""
 "Pass in the user's password when creating an LXC container.  This is "
 "intended for testing only and is very insecure."
@@ -1203,31 +1203,36 @@ msgstr ""
 "Pase no contrasinal do usuario ao crear un contentor LXC. Isto destínase só "
 "a test e é moi inseguro."
 
-#: tools/libertine-container-manager:485
+#: tools/libertine-container-manager.in:488
 msgid "Destroy any existing environment entirely."
 msgstr "Destrúa calquera ambiente existente completamente."
 
-#: tools/libertine-container-manager:488 tools/libertine-container-manager:506
-#: tools/libertine-container-manager:524 tools/libertine-container-manager:540
-#: tools/libertine-container-manager:550 tools/libertine-container-manager:565
-#: tools/libertine-container-manager:579 tools/libertine-container-manager:591
-#: tools/libertine-container-manager:660 tools/libertine-container-manager:673
+#: tools/libertine-container-manager.in:491
+#: tools/libertine-container-manager.in:509
+#: tools/libertine-container-manager.in:527
+#: tools/libertine-container-manager.in:543
+#: tools/libertine-container-manager.in:553
+#: tools/libertine-container-manager.in:568
+#: tools/libertine-container-manager.in:582
+#: tools/libertine-container-manager.in:594
+#: tools/libertine-container-manager.in:663
+#: tools/libertine-container-manager.in:676
 msgid "Container identifier.  Default container is used if omitted."
 msgstr ""
 "Identificador do recipiente. O recipiente por defecto é usado se está "
 "omitido."
 
-#: tools/libertine-container-manager:491
+#: tools/libertine-container-manager.in:494
 msgid "Force destroy.  Forces running containers to stop before destruction."
 msgstr ""
 "Forza a destruír. Forza a execución de recipientes para parar antes da "
 "destrución."
 
-#: tools/libertine-container-manager:497
+#: tools/libertine-container-manager.in:500
 msgid "Install a package or packages in the specified Libertine container."
 msgstr "Instale un paquete ou paquetes no recipiente Libertine especificado."
 
-#: tools/libertine-container-manager:502
+#: tools/libertine-container-manager.in:505
 msgid ""
 "Name of package or full path to a Debian package. Multiple packages can be "
 "entered, separated by a space. Required."
@@ -1235,17 +1240,18 @@ msgstr ""
 "Nome do paquete ou ruta completa para un paquete Debian. Varios paquetes "
 "poden ser inseridos, separados por un espazo. Requiridos."
 
-#: tools/libertine-container-manager:509 tools/libertine-container-manager:527
+#: tools/libertine-container-manager.in:512
+#: tools/libertine-container-manager.in:530
 msgid "No dialog mode. Use text-based frontend during debconf interactions."
 msgstr ""
 "Sen modo de diálogo, Use o front-end baseado en texto durante as "
 "interaccións do debconf."
 
-#: tools/libertine-container-manager:515
+#: tools/libertine-container-manager.in:518
 msgid "Remove a package in the specified Libertine container."
 msgstr "Elimine un paquete no recipiente Liebrtine especificado."
 
-#: tools/libertine-container-manager:520
+#: tools/libertine-container-manager.in:523
 msgid ""
 "Name of package to remove. Multiple packages can be entered, separated by a "
 "space. Required."
@@ -1253,7 +1259,7 @@ msgstr ""
 "Nome do paquete a eliminar. Varios paqeutes poden ser inseridos, separados "
 "por un espazo. Requiridos."
 
-#: tools/libertine-container-manager:533
+#: tools/libertine-container-manager.in:536
 msgid ""
 "Search for packages based on the search string in the specified Libertine "
 "container."
@@ -1261,11 +1267,11 @@ msgstr ""
 "Busque por paquetes con base na cadea de busca no recipiente Libertine "
 "especificado."
 
-#: tools/libertine-container-manager:537
+#: tools/libertine-container-manager.in:540
 msgid "String to search for in the package cache. Required."
 msgstr "Cadea de caracteres a buscar na caché do paquete. Requiridos."
 
-#: tools/libertine-container-manager:546
+#: tools/libertine-container-manager.in:549
 msgid ""
 "Update the packages in the Libertine container.  Also updates the "
 "container's locale and installs necessary language packs if the host's "
@@ -1275,35 +1281,35 @@ msgstr ""
 "idioma do recipiente e instale os paquetes de idiomas necesarios se o código "
 "do idioma do servidor fose alterado."
 
-#: tools/libertine-container-manager:556
+#: tools/libertine-container-manager.in:559
 msgid "List all Libertine containers."
 msgstr "Listar todos os recipientes Libertine."
 
-#: tools/libertine-container-manager:562
+#: tools/libertine-container-manager.in:565
 msgid "List available app launchers in a container."
 msgstr "Listar lanzadores de aplicativos dispoñibles nun recipiente."
 
-#: tools/libertine-container-manager:569
+#: tools/libertine-container-manager.in:572
 msgid "use JSON output format."
 msgstr "use o formato de saída JSON."
 
-#: tools/libertine-container-manager:582
+#: tools/libertine-container-manager.in:585
 msgid "The command to run in the specified container."
 msgstr "O comando para executar no recipiente especificado."
 
-#: tools/libertine-container-manager:588
+#: tools/libertine-container-manager.in:591
 msgid "Configure various options in the specified Libertine container."
 msgstr "Configure varias opcións no recipiente Libertine especificado."
 
-#: tools/libertine-container-manager:592
+#: tools/libertine-container-manager.in:595
 msgid "Multiarch support"
 msgstr "Soporta multiarch"
 
-#: tools/libertine-container-manager:593
+#: tools/libertine-container-manager.in:596
 msgid "Enable or disable multiarch support for a container."
 msgstr "Active ou desactive o soporte a multiarch para un recipiente."
 
-#: tools/libertine-container-manager:597
+#: tools/libertine-container-manager.in:600
 msgid ""
 "Enables or disables i386 multiarch support for amd64 Libertine containers. "
 "This option has no effect when the Libertine container is i386."
@@ -1311,32 +1317,32 @@ msgstr ""
 "Active ou desactive o soporte a multiarch i386 para recipientes amd64 "
 "Libertine. Esta opción non ten efecto cadno o recipiente Libertine é i386."
 
-#: tools/libertine-container-manager:601
+#: tools/libertine-container-manager.in:604
 msgid "Additional archive support"
 msgstr "Soporte de arquivos engadidos"
 
-#: tools/libertine-container-manager:602
+#: tools/libertine-container-manager.in:605
 msgid "Add or delete an additional archive (PPA)."
 msgstr "Engadir ou eliminar arquivos engadidos (PPA)."
 
-#: tools/libertine-container-manager:606
+#: tools/libertine-container-manager.in:609
 msgid "Adds or removes an archive (PPA) in the specified Libertine container."
 msgstr ""
 "Engada ou elimine un arquivo (PPA) no recipiente Libertine especificado."
 
-#: tools/libertine-container-manager:609
+#: tools/libertine-container-manager.in:612
 msgid "Archive name"
 msgstr "Nome do arquivo"
 
-#: tools/libertine-container-manager:610
+#: tools/libertine-container-manager.in:613
 msgid "Archive name to be added or removed."
 msgstr "Nome do arquivo a ser engadido ou eliminado."
 
-#: tools/libertine-container-manager:613
+#: tools/libertine-container-manager.in:616
 msgid "Public key file"
 msgstr "Ficheiro da clave pública"
 
-#: tools/libertine-container-manager:614
+#: tools/libertine-container-manager.in:617
 msgid ""
 "File containing the key used to sign the given archive. Useful for third-"
 "party or private archives."
@@ -1344,35 +1350,35 @@ msgstr ""
 "Ficheiro que contén a clave usada para asinar o arquivo especificado. Útil "
 "para ficheiros particulares ou de terceiros."
 
-#: tools/libertine-container-manager:618
+#: tools/libertine-container-manager.in:621
 msgid "Add or delete an additional bind-mount."
 msgstr "Engada ou exclúa unha montaxe de ligazón engadida."
 
-#: tools/libertine-container-manager:622
+#: tools/libertine-container-manager.in:625
 msgid "Adds or removes a bind-mount in the specified Libertine container."
 msgstr ""
 "Engada ou elimine unha montaxe de ligazón no recipiente Libertine "
 "especificado."
 
-#: tools/libertine-container-manager:625
+#: tools/libertine-container-manager.in:628
 msgid "Mount path"
 msgstr "Ruta de montaxe"
 
-#: tools/libertine-container-manager:626
+#: tools/libertine-container-manager.in:629
 msgid "The absolute host path to bind-mount."
 msgstr "A ruta absoluta do servidor para a montaxe de ligazón."
 
-#: tools/libertine-container-manager:628
+#: tools/libertine-container-manager.in:631
 msgid "Freeze container support"
 msgstr "Conxelar o soporte ao recipiente"
 
-#: tools/libertine-container-manager:629
+#: tools/libertine-container-manager.in:632
 msgid "Enable or disable freezing LXC/LXD containers when not in use."
 msgstr ""
 "Active ou desactive o conxelamento de recipientes LXC/LXD cando non estea en "
 "uso."
 
-#: tools/libertine-container-manager:633
+#: tools/libertine-container-manager.in:636
 msgid ""
 "Enables or disables freezing of LXC/LXD containers when not in use. When "
 "disabled, the container will stop."
@@ -1380,19 +1386,19 @@ msgstr ""
 "Active o udesactive o conxelamento de recipientes LXC/LXD cando non estean "
 "en uso. Cando está desactivado, o recipiente parará."
 
-#: tools/libertine-container-manager:656
+#: tools/libertine-container-manager.in:659
 msgid "Set the default container."
 msgstr "Establecer o recipiente por defecto."
 
-#: tools/libertine-container-manager:659
+#: tools/libertine-container-manager.in:662
 msgid "Container id"
 msgstr "ID do recipiente"
 
-#: tools/libertine-container-manager:663
+#: tools/libertine-container-manager.in:666
 msgid "Clear the default container."
 msgstr "Eliminar o recipiente por defecto."
 
-#: tools/libertine-container-manager:669
+#: tools/libertine-container-manager.in:672
 msgid ""
 "Restart a frozen Libertine container.  This only works on LXC and LXD type "
 "containers."
@@ -1400,52 +1406,52 @@ msgstr ""
 "Reinicie un recipiente Libertine conxelado. Isto funciona só en recipientes "
 "do tipo LXC e LXD."
 
-#: tools/libertine-container-manager:680
+#: tools/libertine-container-manager.in:683
 #, python-brace-format
 msgid "Please do not run '{program_name}' using sudo"
 msgstr "Por favor, non execute '{program_name}' usando o sudo"
 
-#: tools/libertine-launch:30
+#: tools/libertine-launch.in:34
 #, python-brace-format
 msgid "No container with id '{container_id}'"
 msgstr "Sen recipientes con id '{container_id}'"
 
-#: tools/libertine-shell:41
+#: tools/libertine-shell.in:41
 msgid "Launch an SSH session within a lxc/lxd Libertine container"
 msgstr "Iniciar unha sesión SSH nun recipiente Libertine lxc/lxd"
 
-#: tools/libertine-shell:43
+#: tools/libertine-shell.in:43
 msgid "Container identifier"
 msgstr "Identificador do recipiente"
 
-#: tools/libertine-shell:45
+#: tools/libertine-shell.in:45
 msgid "Container username"
 msgstr "Nome do recipiente"
 
-#: tools/libertine-shell:47
+#: tools/libertine-shell.in:47
 msgid "SSH key to be used"
 msgstr "Clave SSH para ser usada"
 
-#: tools/libertine-shell:50
+#: tools/libertine-shell.in:50
 msgid "Assume yes to all prompts"
 msgstr "Asumir que si para todas as solicitudes"
 
-#: tools/libertine-shell:72
+#: tools/libertine-shell.in:72
 msgid "Identity file not found at '{}'. Leave blank for default."
 msgstr ""
 "Arquivo de identidade non atopado en '{}'. Deixe en branco por defecto."
 
-#: tools/libertine-shell:78
+#: tools/libertine-shell.in:78
 msgid "Corresponding public key not found for '{}'."
 msgstr "Chave pública correspondente non atopada para '{}'."
 
-#: tools/libertine-shell:111
+#: tools/libertine-shell.in:111
 msgid "Configured identity file or public key matching '{}' do not exist."
 msgstr ""
 "O arquivo de identidade configurado ou a chave pública correspondente a "
 "'{}'non existen."
 
-#: tools/libertine-shell:139
+#: tools/libertine-shell.in:139
 msgid ""
 "It looks like no SSH keys are set up. Please generate a key and try again. "
 "You can use the following command to generate an appropriate key:\n"
@@ -1455,7 +1461,7 @@ msgstr ""
 "inténteo de novo. Pode utilizar o seguinte comando para xerar a chave:\n"
 " ssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
 
-#: tools/libertine-shell:160
+#: tools/libertine-shell.in:160
 msgid ""
 "Always use '{}' as identity file and username '{}' when connecting to '{}'? "
 "[Yn]"
@@ -1463,22 +1469,22 @@ msgstr ""
 "Use sempre '{}' como identificador de ficheiro e nome de usuario '{}' cando "
 "se está a conectar a '{}'?[Yn]"
 
-#: tools/libertine-shell:163
+#: tools/libertine-shell.in:163
 msgid "Always use '{}' as identity file when connecting to '{}'? [Yn]"
 msgstr ""
 "Use sempre '{}' como identificador do ficheiro cando se conecte a '{}'? [Yn]"
 
-#: tools/libertine-shell:165 tools/libertine-shell:209
-#: tools/libertine-shell:243
+#: tools/libertine-shell.in:165 tools/libertine-shell.in:209
+#: tools/libertine-shell.in:243
 msgid "Y"
 msgstr "S"
 
-#: tools/libertine-shell:165 tools/libertine-shell:209
-#: tools/libertine-shell:243
+#: tools/libertine-shell.in:165 tools/libertine-shell.in:209
+#: tools/libertine-shell.in:243
 msgid "y"
 msgstr "s"
 
-#: tools/libertine-shell:190
+#: tools/libertine-shell.in:190
 msgid ""
 "No sshd found. You can install openssh with the following command:\n"
 "\tapt install openssh-client"
@@ -1486,7 +1492,7 @@ msgstr ""
 "Sen sshd atopado. Pode instalar o openssh co seguinte comando:\n"
 " apt install openssh-client"
 
-#: tools/libertine-shell:197
+#: tools/libertine-shell.in:197
 msgid ""
 "'{}' is a '{}' container. Only 'lxd' or 'lxc' containers are able to use "
 "this tool."
@@ -1494,54 +1500,54 @@ msgstr ""
 "'{}' é un '{}' recipiente. Só recipientes 'lxd' ou 'lxc' son capaces de usar "
 "esta ferramenta."
 
-#: tools/libertine-shell:208
+#: tools/libertine-shell.in:208
 msgid "openssh-server not detected in container '{}'. Install now? [Yn]"
 msgstr ""
 "openssh-server non foi detectado no recipiente '{}'. Instalar agora? [Yn]"
 
-#: tools/libertine-shell:214
+#: tools/libertine-shell.in:214
 msgid "Failed to install openssh-server"
 msgstr "Fallou ao isntalar o openssh-server"
 
-#: tools/libertine-shell:220 tools/libertine-shell:227
+#: tools/libertine-shell.in:220 tools/libertine-shell.in:227
 msgid "Unable to get IP address for '{}'"
 msgstr "Non foi posible obter o enderezo IP para '{}'"
 
-#: tools/libertine-shell:242
+#: tools/libertine-shell.in:242
 msgid "OK to add public key '{}' to container '{}'? [Yn]"
 msgstr "OK para engadir a chave pública '{}' ao recipiente '{}'? [Yn]"
 
-#: tools/libertine-shell:244
+#: tools/libertine-shell.in:244
 msgid "Public key must be added to container to continue."
 msgstr "A clave pública debe ser engadida ao recipiente para continuar."
 
-#: tools/libertine-shell:248
+#: tools/libertine-shell.in:248
 msgid "Failed to add public key to container's authorized keys."
 msgstr ""
 "Houbo un erro ao engadir a chave pública ás chaves autorizadas dos "
 "recipientes."
 
-#: tools/libertined:33
+#: tools/libertined.in:36
 msgid "Libertine Store service"
 msgstr ""
 
-#: tools/libertined:57
+#: tools/libertined.in:60
 msgid "shutting service down"
 msgstr ""
 
-#: tools/libertined:68
+#: tools/libertined.in:71
 msgid "Initializing libertined..."
 msgstr ""
 
-#: tools/libertined:76
+#: tools/libertined.in:79
 msgid "service is already running"
 msgstr ""
 
-#: tools/libertined:84
+#: tools/libertined.in:87
 msgid "libertined ready"
 msgstr ""
 
-#: tools/libertined:89
+#: tools/libertined.in:92
 #, python-brace-format
 msgid "Unexpected exception occurred: '{error}'"
 msgstr ""

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-01-31 22:31+0000\n"
+"POT-Creation-Date: 2023-02-01 11:13+0000\n"
 "PO-Revision-Date: 2023-02-01 11:14+0000\n"
 "Last-Translator: Allan Nordhøy <epost@anotheragency.no>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/lomiri/"
@@ -168,7 +168,7 @@ msgid "unknown"
 msgstr "Ukjent"
 
 #: python/libertine/ChrootContainer.py:93 python/libertine/LxcContainer.py:319
-#: tools/libertine-container-manager:116
+#: tools/libertine-container-manager.in:119
 msgid "Failed to create container"
 msgstr "Klarte ikke å lage beholderen"
 
@@ -206,12 +206,14 @@ msgid "executable bwrap not found"
 msgstr "kjørbart program «bwrap» ble ikke funnet"
 
 #: python/libertine/ContainerControlClient.py:41
-msgid "Libertine service libraries not installed."
+#, fuzzy
+#| msgid "Libertine service libraries not installed."
+msgid "Libraries required by the the \"libertine\" service are not installed."
 msgstr "Libertine-tjenestebibliotekene er ikke installert."
 
 #: python/libertine/ContainerControlClient.py:43
 #, fuzzy, python-brace-format
-msgid "Exception raised while discovering d-bus service: {error}"
+msgid "Exception raised while discovering D-Bus service: {error}"
 msgstr "Unntak oppstod under oppdagelse av D-Bus-tjeneste: {error}"
 
 #: python/libertine/ContainersConfig.py:252
@@ -538,7 +540,7 @@ msgstr "Beholder app '{application_name}' er ugyldig."
 msgid "Using AptCache not currently supported in snap environment"
 msgstr "Bruk av AptCache støttes ikke i snap miljøet"
 
-#: python/libertine/utils.py:170
+#: python/libertine/utils.py.in:170
 #, fuzzy, python-brace-format
 msgid "Exception caught while setting session dbus address: {error}"
 msgstr "Unntak oppstod under setting av økt D-Bus-adresse: {error}"
@@ -713,7 +715,7 @@ msgid "container name"
 msgstr "beholder-navn"
 
 #: qml/common/ContainerOptionsDialog.qml:64
-#: tools/libertine-container-manager:98
+#: tools/libertine-container-manager.in:101
 msgid ""
 "Enter password for your user in the Libertine container or leave blank for "
 "no password:"
@@ -868,7 +870,7 @@ msgstr "Støtte for 'frys beholder'"
 msgid "Additional archives and PPAs"
 msgstr "Støtte for ekstra pakkekilde"
 
-#: qml/common/ManageContainer.qml:108 tools/libertine-container-manager:617
+#: qml/common/ManageContainer.qml:108 tools/libertine-container-manager.in:620
 msgid "Additional bind-mounts"
 msgstr "Ytterligere monteringspunkter"
 
@@ -972,7 +974,7 @@ msgstr "Mine beholdere"
 msgid "Manage Libertine Containers"
 msgstr "Håndter Libertine-beholdere"
 
-#: tools/libertine-container-manager:43 tools/libertine-launch:38
+#: tools/libertine-container-manager.in:46 tools/libertine-launch.in:42
 #, python-brace-format
 msgid ""
 "Backend for container '{id}' not installed. Install 'python3-libertine-"
@@ -981,17 +983,17 @@ msgstr ""
 "Backend til beholderen '{id}' ikke installert. Installer 'python3-libertine-"
 "{type}' og prøv på nytt."
 
-#: tools/libertine-container-manager:59
+#: tools/libertine-container-manager.in:62
 #, python-brace-format
 msgid "Invalid distro {distro}"
 msgstr "Ugyldig distribusjon: {distro}"
 
-#: tools/libertine-container-manager:63
+#: tools/libertine-container-manager.in:66
 #, python-brace-format
 msgid "Container id '{container_id}' is already used."
 msgstr "Beholder ID '{container_id}' er allerede i bruk."
 
-#: tools/libertine-container-manager:66
+#: tools/libertine-container-manager.in:69
 #, python-brace-format
 msgid ""
 "Container id '{container_id}' invalid. ID must be of form ([a-z0-9][a-"
@@ -1000,7 +1002,7 @@ msgstr ""
 "Beholder ID '{container_id}' ugyldig. ID må være på formen ([a-z0-9][a-"
 "z0-9+.-]+)."
 
-#: tools/libertine-container-manager:75
+#: tools/libertine-container-manager.in:78
 #, python-brace-format
 msgid ""
 "System kernel does not support {container_type} type containers. Please "
@@ -1009,7 +1011,7 @@ msgstr ""
 "Systemkjernen støtter ikke beholdere av typen {container_type}. Vennligst "
 "enten benytt chroot eller fjern -t valget."
 
-#: tools/libertine-container-manager:86
+#: tools/libertine-container-manager.in:89
 #, python-brace-format
 msgid ""
 "The container distribution needs to match the host distribution for chroot "
@@ -1020,22 +1022,22 @@ msgstr ""
 "beholdere. Vennligst enten benytt '{host_distro}' eller fjern -d/--distro "
 "valget."
 
-#: tools/libertine-container-manager:123
+#: tools/libertine-container-manager.in:126
 #, python-brace-format
 msgid "Failed to create container: '{error}'"
 msgstr "Klarte ikke å lage beholderen: '{error}'"
 
-#: tools/libertine-container-manager:165
+#: tools/libertine-container-manager.in:168
 #, python-brace-format
 msgid "{package_name} does not exist."
 msgstr "{package_name} eksisterer ikke."
 
-#: tools/libertine-container-manager:173
+#: tools/libertine-container-manager.in:176
 #, python-brace-format
 msgid "Package '{package_name}' is already installed."
 msgstr "Pakken '{package_name}' er allerede installert."
 
-#: tools/libertine-container-manager:181
+#: tools/libertine-container-manager.in:184
 #, python-brace-format
 msgid ""
 "Package '{package_name}' failed to install in container '{container_id}'"
@@ -1043,19 +1045,19 @@ msgstr ""
 "Innstallasjon av pakken '{package_name}' i beholderen '{container_id}' "
 "mislyktes"
 
-#: tools/libertine-container-manager:216
+#: tools/libertine-container-manager.in:219
 #, python-brace-format
 msgid "Package '{package_name}' is not installed."
 msgstr "Pakken '{package_name}' er ikke innstallert."
 
-#: tools/libertine-container-manager:221
+#: tools/libertine-container-manager.in:224
 #, python-brace-format
 msgid ""
 "Package '{package_name}' failed to be removed from container '{container_id}'"
 msgstr ""
 "Fjerning av pakken '{package_name}' fra beholderen '{container_id}' mislyktes"
 
-#: tools/libertine-container-manager:234
+#: tools/libertine-container-manager.in:237
 #, python-brace-format
 msgid ""
 "Search for '{query_string}' in container '{container_id}' exited with non-"
@@ -1064,33 +1066,33 @@ msgstr ""
 "Søk etter '{query_string}' i beholderen '{container_id}' returnerte ikke-"
 "null status"
 
-#: tools/libertine-container-manager:293
+#: tools/libertine-container-manager.in:296
 #, python-brace-format
 msgid "i386 multiarch support is already {enabled_or_disabled}"
 msgstr "i386 multiarch støtte er allerede {enabled_or_disabled}"
 
-#: tools/libertine-container-manager:303
+#: tools/libertine-container-manager.in:306
 msgid ""
 "Configure archive called with no archive name. See configure --help for "
 "usage."
 msgstr "Konfigurere navnløs pakkekilde. Se configure --help for bruksmåte."
 
-#: tools/libertine-container-manager:311
+#: tools/libertine-container-manager.in:314
 #, python-brace-format
 msgid "{archive_name} already added in container."
 msgstr "{archive_name} er allerede lagt til i beholderen."
 
-#: tools/libertine-container-manager:324
+#: tools/libertine-container-manager.in:327
 #, python-brace-format
 msgid "{archive_name} is not added in container."
 msgstr "{archive_name} er ikke lagt til i beholderen."
 
-#: tools/libertine-container-manager:329
+#: tools/libertine-container-manager.in:332
 #, python-brace-format
 msgid "{archive_name} was not properly deleted."
 msgstr "{archive_name} ble ikke slettet riktig."
 
-#: tools/libertine-container-manager:334
+#: tools/libertine-container-manager.in:337
 msgid ""
 "Configure bind-mounts called without mount path. See configure --help for "
 "usage"
@@ -1098,7 +1100,7 @@ msgstr ""
 "Konfigurere faste monteringspunkt som kalles uten sti. Se configure --help "
 "for bruksmåte."
 
-#: tools/libertine-container-manager:341
+#: tools/libertine-container-manager.in:344
 #, python-brace-format
 msgid ""
 "Cannot mount {mount_path}, mount path must be in {home_dir} or /media/"
@@ -1107,29 +1109,29 @@ msgstr ""
 "Kan ikke montere {mount_path}. Monteringssti må være i {home_dir} eller /"
 "media/{username}."
 
-#: tools/libertine-container-manager:347
+#: tools/libertine-container-manager.in:350
 msgid "/media mounts not currently supported in lxc."
 msgstr "/media monteringspunkt støttes foreløpig ikke i lxc."
 
-#: tools/libertine-container-manager:350
+#: tools/libertine-container-manager.in:353
 #, python-brace-format
 msgid "Cannot mount '{mount_path}', mount path must be an existing directory."
 msgstr ""
 "Kan ikke montere '{mount_path}'. Monteringsstien må være en eksisterende "
 "katalog."
 
-#: tools/libertine-container-manager:358
+#: tools/libertine-container-manager.in:361
 #, python-brace-format
 msgid "Cannot add mount '{mount_path}', bind-mount already exists."
 msgstr ""
 "Kan ikke opprette '{mount_path}'. Monteringspuntket eksisterer allerede."
 
-#: tools/libertine-container-manager:364
+#: tools/libertine-container-manager.in:367
 #, python-brace-format
 msgid "Cannot remove mount '{mount_path}', bind-mount does not exist."
 msgstr "Kan ikke fjerne '{mount_path}'. Monteringspunktet eksisterer ikke."
 
-#: tools/libertine-container-manager:374
+#: tools/libertine-container-manager.in:377
 msgid ""
 "Container cannot be restarted at this time.  You will need to restart the "
 "container at a later time using the 'restart' subcommand."
@@ -1137,56 +1139,56 @@ msgstr ""
 "Beholderen kan ikke omstartes i øyeblikket.  Du må starte beholderen på nytt "
 "seinere med kommandotillegget 'restart'."
 
-#: tools/libertine-container-manager:381
+#: tools/libertine-container-manager.in:384
 msgid "Configuring freeze is only valid on LXC and LXD container types."
 msgstr "Konfigurering av 'frys' er kun gyldig for beholdertypene LXC og LXD."
 
-#: tools/libertine-container-manager:387
+#: tools/libertine-container-manager.in:390
 msgid "Configure called with no subcommand. See configure --help for usage."
 msgstr ""
 "Konfigureringskommandoen ble gitt uten kommandotillegg. Se configure --help "
 "for bruksmåte."
 
-#: tools/libertine-container-manager:428
+#: tools/libertine-container-manager.in:431
 msgid "The restart subcommand is only valid for LXC and LXD type containers."
 msgstr "Kommandotillegget 'restart' er kun gyldig med LXC and LXD beholdere."
 
-#: tools/libertine-container-manager:437
+#: tools/libertine-container-manager.in:440
 #, fuzzy
 #| msgid "Classic X application support for Unity 8"
 msgid "Classic X application support for Lomiri"
 msgstr "Klassisk X-applikasjonsstøtte for Unity 8"
 
-#: tools/libertine-container-manager:443 tools/libertined:36
+#: tools/libertine-container-manager.in:446 tools/libertined.in:39
 msgid "disables all non-vital output"
 msgstr "deaktiverer alle uviktige utdata"
 
-#: tools/libertine-container-manager:446 tools/libertined:39
+#: tools/libertine-container-manager.in:449 tools/libertined.in:42
 msgid "enables debug output"
 msgstr "aktiverer feilsøkingsutdata"
 
-#: tools/libertine-container-manager:454
+#: tools/libertine-container-manager.in:457
 msgid "Create a new Libertine container."
 msgstr "Lag ny Libertine-beholder."
 
-#: tools/libertine-container-manager:458
+#: tools/libertine-container-manager.in:461
 msgid "Container identifier of form ([a-z0-9][a-z0-9+.-]+). Required."
 msgstr "Beholderidentifikator på formen ([a-z0-9][a-z0-9+.-]+) påkrevd."
 
-#: tools/libertine-container-manager:461
+#: tools/libertine-container-manager.in:464
 msgid "Type of Libertine container to create. Either 'lxd', 'lxc' or 'chroot'."
 msgstr ""
 "Type Libertine-beholder som skal opprettes: 'lxd', 'lxc' eller 'chroot'."
 
-#: tools/libertine-container-manager:464
+#: tools/libertine-container-manager.in:467
 msgid "Ubuntu distro series to create."
 msgstr "Betegnelse på Ubuntu distribusjonen som skal opprettes."
 
-#: tools/libertine-container-manager:467
+#: tools/libertine-container-manager.in:470
 msgid "User friendly container name."
 msgstr "Brukervennlig beholdernavn."
 
-#: tools/libertine-container-manager:470
+#: tools/libertine-container-manager.in:473
 msgid ""
 "Force the installation of the given valid Ubuntu distro even if it is no "
 "longer supported."
@@ -1194,7 +1196,7 @@ msgstr ""
 "Tving installasjon av den angitte Ubuntu-distribusjonen selv om den ikke "
 "støttes lenger."
 
-#: tools/libertine-container-manager:474
+#: tools/libertine-container-manager.in:477
 msgid ""
 "Add i386 support to amd64 Libertine containers.  This option has no effect "
 "when the Libertine container is i386."
@@ -1202,7 +1204,7 @@ msgstr ""
 "Inkluder i386 støtte i amd64 Libertine-beholdere.  Dette valget har ingen "
 "effekt når Libertine-beholderen er type i386."
 
-#: tools/libertine-container-manager:478
+#: tools/libertine-container-manager.in:481
 msgid ""
 "Pass in the user's password when creating an LXC container.  This is "
 "intended for testing only and is very insecure."
@@ -1210,30 +1212,35 @@ msgstr ""
 "Inkluder brukerens passord ved opprettelse av LXC beholder.  Dette er kun "
 "ment til testing og er svært usikkert."
 
-#: tools/libertine-container-manager:485
+#: tools/libertine-container-manager.in:488
 msgid "Destroy any existing environment entirely."
 msgstr "Avvikle et eksisterende miljø fullstendig."
 
-#: tools/libertine-container-manager:488 tools/libertine-container-manager:506
-#: tools/libertine-container-manager:524 tools/libertine-container-manager:540
-#: tools/libertine-container-manager:550 tools/libertine-container-manager:565
-#: tools/libertine-container-manager:579 tools/libertine-container-manager:591
-#: tools/libertine-container-manager:660 tools/libertine-container-manager:673
+#: tools/libertine-container-manager.in:491
+#: tools/libertine-container-manager.in:509
+#: tools/libertine-container-manager.in:527
+#: tools/libertine-container-manager.in:543
+#: tools/libertine-container-manager.in:553
+#: tools/libertine-container-manager.in:568
+#: tools/libertine-container-manager.in:582
+#: tools/libertine-container-manager.in:594
+#: tools/libertine-container-manager.in:663
+#: tools/libertine-container-manager.in:676
 msgid "Container identifier.  Default container is used if omitted."
 msgstr ""
 "Beholderidentifikator.  Forvalgt beholder blir benyttet dersom feltet er "
 "tomt."
 
-#: tools/libertine-container-manager:491
+#: tools/libertine-container-manager.in:494
 msgid "Force destroy.  Forces running containers to stop before destruction."
 msgstr "Tving sletting.  Tvinger stopping av kjørende beholdere før sletting."
 
-#: tools/libertine-container-manager:497
+#: tools/libertine-container-manager.in:500
 msgid "Install a package or packages in the specified Libertine container."
 msgstr ""
 "Installer en eller flere pakker i den spesifiserte Libertine-beholderen."
 
-#: tools/libertine-container-manager:502
+#: tools/libertine-container-manager.in:505
 msgid ""
 "Name of package or full path to a Debian package. Multiple packages can be "
 "entered, separated by a space. Required."
@@ -1241,16 +1248,17 @@ msgstr ""
 "Pakkenavn eller fullstendig sti til Debian pakken. Påkrevd. Flere pakker kan "
 "oppgis, kommaseparert."
 
-#: tools/libertine-container-manager:509 tools/libertine-container-manager:527
+#: tools/libertine-container-manager.in:512
+#: tools/libertine-container-manager.in:530
 msgid "No dialog mode. Use text-based frontend during debconf interactions."
 msgstr ""
 "Dialogfri modus. Bruk tekstbasert brukergrensesnitt under konfigurering."
 
-#: tools/libertine-container-manager:515
+#: tools/libertine-container-manager.in:518
 msgid "Remove a package in the specified Libertine container."
 msgstr "Fjern en pakke fra den spesifiserte Libertine-beholderen."
 
-#: tools/libertine-container-manager:520
+#: tools/libertine-container-manager.in:523
 msgid ""
 "Name of package to remove. Multiple packages can be entered, separated by a "
 "space. Required."
@@ -1258,18 +1266,18 @@ msgstr ""
 "Navn på pakken som skal fjernes. Påkrevd. Flere pakker kan oppgis, "
 "kommaseparert."
 
-#: tools/libertine-container-manager:533
+#: tools/libertine-container-manager.in:536
 msgid ""
 "Search for packages based on the search string in the specified Libertine "
 "container."
 msgstr ""
 "Søk etter pakker i Libertine-beholderen med utgangspunkt i søkestrengen."
 
-#: tools/libertine-container-manager:537
+#: tools/libertine-container-manager.in:540
 msgid "String to search for in the package cache. Required."
 msgstr "Streng det skal søkes etter i pakkemellomlageret. Påkrevd."
 
-#: tools/libertine-container-manager:546
+#: tools/libertine-container-manager.in:549
 msgid ""
 "Update the packages in the Libertine container.  Also updates the "
 "container's locale and installs necessary language packs if the host's "
@@ -1279,35 +1287,35 @@ msgstr ""
 "lokaliserings- og språkinnstillinger dersom vertsenhetens innstillinger har "
 "blitt endret."
 
-#: tools/libertine-container-manager:556
+#: tools/libertine-container-manager.in:559
 msgid "List all Libertine containers."
 msgstr "List opp alle Libertine-beholdere."
 
-#: tools/libertine-container-manager:562
+#: tools/libertine-container-manager.in:565
 msgid "List available app launchers in a container."
 msgstr "List opp tilgjengelige programoppstartere i en beholder."
 
-#: tools/libertine-container-manager:569
+#: tools/libertine-container-manager.in:572
 msgid "use JSON output format."
 msgstr "bruk JSON format på utdata."
 
-#: tools/libertine-container-manager:582
+#: tools/libertine-container-manager.in:585
 msgid "The command to run in the specified container."
 msgstr "Kommandoen som skal kjøres i den angitte beholderen."
 
-#: tools/libertine-container-manager:588
+#: tools/libertine-container-manager.in:591
 msgid "Configure various options in the specified Libertine container."
 msgstr "Konfigurere diverse valg i den angitte Libertine-beholderen."
 
-#: tools/libertine-container-manager:592
+#: tools/libertine-container-manager.in:595
 msgid "Multiarch support"
 msgstr "Multiarch-støtte"
 
-#: tools/libertine-container-manager:593
+#: tools/libertine-container-manager.in:596
 msgid "Enable or disable multiarch support for a container."
 msgstr "Aktivere eller deaktivere multiarch-støtte for en beholder."
 
-#: tools/libertine-container-manager:597
+#: tools/libertine-container-manager.in:600
 msgid ""
 "Enables or disables i386 multiarch support for amd64 Libertine containers. "
 "This option has no effect when the Libertine container is i386."
@@ -1315,33 +1323,33 @@ msgstr ""
 "Aktiverer eller deaktiverer i386 multiarch-støtte for amd64 Libertine-"
 "beholdere. Dette valget har ingen effekt på Libertine-beholdere av type i386."
 
-#: tools/libertine-container-manager:601
+#: tools/libertine-container-manager.in:604
 msgid "Additional archive support"
 msgstr "Støtte for ekstra pakkekilde"
 
-#: tools/libertine-container-manager:602
+#: tools/libertine-container-manager.in:605
 msgid "Add or delete an additional archive (PPA)."
 msgstr "Legg til eller fjern en ekstra pakkekilde (PPA)."
 
-#: tools/libertine-container-manager:606
+#: tools/libertine-container-manager.in:609
 msgid "Adds or removes an archive (PPA) in the specified Libertine container."
 msgstr ""
 "Legger til eller fjerner en ekstra pakkekilde (PPA) i den spesifiserte "
 "Libertine-beholderen."
 
-#: tools/libertine-container-manager:609
+#: tools/libertine-container-manager.in:612
 msgid "Archive name"
 msgstr "Pakkekildenavn"
 
-#: tools/libertine-container-manager:610
+#: tools/libertine-container-manager.in:613
 msgid "Archive name to be added or removed."
 msgstr "Navn på pakkekilde som skal legges til eller fjernes."
 
-#: tools/libertine-container-manager:613
+#: tools/libertine-container-manager.in:616
 msgid "Public key file"
 msgstr "Offentlignøkkelfil"
 
-#: tools/libertine-container-manager:614
+#: tools/libertine-container-manager.in:617
 msgid ""
 "File containing the key used to sign the given archive. Useful for third-"
 "party or private archives."
@@ -1349,34 +1357,34 @@ msgstr ""
 "Fil med nøkkel som benyttes med angitt pakkekilde. Benyttes til tredjeparts- "
 "og private pakkekilder."
 
-#: tools/libertine-container-manager:618
+#: tools/libertine-container-manager.in:621
 msgid "Add or delete an additional bind-mount."
 msgstr "Legg til eller slett et ekstra monteringspunkt."
 
-#: tools/libertine-container-manager:622
+#: tools/libertine-container-manager.in:625
 msgid "Adds or removes a bind-mount in the specified Libertine container."
 msgstr ""
 "Legger til eller sletter et monteringspunkt i den valgte Libertine-"
 "beholderen."
 
-#: tools/libertine-container-manager:625
+#: tools/libertine-container-manager.in:628
 msgid "Mount path"
 msgstr "Sti til monteringspunktet"
 
-#: tools/libertine-container-manager:626
+#: tools/libertine-container-manager.in:629
 msgid "The absolute host path to bind-mount."
 msgstr "Den absolutte stien fra vert til monterintspunkt."
 
-#: tools/libertine-container-manager:628
+#: tools/libertine-container-manager.in:631
 msgid "Freeze container support"
 msgstr "Støtte for 'frys beholder'"
 
-#: tools/libertine-container-manager:629
+#: tools/libertine-container-manager.in:632
 msgid "Enable or disable freezing LXC/LXD containers when not in use."
 msgstr ""
 "Aktiver eller deaktiver 'frysing' av LXC/LXD beholdere når de ikke er i bruk."
 
-#: tools/libertine-container-manager:633
+#: tools/libertine-container-manager.in:636
 msgid ""
 "Enables or disables freezing of LXC/LXD containers when not in use. When "
 "disabled, the container will stop."
@@ -1384,19 +1392,19 @@ msgstr ""
 "Aktiverer eller deaktiverer 'frysing' av LXC/LXD beholdere når de ikke er i "
 "bruk. Beholderen stopper når dette er deaktivert."
 
-#: tools/libertine-container-manager:656
+#: tools/libertine-container-manager.in:659
 msgid "Set the default container."
 msgstr "Angi forvalgt beholder."
 
-#: tools/libertine-container-manager:659
+#: tools/libertine-container-manager.in:662
 msgid "Container id"
 msgstr "Beholder ID"
 
-#: tools/libertine-container-manager:663
+#: tools/libertine-container-manager.in:666
 msgid "Clear the default container."
 msgstr "Tøm forvalgt beholder."
 
-#: tools/libertine-container-manager:669
+#: tools/libertine-container-manager.in:672
 msgid ""
 "Restart a frozen Libertine container.  This only works on LXC and LXD type "
 "containers."
@@ -1404,51 +1412,51 @@ msgstr ""
 "Gi en 'fryst' Libertine-beholder en omstart.  Dette virker bare på LXC og "
 "LXD beholdere."
 
-#: tools/libertine-container-manager:680
+#: tools/libertine-container-manager.in:683
 #, python-brace-format
 msgid "Please do not run '{program_name}' using sudo"
 msgstr "Vennligst ikke kjør '{program_name}' med 'sudo'"
 
-#: tools/libertine-launch:30
+#: tools/libertine-launch.in:34
 #, python-brace-format
 msgid "No container with id '{container_id}'"
 msgstr "Ingen beholder med ID '{container_id}'"
 
-#: tools/libertine-shell:41
+#: tools/libertine-shell.in:41
 msgid "Launch an SSH session within a lxc/lxd Libertine container"
 msgstr "Start en SSH sesjon inni en lxc/lxd Libertine beholder"
 
-#: tools/libertine-shell:43
+#: tools/libertine-shell.in:43
 msgid "Container identifier"
 msgstr "Beholderidentifikator"
 
-#: tools/libertine-shell:45
+#: tools/libertine-shell.in:45
 msgid "Container username"
 msgstr "Beholder-brukernavn"
 
-#: tools/libertine-shell:47
+#: tools/libertine-shell.in:47
 msgid "SSH key to be used"
 msgstr "SSH nøkkel som skal nyttes"
 
-#: tools/libertine-shell:50
+#: tools/libertine-shell.in:50
 msgid "Assume yes to all prompts"
 msgstr "Anta ja på alle punkt"
 
-#: tools/libertine-shell:72
+#: tools/libertine-shell.in:72
 msgid "Identity file not found at '{}'. Leave blank for default."
 msgstr "identitetsfil ikke funnet på '{}'. La stå tomt for forvalg."
 
-#: tools/libertine-shell:78
+#: tools/libertine-shell.in:78
 msgid "Corresponding public key not found for '{}'."
 msgstr "Korresponderende offentlig nøkkel for '[]' ikke funnet."
 
-#: tools/libertine-shell:111
+#: tools/libertine-shell.in:111
 msgid "Configured identity file or public key matching '{}' do not exist."
 msgstr ""
 "Konfigurert identitetsfil eller offentlig nøkkel som svarer til '{}' finnes "
 "ikke."
 
-#: tools/libertine-shell:139
+#: tools/libertine-shell.in:139
 msgid ""
 "It looks like no SSH keys are set up. Please generate a key and try again. "
 "You can use the following command to generate an appropriate key:\n"
@@ -1458,7 +1466,7 @@ msgstr ""
 "prøv på nytt. Bruk følgende kommando for å generere nøkkelen:\n"
 "\tssh-keygen -t rsa -b 4096 -C 'din_epost@eksempel.com'"
 
-#: tools/libertine-shell:160
+#: tools/libertine-shell.in:160
 msgid ""
 "Always use '{}' as identity file and username '{}' when connecting to '{}'? "
 "[Yn]"
@@ -1466,21 +1474,21 @@ msgstr ""
 "Benytt alltid identitetsfil '{}' og brukernavn '{}' for å opprette "
 "forbindelse til '{}'? [Jn]"
 
-#: tools/libertine-shell:163
+#: tools/libertine-shell.in:163
 msgid "Always use '{}' as identity file when connecting to '{}'? [Yn]"
 msgstr "Bruk alltid '{}' som identitetsfil når du forbinder deg med '{}'? [Jn]"
 
-#: tools/libertine-shell:165 tools/libertine-shell:209
-#: tools/libertine-shell:243
+#: tools/libertine-shell.in:165 tools/libertine-shell.in:209
+#: tools/libertine-shell.in:243
 msgid "Y"
 msgstr "J"
 
-#: tools/libertine-shell:165 tools/libertine-shell:209
-#: tools/libertine-shell:243
+#: tools/libertine-shell.in:165 tools/libertine-shell.in:209
+#: tools/libertine-shell.in:243
 msgid "y"
 msgstr "j"
 
-#: tools/libertine-shell:190
+#: tools/libertine-shell.in:190
 msgid ""
 "No sshd found. You can install openssh with the following command:\n"
 "\tapt install openssh-client"
@@ -1488,65 +1496,65 @@ msgstr ""
 "Ingen sshd funnet. Du kan installere openssh med følgende kommando:\n"
 "\tapt install openssh-client"
 
-#: tools/libertine-shell:197
+#: tools/libertine-shell.in:197
 msgid ""
 "'{}' is a '{}' container. Only 'lxd' or 'lxc' containers are able to use "
 "this tool."
 msgstr ""
 "'{}' er en '{}' beholder. Kun 'lxd' eller 'lxc' kan benytte dette verktøyet."
 
-#: tools/libertine-shell:208
+#: tools/libertine-shell.in:208
 msgid "openssh-server not detected in container '{}'. Install now? [Yn]"
 msgstr ""
 "openssh-server ikke funnet i beholderen '{}'. Installere denne nå? [Jn]"
 
-#: tools/libertine-shell:214
+#: tools/libertine-shell.in:214
 msgid "Failed to install openssh-server"
 msgstr "Klarte ikke å installere openssh-server"
 
-#: tools/libertine-shell:220 tools/libertine-shell:227
+#: tools/libertine-shell.in:220 tools/libertine-shell.in:227
 msgid "Unable to get IP address for '{}'"
 msgstr "Klarte ikke å hente IP adressen til '{}'"
 
-#: tools/libertine-shell:242
+#: tools/libertine-shell.in:242
 msgid "OK to add public key '{}' to container '{}'? [Yn]"
 msgstr "Er det greit å legge offentlig nøkkel '{}' til beholderen '{}'? [Jn]"
 
-#: tools/libertine-shell:244
+#: tools/libertine-shell.in:244
 msgid "Public key must be added to container to continue."
 msgstr "Offentlig nøkkel må legges til beholderen for å fortsette."
 
-#: tools/libertine-shell:248
+#: tools/libertine-shell.in:248
 msgid "Failed to add public key to container's authorized keys."
 msgstr ""
 "Milslyktes i å legge til offentlig nøkkel blant beholderens autoriserte "
 "nøkler."
 
-#: tools/libertined:33
+#: tools/libertined.in:36
 #, fuzzy
 msgid "Libertine Store service"
 msgstr "Libertine-butikktjeneste"
 
-#: tools/libertined:57
+#: tools/libertined.in:60
 #, fuzzy
 msgid "shutting service down"
 msgstr "slår av tjeneste"
 
-#: tools/libertined:68
+#: tools/libertined.in:71
 #, fuzzy
 msgid "Initializing libertined..."
 msgstr "Igangsetter libertined …"
 
-#: tools/libertined:76
+#: tools/libertined.in:79
 #, fuzzy
 msgid "service is already running"
 msgstr "tjenesten kjører allerede"
 
-#: tools/libertined:84
+#: tools/libertined.in:87
 msgid "libertined ready"
 msgstr "libertined er klar"
 
-#: tools/libertined:89
+#: tools/libertined.in:92
 #, fuzzy, python-brace-format
 msgid "Unexpected exception occurred: '{error}'"
 msgstr "Uventet unntak oppstod: «{error}»"
