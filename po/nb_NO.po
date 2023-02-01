@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-01-31 22:31+0000\n"
-"PO-Revision-Date: 2023-01-24 18:49+0000\n"
+"PO-Revision-Date: 2023-02-01 11:14+0000\n"
 "Last-Translator: Allan Nordhøy <epost@anotheragency.no>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/lomiri/"
 "libertine/nb_NO/>\n"
@@ -27,15 +27,15 @@ msgstr "Håndter Libertine-beholdere"
 
 #: data/libertine-manager-app.desktop.in:5
 msgid "Legacy Application Sandbox"
-msgstr ""
+msgstr "Foreldet program-sandkasse"
 
 #: data/libertine-manager-app.desktop.in:11
 msgid "Application Sandbox"
-msgstr ""
+msgstr "Program-sandkasse"
 
 #: common/ContainerManager.cpp:26
 msgid "%1 failed to start"
-msgstr ""
+msgstr "%1 klarte ikke å starte"
 
 #: common/ContainerManager.cpp:27
 #, fuzzy
@@ -50,8 +50,9 @@ msgid "Removal of packages failed"
 msgstr "Pakken '{package_name}' er allerede installert."
 
 #: common/ContainerManager.cpp:29
+#, fuzzy
 msgid "Searching for query %1 failed"
-msgstr ""
+msgstr "Søk etter spørring «%1» mislyktes."
 
 #: common/ContainerManager.cpp:30
 #, fuzzy
@@ -66,28 +67,31 @@ msgid "Creating container %1 failed"
 msgstr "Beholder ID"
 
 #: common/ContainerManager.cpp:32
+#, fuzzy
 msgid "Destroying container %1 failed"
-msgstr ""
+msgstr "Destruksjon av «%1»-beholderen mislyktes"
 
 #: common/ContainerManager.cpp:33
+#, fuzzy
 msgid "Running command %1 failed"
-msgstr ""
+msgstr "Kjøring av «%1»-kommandoen mislyktes"
 
 #: common/ContainerManager.cpp:34
+#, fuzzy
 msgid "Attempt to configure container %1 failed"
-msgstr ""
+msgstr "Forsøk på å sette opp «%1»-beholder mislyktes"
 
 #: common/ContainerManager.cpp:35
 msgid "Attempt to set container as default failed"
-msgstr ""
+msgstr "Forsøk på å sette beholder som forvalg mislyktes"
 
 #: common/ContainerManager.cpp:36
 msgid "An error occurred"
-msgstr ""
+msgstr "En feil oppstod"
 
 #: common/ContainersConfig.cpp:25
 msgid "new"
-msgstr ""
+msgstr "ny"
 
 #: common/ContainersConfig.cpp:26 qml/common/ContainerEditView.qml:241
 #: qml/common/ContainersList.qml:67 qml/common/ExtraArchivesView.qml:68
@@ -117,23 +121,23 @@ msgstr "oppdatering"
 
 #: common/ContainersConfig.cpp:31
 msgid "running"
-msgstr ""
+msgstr "kjører"
 
 #: common/ContainersConfig.cpp:32
 msgid "stopping"
-msgstr ""
+msgstr "stopper"
 
 #: common/ContainersConfig.cpp:33
 msgid "stopped"
-msgstr ""
+msgstr "stoppet"
 
 #: common/ContainersConfig.cpp:34
 msgid "freezing"
-msgstr ""
+msgstr "fryser"
 
 #: common/ContainersConfig.cpp:35
 msgid "frozen"
-msgstr ""
+msgstr "fryst"
 
 #: common/ContainersConfig.cpp:36 qml/common/ContainersList.qml:107
 #: qml/common/ManageContainer.qml:193
@@ -169,12 +173,14 @@ msgid "Failed to create container"
 msgstr "Klarte ikke å lage beholderen"
 
 #: python/libertine/ChrootContainer.py:98
+#, fuzzy
 msgid "Fixing chroot symlinks..."
-msgstr ""
+msgstr "Fikser chroot-symlenker …"
 
 #: python/libertine/ChrootContainer.py:121
+#, fuzzy
 msgid "Updating chroot's sources.list entries..."
-msgstr ""
+msgstr "Oppdaterer chroot sine sources.list-oppføringer …"
 
 #: python/libertine/ChrootContainer.py:133 python/libertine/LxcContainer.py:349
 #, fuzzy
@@ -190,22 +196,23 @@ msgstr "Sett opp alternativer for beholder-opprettelse."
 
 #: python/libertine/ChrootContainer.py:141 python/libertine/LxcContainer.py:357
 #: python/libertine/LxdContainer.py:446
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Failure installing '{package_name}' during container creation"
-msgstr ""
+msgstr "Mukke ikke installere «{package_name}» under beholderopprettelse"
 
 #: python/libertine/ChrootContainer.py:178
+#, fuzzy
 msgid "executable bwrap not found"
-msgstr ""
+msgstr "kjørbart program «bwrap» ble ikke funnet"
 
 #: python/libertine/ContainerControlClient.py:41
 msgid "Libertine service libraries not installed."
-msgstr ""
+msgstr "Libertine-tjenestebibliotekene er ikke installert."
 
 #: python/libertine/ContainerControlClient.py:43
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Exception raised while discovering d-bus service: {error}"
-msgstr ""
+msgstr "Unntak oppstod under oppdagelse av D-Bus-tjeneste: {error}"
 
 #: python/libertine/ContainersConfig.py:252
 #, fuzzy, python-brace-format
@@ -226,8 +233,9 @@ msgid "Unable to delete container. No containers defined."
 msgstr "Offentlig nøkkel må legges til beholderen for å fortsette."
 
 #: python/libertine/HostInfo.py:76
+#, fuzzy
 msgid "Failed to determine the local architecture."
-msgstr ""
+msgstr "Klarte ikke å fastsette lokal arkitektur"
 
 #: python/libertine/launcher/config.py:128
 msgid "Launch an application natively or in a Libertine container"
@@ -307,9 +315,9 @@ msgid "Unsupported container type '{container_type}'"
 msgstr "Ingen beholder med ID '{container_id}'"
 
 #: python/libertine/LxcContainer.py:74
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Could not open LXC log file: {logfile}"
-msgstr ""
+msgstr "Kunne ikke åpne LXC-loggfil: {logfile}"
 
 #: python/libertine/LxcContainer.py:99
 #, fuzzy
@@ -318,16 +326,19 @@ msgid "Container failed to unfreeze."
 msgstr "Beholderidentifikator"
 
 #: python/libertine/LxcContainer.py:103
+#, fuzzy
 msgid "Container failed to enter the RUNNING state."
-msgstr ""
+msgstr "Beholder klarte ikke å gå inn i «kjørende» tilstand."
 
 #: python/libertine/LxcContainer.py:116
+#, fuzzy
 msgid "Container failed to enter the FROZEN state."
-msgstr ""
+msgstr "Beholder klarte ikke å gå inn i «fryst» tilstand."
 
 #: python/libertine/LxcContainer.py:121
+#, fuzzy
 msgid "Container failed to enter the STOPPED state."
-msgstr ""
+msgstr "Beholder klarte ikke å gå inn i «stoppet» tilstand."
 
 #: python/libertine/LxcContainer.py:243 python/libertine/LxdContainer.py:562
 #, fuzzy, python-brace-format
@@ -336,9 +347,11 @@ msgid "Container '{container_id}' is not frozen. Cannot restart."
 msgstr "Beholder ID '{container_id}' er allerede i bruk."
 
 #: python/libertine/LxcContainer.py:269 python/libertine/LxdContainer.py:485
+#, fuzzy
 msgid ""
 "Canceling destruction due to running container. Use --force to override."
 msgstr ""
+"Avbryter destruksjon siden beholder kjører. Bruk «--force» for å overstyre."
 
 #: python/libertine/LxcContainer.py:273
 #, fuzzy
@@ -354,17 +367,22 @@ msgid "starting container ..."
 msgstr "List opp alle Libertine-beholdere."
 
 #: python/libertine/LxcContainer.py:363
+#, fuzzy
 msgid "stopping container ..."
-msgstr ""
+msgstr "stopper beholder …"
 
 #: python/libertine/LxdContainer.py:65
+#, fuzzy
 msgid ""
 "Snapped libertine detected, you may need to run `sudo lxd init` manually."
 msgstr ""
+"Snap-basert libertine oppdaget. Det kan hende du må kjøre «sudo lxd init» "
+"manuelt."
 
 #: python/libertine/LxdContainer.py:95
+#, fuzzy
 msgid "Creating mount update shell script"
-msgstr ""
+msgstr "Oppretter skall-skript for oppdatering av monteringer"
 
 #: python/libertine/LxdContainer.py:140
 #, fuzzy, python-brace-format
@@ -385,40 +403,44 @@ msgid "Container '{container_id}' failed to stop"
 msgstr "Beholder ID '{container_id}' er allerede i bruk."
 
 #: python/libertine/LxdContainer.py:181
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Syncing applications directory: {sync_path}"
-msgstr ""
+msgstr "Synkronisering av programmappe: {sync_path}"
 
 #: python/libertine/LxdContainer.py:197
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Syncing file: {container_path}:{host_path}"
-msgstr ""
+msgstr "Synkronisering av fil: {container_path}:{host_path}"
 
 #: python/libertine/LxdContainer.py:233
+#, fuzzy
 msgid "Link mismatch while trying to fix symbolic links."
-msgstr ""
+msgstr "Lenke samsvarer ikke under forsøk på å fikse symbolske lenker."
 
 #: python/libertine/LxdContainer.py:248
 #, python-brace-format
 msgid "Error during symlink copy of {container_path}: {error}"
-msgstr ""
+msgstr "Kunne ikke opprette symlenke-kopi av {container_path}: {error}"
 
 #: python/libertine/LxdContainer.py:262
+#, fuzzy
 msgid "Finding local files to remove failed."
-msgstr ""
+msgstr "Fant ikke lokale filer å fjerne."
 
 #: python/libertine/LxdContainer.py:275
+#, fuzzy
 msgid "Checking for missing files failed."
-msgstr ""
+msgstr "Kunne ikke se etter manglende filer."
 
 #: python/libertine/LxdContainer.py:282
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Error while trying to remove local file {filepath}: {error}"
-msgstr ""
+msgstr "Kunne ikke fjerne lokal fil {filepath}: {error}"
 
 #: python/libertine/LxdContainer.py:288
+#, fuzzy
 msgid "Looking for local empty directories failed."
-msgstr ""
+msgstr "Kunne ikke se etter lokale tomme mapper."
 
 #: python/libertine/LxdContainer.py:334
 #, fuzzy, python-brace-format
@@ -433,12 +455,14 @@ msgid "Saving bind mounts for container '{container_id}' raised:"
 msgstr "Beholder ID '{container_id}' er allerede i bruk."
 
 #: python/libertine/LxdContainer.py:372
+#, fuzzy
 msgid "Updating existing lxd profile."
-msgstr ""
+msgstr "Oppdaterer eksisterende LXD-profil."
 
 #: python/libertine/LxdContainer.py:376
+#, fuzzy
 msgid "Saving libertine lxd profile raised:"
-msgstr ""
+msgstr "Lagring av Libertine-LXD-profil anmodet:"
 
 #: python/libertine/LxdContainer.py:378
 #, fuzzy
@@ -485,7 +509,7 @@ msgstr ""
 
 #: python/libertine/LxdContainer.py:468
 msgid "Re-syncing timezones"
-msgstr ""
+msgstr "Re-synkroniserer tidssoner"
 
 #: python/libertine/LxdContainer.py:481
 #, fuzzy, python-brace-format
@@ -515,9 +539,9 @@ msgid "Using AptCache not currently supported in snap environment"
 msgstr "Bruk av AptCache støttes ikke i snap miljøet"
 
 #: python/libertine/utils.py:170
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Exception caught while setting session dbus address: {error}"
-msgstr ""
+msgstr "Unntak oppstod under setting av økt D-Bus-adresse: {error}"
 
 #: qml/common/AddExtraArchiveView.qml:27
 #, fuzzy
@@ -1499,26 +1523,30 @@ msgstr ""
 "nøkler."
 
 #: tools/libertined:33
+#, fuzzy
 msgid "Libertine Store service"
-msgstr ""
+msgstr "Libertine-butikktjeneste"
 
 #: tools/libertined:57
+#, fuzzy
 msgid "shutting service down"
-msgstr ""
+msgstr "slår av tjeneste"
 
 #: tools/libertined:68
+#, fuzzy
 msgid "Initializing libertined..."
-msgstr ""
+msgstr "Igangsetter libertined …"
 
 #: tools/libertined:76
+#, fuzzy
 msgid "service is already running"
-msgstr ""
+msgstr "tjenesten kjører allerede"
 
 #: tools/libertined:84
 msgid "libertined ready"
-msgstr ""
+msgstr "libertined er klar"
 
 #: tools/libertined:89
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Unexpected exception occurred: '{error}'"
-msgstr ""
+msgstr "Uventet unntak oppstod: «{error}»"
