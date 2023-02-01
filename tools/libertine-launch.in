@@ -19,6 +19,10 @@
 import os
 import sys
 
+import gettext
+gettext.textdomain('@GETTEXT_PACKAGE@')
+_ = gettext.gettext
+
 from libertine import launcher, utils
 
 def main():

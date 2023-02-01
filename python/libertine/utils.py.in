@@ -23,7 +23,7 @@ import subprocess
 import xdg.BaseDirectory as basedir
 
 import gettext
-gettext.textdomain('libertine')
+gettext.textdomain('@GETTEXT_PACKAGE@')
 _ = gettext.gettext
 
 

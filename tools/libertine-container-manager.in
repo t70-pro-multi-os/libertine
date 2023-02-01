@@ -23,10 +23,13 @@ import os
 import sys
 import re
 
+import gettext
+gettext.textdomain('@GETTEXT_PACKAGE@')
+_ = gettext.gettext
+
 from libertine import ContainerRunning, LibertineContainer, utils
 from libertine.ContainersConfig import ContainersConfig
 from libertine.HostInfo import HostInfo
-
 
 class LibertineContainerManager(object):
 
@@ -434,7 +437,7 @@ class LibertineContainerManager(object):
 
 
 if __name__ == '__main__':
-    parser = argparse.ArgumentParser(description=utils._("Classic X application support for Unity 8"))
+    parser = argparse.ArgumentParser(description=utils._("Classic X application support for Lomiri"))
 
     container_manager = LibertineContainerManager()
 

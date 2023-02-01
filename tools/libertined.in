@@ -22,11 +22,14 @@ import os
 import signal
 import sys
 
+import gettext
+gettext.textdomain('@GETTEXT_PACKAGE@')
+_ = gettext.gettext
+
 from dbus.mainloop.glib import DBusGMainLoop
 from gi.repository import GLib
 from libertine import utils
 from libertine.service import constants, operations, container_control, container_control_client
-
 
 class Config(object):
   def __init__(self):

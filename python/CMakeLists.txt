@@ -1,3 +1,5 @@
+configure_file(libertine/utils.py.in ${CMAKE_CURRENT_SOURCE_DIR}/libertine/utils.py @ONLY)
+
 execute_process(COMMAND /usr/bin/python3 -c "from distutils.sysconfig import get_python_lib; print(get_python_lib())"
                 OUTPUT_VARIABLE python_site_packages
                 OUTPUT_STRIP_TRAILING_WHITESPACE)
