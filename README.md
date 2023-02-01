@@ -20,3 +20,12 @@ initctl set-env LIBERTINE_DEBUG=1
 # For DEBUG-level logging
 initctl set-env LIBERTINE_DEBUG=2
 ```
+## i18n: Translating Libertine into your Language
+
+You can easily contribute to the localization of this project (i.e. the
+translation into your language) by visiting (and signing up with) the
+Hosted Weblate service:
+https://hosted.weblate.org/projects/lomiri/libertine
+
+The localization platform of this project is sponsored by Hosted Weblate
+via their free hosting plan for Libre and Open Source Projects.
