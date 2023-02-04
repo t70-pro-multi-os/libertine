@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-01 11:13+0000\n"
-"PO-Revision-Date: 2023-02-02 18:50+0000\n"
+"PO-Revision-Date: 2023-02-06 03:01+0000\n"
 "Last-Translator: Mike Gabriel <mike.gabriel@das-netzwerkteam.de>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/lomiri/libertine/"
 "de/>\n"
@@ -29,7 +29,7 @@ msgstr ""
 
 #: data/libertine-manager-app.desktop.in:11
 msgid "Application Sandbox"
-msgstr ""
+msgstr "Geschützte Anwendungsumgebung"
 
 #: common/ContainerManager.cpp:26
 msgid "%1 failed to start"
@@ -696,7 +696,7 @@ msgstr "Passwort"
 
 #: qml/common/ContainerOptionsDialog.qml:87
 msgid "OK"
-msgstr "OK"
+msgstr "Ok"
 
 #: qml/common/ContainersList.qml:43 qml/common/ContainersList.qml:170
 msgid "Container Unavailable"
