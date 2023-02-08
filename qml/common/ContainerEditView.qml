@@ -18,8 +18,8 @@
  */
 import Libertine 1.0
 import QtQuick 2.4
-import Ubuntu.Components 1.3
-import Ubuntu.Components.Popups 1.3
+import Lomiri.Components 1.3
+import Lomiri.Components.Popups 1.3
 
 
 Page {
@@ -209,7 +209,7 @@ Page {
         appsList.visible = !containerAppsList.empty()  ? true : false
     }
 
-    UbuntuListView {
+    LomiriListView {
         id: appsList
         anchors {
             topMargin: pageHeader.height
