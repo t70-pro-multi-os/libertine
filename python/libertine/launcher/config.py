@@ -209,7 +209,6 @@ class Config(object):
     def _add_prelaunch_tasks(self):
         """Create a collection of pre-launch tasks."""
         tasks = []
-        tasks.append(TaskConfig(TaskType.LAUNCH_SERVICE, ["pasted"]))
 
         return tasks
 
