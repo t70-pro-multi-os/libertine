@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-01 11:13+0000\n"
-"PO-Revision-Date: 2023-02-12 19:36+0000\n"
+"PO-Revision-Date: 2023-02-14 22:37+0000\n"
 "Last-Translator: Sergii Horichenko <m@sgg.im>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/"
 "libertine/uk/>\n"
@@ -832,11 +832,11 @@ msgstr "Невідомо"
 
 #: qml/common/SearchPackagesDialog.qml:26
 msgid "Search for a package"
-msgstr ""
+msgstr "Пошук пакета"
 
 #: qml/common/SearchPackagesDialog.qml:27
 msgid "Search for a package in the archives by name"
-msgstr ""
+msgstr "Пошук пакета в архівах за назвою"
 
 #: qml/common/SearchPackagesDialog.qml:35
 #: qml/common/SearchPackagesDialog.qml:54 qml/common/SearchResultsView.qml:34
@@ -845,35 +845,35 @@ msgstr "Пошук"
 
 #: qml/common/SearchResultsView.qml:30
 msgid "Package Search Results"
-msgstr ""
+msgstr "Результати пошуку пакетів"
 
 #: qml/common/SearchResultsView.qml:35
 msgid "Search for packages"
-msgstr ""
+msgstr "Пошук пакетів"
 
 #: qml/common/SearchResultsView.qml:54
 msgid "No Search Results Found"
-msgstr ""
+msgstr "Результатів пошуку не знайдено"
 
 #: qml/common/SearchResultsView.qml:59
 msgid "Search Again"
-msgstr ""
+msgstr "Шукати знову"
 
 #: qml/common/SearchResultsView.qml:69
 msgid "Return to Apps Page"
-msgstr ""
+msgstr "Повернутися на сторінку програм"
 
 #: qml/common/SearchResultsView.qml:98
 msgid "Searching for packages…"
-msgstr ""
+msgstr "Пошук пакетів…"
 
 #: qml/gui/ContainersView.qml:35
 msgid "My Containers"
-msgstr ""
+msgstr "Мої контейнери"
 
 #: qml/plugin/MainSettingsPage.qml:30
 msgid "Manage Libertine Containers"
-msgstr ""
+msgstr "Керування контейнерами Libertine"
 
 #: tools/libertine-container-manager.in:46 tools/libertine-launch.in:42
 #, python-brace-format
@@ -881,16 +881,18 @@ msgid ""
 "Backend for container '{id}' not installed. Install 'python3-libertine-"
 "{type}' and try again."
 msgstr ""
+"Не встановлено бекенд для контейнера \"{id}\". Встановіть \"python3"
+"-libertine-{type}\" і спробуйте ще раз."
 
 #: tools/libertine-container-manager.in:62
 #, python-brace-format
 msgid "Invalid distro {distro}"
-msgstr ""
+msgstr "Недійсний дистрибутив {distro}"
 
 #: tools/libertine-container-manager.in:66
 #, python-brace-format
 msgid "Container id '{container_id}' is already used."
-msgstr ""
+msgstr "Ідентифікатор контейнера \"{container_id}\" вже використовується."
 
 #: tools/libertine-container-manager.in:69
 #, python-brace-format
@@ -1133,7 +1135,7 @@ msgstr ""
 
 #: tools/libertine-container-manager.in:540
 msgid "String to search for in the package cache. Required."
-msgstr ""
+msgstr "Рядок для пошуку в кеші пакета. Необхідний."
 
 #: tools/libertine-container-manager.in:549
 msgid ""
@@ -1141,160 +1143,176 @@ msgid ""
 "container's locale and installs necessary language packs if the host's "
 "locale has changed."
 msgstr ""
+"Оновити пакети у контейнері Libertine.  Також оновлює локалізацію контейнера "
+"і встановлює необхідні мовні пакунки, якщо локаль хоста змінилася."
 
 #: tools/libertine-container-manager.in:559
 msgid "List all Libertine containers."
-msgstr ""
+msgstr "Список усіх контейнерів Libertine."
 
 #: tools/libertine-container-manager.in:565
 msgid "List available app launchers in a container."
-msgstr ""
+msgstr "Список доступних засобів запуску програм у контейнері."
 
 #: tools/libertine-container-manager.in:572
 msgid "use JSON output format."
-msgstr ""
+msgstr "використовувати формат виводу JSON."
 
 #: tools/libertine-container-manager.in:585
 msgid "The command to run in the specified container."
-msgstr ""
+msgstr "Команда для виконання у вказаному контейнері."
 
 #: tools/libertine-container-manager.in:591
 msgid "Configure various options in the specified Libertine container."
-msgstr ""
+msgstr "Налаштуйте різні опції у вказаному контейнері Libertine."
 
 #: tools/libertine-container-manager.in:595
 msgid "Multiarch support"
-msgstr ""
+msgstr "Підтримка мультиархітектури (multiarch)"
 
 #: tools/libertine-container-manager.in:596
 msgid "Enable or disable multiarch support for a container."
-msgstr ""
+msgstr "Увімкніть або вимкніть підтримку мультиархітектурності в контейнері."
 
 #: tools/libertine-container-manager.in:600
 msgid ""
 "Enables or disables i386 multiarch support for amd64 Libertine containers. "
 "This option has no effect when the Libertine container is i386."
 msgstr ""
+"Вмикає або вимикає підтримку мультиархітектурності i386 для Libertine-"
+"контейнерів з amd64. Цей параметр не впливає, якщо контейнер Libertine з "
+"i386."
 
 #: tools/libertine-container-manager.in:604
 msgid "Additional archive support"
-msgstr ""
+msgstr "Додаткова підтримка архівів"
 
 #: tools/libertine-container-manager.in:605
 msgid "Add or delete an additional archive (PPA)."
-msgstr ""
+msgstr "Додати або видалити додатковий архів (PPA)."
 
 #: tools/libertine-container-manager.in:609
 msgid "Adds or removes an archive (PPA) in the specified Libertine container."
-msgstr ""
+msgstr "Додає або видаляє архів (PPA) у вказаному контейнері Libertine."
 
 #: tools/libertine-container-manager.in:612
 msgid "Archive name"
-msgstr ""
+msgstr "Назва архіву"
 
 #: tools/libertine-container-manager.in:613
 msgid "Archive name to be added or removed."
-msgstr ""
+msgstr "Ім'я архіву, який потрібно додати або видалити."
 
 #: tools/libertine-container-manager.in:616
 msgid "Public key file"
-msgstr ""
+msgstr "Файл відкритого ключа"
 
 #: tools/libertine-container-manager.in:617
 msgid ""
 "File containing the key used to sign the given archive. Useful for third-"
 "party or private archives."
 msgstr ""
+"Файл, що містить ключ, використаний для підписання даного архіву. Корисно "
+"для сторонніх або приватних архівів."
 
 #: tools/libertine-container-manager.in:621
 msgid "Add or delete an additional bind-mount."
-msgstr ""
+msgstr "Додати або видалити додаткову точку монтування."
 
 #: tools/libertine-container-manager.in:625
 msgid "Adds or removes a bind-mount in the specified Libertine container."
-msgstr ""
+msgstr "Додає або видаляє точку монтування у вказаному контейнері Libertine."
 
 #: tools/libertine-container-manager.in:628
 msgid "Mount path"
-msgstr ""
+msgstr "Шлях монтування"
 
 #: tools/libertine-container-manager.in:629
 msgid "The absolute host path to bind-mount."
-msgstr ""
+msgstr "Абсолютний шлях хосту до точки монтування."
 
 #: tools/libertine-container-manager.in:631
 msgid "Freeze container support"
-msgstr ""
+msgstr "Підтримка заморозки контейнера"
 
 #: tools/libertine-container-manager.in:632
 msgid "Enable or disable freezing LXC/LXD containers when not in use."
 msgstr ""
+"Увімкніть або вимкніть заморожування контейнерів LXC/LXD, коли вони не "
+"використовуються."
 
 #: tools/libertine-container-manager.in:636
 msgid ""
 "Enables or disables freezing of LXC/LXD containers when not in use. When "
 "disabled, the container will stop."
 msgstr ""
+"Вмикає або вимикає заморожування контейнерів LXC/LXD, коли вони не "
+"використовуються. Якщо вимкнено, контейнер зупиняється."
 
 #: tools/libertine-container-manager.in:659
 msgid "Set the default container."
-msgstr ""
+msgstr "Встановити типовий контейнер."
 
 #: tools/libertine-container-manager.in:662
 msgid "Container id"
-msgstr ""
+msgstr "Ідентифікатор контейнера"
 
 #: tools/libertine-container-manager.in:666
 msgid "Clear the default container."
-msgstr ""
+msgstr "Очистити типовий контейнер."
 
 #: tools/libertine-container-manager.in:672
 msgid ""
 "Restart a frozen Libertine container.  This only works on LXC and LXD type "
 "containers."
 msgstr ""
+"Перезапустити заморожений контейнер Libertine.  Це працює тільки для "
+"контейнерів типу LXC та LXD."
 
 #: tools/libertine-container-manager.in:683
 #, python-brace-format
 msgid "Please do not run '{program_name}' using sudo"
-msgstr ""
+msgstr "Будь ласка, не запускайте \"{program_name}\" за допомогою sudo"
 
 #: tools/libertine-launch.in:34
 #, python-brace-format
 msgid "No container with id '{container_id}'"
-msgstr ""
+msgstr "Немає контейнера з ідентифікатором \"{container_id}\""
 
 #: tools/libertine-shell.in:41
 msgid "Launch an SSH session within a lxc/lxd Libertine container"
-msgstr ""
+msgstr "Запустити сеанс SSH у контейнері lxc/lxd Libertine"
 
 #: tools/libertine-shell.in:43
 msgid "Container identifier"
-msgstr ""
+msgstr "Ідентифікатор контейнера"
 
 #: tools/libertine-shell.in:45
 msgid "Container username"
-msgstr ""
+msgstr "Ім'я користувача контейнера"
 
 #: tools/libertine-shell.in:47
 msgid "SSH key to be used"
-msgstr ""
+msgstr "Ключ SSH, який буде використовуватися"
 
 #: tools/libertine-shell.in:50
 msgid "Assume yes to all prompts"
-msgstr ""
+msgstr "Так на всі запитання"
 
 #: tools/libertine-shell.in:72
 msgid "Identity file not found at '{}'. Leave blank for default."
 msgstr ""
+"Ідентифікаційний файл у \"{}\" не знайдено. Для типового залиште порожнім."
 
 #: tools/libertine-shell.in:78
 msgid "Corresponding public key not found for '{}'."
-msgstr ""
+msgstr "Для \"{}\" не знайдено відповідного відкритого ключа."
 
 #: tools/libertine-shell.in:111
 msgid "Configured identity file or public key matching '{}' do not exist."
 msgstr ""
+"Налаштований ідентифікаційний файл або відкритий ключ, які відповідають \"{}"
+"\", не існують."
 
 #: tools/libertine-shell.in:139
 msgid ""
@@ -1302,84 +1320,96 @@ msgid ""
 "You can use the following command to generate an appropriate key:\n"
 "\tssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
 msgstr ""
+"Схоже, що ключі SSH не налаштовано. Будь ласка, згенеруйте ключ і спробуйте "
+"ще раз. Ви можете скористатися для створення відповідного ключа такою "
+"командою:\n"
+"\tssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
 
 #: tools/libertine-shell.in:160
 msgid ""
 "Always use '{}' as identity file and username '{}' when connecting to '{}'? "
 "[Yn]"
 msgstr ""
+"Завжди використовувати \"{}\" як файл ідентифікації та ім'я користувача \"{}"
+"\" при підключенні до \"{}\"? [Тн]"
 
 #: tools/libertine-shell.in:163
 msgid "Always use '{}' as identity file when connecting to '{}'? [Yn]"
 msgstr ""
+"Завжди використовувати \"{}\" як файл ідентифікації при підключенні до \"{}\""
+"? [Тн]"
 
 #: tools/libertine-shell.in:165 tools/libertine-shell.in:209
 #: tools/libertine-shell.in:243
 msgid "Y"
-msgstr ""
+msgstr "Т"
 
 #: tools/libertine-shell.in:165 tools/libertine-shell.in:209
 #: tools/libertine-shell.in:243
 msgid "y"
-msgstr ""
+msgstr "т"
 
 #: tools/libertine-shell.in:190
 msgid ""
 "No sshd found. You can install openssh with the following command:\n"
 "\tapt install openssh-client"
 msgstr ""
+"Не знайдено sshd. Встановити openssh можна за допомогою команди:\n"
+"\tapt install openssh-client"
 
 #: tools/libertine-shell.in:197
 msgid ""
 "'{}' is a '{}' container. Only 'lxd' or 'lxc' containers are able to use "
 "this tool."
 msgstr ""
+"\"{}\" — контейнер \"{}\". Цей інструмент можуть використовувати лише "
+"контейнери \"lxd\" або \"lxc\"."
 
 #: tools/libertine-shell.in:208
 msgid "openssh-server not detected in container '{}'. Install now? [Yn]"
-msgstr ""
+msgstr "openssh-сервер не виявлено у контейнері \"{}\". Встановити зараз? [Тн]"
 
 #: tools/libertine-shell.in:214
 msgid "Failed to install openssh-server"
-msgstr ""
+msgstr "Не вдалося встановити openssh-сервер"
 
 #: tools/libertine-shell.in:220 tools/libertine-shell.in:227
 msgid "Unable to get IP address for '{}'"
-msgstr ""
+msgstr "Не вдалося отримати IP-адресу для \"{}\""
 
 #: tools/libertine-shell.in:242
 msgid "OK to add public key '{}' to container '{}'? [Yn]"
-msgstr ""
+msgstr "Додати відкритий ключ \"{}\" до контейнера \"{}\"? [Тн]"
 
 #: tools/libertine-shell.in:244
 msgid "Public key must be added to container to continue."
-msgstr ""
+msgstr "Для продовження відкритий ключ повинен бути доданий до контейнера."
 
 #: tools/libertine-shell.in:248
 msgid "Failed to add public key to container's authorized keys."
-msgstr ""
+msgstr "Не вдалося додати відкритий ключ до авторизованих ключів контейнера."
 
 #: tools/libertined.in:36
 msgid "Libertine Store service"
-msgstr ""
+msgstr "Служба Libertine Store"
 
 #: tools/libertined.in:60
 msgid "shutting service down"
-msgstr ""
+msgstr "вимкнення служби"
 
 #: tools/libertined.in:71
 msgid "Initializing libertined..."
-msgstr ""
+msgstr "Ініціалізація libertined..."
 
 #: tools/libertined.in:79
 msgid "service is already running"
-msgstr ""
+msgstr "служба вже працює"
 
 #: tools/libertined.in:87
 msgid "libertined ready"
-msgstr ""
+msgstr "libertined готовий"
 
 #: tools/libertined.in:92
 #, python-brace-format
 msgid "Unexpected exception occurred: '{error}'"
-msgstr ""
+msgstr "Сталася виняткова ситуація: \"{error}\""
