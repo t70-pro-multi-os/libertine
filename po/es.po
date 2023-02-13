@@ -8,23 +8,21 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-01 11:13+0000\n"
-"PO-Revision-Date: 2021-03-14 18:27+0000\n"
-"Last-Translator: anonymous <noreply@weblate.org>\n"
-"Language-Team: Spanish <https://translate.ubports.com/projects/ubports/"
-"libertine/es/>\n"
+"PO-Revision-Date: 2023-02-14 22:37+0000\n"
+"Last-Translator: Adolfo Jayme Barrientos <fitojb@ubuntu.com>\n"
+"Language-Team: Spanish <https://hosted.weblate.org/projects/lomiri/libertine/"
+"es/>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 3.11.3\n"
+"X-Generator: Weblate 4.16-dev\n"
 "X-Launchpad-Export-Date: 2017-03-19 06:49+0000\n"
 
 #: data/libertine-manager-app.desktop.in:4
-#, fuzzy
-#| msgid "Manage Container"
 msgid "Libertine Manager"
-msgstr "Gestionar contenedor"
+msgstr "Gestor de Libertine"
 
 #: data/libertine-manager-app.desktop.in:5
 msgid "Legacy Application Sandbox"
@@ -39,16 +37,12 @@ msgid "%1 failed to start"
 msgstr "%1 no pudo iniciarse"
 
 #: common/ContainerManager.cpp:27
-#, fuzzy
-#| msgid "Installation of package %1 failed"
 msgid "Installation of packages failed"
-msgstr "Falló la instalación del paquete «%1»"
+msgstr "Falló la instalación de paquetes"
 
 #: common/ContainerManager.cpp:28
-#, fuzzy
-#| msgid "Removal of package %1 failed"
 msgid "Removal of packages failed"
-msgstr "Falló la desinstalación del paquete «%1»"
+msgstr "Falló la desinstalación de paquetes"
 
 #: common/ContainerManager.cpp:29
 msgid "Searching for query %1 failed"
@@ -80,7 +74,7 @@ msgstr "Falló el intento de configurar el contenedor como predeterminado"
 
 #: common/ContainerManager.cpp:36
 msgid "An error occurred"
-msgstr ""
+msgstr "Se produjo un error"
 
 #: common/ContainersConfig.cpp:25
 msgid "new"
@@ -96,42 +90,36 @@ msgid "installed"
 msgstr "instalado"
 
 #: common/ContainersConfig.cpp:28 qml/common/ContainersList.qml:69
-#, fuzzy
-#| msgid "Install new package"
 msgid "installing packages"
-msgstr "Instalar paquete nuevo"
+msgstr "instalando paquetes"
 
 #: common/ContainersConfig.cpp:29 qml/common/ContainersList.qml:70
-#, fuzzy
-#| msgid "Remove Package"
 msgid "removing packages"
-msgstr "Desinstalar paquete"
+msgstr "desinstalando paquetes"
 
 #: common/ContainersConfig.cpp:30
-#, fuzzy
-#| msgid "updating"
 msgid "starting"
-msgstr "actualizando"
+msgstr "iniciando"
 
 #: common/ContainersConfig.cpp:31
 msgid "running"
-msgstr ""
+msgstr "ejecutando"
 
 #: common/ContainersConfig.cpp:32
 msgid "stopping"
-msgstr ""
+msgstr "deteniendo"
 
 #: common/ContainersConfig.cpp:33
 msgid "stopped"
-msgstr ""
+msgstr "detenido"
 
 #: common/ContainersConfig.cpp:34
 msgid "freezing"
-msgstr ""
+msgstr "congelando"
 
 #: common/ContainersConfig.cpp:35
 msgid "frozen"
-msgstr ""
+msgstr "congelado"
 
 #: common/ContainersConfig.cpp:36 qml/common/ContainersList.qml:107
 #: qml/common/ManageContainer.qml:193
@@ -155,10 +143,8 @@ msgid "removed"
 msgstr "desinstalado"
 
 #: common/ContainersConfig.cpp:40
-#, fuzzy
-#| msgid "Unknown"
 msgid "unknown"
-msgstr "Desconocido"
+msgstr "desconocido"
 
 #: python/libertine/ChrootContainer.py:93 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
@@ -167,17 +153,15 @@ msgstr "Fallo al crear el contenedor"
 
 #: python/libertine/ChrootContainer.py:98
 msgid "Fixing chroot symlinks..."
-msgstr ""
+msgstr "Reparando los enlaces simbólicos de chroot…"
 
 #: python/libertine/ChrootContainer.py:121
 msgid "Updating chroot's sources.list entries..."
-msgstr ""
+msgstr "Actualizando las entradas de sources.list de chroot…"
 
 #: python/libertine/ChrootContainer.py:133 python/libertine/LxcContainer.py:349
-#, fuzzy
-#| msgid "Multiarch support"
 msgid "Adding i386 multiarch support..."
-msgstr "Compatibilidad multiarquitectura"
+msgstr "Añadiendo compatibilidad multiarquitectura i386…"
 
 #: python/libertine/ChrootContainer.py:136 python/libertine/LxcContainer.py:352
 #, fuzzy
@@ -193,11 +177,12 @@ msgstr ""
 
 #: python/libertine/ChrootContainer.py:178
 msgid "executable bwrap not found"
-msgstr ""
+msgstr "no se encontró el ejecutable de bwrap"
 
 #: python/libertine/ContainerControlClient.py:41
 msgid "Libraries required by the the \"libertine\" service are not installed."
 msgstr ""
+"No están instaladas las bibliotecas que requiere el servicio «libertine»."
 
 #: python/libertine/ContainerControlClient.py:43
 #, python-brace-format
@@ -489,7 +474,7 @@ msgstr ""
 
 #: python/libertine/LxdContainer.py:468
 msgid "Re-syncing timezones"
-msgstr ""
+msgstr "Resincronizando husos horarios"
 
 #: python/libertine/LxdContainer.py:481
 #, fuzzy, python-brace-format
@@ -512,7 +497,7 @@ msgstr "No hay ningún contenedor cuyo identificador sea «{container_id}»"
 #: python/libertine/service/container_control_client.py:43
 #, python-brace-format
 msgid "Container app '{application_name}' is not valid."
-msgstr "El contenedor de la aplicación  '{application_name}' no es válido."
+msgstr "La aplicación del contenedor «{application_name}» no es válida."
 
 #: python/libertine/service/container.py:35
 msgid "Using AptCache not currently supported in snap environment"
@@ -666,15 +651,15 @@ msgstr "Estado"
 
 #: qml/common/ContainerInfoView.qml:92
 msgid "Hide"
-msgstr ""
+msgstr "Ocultar"
 
 #: qml/common/ContainerInfoView.qml:92
 msgid "Show"
-msgstr ""
+msgstr "Mostrar"
 
 #: qml/common/ContainerInfoView.qml:93 qml/common/PackageInfoView.qml:74
 msgid "None"
-msgstr ""
+msgstr "Ninguno"
 
 #: qml/common/ContainerInfoView.qml:99 qml/common/PackageInfoView.qml:80
 msgid "Operation details"
@@ -731,7 +716,7 @@ msgstr "Nombre de usuario del contenedor"
 
 #: qml/common/ContainersList.qml:43
 msgid "Container is being destroyed and is no longer editable."
-msgstr ""
+msgstr "El contenedor está destruyéndose y ya no se puede editar."
 
 #: qml/common/ContainersList.qml:82
 #, fuzzy
@@ -777,7 +762,7 @@ msgstr ""
 
 #: qml/common/ContainersList.qml:146
 msgid "Get started"
-msgstr ""
+msgstr "Primeros pasos"
 
 #: qml/common/ContainersList.qml:171
 msgid ""
@@ -827,7 +812,7 @@ msgstr "No se ha añadido ningún archivo ni PPA adicional"
 
 #: qml/common/ExtraBindMountsView.qml:24
 msgid "Mapped Directories"
-msgstr ""
+msgstr "Directorios asignados"
 
 #: qml/common/ExtraBindMountsView.qml:29
 #, fuzzy
@@ -837,7 +822,7 @@ msgstr "Bind-mounts adicionales"
 
 #: qml/common/ExtraBindMountsView.qml:65
 msgid "Remove mapped directory"
-msgstr ""
+msgstr "Quitar directorio asignado"
 
 #: qml/common/ExtraBindMountsView.qml:82
 msgid ""
@@ -1147,24 +1132,24 @@ msgid ""
 "container at a later time using the 'restart' subcommand."
 msgstr ""
 "El contenedor no se puede reiniciar en este momento. Necesitará reiniciar el "
-"contenedor más tarde usando el subcomando «restart»."
+"contenedor más tarde usando la suborden «restart»."
 
 #: tools/libertine-container-manager.in:384
 msgid "Configuring freeze is only valid on LXC and LXD container types."
 msgstr ""
-"La configuración de detención sólo es válida en los contenedores del tipo "
-"LXC y LXD."
+"La configuración de congelamiento solo es válida en los contenedores del "
+"tipo LXC y LXD."
 
 #: tools/libertine-container-manager.in:390
 msgid "Configure called with no subcommand. See configure --help for usage."
 msgstr ""
-"Se llamó a configure sin un subcomando. Vea configure --help para ayuda "
-"sobre su uso."
+"Se llamó a configure sin una suborden. Vea configure --help para obtener "
+"ayuda sobre su uso."
 
 #: tools/libertine-container-manager.in:431
 msgid "The restart subcommand is only valid for LXC and LXD type containers."
 msgstr ""
-"El subcomando restart sólo es válido para contenedores del tipo LXC y LXD."
+"La suborden restart solo es válida para contenedores del tipo LXC y LXD."
 
 #: tools/libertine-container-manager.in:440
 #, fuzzy
@@ -1223,8 +1208,8 @@ msgid ""
 "Pass in the user's password when creating an LXC container.  This is "
 "intended for testing only and is very insecure."
 msgstr ""
-"Ignorar la contraseña del usuario al crear un contenedor LXC. Esto está "
-"pensado sólo para pruebas y es muy inseguro."
+"Pasar la contraseña del usuario al crear un contenedor LXC. Tiene "
+"finalidades de prueba y es muy inseguro."
 
 #: tools/libertine-container-manager.in:488
 msgid "Destroy any existing environment entirely."
@@ -1311,7 +1296,7 @@ msgstr "Listar todos los contenedores de Libertine."
 
 #: tools/libertine-container-manager.in:565
 msgid "List available app launchers in a container."
-msgstr "Listar los lanzadores de aplicaciones disponibles en un contenedor."
+msgstr "Enumerar los iniciadores de aplicaciones disponibles en un contenedor."
 
 #: tools/libertine-container-manager.in:572
 msgid "use JSON output format."
@@ -1319,7 +1304,7 @@ msgstr "usa el formato de salida JSON."
 
 #: tools/libertine-container-manager.in:585
 msgid "The command to run in the specified container."
-msgstr "El comando a ejecutar en el contenedor especificado."
+msgstr "La orden que se ejecutará en el contenedor especificado."
 
 #: tools/libertine-container-manager.in:591
 msgid "Configure various options in the specified Libertine container."
@@ -1427,7 +1412,7 @@ msgid ""
 "Restart a frozen Libertine container.  This only works on LXC and LXD type "
 "containers."
 msgstr ""
-"Reinicia un contenedor Libertine detenido. Esto sólo funciona en "
+"Reinicia un contenedor Libertine detenido. Esto solo funciona en "
 "contenedores del tipo LXC y LXD."
 
 #: tools/libertine-container-manager.in:683
@@ -1514,7 +1499,7 @@ msgid ""
 "No sshd found. You can install openssh with the following command:\n"
 "\tapt install openssh-client"
 msgstr ""
-"No se encontró sshd. Puede instalar openssh con el siguiente comando:\n"
+"No se encontró sshd. Puede instalar openssh con esta orden:\n"
 "\tapt install openssh-client"
 
 #: tools/libertine-shell.in:197
@@ -1563,15 +1548,15 @@ msgstr ""
 
 #: tools/libertined.in:71
 msgid "Initializing libertined..."
-msgstr ""
+msgstr "Inicializando libertined…"
 
 #: tools/libertined.in:79
 msgid "service is already running"
-msgstr ""
+msgstr "el servicio ya se está ejecutando"
 
 #: tools/libertined.in:87
 msgid "libertined ready"
-msgstr ""
+msgstr "libertined está preparado"
 
 #: tools/libertined.in:92
 #, python-brace-format
