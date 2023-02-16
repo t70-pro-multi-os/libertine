@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-01 11:13+0000\n"
-"PO-Revision-Date: 2023-02-14 22:37+0000\n"
+"PO-Revision-Date: 2023-02-16 22:38+0000\n"
 "Last-Translator: Sergii Horichenko <m@sgg.im>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/"
 "libertine/uk/>\n"
@@ -171,7 +171,7 @@ msgstr "Оновлення вмісту контейнера після ство
 #: python/libertine/LxdContainer.py:446
 #, python-brace-format
 msgid "Failure installing '{package_name}' during container creation"
-msgstr "Не вдалося встановити '{package_name}' під час створення контейнера"
+msgstr "Не вдалося встановити \"{package_name}\" під час створення контейнера"
 
 #: python/libertine/ChrootContainer.py:178
 msgid "executable bwrap not found"
@@ -189,7 +189,7 @@ msgstr "Виняток виник під час запуску сервісу D-
 #: python/libertine/ContainersConfig.py:252
 #, python-brace-format
 msgid "Container id '{container_id}' does not exist."
-msgstr "Ідентифікатор контейнера '{container_id}' не існує."
+msgstr "Ідентифікатор контейнера \"{container_id}\" не існує."
 
 #: python/libertine/ContainersConfig.py:257
 msgid "No default container available."
@@ -390,7 +390,7 @@ msgstr "Шлях для монтування \"{mount_path}\" не існує."
 #: python/libertine/LxdContainer.py:353
 #, python-brace-format
 msgid "Saving bind mounts for container '{container_id}' raised:"
-msgstr "Збереження точок монтування для контейнера '{container_id}' підняло:"
+msgstr "Збереження точок монтування для контейнера \"{container_id}\" підняло:"
 
 #: python/libertine/LxdContainer.py:372
 msgid "Updating existing lxd profile."
@@ -546,7 +546,7 @@ msgstr "Введіть назву пакунка або файл Debian"
 
 #: qml/common/ContainerEditView.qml:147
 msgid "Choose Debian package to install"
-msgstr "Виберіть пакунок Debian для встановлення"
+msgstr "Виберіть пакет Debian для встановлення"
 
 #: qml/common/ContainerEditView.qml:156
 msgid "Search archives for a package"
@@ -566,7 +566,7 @@ msgstr "інформація"
 
 #: qml/common/ContainerEditView.qml:267
 msgid "Package Info"
-msgstr "Інформація про пакунок"
+msgstr "Інформація про пакет"
 
 #: qml/common/ContainerEditView.qml:284
 msgid "No packages are installed"
@@ -702,7 +702,7 @@ msgstr "Доступні для встановлення пакунки Debian"
 
 #: qml/common/DebianPackagePicker.qml:71 qml/common/SearchResults.qml:63
 msgid "Install Package"
-msgstr "Встановити пакунок"
+msgstr "Встановити пакет"
 
 #: qml/common/DebianPackagePicker.qml:88
 msgid "No Debian packages available"
@@ -792,7 +792,7 @@ msgstr "Типовий контейнер"
 
 #: qml/common/PackageExistsDialog.qml:28
 msgid "The %1 package is already installed."
-msgstr "Пакунок %1 вже встановлений."
+msgstr "Пакет %1 вже встановлений."
 
 #: qml/common/PackageExistsDialog.qml:29
 msgid "Search again or return to search results."
@@ -900,6 +900,8 @@ msgid ""
 "Container id '{container_id}' invalid. ID must be of form ([a-z0-9][a-"
 "z0-9+.-]+)."
 msgstr ""
+"Ідентифікатор контейнера \"{container_id}\" неправильний. Він повинен "
+"відповідати шаблону ([a-z0-9][a-z0-9+.-]+)."
 
 #: tools/libertine-container-manager.in:78
 #, python-brace-format
@@ -907,6 +909,8 @@ msgid ""
 "System kernel does not support {container_type} type containers. Please "
 "either use chroot or omit the -t option."
 msgstr ""
+"Ядро системи не підтримує контейнери типу {container_type}. Будь ласка, "
+"використовуйте chroot або опускайте опцію -t."
 
 #: tools/libertine-container-manager.in:89
 #, python-brace-format
@@ -915,38 +919,43 @@ msgid ""
 "based containers. Please either use '{host_distro}' or omit the -d/--distro "
 "option."
 msgstr ""
+"Дистрибутив контейнера для контейнерів на основі chroot має відповідати "
+"дистрибутиву хоста. Будь ласка, використовуйте \"{host_distro}\" або "
+"пропустіть параметр -d/--distro."
 
 #: tools/libertine-container-manager.in:126
 #, python-brace-format
 msgid "Failed to create container: '{error}'"
-msgstr ""
+msgstr "Не вдалося створити контейнер: \"{error}\""
 
 #: tools/libertine-container-manager.in:168
 #, python-brace-format
 msgid "{package_name} does not exist."
-msgstr ""
+msgstr "{package_name} не існує."
 
 #: tools/libertine-container-manager.in:176
 #, python-brace-format
 msgid "Package '{package_name}' is already installed."
-msgstr ""
+msgstr "Пакет \"{package_name}\" вже встановлений."
 
 #: tools/libertine-container-manager.in:184
 #, python-brace-format
 msgid ""
 "Package '{package_name}' failed to install in container '{container_id}'"
 msgstr ""
+"Встановити пакет \"{package_name}\" у контейнер \"{container_id}\" не вдалося"
 
 #: tools/libertine-container-manager.in:219
 #, python-brace-format
 msgid "Package '{package_name}' is not installed."
-msgstr ""
+msgstr "Пакет \"{package_name}\" не встановлений."
 
 #: tools/libertine-container-manager.in:224
 #, python-brace-format
 msgid ""
 "Package '{package_name}' failed to be removed from container '{container_id}'"
 msgstr ""
+"Пакет \"{package_name}\" вилучити з контейнера \"{container_id}\" не вдалося"
 
 #: tools/libertine-container-manager.in:237
 #, python-brace-format
@@ -954,38 +963,44 @@ msgid ""
 "Search for '{query_string}' in container '{container_id}' exited with non-"
 "zero status"
 msgstr ""
+"Пошук рядка \"{query_string}\" у контейнері \"{container_id}\", завершився з "
+"ненульовим статусом"
 
 #: tools/libertine-container-manager.in:296
 #, python-brace-format
 msgid "i386 multiarch support is already {enabled_or_disabled}"
-msgstr ""
+msgstr "Підтримка мультиархітектурності i386 вже {enabled_or_disabled}"
 
 #: tools/libertine-container-manager.in:306
 msgid ""
 "Configure archive called with no archive name. See configure --help for "
 "usage."
 msgstr ""
+"Запит на налаштування архіву без назви архіву. Для отримання інформації щодо "
+"використання спробуйте \"configure --help\"."
 
 #: tools/libertine-container-manager.in:314
 #, python-brace-format
 msgid "{archive_name} already added in container."
-msgstr ""
+msgstr "{archive_name} вже є в контейнері."
 
 #: tools/libertine-container-manager.in:327
 #, python-brace-format
 msgid "{archive_name} is not added in container."
-msgstr ""
+msgstr "{archive_name} до контейнера не додається."
 
 #: tools/libertine-container-manager.in:332
 #, python-brace-format
 msgid "{archive_name} was not properly deleted."
-msgstr ""
+msgstr "{archive_name} не видалено належним чином."
 
 #: tools/libertine-container-manager.in:337
 msgid ""
 "Configure bind-mounts called without mount path. See configure --help for "
 "usage"
 msgstr ""
+"Налаштуйте точки монтування, які викликаються без шляху для монтування. Для "
+"отримання інформації щодо використання спробуйте \"configure --help\""
 
 #: tools/libertine-container-manager.in:344
 #, python-brace-format
@@ -993,97 +1008,115 @@ msgid ""
 "Cannot mount {mount_path}, mount path must be in {home_dir} or /media/"
 "{username}."
 msgstr ""
+"Не вдається змонтувати {mount_path}, шлях до монтування має бути у {home_dir}"
+" або /media/{username}."
 
 #: tools/libertine-container-manager.in:350
 msgid "/media mounts not currently supported in lxc."
-msgstr ""
+msgstr "Монтування /media наразі не підтримується в lxc."
 
 #: tools/libertine-container-manager.in:353
 #, python-brace-format
 msgid "Cannot mount '{mount_path}', mount path must be an existing directory."
 msgstr ""
+"Не вдається змонтувати \"{mount_path}\", — шлях до каталогу повинен існувати."
 
 #: tools/libertine-container-manager.in:361
 #, python-brace-format
 msgid "Cannot add mount '{mount_path}', bind-mount already exists."
 msgstr ""
+"Не вдається додати монтування \"{mount_path}\", оскільки точка монтування "
+"вже існує."
 
 #: tools/libertine-container-manager.in:367
 #, python-brace-format
 msgid "Cannot remove mount '{mount_path}', bind-mount does not exist."
 msgstr ""
+"Не вдається видалити монтування \"{mount_path}\", оскільки точка монтування "
+"не існує."
 
 #: tools/libertine-container-manager.in:377
 msgid ""
 "Container cannot be restarted at this time.  You will need to restart the "
 "container at a later time using the 'restart' subcommand."
 msgstr ""
+"Наразі перезапуск контейнера неможливий.  Вам потрібно буде перезапустити "
+"контейнер пізніше за допомогою підкоманди \"restart\"."
 
 #: tools/libertine-container-manager.in:384
 msgid "Configuring freeze is only valid on LXC and LXD container types."
-msgstr ""
+msgstr "Налаштування заморожування діє лише для контейнерів типів LXC та LXD."
 
 #: tools/libertine-container-manager.in:390
 msgid "Configure called with no subcommand. See configure --help for usage."
 msgstr ""
+"Configure використано без підкоманди. Для докладної інформації спробуйте "
+"\"configure --help\"."
 
 #: tools/libertine-container-manager.in:431
 msgid "The restart subcommand is only valid for LXC and LXD type containers."
-msgstr ""
+msgstr "Підкоманда restart діє лише для контейнерів типів LXC та LXD."
 
 #: tools/libertine-container-manager.in:440
 msgid "Classic X application support for Lomiri"
-msgstr ""
+msgstr "Підтримка класичних X-програм для Lomiri"
 
 #: tools/libertine-container-manager.in:446 tools/libertined.in:39
 msgid "disables all non-vital output"
-msgstr ""
+msgstr "вимикає усе неважливе виведення"
 
 #: tools/libertine-container-manager.in:449 tools/libertined.in:42
 msgid "enables debug output"
-msgstr ""
+msgstr "вмикає виведення налагодження"
 
 #: tools/libertine-container-manager.in:457
 msgid "Create a new Libertine container."
-msgstr ""
+msgstr "Створити новий контейнер Libertine."
 
 #: tools/libertine-container-manager.in:461
 msgid "Container identifier of form ([a-z0-9][a-z0-9+.-]+). Required."
-msgstr ""
+msgstr "Ідентифікатор у вигляді шаблону ([a-z0-9][a-z0-9+.-]+). Обов'язково."
 
 #: tools/libertine-container-manager.in:464
 msgid "Type of Libertine container to create. Either 'lxd', 'lxc' or 'chroot'."
 msgstr ""
+"Тип контейнера Libertine для створення. Щось з 'lxd', 'lxc' або 'chroot'."
 
 #: tools/libertine-container-manager.in:467
 msgid "Ubuntu distro series to create."
-msgstr ""
+msgstr "Створення серії дистрибутивів Ubuntu."
 
 #: tools/libertine-container-manager.in:470
 msgid "User friendly container name."
-msgstr ""
+msgstr "Зручна для користувача назва контейнера."
 
 #: tools/libertine-container-manager.in:473
 msgid ""
 "Force the installation of the given valid Ubuntu distro even if it is no "
 "longer supported."
 msgstr ""
+"Примусове встановлення вказаного дійсного дистрибутиву Ubuntu, навіть якщо "
+"він більше не підтримується."
 
 #: tools/libertine-container-manager.in:477
 msgid ""
 "Add i386 support to amd64 Libertine containers.  This option has no effect "
 "when the Libertine container is i386."
 msgstr ""
+"Додати підтримку i386 для Libertine контейнерів з amd64.  Цей параметр не "
+"має ефекту, якщо контейнер Libertine i386."
 
 #: tools/libertine-container-manager.in:481
 msgid ""
 "Pass in the user's password when creating an LXC container.  This is "
 "intended for testing only and is very insecure."
 msgstr ""
+"Введіть пароль користувача при створенні контейнера LXC.  Це призначено лише "
+"для тестування і є дуже небезпечним."
 
 #: tools/libertine-container-manager.in:488
 msgid "Destroy any existing environment entirely."
-msgstr ""
+msgstr "Знищити цілком будь-яке наявне середовище."
 
 #: tools/libertine-container-manager.in:491
 #: tools/libertine-container-manager.in:509
@@ -1097,14 +1130,17 @@ msgstr ""
 #: tools/libertine-container-manager.in:676
 msgid "Container identifier.  Default container is used if omitted."
 msgstr ""
+"Ідентифікатор контейнера.  Якщо не вказано, використовується типовий "
+"контейнер."
 
 #: tools/libertine-container-manager.in:494
 msgid "Force destroy.  Forces running containers to stop before destruction."
 msgstr ""
+"Примусове знищення.  Змушує запущені контейнери зупинитися перед знищенням."
 
 #: tools/libertine-container-manager.in:500
 msgid "Install a package or packages in the specified Libertine container."
-msgstr ""
+msgstr "Встановити пакунок або пакунки у вказаний контейнер Libertine."
 
 #: tools/libertine-container-manager.in:505
 msgid ""
