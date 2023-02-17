@@ -51,8 +51,8 @@ static QDBusConnection sessionBus()
   QString currentDbusAddress = QString(getenv(SESSION_DBUS_ENV_VAR));
   if (dbusAddress != currentDbusAddress) {
     QDBusConnection::disconnectFromBus(SERVICE_NAME);
+    dbusAddress = currentDbusAddress;
     connection = QDBusConnection::connectToBus(dbusAddress, SERVICE_NAME);
-    currentDbusAddress = dbusAddress;
   }
 
   return connection;
