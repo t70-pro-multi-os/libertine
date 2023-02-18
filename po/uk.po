@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-01 11:13+0000\n"
-"PO-Revision-Date: 2023-02-16 22:38+0000\n"
+"PO-Revision-Date: 2023-02-18 17:33+0000\n"
 "Last-Translator: Sergii Horichenko <m@sgg.im>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/"
 "libertine/uk/>\n"
@@ -1147,27 +1147,34 @@ msgid ""
 "Name of package or full path to a Debian package. Multiple packages can be "
 "entered, separated by a space. Required."
 msgstr ""
+"Назва пакета або повний шлях до пакета Debian. Можна вказати декілька "
+"пакетів, розділених пробілом. Обов'язкове."
 
 #: tools/libertine-container-manager.in:512
 #: tools/libertine-container-manager.in:530
 msgid "No dialog mode. Use text-based frontend during debconf interactions."
 msgstr ""
+"Без діалогового режиму. Використовуйте текстовий інтерфейс під час взаємодії "
+"з debconf."
 
 #: tools/libertine-container-manager.in:518
 msgid "Remove a package in the specified Libertine container."
-msgstr ""
+msgstr "Вилучити пакет зі вказаного контейнера Libertine."
 
 #: tools/libertine-container-manager.in:523
 msgid ""
 "Name of package to remove. Multiple packages can be entered, separated by a "
 "space. Required."
 msgstr ""
+"Назва пакета, який потрібно вилучити. Можна вказати декілька пакетів, "
+"розділених пробілом. Обов'язкове."
 
 #: tools/libertine-container-manager.in:536
 msgid ""
 "Search for packages based on the search string in the specified Libertine "
 "container."
 msgstr ""
+"Пошук пакетів на основі пошукового рядка у вказаному контейнері Libertine."
 
 #: tools/libertine-container-manager.in:540
 msgid "String to search for in the package cache. Required."
