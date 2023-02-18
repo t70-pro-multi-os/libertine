@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-01 11:13+0000\n"
-"PO-Revision-Date: 2023-02-14 22:37+0000\n"
+"PO-Revision-Date: 2023-02-18 17:33+0000\n"
 "Last-Translator: Sergii Horichenko <m@sgg.im>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/lomiri/libertine/"
 "ru/>\n"
@@ -22,34 +22,28 @@ msgstr ""
 "X-Launchpad-Export-Date: 2017-03-19 06:49+0000\n"
 
 #: data/libertine-manager-app.desktop.in:4
-#, fuzzy
-#| msgid "Manage Libertine Containers"
 msgid "Libertine Manager"
-msgstr "Управление контейнерами Libertine"
+msgstr "Менеджер Libertine"
 
 #: data/libertine-manager-app.desktop.in:5
 msgid "Legacy Application Sandbox"
-msgstr ""
+msgstr "Песочница устаревших приложений"
 
 #: data/libertine-manager-app.desktop.in:11
 msgid "Application Sandbox"
-msgstr ""
+msgstr "Песочница приложений"
 
 #: common/ContainerManager.cpp:26
 msgid "%1 failed to start"
 msgstr "не удалось запустить %1"
 
 #: common/ContainerManager.cpp:27
-#, fuzzy
-#| msgid "Installation of package %1 failed"
 msgid "Installation of packages failed"
-msgstr "Установка пакета %1 не была выполнена"
+msgstr "Сбой установки пакетов"
 
 #: common/ContainerManager.cpp:28
-#, fuzzy
-#| msgid "Removal of package %1 failed"
 msgid "Removal of packages failed"
-msgstr "Не удалось удалить пакет %1"
+msgstr "Сбой удаления пакетов"
 
 #: common/ContainerManager.cpp:29
 msgid "Searching for query %1 failed"
@@ -81,7 +75,7 @@ msgstr "Попытка установить контейнер по умолча
 
 #: common/ContainerManager.cpp:36
 msgid "An error occurred"
-msgstr ""
+msgstr "Произошла ошибка"
 
 #: common/ContainersConfig.cpp:25
 msgid "new"
@@ -105,30 +99,28 @@ msgid "removing packages"
 msgstr "удаление пакетов"
 
 #: common/ContainersConfig.cpp:30
-#, fuzzy
-#| msgid "updating"
 msgid "starting"
-msgstr "обновление"
+msgstr "запускается"
 
 #: common/ContainersConfig.cpp:31
 msgid "running"
-msgstr ""
+msgstr "выполняется"
 
 #: common/ContainersConfig.cpp:32
 msgid "stopping"
-msgstr ""
+msgstr "остановка"
 
 #: common/ContainersConfig.cpp:33
 msgid "stopped"
-msgstr ""
+msgstr "остановлен"
 
 #: common/ContainersConfig.cpp:34
 msgid "freezing"
-msgstr ""
+msgstr "заморозка"
 
 #: common/ContainersConfig.cpp:35
 msgid "frozen"
-msgstr ""
+msgstr "замороженный"
 
 #: common/ContainersConfig.cpp:36 qml/common/ContainersList.qml:107
 #: qml/common/ManageContainer.qml:193
@@ -152,10 +144,8 @@ msgid "removed"
 msgstr "удален"
 
 #: common/ContainersConfig.cpp:40
-#, fuzzy
-#| msgid "Unknown"
 msgid "unknown"
-msgstr "Неизвестно"
+msgstr "неизвестно"
 
 #: python/libertine/ChrootContainer.py:93 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
@@ -164,64 +154,55 @@ msgstr "Не удалось создать контейнер"
 
 #: python/libertine/ChrootContainer.py:98
 msgid "Fixing chroot symlinks..."
-msgstr ""
+msgstr "Исправление симлинков chroot..."
 
 #: python/libertine/ChrootContainer.py:121
 msgid "Updating chroot's sources.list entries..."
-msgstr ""
+msgstr "Обновление записей chroot в sources.list..."
 
 #: python/libertine/ChrootContainer.py:133 python/libertine/LxcContainer.py:349
-#, fuzzy
-#| msgid "i386 multiarch support"
 msgid "Adding i386 multiarch support..."
-msgstr "поддержка i386 multiarch"
+msgstr "Добавление поддержки i386 multiarch..."
 
 #: python/libertine/ChrootContainer.py:136 python/libertine/LxcContainer.py:352
-#, fuzzy
-#| msgid "Configure options for container creation."
 msgid "Updating the contents of the container after creation..."
-msgstr "Настройте параметры для создания контейнера."
+msgstr "Обновление содержимого контейнера после создания..."
 
 #: python/libertine/ChrootContainer.py:141 python/libertine/LxcContainer.py:357
 #: python/libertine/LxdContainer.py:446
 #, python-brace-format
 msgid "Failure installing '{package_name}' during container creation"
-msgstr ""
+msgstr "Ошибка установки \"{package_name}\" во время создания контейнера"
 
 #: python/libertine/ChrootContainer.py:178
 msgid "executable bwrap not found"
-msgstr ""
+msgstr "исполняемый файл bwrap не найден"
 
 #: python/libertine/ContainerControlClient.py:41
 msgid "Libraries required by the the \"libertine\" service are not installed."
-msgstr ""
+msgstr "Библиотеки, необходимые службе \"libertine\", не установлены."
 
 #: python/libertine/ContainerControlClient.py:43
 #, python-brace-format
 msgid "Exception raised while discovering D-Bus service: {error}"
-msgstr ""
+msgstr "Возникло исключение при запуске службы D-Bus: {error}"
 
 #: python/libertine/ContainersConfig.py:252
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Container id '{container_id}' does not exist."
-msgstr "Номер контейнера id '{container_id}' уже используется."
+msgstr "Идентификатор контейнера \"{container_id}\" уже используется."
 
 #: python/libertine/ContainersConfig.py:257
-#, fuzzy
-#| msgid "Container Unavailable"
 msgid "No default container available."
-msgstr "Контейнер недоступен"
+msgstr "Контейнер по умолчанию недоступен."
 
 #: python/libertine/ContainersConfig.py:301
-#, fuzzy
-#| msgid "Public key must be added to container to continue."
 msgid "Unable to delete container. No containers defined."
-msgstr "Для продолжения нужно добавить в контейнер публичный ключ."
+msgstr "Невозможно удалить контейнер. Не определено ни одного контейнера."
 
 #: python/libertine/HostInfo.py:76
 msgid "Failed to determine the local architecture."
-msgstr ""
+msgstr "Не удалось определить локальную архитектуру."
 
 #: python/libertine/launcher/config.py:128
 msgid "Launch an application natively or in a Libertine container"
@@ -283,45 +264,39 @@ msgid "unknown signal {signal} received"
 msgstr "получен неизвестный сигнал {signal}"
 
 #: python/libertine/Libertine.py:242
-#, fuzzy, python-brace-format
-#| msgid "{package_name} does not exist."
+#, python-brace-format
 msgid "File '{package_name}' does not exist."
-msgstr "{package_name} не существует."
+msgstr "Файл \"{package_name}\" не существует."
 
 #: python/libertine/Libertine.py:383 python/libertine/LxcContainer.py:95
-#, fuzzy
-#| msgid "%1 failed to start"
 msgid "Container failed to start."
-msgstr "не удалось запустить %1"
+msgstr "Не удалось запустить контейнер."
 
 #: python/libertine/Libertine.py:418
-#, fuzzy, python-brace-format
-#| msgid "No container with id '{container_id}'"
+#, python-brace-format
 msgid "Unsupported container type '{container_type}'"
-msgstr "Нет контейнера с номером '{container_id}'"
+msgstr "Неподдерживаемый тип контейнера \"{container_type}\""
 
 #: python/libertine/LxcContainer.py:74
 #, python-brace-format
 msgid "Could not open LXC log file: {logfile}"
-msgstr ""
+msgstr "Не удалось открыть файл журнала LXC: {logfile}"
 
 #: python/libertine/LxcContainer.py:99
-#, fuzzy
-#| msgid "Container identifier"
 msgid "Container failed to unfreeze."
-msgstr "Идентификатор контейнера"
+msgstr "Контейнер не удалось разморозить."
 
 #: python/libertine/LxcContainer.py:103
 msgid "Container failed to enter the RUNNING state."
-msgstr ""
+msgstr "Контейнер не смог перейти в состояние \"РАБОТАЕТ\"."
 
 #: python/libertine/LxcContainer.py:116
 msgid "Container failed to enter the FROZEN state."
-msgstr ""
+msgstr "Контейнер не смог перейти в состояние \"ЗАМОРОЖЕН\"."
 
 #: python/libertine/LxcContainer.py:121
 msgid "Container failed to enter the STOPPED state."
-msgstr ""
+msgstr "Контейнер не смог войти в состояние \"ОСТАНОВЛЕН\"."
 
 #: python/libertine/LxcContainer.py:243 python/libertine/LxdContainer.py:562
 #, fuzzy, python-brace-format
