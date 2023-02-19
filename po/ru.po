@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-01 11:13+0000\n"
-"PO-Revision-Date: 2023-02-18 17:33+0000\n"
+"PO-Revision-Date: 2023-02-21 13:36+0000\n"
 "Last-Translator: Sergii Horichenko <m@sgg.im>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/lomiri/libertine/"
 "ru/>\n"
@@ -299,186 +299,159 @@ msgid "Container failed to enter the STOPPED state."
 msgstr "Контейнер не смог войти в состояние \"ОСТАНОВЛЕН\"."
 
 #: python/libertine/LxcContainer.py:243 python/libertine/LxdContainer.py:562
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Container '{container_id}' is not frozen. Cannot restart."
-msgstr "Номер контейнера id '{container_id}' уже используется."
+msgstr "Контейнер \"{container_id}\" не заморожен. Не удается перезапустить."
 
 #: python/libertine/LxcContainer.py:269 python/libertine/LxdContainer.py:485
 msgid ""
 "Canceling destruction due to running container. Use --force to override."
 msgstr ""
+"Отмена уничтожения из-за запущенного контейнера. Используйте --force для "
+"переопределения."
 
 #: python/libertine/LxcContainer.py:273
-#, fuzzy
-#| msgid ""
-#| "Force destroy.  Forces running containers to stop before destruction."
 msgid "Failed to force container to stop. Canceling destruction."
-msgstr ""
-"Принудительное разрушение. Все запущенные контейнеры останавливаются перед "
-"удалением."
+msgstr "Не удалось принудительно остановить контейнер. Отмена уничтожения."
 
 #: python/libertine/LxcContainer.py:325
-#, fuzzy
-#| msgid "List all Libertine containers."
 msgid "starting container ..."
-msgstr "Список всех контейнеров Libertine."
+msgstr "запускается контейнер ..."
 
 #: python/libertine/LxcContainer.py:363
-#, fuzzy
-#| msgid "Destroying container %1 failed"
 msgid "stopping container ..."
-msgstr "Уничтожение контейнера %1 не выполнено"
+msgstr "остановка контейнера ..."
 
 #: python/libertine/LxdContainer.py:65
 msgid ""
 "Snapped libertine detected, you may need to run `sudo lxd init` manually."
 msgstr ""
+"Обнаружен libertine, возможно Вам придётся запустить \"sudo lxd init\" "
+"вручную."
 
 #: python/libertine/LxdContainer.py:95
 msgid "Creating mount update shell script"
-msgstr ""
+msgstr "Создание скрипта обновления монтирования"
 
 #: python/libertine/LxdContainer.py:140
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Container '{container_id}' failed to start"
-msgstr "Номер контейнера id '{container_id}' уже используется."
+msgstr "Не удалось запустить контейнер \"{container_id}\""
 
 #: python/libertine/LxdContainer.py:159
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Container '{container_id}' failed to freeze"
-msgstr "Номер контейнера id '{container_id}' уже используется."
+msgstr "Не удалось заморозить контейнер \"{container_id}\""
 
 #: python/libertine/LxdContainer.py:162
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Container '{container_id}' failed to stop"
-msgstr "Номер контейнера id '{container_id}' уже используется."
+msgstr "Не удалось остановить контейнер \"{container_id}\""
 
 #: python/libertine/LxdContainer.py:181
 #, python-brace-format
 msgid "Syncing applications directory: {sync_path}"
-msgstr ""
+msgstr "Синхронизация каталога приложений: {sync_path}"
 
 #: python/libertine/LxdContainer.py:197
 #, python-brace-format
 msgid "Syncing file: {container_path}:{host_path}"
-msgstr ""
+msgstr "Синхронизация файла: {container_path}:{host_path}"
 
 #: python/libertine/LxdContainer.py:233
 msgid "Link mismatch while trying to fix symbolic links."
-msgstr ""
+msgstr "Несоответствие ссылок при попытке исправить символические ссылки."
 
 #: python/libertine/LxdContainer.py:248
 #, python-brace-format
 msgid "Error during symlink copy of {container_path}: {error}"
-msgstr ""
+msgstr "Ошибка при копировании символической ссылки {container_path}: {error}"
 
 #: python/libertine/LxdContainer.py:262
 msgid "Finding local files to remove failed."
-msgstr ""
+msgstr "Не удалось найти локальные файлы для удаления."
 
 #: python/libertine/LxdContainer.py:275
 msgid "Checking for missing files failed."
-msgstr ""
+msgstr "Проверка на отсутствующие файлы не удалась."
 
 #: python/libertine/LxdContainer.py:282
 #, python-brace-format
 msgid "Error while trying to remove local file {filepath}: {error}"
-msgstr ""
+msgstr "Ошибка при попытке удаления локального файла {filepath}: {error}"
 
 #: python/libertine/LxdContainer.py:288
 msgid "Looking for local empty directories failed."
-msgstr ""
+msgstr "Поиск локальных пустых каталогов не удался."
 
 #: python/libertine/LxdContainer.py:334
-#, fuzzy, python-brace-format
-#| msgid "Cannot remove mount '{mount_path}', bind-mount does not exist."
+#, python-brace-format
 msgid "Bind-mount path '{mount_path}' does not exist."
-msgstr "Нельзя удалить '{mount_path}', точка монтирования не существует."
+msgstr "Путь точки монтирования \"{mount_path}\" не существует."
 
 #: python/libertine/LxdContainer.py:353
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Saving bind mounts for container '{container_id}' raised:"
-msgstr "Номер контейнера id '{container_id}' уже используется."
+msgstr ""
+"Сохранение точек монтирования для контейнера \"{container_id}\" поднято:"
 
 #: python/libertine/LxdContainer.py:372
-#, fuzzy
-#| msgid "Updating container %1 failed"
 msgid "Updating existing lxd profile."
-msgstr "Обновление контейнера %1 не выполнено"
+msgstr "Обновление существующего профиля lxd."
 
 #: python/libertine/LxdContainer.py:376
 msgid "Saving libertine lxd profile raised:"
-msgstr ""
+msgstr "Сохранение профиля libertine lxd подняло:"
 
 #: python/libertine/LxdContainer.py:378
-#, fuzzy
-#| msgid "Creating container %1 failed"
 msgid "Creating libertine lxd profile."
-msgstr "Создание контейнера %1 не выполнено"
+msgstr "Создается профиль libertine lxd."
 
 #: python/libertine/LxdContainer.py:402
-#, fuzzy
-#| msgid "Container Unavailable"
 msgid "Container already exists"
-msgstr "Контейнер недоступен"
+msgstr "Контейнер уже существует"
 
 #: python/libertine/LxdContainer.py:407
-#, fuzzy, python-brace-format
-#| msgid "No container with id '{container_id}'"
+#, python-brace-format
 msgid "Creating container '{container_id}' with distro '{container_distro}'"
-msgstr "Нет контейнера с номером '{container_id}'"
+msgstr ""
+"Создание контейнера \"{container_id}\" с дистрибутивом \"{container_distro}\""
 
 #: python/libertine/LxdContainer.py:413
-#, fuzzy, python-brace-format
-#| msgid ""
-#| "Search for '{query_string}' in container '{container_id}' exited with non-"
-#| "zero status"
+#, python-brace-format
 msgid "Creating container '{container_id}' failed with code '{error_code}'"
 msgstr ""
-"Поиск строки '{query_string}' в контейнере '{container_id}' закончился с "
-"ненулевым статусом"
+"При создании контейнера \"{container_id}\" возникла ошибка \"{error_code}\""
 
 #: python/libertine/LxdContainer.py:437
-#, fuzzy, python-brace-format
-#| msgid "i386 multiarch support is already {enabled_or_disabled}"
+#, python-brace-format
 msgid "Adding i386 multiarch support to container '{container_id}'"
 msgstr ""
-"поддержка мультиархитектурности (multiarch) i386 уже {enabled_or_disabled}"
+"Добавление поддержки мультиархитектуры i386 в контейнер \"{container_id}\""
 
 #: python/libertine/LxdContainer.py:443
-#, fuzzy, python-brace-format
-#| msgid ""
-#| "Package '{package_name}' failed to install in container '{container_id}'"
+#, python-brace-format
 msgid "Installing package '{package_name}' in container '{container_id}'"
-msgstr ""
-"Пакет '{package_name}' не удалось установить в контейнер '{container_id}'"
+msgstr "Установка пакета \"{package_name}\" в контейнер \"{container_id}\""
 
 #: python/libertine/LxdContainer.py:468
 msgid "Re-syncing timezones"
-msgstr ""
+msgstr "Повторная синхронизация часовых поясов"
 
 #: python/libertine/LxdContainer.py:481
-#, fuzzy, python-brace-format
-#| msgid "No container with id '{container_id}'"
+#, python-brace-format
 msgid "No such container '{container_id}'"
-msgstr "Нет контейнера с номером '{container_id}'"
+msgstr "Контейнер \"{container_id}\" не существует"
 
 #: python/libertine/LxdContainer.py:533
-#, fuzzy, python-brace-format
-#| msgid "No container with id '{container_id}'"
+#, python-brace-format
 msgid "Network unavailable in container '{container_id}'"
-msgstr "Нет контейнера с номером '{container_id}'"
+msgstr "Сеть недоступна в контейнере \"{container_id}\""
 
 #: python/libertine/LxdContainer.py:572
-#, fuzzy, python-brace-format
-#| msgid "No container with id '{container_id}'"
+#, python-brace-format
 msgid "Could not get container '{container_id}'"
-msgstr "Нет контейнера с номером '{container_id}'"
+msgstr "Не удалось получить контейнер \"{container_id}\""
 
 #: python/libertine/service/container_control_client.py:43
 #, python-brace-format
@@ -492,7 +465,7 @@ msgstr "Использование AptCache в данный момент в ср
 #: python/libertine/utils.py.in:170
 #, python-brace-format
 msgid "Exception caught while setting session dbus address: {error}"
-msgstr ""
+msgstr "Исключение, возникшее при установке адреса dbus сеанса: {error}"
 
 #: qml/common/AddExtraArchiveView.qml:27
 msgid "Add Archive"
@@ -503,11 +476,6 @@ msgid "New archive identifier, e.g."
 msgstr "Новый идентификатор архива, например."
 
 #: qml/common/AddExtraArchiveView.qml:52
-#, fuzzy
-#| msgid ""
-#| "multiverse\n"
-#| "ppa:user/repository\n"
-#| "deb http://myserver/repo stable repo"
 msgid ""
 "multiverse\n"
 "ppa:user/repository\n"
@@ -515,11 +483,9 @@ msgid ""
 msgstr ""
 "multiverse\n"
 "ppa:user/repository\n"
-"deb http://myserver/repo stable repo"
+"deb http(s)://myserver/repo stable repo"
 
 #: qml/common/AddExtraArchiveView.qml:75
-#, fuzzy
-#| msgid "(Optional) Public signing key for archive"
 msgid "(Optional) Public signing-key for archive"
 msgstr "(Необязательно) Открытый ключ подписи для архива"
 
@@ -637,7 +603,7 @@ msgstr "Показать"
 
 #: qml/common/ContainerInfoView.qml:93 qml/common/PackageInfoView.qml:74
 msgid "None"
-msgstr "Нічого"
+msgstr "Нет"
 
 #: qml/common/ContainerInfoView.qml:99 qml/common/PackageInfoView.qml:80
 msgid "Operation details"
@@ -763,10 +729,8 @@ msgid "Remove extra archive"
 msgstr "Удалить дополнительный архив"
 
 #: qml/common/ExtraArchivesView.qml:94
-#, fuzzy
-#| msgid "No additional archives and PPA's have been added"
 msgid "No additional archives or PPAs have been added"
-msgstr "Никаких дополнительных архивов и PPA не добавлено"
+msgstr "Никаких дополнительных архивов или PPA не добавлено"
 
 #: qml/common/ExtraBindMountsView.qml:24
 msgid "Mapped Directories"
@@ -1096,10 +1060,8 @@ msgid "The restart subcommand is only valid for LXC and LXD type containers."
 msgstr "Подкоманда restart работает только с LXC- и LXD-контейнерами."
 
 #: tools/libertine-container-manager.in:440
-#, fuzzy
-#| msgid "Classic X application support for Unity 8"
 msgid "Classic X application support for Lomiri"
-msgstr "Поддержка классических X-приложений для Unity 8"
+msgstr "Поддержка классических X-приложений для Lomiri"
 
 #: tools/libertine-container-manager.in:446 tools/libertined.in:39
 msgid "disables all non-vital output"
@@ -1479,28 +1441,28 @@ msgstr ""
 
 #: tools/libertined.in:36
 msgid "Libertine Store service"
-msgstr ""
+msgstr "Сервис Libertine Store"
 
 #: tools/libertined.in:60
 msgid "shutting service down"
-msgstr ""
+msgstr "выключение службы"
 
 #: tools/libertined.in:71
 msgid "Initializing libertined..."
-msgstr ""
+msgstr "Инициализация libertined..."
 
 #: tools/libertined.in:79
 msgid "service is already running"
-msgstr ""
+msgstr "служба уже запущена"
 
 #: tools/libertined.in:87
 msgid "libertined ready"
-msgstr ""
+msgstr "libertined готов"
 
 #: tools/libertined.in:92
 #, python-brace-format
 msgid "Unexpected exception occurred: '{error}'"
-msgstr ""
+msgstr "Произошло неожиданное исключение: \"{error}\""
 
 #~ msgid "failed"
 #~ msgstr "не удалось"
