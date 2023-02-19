@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-01 11:13+0000\n"
-"PO-Revision-Date: 2023-02-18 17:33+0000\n"
+"PO-Revision-Date: 2023-02-21 13:36+0000\n"
 "Last-Translator: Sergii Horichenko <m@sgg.im>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/"
 "libertine/uk/>\n"
@@ -38,11 +38,11 @@ msgstr "%1 запустити не вийшло"
 
 #: common/ContainerManager.cpp:27
 msgid "Installation of packages failed"
-msgstr "Не вдалося встановити пакунки"
+msgstr "Не вдалося встановити пакети"
 
 #: common/ContainerManager.cpp:28
 msgid "Removal of packages failed"
-msgstr "Видалення пакунків не вдалося"
+msgstr "Видалення пакетів не вдалося"
 
 #: common/ContainerManager.cpp:29
 msgid "Searching for query %1 failed"
@@ -91,11 +91,11 @@ msgstr "встановлений"
 
 #: common/ContainersConfig.cpp:28 qml/common/ContainersList.qml:69
 msgid "installing packages"
-msgstr "встановлення пакунків"
+msgstr "встановлення пакетів"
 
 #: common/ContainersConfig.cpp:29 qml/common/ContainersList.qml:70
 msgid "removing packages"
-msgstr "видалення пакунків"
+msgstr "видалення пакетів"
 
 #: common/ContainersConfig.cpp:30
 msgid "starting"
@@ -325,11 +325,12 @@ msgstr "зупинка контейнера ..."
 msgid ""
 "Snapped libertine detected, you may need to run `sudo lxd init` manually."
 msgstr ""
-"Виявлено libertine, можливо Вам знадобитися запустити `sudo lxd init` вручну."
+"Виявлено libertine, можливо Вам знадобитися запустити \"sudo lxd init\" "
+"вручну."
 
 #: python/libertine/LxdContainer.py:95
 msgid "Creating mount update shell script"
-msgstr "Створення сценарію монтування оболонки оновлення"
+msgstr "Створення скрипту оновлення монтування"
 
 #: python/libertine/LxdContainer.py:140
 #, python-brace-format
@@ -430,7 +431,7 @@ msgstr "Додавання підтримки i386 multiarch до контейн
 #: python/libertine/LxdContainer.py:443
 #, python-brace-format
 msgid "Installing package '{package_name}' in container '{container_id}'"
-msgstr "Встановлення пакунка \"{package_name}\" у контейнер \"{container_id}\""
+msgstr "Встановлення пакета \"{package_name}\" у контейнер \"{container_id}\""
 
 #: python/libertine/LxdContainer.py:468
 msgid "Re-syncing timezones"
@@ -502,11 +503,11 @@ msgstr "Встановити новий пакет"
 
 #: qml/common/ContainerEditView.qml:50
 msgid "Enter exact package name or full path to a Debian package file"
-msgstr "Введіть точну назву пакунка або повний шлях до файлу пакунка Debian"
+msgstr "Введіть точну назву пакета або повний шлях до файлу пакета Debian"
 
 #: qml/common/ContainerEditView.qml:60
 msgid "Package name or Debian package path"
-msgstr "Назва пакунка або шлях до пакунка Debian"
+msgstr "Назва пакета або шлях до пакета Debian"
 
 #: qml/common/ContainerEditView.qml:70 qml/common/ContainerEditView.qml:122
 #: qml/common/ContainerEditView.qml:164
@@ -538,11 +539,11 @@ msgstr "Інформація про контейнер"
 
 #: qml/common/ContainerEditView.qml:134
 msgid "Choose a package installation method"
-msgstr "Виберіть спосіб встановлення пакунка"
+msgstr "Виберіть спосіб встановлення пакета"
 
 #: qml/common/ContainerEditView.qml:138
 msgid "Enter package name or Debian file"
-msgstr "Введіть назву пакунка або файл Debian"
+msgstr "Введіть назву пакета або файл Debian"
 
 #: qml/common/ContainerEditView.qml:147
 msgid "Choose Debian package to install"
@@ -550,7 +551,7 @@ msgstr "Виберіть пакет Debian для встановлення"
 
 #: qml/common/ContainerEditView.qml:156
 msgid "Search archives for a package"
-msgstr "Пошук пакунка в архівах"
+msgstr "Пошук пакета в архівах"
 
 #: qml/common/ContainerEditView.qml:254 qml/common/ContainersList.qml:81
 msgid "delete"
@@ -570,7 +571,7 @@ msgstr "Інформація про пакет"
 
 #: qml/common/ContainerEditView.qml:284
 msgid "No packages are installed"
-msgstr "Пакунки не встановлено"
+msgstr "Пакети не встановлені"
 
 #: qml/common/ContainerInfoView.qml:30
 msgid "Container Info: %1"
@@ -698,7 +699,7 @@ msgstr ""
 
 #: qml/common/DebianPackagePicker.qml:28
 msgid "Available Debian Packages to Install"
-msgstr "Доступні для встановлення пакунки Debian"
+msgstr "Доступні для встановлення пакети Debian"
 
 #: qml/common/DebianPackagePicker.qml:71 qml/common/SearchResults.qml:63
 msgid "Install Package"
@@ -1140,7 +1141,7 @@ msgstr ""
 
 #: tools/libertine-container-manager.in:500
 msgid "Install a package or packages in the specified Libertine container."
-msgstr "Встановити пакунок або пакунки у вказаний контейнер Libertine."
+msgstr "Встановити пакет або пакети у вказаний контейнер Libertine."
 
 #: tools/libertine-container-manager.in:505
 msgid ""
@@ -1187,7 +1188,7 @@ msgid ""
 "locale has changed."
 msgstr ""
 "Оновити пакети у контейнері Libertine.  Також оновлює локалізацію контейнера "
-"і встановлює необхідні мовні пакунки, якщо локаль хоста змінилася."
+"і встановлює необхідні мовні пакети, якщо локаль хоста змінилася."
 
 #: tools/libertine-container-manager.in:559
 msgid "List all Libertine containers."
