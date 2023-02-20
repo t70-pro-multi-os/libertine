@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-01 11:13+0000\n"
-"PO-Revision-Date: 2023-02-14 22:37+0000\n"
+"PO-Revision-Date: 2023-02-21 13:36+0000\n"
 "Last-Translator: Adolfo Jayme Barrientos <fitojb@ubuntu.com>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/lomiri/libertine/"
 "es/>\n"
@@ -202,14 +202,12 @@ msgid "No default container available."
 msgstr "Nombre de usuario del contenedor"
 
 #: python/libertine/ContainersConfig.py:301
-#, fuzzy
-#| msgid "Public key must be added to container to continue."
 msgid "Unable to delete container. No containers defined."
-msgstr "Para proseguir se debe añadir la clave pública al contenedor."
+msgstr "No se pudo eliminar el contenedor. No se definió ningún contenedor."
 
 #: python/libertine/HostInfo.py:76
 msgid "Failed to determine the local architecture."
-msgstr ""
+msgstr "No se pudo determinar la arquitectura local."
 
 #: python/libertine/launcher/config.py:128
 msgid "Launch an application natively or in a Libertine container"
@@ -272,27 +270,23 @@ msgid "unknown signal {signal} received"
 msgstr "señal desconocida {signal} recibida"
 
 #: python/libertine/Libertine.py:242
-#, fuzzy, python-brace-format
-#| msgid "{package_name} does not exist."
+#, python-brace-format
 msgid "File '{package_name}' does not exist."
-msgstr "{package_name} no existe."
+msgstr "El archivo «{package_name}» no existe."
 
 #: python/libertine/Libertine.py:383 python/libertine/LxcContainer.py:95
-#, fuzzy
-#| msgid "%1 failed to start"
 msgid "Container failed to start."
-msgstr "%1 no pudo iniciarse"
+msgstr "No se pudo iniciar el contenedor."
 
 #: python/libertine/Libertine.py:418
-#, fuzzy, python-brace-format
-#| msgid "No container with id '{container_id}'"
+#, python-brace-format
 msgid "Unsupported container type '{container_type}'"
-msgstr "No hay ningún contenedor cuyo identificador sea «{container_id}»"
+msgstr "No se admite el tipo de contenedor «{container_type}»"
 
 #: python/libertine/LxcContainer.py:74
 #, python-brace-format
 msgid "Could not open LXC log file: {logfile}"
-msgstr ""
+msgstr "No se pudo abrir el archivo de registro de LXC: {logfile}"
 
 #: python/libertine/LxcContainer.py:99
 #, fuzzy
@@ -354,10 +348,9 @@ msgid "Creating mount update shell script"
 msgstr ""
 
 #: python/libertine/LxdContainer.py:140
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Container '{container_id}' failed to start"
-msgstr "El identificador «{container_id}» ya está en uso."
+msgstr "No se pudo iniciar el contenedor «{container_id}»"
 
 #: python/libertine/LxdContainer.py:159
 #, fuzzy, python-brace-format
@@ -366,10 +359,9 @@ msgid "Container '{container_id}' failed to freeze"
 msgstr "El identificador «{container_id}» ya está en uso."
 
 #: python/libertine/LxdContainer.py:162
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Container '{container_id}' failed to stop"
-msgstr "El identificador «{container_id}» ya está en uso."
+msgstr "No se pudo detener el contenedor «{container_id}»"
 
 #: python/libertine/LxdContainer.py:181
 #, python-brace-format
@@ -396,7 +388,7 @@ msgstr ""
 
 #: python/libertine/LxdContainer.py:275
 msgid "Checking for missing files failed."
-msgstr ""
+msgstr "No se pudo comprobar si faltan archivos."
 
 #: python/libertine/LxdContainer.py:282
 #, python-brace-format
@@ -436,10 +428,8 @@ msgid "Creating libertine lxd profile."
 msgstr "Falló la creación del contenedor «%1»"
 
 #: python/libertine/LxdContainer.py:402
-#, fuzzy
-#| msgid "Container username"
 msgid "Container already exists"
-msgstr "Nombre de usuario del contenedor"
+msgstr "El contenedor ya existe"
 
 #: python/libertine/LxdContainer.py:407
 #, fuzzy, python-brace-format
@@ -1418,7 +1408,7 @@ msgstr ""
 #: tools/libertine-container-manager.in:683
 #, python-brace-format
 msgid "Please do not run '{program_name}' using sudo"
-msgstr "Por favor, no ejecute «{program_name}» usando sudo"
+msgstr "No ejecute «{program_name}» mediante sudo"
 
 #: tools/libertine-launch.in:34
 #, python-brace-format
