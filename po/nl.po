@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-01 11:13+0000\n"
-"PO-Revision-Date: 2023-02-23 00:29+0000\n"
+"PO-Revision-Date: 2023-02-24 12:36+0000\n"
 "Last-Translator: Heimen Stoffels <vistausss@fastmail.com>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/lomiri/libertine/"
 "nl/>\n"
@@ -152,54 +152,47 @@ msgstr "De container kan niet worden aangemaakt"
 
 #: python/libertine/ChrootContainer.py:98
 msgid "Fixing chroot symlinks..."
-msgstr ""
+msgstr "Bezig met oplossen van chroot-koppelingen…"
 
 #: python/libertine/ChrootContainer.py:121
 msgid "Updating chroot's sources.list entries..."
-msgstr ""
+msgstr "Bezig met bijwerken van chroot's sources.list-items…"
 
 #: python/libertine/ChrootContainer.py:133 python/libertine/LxcContainer.py:349
-#, fuzzy
-#| msgid "i386 multiarch support"
 msgid "Adding i386 multiarch support..."
-msgstr "i386-multiarch-ondersteuning"
+msgstr "Bezic met i386-multiarch-ondersteuning…"
 
 #: python/libertine/ChrootContainer.py:136 python/libertine/LxcContainer.py:352
-#, fuzzy
-#| msgid "Configure options for container creation."
 msgid "Updating the contents of the container after creation..."
-msgstr "Stel de opties in voor het creëren van de container."
+msgstr "Bezig met bijwerken van inhoud na aanmaken…"
 
 #: python/libertine/ChrootContainer.py:141 python/libertine/LxcContainer.py:357
 #: python/libertine/LxdContainer.py:446
 #, python-brace-format
 msgid "Failure installing '{package_name}' during container creation"
-msgstr ""
+msgstr "‘{package_name}’ kan niet worden geïnstalleerd"
 
 #: python/libertine/ChrootContainer.py:178
 msgid "executable bwrap not found"
-msgstr ""
+msgstr "bwrap is niet aangetroffen"
 
 #: python/libertine/ContainerControlClient.py:41
 msgid "Libraries required by the the \"libertine\" service are not installed."
-msgstr ""
+msgstr "De door Libertine vereiste bibliotheken zijn niet aangetroffen."
 
 #: python/libertine/ContainerControlClient.py:43
 #, python-brace-format
 msgid "Exception raised while discovering D-Bus service: {error}"
-msgstr ""
+msgstr "Uitzondering tijdens opvragen van D-Bus-dienst: {error}"
 
 #: python/libertine/ContainersConfig.py:252
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Container id '{container_id}' does not exist."
-msgstr "Er is al een container met de id '{container_id}'."
+msgstr "‘{container_id}’ bestaat niet."
 
 #: python/libertine/ContainersConfig.py:257
-#, fuzzy
-#| msgid "Container Unavailable"
 msgid "No default container available."
-msgstr "De container is niet beschikbaar"
+msgstr "Er is geen standaardcontainer beschikbaar."
 
 #: python/libertine/ContainersConfig.py:301
 #, fuzzy
