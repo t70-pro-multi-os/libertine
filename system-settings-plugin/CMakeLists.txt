@@ -1,9 +1,8 @@
-set(PLUGIN_MANIFEST_DIR_BASE share/lomiri/settings/system)
+set(PLUGIN_MANIFEST_DIR_BASE share/lomiri-system-settings)
 set(PLUGIN_MODULE_DIR_BASE lomiri-system-settings)
 
 set(PLUGIN_MANIFEST_DIR "${CMAKE_INSTALL_PREFIX}/${PLUGIN_MANIFEST_DIR_BASE}")
 set(PLUGIN_MODULE_DIR "${CMAKE_INSTALL_PREFIX}/${CMAKE_INSTALL_LIBDIR}/${PLUGIN_MODULE_DIR_BASE}")
-set(PLUGIN_QML_DIR "${CMAKE_INSTALL_PREFIX}/share/lomiri/settings/system/qml-plugins/libertine")
 
 SET(CMAKE_INSTALL_RPATH "${PLUGIN_MODULE_DIR}")
 
