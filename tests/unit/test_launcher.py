@@ -168,18 +168,6 @@ class TestLauncherConfig(TestLauncher):
         self.assertThat(config.session_environ.get(env_key, bogus_host_address),
                         Not(Equals(bogus_host_address)))
 
-    def test_default_prelaunch_tasks(self):
-        """Ensure 'pasted' is in the default pre-launch task list."""
-        def pasted_is_in_list(task_list):
-            for t in task_list:
-                if t.task_type == launcher.TaskType.LAUNCH_SERVICE and t.datum[0] == "pasted":
-                    return True
-            return False
-
-        config = launcher.Config(TestLauncherConfig.basic_args[:])
-        self.assertThat(config.prelaunch_tasks,
-                        MatchesPredicate(pasted_is_in_list, "pasted is not in task list"))
-
 
 class TestLauncherSession(TestLauncher):
     """

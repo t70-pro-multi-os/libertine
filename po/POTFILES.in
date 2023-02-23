@@ -10,7 +10,6 @@ libertine/libertine.cpp
 libertine/main.cpp
 liblibertine/libertine.cpp
 liblibertine/libertined.cpp
-pasted/pasted.cpp
 python/libertine/ChrootContainer.py
 python/libertine/ContainerControlClient.py
 python/libertine/ContainersConfig.py

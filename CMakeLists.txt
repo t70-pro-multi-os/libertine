@@ -55,7 +55,6 @@ add_subdirectory(system-settings-plugin)
 add_subdirectory(python)
 add_subdirectory(data)
 add_subdirectory(tools)
-add_subdirectory(pasted)
 add_subdirectory(po)
 
 include(CTest)
