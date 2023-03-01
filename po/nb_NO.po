@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-02-01 11:13+0000\n"
-"PO-Revision-Date: 2023-02-01 11:14+0000\n"
+"PO-Revision-Date: 2023-03-02 11:38+0000\n"
 "Last-Translator: Allan Nordhøy <epost@anotheragency.no>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/lomiri/"
 "libertine/nb_NO/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.16-dev\n"
+"X-Generator: Weblate 4.16.2-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 #, fuzzy
@@ -311,10 +311,9 @@ msgid "Container failed to start."
 msgstr "Beholder ID"
 
 #: python/libertine/Libertine.py:418
-#, fuzzy, python-brace-format
-#| msgid "No container with id '{container_id}'"
+#, python-brace-format
 msgid "Unsupported container type '{container_type}'"
-msgstr "Ingen beholder med ID '{container_id}'"
+msgstr "Ustøttet beholdertype «{container_id}»"
 
 #: python/libertine/LxcContainer.py:74
 #, fuzzy, python-brace-format
@@ -479,26 +478,20 @@ msgid "Container already exists"
 msgstr "Beholder utilgjengelig"
 
 #: python/libertine/LxdContainer.py:407
-#, fuzzy, python-brace-format
-#| msgid "No container with id '{container_id}'"
+#, python-brace-format
 msgid "Creating container '{container_id}' with distro '{container_distro}'"
-msgstr "Ingen beholder med ID '{container_id}'"
+msgstr "Oppretter beholder «{container_id}» med distro «{container_distro}»"
 
 #: python/libertine/LxdContainer.py:413
-#, fuzzy, python-brace-format
-#| msgid ""
-#| "Search for '{query_string}' in container '{container_id}' exited with non-"
-#| "zero status"
+#, python-brace-format
 msgid "Creating container '{container_id}' failed with code '{error_code}'"
 msgstr ""
-"Søk etter '{query_string}' i beholderen '{container_id}' returnerte ikke-"
-"null status"
+"Opprettelse av beholderen «{container_id}» mislyktes med kode «{error_code}»."
 
 #: python/libertine/LxdContainer.py:437
-#, fuzzy, python-brace-format
-#| msgid "i386 multiarch support is already {enabled_or_disabled}"
+#, python-brace-format
 msgid "Adding i386 multiarch support to container '{container_id}'"
-msgstr "i386 multiarch støtte er allerede {enabled_or_disabled}"
+msgstr "Legger til i386-multiarch-støtte for beholderen «{container_id}»"
 
 #: python/libertine/LxdContainer.py:443
 #, fuzzy, python-brace-format
