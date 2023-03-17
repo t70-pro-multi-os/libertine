@@ -10,9 +10,13 @@ container one or more installed applications.
 
 ## Logging
 
-On Ubuntu Touch, most Libertine logs are printed to the Upstart job folder, `~/.cache/upstart/`. They are contained in a file matching the pattern `application-legacy-[container-id]_[executable-name]_0.0-.log`.
+On Ubuntu Touch, most Libertine logs are printed to the Upstart job
+folder, `~/.cache/upstart/`. They are contained in a file matching the
+pattern `application-legacy-[container-id]_[executable-name]_0.0-.log`.
 
-You can enable more logging with the `LIBERTINE_DEBUG` environment variable. To set this under Upstart, run one of the following commands as the user starting Libertine:
+You can enable more logging with the `LIBERTINE_DEBUG` environment
+variable. To set this under Upstart, run one of the following commands as
+the user starting Libertine:
 
 ```
 # For INFO-level logging
