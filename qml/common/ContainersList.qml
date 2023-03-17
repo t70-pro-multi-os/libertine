@@ -128,7 +128,7 @@ Item {
             wrapMode: Text.Wrap
             horizontalAlignment: Text.AlignHCenter
 
-            text: i18n.tr("Welcome to the Lomiri Classic Application Manager.")
+            text: i18n.tr("Welcome to Libertine - the X11 Sandbox Application Manager.")
         }
 
         Label {
