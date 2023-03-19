@@ -1,11 +1,11 @@
 [Desktop Entry]
 Version=1.0
 Name=Libertine Manager
-Comment=Legacy Application Sandbox
+Comment=X11 Application Sandbox
 Exec=libertine-manager-app
 Terminal=false
 Type=Application
 Icon=/usr/share/libertine/libertine.png
 Categories=
-GenericName=Application Sandbox
+GenericName=X11 Application Sandbox
 X-Ubuntu-Touch=true
