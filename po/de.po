@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: 2023-02-06 03:01+0000\n"
+"PO-Revision-Date: 2023-03-19 21:04+0000\n"
 "Last-Translator: Mike Gabriel <mike.gabriel@das-netzwerkteam.de>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/lomiri/libertine/"
 "de/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.16-dev\n"
+"X-Generator: Weblate 4.16.2-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -25,10 +25,8 @@ msgstr "Libertine Manager"
 
 #: data/libertine-manager-app.desktop.in:5
 #: data/libertine-manager-app.desktop.in:11
-#, fuzzy
-#| msgid "Application Sandbox"
 msgid "X11 Application Sandbox"
-msgstr "Geschützte Anwendungsumgebung"
+msgstr "Geschützte X11-Anwendungsumgebung"
 
 #: common/ContainerManager.cpp:26
 msgid "%1 failed to start"
@@ -186,30 +184,24 @@ msgstr ""
 #: python/libertine/ContainerControlClient.py:43
 #, python-brace-format
 msgid "Exception raised while discovering D-Bus service: {error}"
-msgstr ""
+msgstr "Ausnahme ausgelöst bei Aufspüren des D-Bus Dienstes: {error}"
 
 #: python/libertine/ContainersConfig.py:252
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Container id '{container_id}' does not exist."
-msgstr "Container-ID '{container_id}' ist schon vergeben."
+msgstr "Container-ID '{container_id}' existiert nicht."
 
 #: python/libertine/ContainersConfig.py:257
-#, fuzzy
-#| msgid "Container Unavailable"
 msgid "No default container available."
-msgstr "Container nicht verfügbar"
+msgstr "Kein Standardcontainer verfügbar."
 
 #: python/libertine/ContainersConfig.py:301
-#, fuzzy
-#| msgid "Public key must be added to container to continue."
 msgid "Unable to delete container. No containers defined."
-msgstr ""
-"Öffentlicher Schlüssel müss zum Container hinzugefügt werden um fortzufahren."
+msgstr "Container konnte nicht gelöscht werden. Keine Container definiert."
 
 #: python/libertine/HostInfo.py:76
 msgid "Failed to determine the local architecture."
-msgstr ""
+msgstr "Das Ermitteln der lokalen Architektur ist fehlgeschlagen."
 
 #: python/libertine/launcher/config.py:128
 msgid "Launch an application natively or in a Libertine container"
@@ -271,225 +263,198 @@ msgid "unknown signal {signal} received"
 msgstr "Unbekanntes Signal {signal} empfangen"
 
 #: python/libertine/Libertine.py:242
-#, fuzzy, python-brace-format
-#| msgid "{package_name} does not exist."
+#, python-brace-format
 msgid "File '{package_name}' does not exist."
-msgstr "{package_name} existiert nicht."
+msgstr "Datei '{package_name}' existiert nicht."
 
 #: python/libertine/Libertine.py:383 python/libertine/LxcContainer.py:95
-#, fuzzy
-#| msgid "%1 failed to start"
 msgid "Container failed to start."
-msgstr "%1 konnte nicht starten"
+msgstr "Container konnte nicht gestartet werden."
 
 #: python/libertine/Libertine.py:418
-#, fuzzy, python-brace-format
-#| msgid "No container with id '{container_id}'"
+#, python-brace-format
 msgid "Unsupported container type '{container_type}'"
-msgstr "Kein Container mit '{container_id}' gefunden"
+msgstr "Nicht unterstützter Containertyp '{container_type}'"
 
 #: python/libertine/LxcContainer.py:74
 #, python-brace-format
 msgid "Could not open LXC log file: {logfile}"
-msgstr ""
+msgstr "Konnte die LXC-Logdatei nicht öffnen: {logfile}"
 
 #: python/libertine/LxcContainer.py:99
-#, fuzzy
-#| msgid "Container identifier"
 msgid "Container failed to unfreeze."
-msgstr "Container ID"
+msgstr "Container konnte nicht wieder aufgetaut werden."
 
 #: python/libertine/LxcContainer.py:103
 msgid "Container failed to enter the RUNNING state."
-msgstr ""
+msgstr "Container konnte nicht den Status RUNNING erreichen."
 
 #: python/libertine/LxcContainer.py:116
 msgid "Container failed to enter the FROZEN state."
-msgstr ""
+msgstr "Container konnte nicht den FROZEN Zustand erreichen."
 
 #: python/libertine/LxcContainer.py:121
 msgid "Container failed to enter the STOPPED state."
-msgstr ""
+msgstr "Container konnte nicht den STOPPED Zustand erreichen."
 
 #: python/libertine/LxcContainer.py:243 python/libertine/LxdContainer.py:562
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Container '{container_id}' is not frozen. Cannot restart."
-msgstr "Container-ID '{container_id}' ist schon vergeben."
+msgstr ""
+"Container '{container_id}' ist nicht eingefroren. Neustart nicht möglich."
 
 #: python/libertine/LxcContainer.py:269 python/libertine/LxdContainer.py:485
 msgid ""
 "Canceling destruction due to running container. Use --force to override."
 msgstr ""
+"Breche Zerstörung wegen laufenden Containers ab. Verwende --force um dies zu "
+"übersteuern."
 
 #: python/libertine/LxcContainer.py:273
-#, fuzzy
-#| msgid ""
-#| "Force destroy.  Forces running containers to stop before destruction."
 msgid "Failed to force container to stop. Canceling destruction."
 msgstr ""
-"Zerstörung erzwingen. Erzwingt das Anhalten von laufenden Containern vor der "
-"Zerstörung."
+"Container-Stop konnte nicht erzwungen werden. Zerstörung wird abgebrochen."
 
 #: python/libertine/LxcContainer.py:325
-#, fuzzy
-#| msgid "List all Libertine containers."
 msgid "starting container ..."
-msgstr "Alle Libertine Container auflisten."
+msgstr "Container startet ..."
 
 #: python/libertine/LxcContainer.py:363
-#, fuzzy
-#| msgid "Destroying container %1 failed"
 msgid "stopping container ..."
-msgstr "Löschen von Container %1 schlug fehl"
+msgstr "Container wird beendet ..."
 
 #: python/libertine/LxdContainer.py:65
 msgid ""
 "Snapped libertine detected, you may need to run `sudo lxd init` manually."
 msgstr ""
+"Snap-Variante von Libertine erkannt, sie müssen ggf. `sudo lxd init`von Hand "
+"ausführen."
 
 #: python/libertine/LxdContainer.py:95
 msgid "Creating mount update shell script"
-msgstr ""
+msgstr "Erstelle mount Update-Shell-Skript"
 
 #: python/libertine/LxdContainer.py:140
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Container '{container_id}' failed to start"
-msgstr "Container-ID '{container_id}' ist schon vergeben."
+msgstr "Container '{container_id}' konnte nicht gestartet werden"
 
 #: python/libertine/LxdContainer.py:159
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Container '{container_id}' failed to freeze"
-msgstr "Container-ID '{container_id}' ist schon vergeben."
+msgstr "Container '{container_id}' konnte nicht eingefroren werden"
 
 #: python/libertine/LxdContainer.py:162
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Container '{container_id}' failed to stop"
-msgstr "Container-ID '{container_id}' ist schon vergeben."
+msgstr "Container '{container_id}' konnte nicht angehalten werden"
 
 #: python/libertine/LxdContainer.py:181
 #, python-brace-format
 msgid "Syncing applications directory: {sync_path}"
-msgstr ""
+msgstr "Synchronisiere Anwendungsverzeichnis: {sync_path}"
 
 #: python/libertine/LxdContainer.py:197
 #, python-brace-format
 msgid "Syncing file: {container_path}:{host_path}"
-msgstr ""
+msgstr "Synchronisiere Datei: {container_path}:{host_path}"
 
 #: python/libertine/LxdContainer.py:233
 msgid "Link mismatch while trying to fix symbolic links."
 msgstr ""
+"Nichtübereinstimmender Link während des Versuch symbolische Links zu "
+"reparieren."
 
 #: python/libertine/LxdContainer.py:248
 #, python-brace-format
 msgid "Error during symlink copy of {container_path}: {error}"
-msgstr ""
+msgstr "Fehler während Symlink-Kopie von {container_path}: {error}"
 
 #: python/libertine/LxdContainer.py:262
 msgid "Finding local files to remove failed."
-msgstr ""
+msgstr "Finden von lokalen Datei zum Löschen fehlgeschlagen."
 
 #: python/libertine/LxdContainer.py:275
 msgid "Checking for missing files failed."
-msgstr ""
+msgstr "Prüfung auf fehlende Dateien fehlgeschlagen."
 
 #: python/libertine/LxdContainer.py:282
 #, python-brace-format
 msgid "Error while trying to remove local file {filepath}: {error}"
-msgstr ""
+msgstr "Fehler beim Versuch die lokale Datei {filepath} zu löschen: {error}"
 
 #: python/libertine/LxdContainer.py:288
 msgid "Looking for local empty directories failed."
-msgstr ""
+msgstr "Suche nach leeren, lokalen Verzeichnissen fehlgeschlagen."
 
 #: python/libertine/LxdContainer.py:334
-#, fuzzy, python-brace-format
-#| msgid "Cannot remove mount '{mount_path}', bind-mount does not exist."
+#, python-brace-format
 msgid "Bind-mount path '{mount_path}' does not exist."
-msgstr "Kann {mount_path} nicht aushängen, existiert nicht."
+msgstr "Bind-Mount Pfad '{mount_path}' existiert nicht."
 
 #: python/libertine/LxdContainer.py:353
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Saving bind mounts for container '{container_id}' raised:"
-msgstr "Container-ID '{container_id}' ist schon vergeben."
+msgstr ""
+"Speichern der Bind-Mounts von Container '{container_id}' hat Fehler "
+"ausgelöst:"
 
 #: python/libertine/LxdContainer.py:372
-#, fuzzy
-#| msgid "Updating container %1 failed"
 msgid "Updating existing lxd profile."
-msgstr "Aktualisierung Container %1 fehlgeschlagen"
+msgstr "Aktualisiere vorhandene LXD-Profile."
 
 #: python/libertine/LxdContainer.py:376
 msgid "Saving libertine lxd profile raised:"
-msgstr ""
+msgstr "Speichern des Libertine LXD-Profils hat einen Fehler ausgelöst:"
 
 #: python/libertine/LxdContainer.py:378
-#, fuzzy
-#| msgid "Creating container %1 failed"
 msgid "Creating libertine lxd profile."
-msgstr "Erstellung von Container %1 schlug fehl"
+msgstr "Erstelle Libertine LXD-Profil."
 
 #: python/libertine/LxdContainer.py:402
-#, fuzzy
-#| msgid "Container Unavailable"
 msgid "Container already exists"
-msgstr "Container nicht verfügbar"
+msgstr "Container bereits vorhanden"
 
 #: python/libertine/LxdContainer.py:407
-#, fuzzy, python-brace-format
-#| msgid "No container with id '{container_id}'"
+#, python-brace-format
 msgid "Creating container '{container_id}' with distro '{container_distro}'"
-msgstr "Kein Container mit '{container_id}' gefunden"
+msgstr "Erstelle Container '{container_id}' mit Distro '{container_distro}'"
 
 #: python/libertine/LxdContainer.py:413
-#, fuzzy, python-brace-format
-#| msgid ""
-#| "Search for '{query_string}' in container '{container_id}' exited with non-"
-#| "zero status"
+#, python-brace-format
 msgid "Creating container '{container_id}' failed with code '{error_code}'"
-msgstr "'{query_string}' in Container '{container_id}' nicht gefunden"
+msgstr ""
+"Erstellung des Containers '{container_id}' ist mit diesem Code "
+"fehlgeschlagen: '{error_code}'"
 
 #: python/libertine/LxdContainer.py:437
-#, fuzzy, python-brace-format
-#| msgid "i386 multiarch support is already {enabled_or_disabled}"
+#, python-brace-format
 msgid "Adding i386 multiarch support to container '{container_id}'"
-msgstr "i386 multiarch Unterstützung ist schon {enabled_or_disabled}"
+msgstr "Füge i386 Multiarch-Unterstützung zum Container '{container_id}' hinzu"
 
 #: python/libertine/LxdContainer.py:443
-#, fuzzy, python-brace-format
-#| msgid ""
-#| "Package '{package_name}' failed to install in container '{container_id}'"
+#, python-brace-format
 msgid "Installing package '{package_name}' in container '{container_id}'"
-msgstr ""
-"Installation von '{package_name}' in Container '{container_id}' "
-"fehlgeschlagen"
+msgstr "Installiere Paket '{package_name}' in Container '{container_id}'"
 
 #: python/libertine/LxdContainer.py:468
 msgid "Re-syncing timezones"
-msgstr ""
+msgstr "Re-synchronisiere Zeitzonen"
 
 #: python/libertine/LxdContainer.py:481
-#, fuzzy, python-brace-format
-#| msgid "No container with id '{container_id}'"
+#, python-brace-format
 msgid "No such container '{container_id}'"
 msgstr "Kein Container mit '{container_id}' gefunden"
 
 #: python/libertine/LxdContainer.py:533
-#, fuzzy, python-brace-format
-#| msgid "No container with id '{container_id}'"
+#, python-brace-format
 msgid "Network unavailable in container '{container_id}'"
-msgstr "Kein Container mit '{container_id}' gefunden"
+msgstr "Netzwerk in Container '{container_id}' nicht verfügbar"
 
 #: python/libertine/LxdContainer.py:572
-#, fuzzy, python-brace-format
-#| msgid "No container with id '{container_id}'"
+#, python-brace-format
 msgid "Could not get container '{container_id}'"
-msgstr "Kein Container mit '{container_id}' gefunden"
+msgstr "Konnte Container '{container_id}' nicht holen"
 
 #: python/libertine/service/container_control_client.py:43
 #, python-brace-format
@@ -504,6 +469,7 @@ msgstr "AptCache wird aktuell innerhalb von Snap-Umgebungen nicht unterstützt"
 #, python-brace-format
 msgid "Exception caught while setting session dbus address: {error}"
 msgstr ""
+"Ausnahmefehler abgefangen beim Setzen der D-Bus Sitzungsadresse: {error}"
 
 #: qml/common/AddExtraArchiveView.qml:27
 msgid "Add Archive"
@@ -514,11 +480,6 @@ msgid "New archive identifier, e.g."
 msgstr "Neuer Archivbezeichner, z.B."
 
 #: qml/common/AddExtraArchiveView.qml:52
-#, fuzzy
-#| msgid ""
-#| "multiverse\n"
-#| "ppa:user/repository\n"
-#| "deb http://myserver/repo stable repo"
 msgid ""
 "multiverse\n"
 "ppa:user/repository\n"
@@ -526,11 +487,9 @@ msgid ""
 msgstr ""
 "multiverse\n"
 "ppa:user/repository\n"
-"deb http://myserver/repo stable repo"
+"deb http(s)://myserver/repo stable repo"
 
 #: qml/common/AddExtraArchiveView.qml:75
-#, fuzzy
-#| msgid "(Optional) Public signing key for archive"
 msgid "(Optional) Public signing-key for archive"
 msgstr "(Optional) Öffentlicher Signierungsschlüssel für das Archiv"
 
@@ -722,10 +681,10 @@ msgid "Container Apps"
 msgstr "Container-Anwendungen"
 
 #: qml/common/ContainersList.qml:131
-#, fuzzy
-#| msgid "Welcome to the Ubuntu Classic Application Manager."
 msgid "Welcome to Libertine - the X11 Sandbox Application Manager."
-msgstr "Willkommen bei der Ubuntu Desktop App Verwaltung."
+msgstr ""
+"Willkommen bei Libertine - der Verwaltungsapplikation für geschützte "
+"X11-Umgebungen."
 
 #: qml/common/ContainersList.qml:139
 msgid ""
@@ -782,10 +741,8 @@ msgid "Remove extra archive"
 msgstr "Zusätzliches Archiv entfernen"
 
 #: qml/common/ExtraArchivesView.qml:94
-#, fuzzy
-#| msgid "No additional archives and PPA's have been added"
 msgid "No additional archives or PPAs have been added"
-msgstr "Es wurden keine zusätzlichen Archive und PPAs hinzugefügt"
+msgstr "Es wurden keine zusätzlichen Archive oder PPAs hinzugefügt"
 
 #: qml/common/ExtraBindMountsView.qml:24
 msgid "Mapped Directories"
@@ -1114,10 +1071,8 @@ msgstr ""
 "gültig."
 
 #: tools/libertine-container-manager.in:440
-#, fuzzy
-#| msgid "Classic X application support for Unity 8"
 msgid "Classic X application support for Lomiri"
-msgstr "Klassische X Anwendung Unterstützung für Lomiri"
+msgstr "Unterstützung von klassischen X-Anwendungen für Lomiri"
 
 #: tools/libertine-container-manager.in:446 tools/libertined.in:39
 msgid "disables all non-vital output"
@@ -1498,28 +1453,28 @@ msgstr "Hinzugen des öffentlichen Schlüssels zum Container fehlgeschlagen."
 
 #: tools/libertined.in:36
 msgid "Libertine Store service"
-msgstr ""
+msgstr "Libertine-Store Dienst"
 
 #: tools/libertined.in:60
 msgid "shutting service down"
-msgstr ""
+msgstr "beende Dienst"
 
 #: tools/libertined.in:71
 msgid "Initializing libertined..."
-msgstr ""
+msgstr "Initialisiere libertined..."
 
 #: tools/libertined.in:79
 msgid "service is already running"
-msgstr ""
+msgstr "Dienst läuft bereits"
 
 #: tools/libertined.in:87
 msgid "libertined ready"
-msgstr ""
+msgstr "libertined ist bereit"
 
 #: tools/libertined.in:92
 #, python-brace-format
 msgid "Unexpected exception occurred: '{error}'"
-msgstr ""
+msgstr "Unerwarteter Ausnahmefehler aufgetreten: '{error}'"
 
 #~ msgid "failed"
 #~ msgstr "Fehlgeschlagen"
