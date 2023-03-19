@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: 2023-03-01 09:37+0000\n"
+"PO-Revision-Date: 2023-03-19 21:04+0000\n"
 "Last-Translator: Heimen Stoffels <vistausss@fastmail.com>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/lomiri/libertine/"
 "nl/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.16-rc\n"
+"X-Generator: Weblate 4.16.2-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -25,10 +25,8 @@ msgstr "Libertine-beheer"
 
 #: data/libertine-manager-app.desktop.in:5
 #: data/libertine-manager-app.desktop.in:11
-#, fuzzy
-#| msgid "Application Sandbox"
 msgid "X11 Application Sandbox"
-msgstr "Programmasandbox"
+msgstr "X11-programmasandbox"
 
 #: common/ContainerManager.cpp:26
 msgid "%1 failed to start"
@@ -678,10 +676,8 @@ msgid "Container Apps"
 msgstr "Container-apps"
 
 #: qml/common/ContainersList.qml:131
-#, fuzzy
-#| msgid "Welcome to the Ubuntu Classic Application Manager."
 msgid "Welcome to Libertine - the X11 Sandbox Application Manager."
-msgstr "Welkom bij Ubuntu's klassieke programmabeheer."
+msgstr "Welkom bij Libertine, de X11 klassieke programmabeheerder."
 
 #: qml/common/ContainersList.qml:139
 msgid ""
