@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-02-01 11:13+0000\n"
+"POT-Creation-Date: 2023-03-17 20:04+0000\n"
 "PO-Revision-Date: 2020-08-31 10:00+0000\n"
 "Last-Translator: Adria <adriamartinmor@gmail.com>\n"
 "Language-Team: Sardinian <https://translate.ubports.com/projects/ubports/"
@@ -26,11 +26,8 @@ msgid "Libertine Manager"
 msgstr "Gesti cuntenidore"
 
 #: data/libertine-manager-app.desktop.in:5
-msgid "Legacy Application Sandbox"
-msgstr ""
-
 #: data/libertine-manager-app.desktop.in:11
-msgid "Application Sandbox"
+msgid "X11 Application Sandbox"
 msgstr ""
 
 #: common/ContainerManager.cpp:26
@@ -733,7 +730,7 @@ msgstr "Aplicatziones de su cuntenidore"
 #: qml/common/ContainersList.qml:131
 #, fuzzy
 #| msgid "Welcome to the Ubuntu Legacy Application Support Manager."
-msgid "Welcome to the Ubuntu Classic Application Manager."
+msgid "Welcome to Libertine - the X11 Sandbox Application Manager."
 msgstr ""
 "Ti donamus su benebènnidu a su gestore de suportu pro aplicatziones eredadas "
 "de Ubuntu."

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-02-01 11:13+0000\n"
+"POT-Creation-Date: 2023-03-17 20:04+0000\n"
 "PO-Revision-Date: 2023-02-21 13:36+0000\n"
 "Last-Translator: Sergii Horichenko <m@sgg.im>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/"
@@ -16,8 +16,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
-"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
+"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 4.16-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
@@ -25,11 +25,10 @@ msgid "Libertine Manager"
 msgstr "Менеджер Libertine"
 
 #: data/libertine-manager-app.desktop.in:5
-msgid "Legacy Application Sandbox"
-msgstr "Пісочниця для застарілих програм"
-
 #: data/libertine-manager-app.desktop.in:11
-msgid "Application Sandbox"
+#, fuzzy
+#| msgid "Application Sandbox"
+msgid "X11 Application Sandbox"
 msgstr "Пісочниця для програм"
 
 #: common/ContainerManager.cpp:26
@@ -300,7 +299,8 @@ msgstr "Контейнер не зміг перейти в стан \"ЗУПИН
 #: python/libertine/LxcContainer.py:243 python/libertine/LxdContainer.py:562
 #, python-brace-format
 msgid "Container '{container_id}' is not frozen. Cannot restart."
-msgstr "Контейнер \"{container_id}\" не заморожений. Не вдається перезапустити."
+msgstr ""
+"Контейнер \"{container_id}\" не заморожений. Не вдається перезапустити."
 
 #: python/libertine/LxcContainer.py:269 python/libertine/LxdContainer.py:485
 msgid ""
@@ -413,15 +413,15 @@ msgstr "Контейнер вже існує"
 #, python-brace-format
 msgid "Creating container '{container_id}' with distro '{container_distro}'"
 msgstr ""
-"Створення контейнера \"{container_id}\" з дистрибутивом \"{container_distro}"
-"\""
+"Створення контейнера \"{container_id}\" з дистрибутивом "
+"\"{container_distro}\""
 
 #: python/libertine/LxdContainer.py:413
 #, python-brace-format
 msgid "Creating container '{container_id}' failed with code '{error_code}'"
 msgstr ""
-"Створення контейнера \"{container_id}\" завершилося з помилкою \"{error_code}"
-"\""
+"Створення контейнера \"{container_id}\" завершилося з помилкою "
+"\"{error_code}\""
 
 #: python/libertine/LxdContainer.py:437
 #, python-brace-format
@@ -672,7 +672,9 @@ msgid "Container Apps"
 msgstr "Контейнерні програми"
 
 #: qml/common/ContainersList.qml:131
-msgid "Welcome to the Ubuntu Classic Application Manager."
+#, fuzzy
+#| msgid "Welcome to the Ubuntu Classic Application Manager."
+msgid "Welcome to Libertine - the X11 Sandbox Application Manager."
 msgstr "Ласкаво просимо до класичного менеджера програм Ubuntu."
 
 #: qml/common/ContainersList.qml:139
@@ -882,8 +884,8 @@ msgid ""
 "Backend for container '{id}' not installed. Install 'python3-libertine-"
 "{type}' and try again."
 msgstr ""
-"Не встановлено бекенд для контейнера \"{id}\". Встановіть \"python3"
-"-libertine-{type}\" і спробуйте ще раз."
+"Не встановлено бекенд для контейнера \"{id}\". Встановіть \"python3-"
+"libertine-{type}\" і спробуйте ще раз."
 
 #: tools/libertine-container-manager.in:62
 #, python-brace-format
@@ -1009,8 +1011,8 @@ msgid ""
 "Cannot mount {mount_path}, mount path must be in {home_dir} or /media/"
 "{username}."
 msgstr ""
-"Не вдається змонтувати {mount_path}, шлях до монтування має бути у {home_dir}"
-" або /media/{username}."
+"Не вдається змонтувати {mount_path}, шлях до монтування має бути у "
+"{home_dir} або /media/{username}."
 
 #: tools/libertine-container-manager.in:350
 msgid "/media mounts not currently supported in lxc."
@@ -1355,8 +1357,8 @@ msgstr "Для \"{}\" не знайдено відповідного відкр�
 #: tools/libertine-shell.in:111
 msgid "Configured identity file or public key matching '{}' do not exist."
 msgstr ""
-"Налаштований ідентифікаційний файл або відкритий ключ, які відповідають \"{}"
-"\", не існують."
+"Налаштований ідентифікаційний файл або відкритий ключ, які відповідають "
+"\"{}\", не існують."
 
 #: tools/libertine-shell.in:139
 msgid ""
@@ -1374,14 +1376,14 @@ msgid ""
 "Always use '{}' as identity file and username '{}' when connecting to '{}'? "
 "[Yn]"
 msgstr ""
-"Завжди використовувати \"{}\" як файл ідентифікації та ім'я користувача \"{}"
-"\" при підключенні до \"{}\"? [Тн]"
+"Завжди використовувати \"{}\" як файл ідентифікації та ім'я користувача "
+"\"{}\" при підключенні до \"{}\"? [Тн]"
 
 #: tools/libertine-shell.in:163
 msgid "Always use '{}' as identity file when connecting to '{}'? [Yn]"
 msgstr ""
-"Завжди використовувати \"{}\" як файл ідентифікації при підключенні до \"{}\""
-"? [Тн]"
+"Завжди використовувати \"{}\" як файл ідентифікації при підключенні до "
+"\"{}\"? [Тн]"
 
 #: tools/libertine-shell.in:165 tools/libertine-shell.in:209
 #: tools/libertine-shell.in:243
@@ -1457,3 +1459,6 @@ msgstr "libertined готовий"
 #, python-brace-format
 msgid "Unexpected exception occurred: '{error}'"
 msgstr "Сталася виняткова ситуація: \"{error}\""
+
+#~ msgid "Legacy Application Sandbox"
+#~ msgstr "Пісочниця для застарілих програм"

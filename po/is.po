@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-02-01 11:13+0000\n"
+"POT-Creation-Date: 2023-03-17 20:04+0000\n"
 "PO-Revision-Date: 2023-01-05 10:29+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Icelandic <https://hosted.weblate.org/projects/lomiri/"
@@ -24,11 +24,8 @@ msgid "Libertine Manager"
 msgstr ""
 
 #: data/libertine-manager-app.desktop.in:5
-msgid "Legacy Application Sandbox"
-msgstr ""
-
 #: data/libertine-manager-app.desktop.in:11
-msgid "Application Sandbox"
+msgid "X11 Application Sandbox"
 msgstr ""
 
 #: common/ContainerManager.cpp:26
@@ -657,7 +654,7 @@ msgid "Container Apps"
 msgstr ""
 
 #: qml/common/ContainersList.qml:131
-msgid "Welcome to the Ubuntu Classic Application Manager."
+msgid "Welcome to Libertine - the X11 Sandbox Application Manager."
 msgstr ""
 
 #: qml/common/ContainersList.qml:139
