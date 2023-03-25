@@ -53,6 +53,7 @@ class LibertineChroot(BaseContainer):
         os.environ['FAKECHROOT_CMD_SUBST'] = '$FAKECHROOT_CMD_SUBST:/usr/bin/chfn=/bin/true'
         os.environ['DEBIAN_FRONTEND'] = 'noninteractive'
         os.environ['FAKEROOTDONTTRYCHOWN'] = '1'
+        os.environ['SYSTEMD_OFFLINE'] = '1'
 
         # Use fakeroot to run apt and dpkg commands
         self.apt_command_prefix = 'fakeroot ' + self.apt_command_prefix
