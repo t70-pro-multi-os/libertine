@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: 2023-03-28 21:38+0000\n"
+"PO-Revision-Date: 2023-03-30 13:45+0000\n"
 "Last-Translator: Jozef Mlich <jmlich83@gmail.com>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/lomiri/libertine/"
 "cs/>\n"
@@ -885,7 +885,7 @@ msgstr "Přehled"
 
 #: qml/common/PackageInfoView.qml:113
 msgid "Unknown"
-msgstr "Neznámé"
+msgstr "Neznámo"
 
 #: qml/common/SearchPackagesDialog.qml:26
 msgid "Search for a package"
