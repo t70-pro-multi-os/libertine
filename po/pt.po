@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: 2023-02-07 21:41+0000\n"
+"PO-Revision-Date: 2023-04-02 03:45+0000\n"
 "Last-Translator: Ivo Xavier <ivofernandes12@gmail.com>\n"
 "Language-Team: Portuguese <https://hosted.weblate.org/projects/lomiri/"
 "libertine/pt/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 4.16-dev\n"
+"X-Generator: Weblate 4.17-dev\n"
 "X-Launchpad-Export-Date: 2017-03-19 06:49+0000\n"
 
 #: data/libertine-manager-app.desktop.in:4
@@ -26,10 +26,8 @@ msgstr "Gestor Libertine"
 
 #: data/libertine-manager-app.desktop.in:5
 #: data/libertine-manager-app.desktop.in:11
-#, fuzzy
-#| msgid "Application Sandbox"
 msgid "X11 Application Sandbox"
-msgstr "Aplicação Confinada"
+msgstr "Aplicação X11 Confinada"
 
 #: common/ContainerManager.cpp:26
 msgid "%1 failed to start"
@@ -674,10 +672,8 @@ msgid "Container Apps"
 msgstr "Apps em recipientes"
 
 #: qml/common/ContainersList.qml:131
-#, fuzzy
-#| msgid "Welcome to the Ubuntu Classic Application Manager."
 msgid "Welcome to Libertine - the X11 Sandbox Application Manager."
-msgstr "Bem-vindo(a) ao gestor de aplicações clássicas do Ubuntu."
+msgstr "Bem-vindo ao Libertine - O Gestor de Aplicações X11 Confinadas."
 
 #: qml/common/ContainersList.qml:139
 msgid ""
