@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: 2023-04-11 20:27+0000\n"
+"PO-Revision-Date: 2023-04-12 06:14+0000\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <https://hosted.weblate.org/projects/lomiri/"
 "libertine/ka/>\n"
@@ -567,7 +567,7 @@ msgstr ""
 
 #: qml/common/ContainerInfoView.qml:66
 msgid "Name"
-msgstr ""
+msgstr "სახელი"
 
 #: qml/common/ContainerInfoView.qml:74
 msgid "Distribution"
@@ -802,7 +802,7 @@ msgstr ""
 
 #: qml/common/PackageInfoView.qml:113
 msgid "Unknown"
-msgstr ""
+msgstr "უცნობი"
 
 #: qml/common/SearchPackagesDialog.qml:26
 msgid "Search for a package"
