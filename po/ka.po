@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: 2023-04-12 06:14+0000\n"
+"PO-Revision-Date: 2023-04-13 05:14+0000\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <https://hosted.weblate.org/projects/lomiri/"
 "libertine/ka/>\n"
@@ -21,7 +21,7 @@ msgstr ""
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
-msgstr ""
+msgstr "Libertine მმართველი"
 
 #: data/libertine-manager-app.desktop.in:5
 #: data/libertine-manager-app.desktop.in:11
@@ -30,35 +30,35 @@ msgstr ""
 
 #: common/ContainerManager.cpp:26
 msgid "%1 failed to start"
-msgstr ""
+msgstr "%1-ის გაშვების შეცდომა"
 
 #: common/ContainerManager.cpp:27
 msgid "Installation of packages failed"
-msgstr ""
+msgstr "პაკეტის დაყენების შეცდომა"
 
 #: common/ContainerManager.cpp:28
 msgid "Removal of packages failed"
-msgstr ""
+msgstr "პაკეტების წაშლის შეცდომა"
 
 #: common/ContainerManager.cpp:29
 msgid "Searching for query %1 failed"
-msgstr ""
+msgstr "მოთხოვნის %1 ძებნის შეცდომა"
 
 #: common/ContainerManager.cpp:30
 msgid "Updating container %1 failed"
-msgstr ""
+msgstr "კონტეინერის %1 განახლების შეცდომა"
 
 #: common/ContainerManager.cpp:31
 msgid "Creating container %1 failed"
-msgstr ""
+msgstr "კონტეინერის %1 შექმნის შეცდომა"
 
 #: common/ContainerManager.cpp:32
 msgid "Destroying container %1 failed"
-msgstr ""
+msgstr "კონტეინერის %1 განადგურების შეცდომა"
 
 #: common/ContainerManager.cpp:33
 msgid "Running command %1 failed"
-msgstr ""
+msgstr "ბრძანების %1 გაშვების შეცდომა"
 
 #: common/ContainerManager.cpp:34
 msgid "Attempt to configure container %1 failed"
@@ -70,82 +70,82 @@ msgstr ""
 
 #: common/ContainerManager.cpp:36
 msgid "An error occurred"
-msgstr ""
+msgstr "შეცდომა"
 
 #: common/ContainersConfig.cpp:25
 msgid "new"
-msgstr ""
+msgstr "ახალი"
 
 #: common/ContainersConfig.cpp:26 qml/common/ContainerEditView.qml:241
 #: qml/common/ContainersList.qml:67 qml/common/ExtraArchivesView.qml:68
 msgid "installing"
-msgstr ""
+msgstr "დაყენება"
 
 #: common/ContainersConfig.cpp:27
 msgid "installed"
-msgstr ""
+msgstr "დაყენებულია"
 
 #: common/ContainersConfig.cpp:28 qml/common/ContainersList.qml:69
 msgid "installing packages"
-msgstr ""
+msgstr "პაკეტების დაყენება"
 
 #: common/ContainersConfig.cpp:29 qml/common/ContainersList.qml:70
 msgid "removing packages"
-msgstr ""
+msgstr "პაკეტების წაშლა"
 
 #: common/ContainersConfig.cpp:30
 msgid "starting"
-msgstr ""
+msgstr "გაშვება"
 
 #: common/ContainersConfig.cpp:31
 msgid "running"
-msgstr ""
+msgstr "მიმდინარე"
 
 #: common/ContainersConfig.cpp:32
 msgid "stopping"
-msgstr ""
+msgstr "შეჩერება"
 
 #: common/ContainersConfig.cpp:33
 msgid "stopped"
-msgstr ""
+msgstr "გაჩერებულია"
 
 #: common/ContainersConfig.cpp:34
 msgid "freezing"
-msgstr ""
+msgstr "გაყინვა"
 
 #: common/ContainersConfig.cpp:35
 msgid "frozen"
-msgstr ""
+msgstr "გაყინული"
 
 #: common/ContainersConfig.cpp:36 qml/common/ContainersList.qml:107
 #: qml/common/ManageContainer.qml:193
 msgid "ready"
-msgstr ""
+msgstr "მზადაა"
 
 #: common/ContainersConfig.cpp:37 qml/common/ContainersList.qml:71
 #: qml/common/ContainersList.qml:108 qml/common/ManageContainer.qml:131
 #: qml/common/ManageContainer.qml:189
 msgid "updating"
-msgstr ""
+msgstr "მიმდინარეობს განახლება"
 
 #: common/ContainersConfig.cpp:38 qml/common/ContainerEditView.qml:242
 #: qml/common/ContainersList.qml:68 qml/common/ExtraArchivesView.qml:69
 msgid "removing"
-msgstr ""
+msgstr "წაშლა"
 
 #: common/ContainersConfig.cpp:39 qml/common/ContainerInfoView.qml:159
 #: qml/common/PackageInfoView.qml:102
 msgid "removed"
-msgstr ""
+msgstr "ამოღებულია"
 
 #: common/ContainersConfig.cpp:40
 msgid "unknown"
-msgstr ""
+msgstr "უცნობი"
 
 #: python/libertine/ChrootContainer.py:93 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
 msgid "Failed to create container"
-msgstr ""
+msgstr "კონტეინერის შექმნის შეცდომა"
 
 #: python/libertine/ChrootContainer.py:98
 msgid "Fixing chroot symlinks..."
@@ -251,7 +251,7 @@ msgstr ""
 
 #: python/libertine/launcher/session.py:340
 msgid "terminate"
-msgstr ""
+msgstr "შეწყვეტა"
 
 #: python/libertine/launcher/session.py:342
 #, python-brace-format
@@ -309,11 +309,11 @@ msgstr ""
 
 #: python/libertine/LxcContainer.py:325
 msgid "starting container ..."
-msgstr ""
+msgstr "კონტეინერის გაშვება..."
 
 #: python/libertine/LxcContainer.py:363
 msgid "stopping container ..."
-msgstr ""
+msgstr "კონტეინერის გაჩერება..."
 
 #: python/libertine/LxdContainer.py:65
 msgid ""
@@ -399,7 +399,7 @@ msgstr ""
 
 #: python/libertine/LxdContainer.py:402
 msgid "Container already exists"
-msgstr ""
+msgstr "კონტეინერი უკვე არსებობს"
 
 #: python/libertine/LxdContainer.py:407
 #, python-brace-format
@@ -456,7 +456,7 @@ msgstr ""
 
 #: qml/common/AddExtraArchiveView.qml:27
 msgid "Add Archive"
-msgstr ""
+msgstr "არქივის დამატება"
 
 #: qml/common/AddExtraArchiveView.qml:44
 msgid "New archive identifier, e.g."
@@ -502,7 +502,7 @@ msgstr "გაუქმება"
 
 #: qml/common/ContainerEditView.qml:77
 msgid "Install"
-msgstr ""
+msgstr "დაყენება"
 
 #: qml/common/ContainerEditView.qml:87
 msgid ""
@@ -539,15 +539,15 @@ msgstr ""
 
 #: qml/common/ContainerEditView.qml:254 qml/common/ContainersList.qml:81
 msgid "delete"
-msgstr ""
+msgstr "წაშლა"
 
 #: qml/common/ContainerEditView.qml:255
 msgid "Remove Package"
-msgstr ""
+msgstr "პაკეტის წაშლა"
 
 #: qml/common/ContainerEditView.qml:266 qml/common/ContainersList.qml:96
 msgid "info"
-msgstr ""
+msgstr "ინფო"
 
 #: qml/common/ContainerEditView.qml:267
 msgid "Package Info"
@@ -563,7 +563,7 @@ msgstr ""
 
 #: qml/common/ContainerInfoView.qml:58
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #: qml/common/ContainerInfoView.qml:66
 msgid "Name"
@@ -571,23 +571,23 @@ msgstr "სახელი"
 
 #: qml/common/ContainerInfoView.qml:74
 msgid "Distribution"
-msgstr ""
+msgstr "გავრცელება"
 
 #: qml/common/ContainerInfoView.qml:82
 msgid "Status"
-msgstr ""
+msgstr "სტატუსი"
 
 #: qml/common/ContainerInfoView.qml:92
 msgid "Hide"
-msgstr ""
+msgstr "დამალვა"
 
 #: qml/common/ContainerInfoView.qml:92
 msgid "Show"
-msgstr ""
+msgstr "ჩვენება"
 
 #: qml/common/ContainerInfoView.qml:93 qml/common/PackageInfoView.qml:74
 msgid "None"
-msgstr ""
+msgstr "არაფერი"
 
 #: qml/common/ContainerInfoView.qml:99 qml/common/PackageInfoView.qml:80
 msgid "Operation details"
@@ -611,7 +611,7 @@ msgstr ""
 
 #: qml/common/ContainerOptionsDialog.qml:57
 msgid "container name"
-msgstr ""
+msgstr "კონტეინერის სახელი"
 
 #: qml/common/ContainerOptionsDialog.qml:64
 #: tools/libertine-container-manager.in:101
@@ -622,7 +622,7 @@ msgstr ""
 
 #: qml/common/ContainerOptionsDialog.qml:71
 msgid "password"
-msgstr ""
+msgstr "პაროლი"
 
 #: qml/common/ContainerOptionsDialog.qml:87
 msgid "OK"
@@ -638,19 +638,19 @@ msgstr ""
 
 #: qml/common/ContainersList.qml:82
 msgid "Delete Container"
-msgstr ""
+msgstr "კონტეინერის წაშლა"
 
 #: qml/common/ContainersList.qml:97
 msgid "Container Info"
-msgstr ""
+msgstr "კონტეინერის ინფორმაცია"
 
 #: qml/common/ContainersList.qml:105
 msgid "edit"
-msgstr ""
+msgstr "ჩასწორება"
 
 #: qml/common/ContainersList.qml:106
 msgid "Container Apps"
-msgstr ""
+msgstr "კონტეინერის აპები"
 
 #: qml/common/ContainersList.qml:131
 msgid "Welcome to Libertine - the X11 Sandbox Application Manager."
@@ -665,7 +665,7 @@ msgstr ""
 
 #: qml/common/ContainersList.qml:146
 msgid "Get started"
-msgstr ""
+msgstr "დაიწყეთ"
 
 #: qml/common/ContainersList.qml:171
 msgid ""
@@ -679,7 +679,7 @@ msgstr ""
 
 #: qml/common/DebianPackagePicker.qml:71 qml/common/SearchResults.qml:63
 msgid "Install Package"
-msgstr ""
+msgstr "პაკეტის დაყენება"
 
 #: qml/common/DebianPackagePicker.qml:88
 msgid "No Debian packages available"
@@ -691,19 +691,19 @@ msgstr ""
 
 #: qml/common/ExtraArchivesView.qml:32 qml/common/ExtraBindMountsView.qml:28
 msgid "add"
-msgstr ""
+msgstr "დამატება"
 
 #: qml/common/ExtraArchivesView.qml:33
 msgid "Add a new archive"
-msgstr ""
+msgstr "ახალი არქივის დამატება"
 
 #: qml/common/ExtraArchivesView.qml:76 qml/common/ExtraBindMountsView.qml:64
 msgid "remove"
-msgstr ""
+msgstr "წაშლა"
 
 #: qml/common/ExtraArchivesView.qml:77
 msgid "Remove extra archive"
-msgstr ""
+msgstr "დამატებითი არქივის წაშლა"
 
 #: qml/common/ExtraArchivesView.qml:94
 msgid "No additional archives or PPAs have been added"
@@ -734,7 +734,7 @@ msgstr "გაუქმება"
 
 #: qml/common/GenericErrorDialog.qml:45
 msgid "Copy to Clipboard"
-msgstr ""
+msgstr "ბუფერში კოპირება"
 
 #: qml/common/ManageContainer.qml:29
 msgid "Manage %1"
@@ -774,7 +774,7 @@ msgstr ""
 
 #: qml/common/PackageExistsDialog.qml:33
 msgid "Search again"
-msgstr ""
+msgstr "თავიდან ძებნა"
 
 #: qml/common/PackageExistsDialog.qml:43
 msgid "Return to search results"
@@ -782,7 +782,7 @@ msgstr ""
 
 #: qml/common/PackageInfoView.qml:30
 msgid "%1 - %2"
-msgstr ""
+msgstr "%1 - %2"
 
 #: qml/common/PackageInfoView.qml:35
 msgid "Obtaining package version…"
@@ -794,11 +794,11 @@ msgstr ""
 
 #: qml/common/PackageInfoView.qml:63
 msgid "Install status"
-msgstr ""
+msgstr "დაყენების სტატუსი"
 
 #: qml/common/PackageInfoView.qml:73
 msgid "View"
-msgstr ""
+msgstr "ნახვა"
 
 #: qml/common/PackageInfoView.qml:113
 msgid "Unknown"
@@ -1164,7 +1164,7 @@ msgstr ""
 
 #: tools/libertine-container-manager.in:612
 msgid "Archive name"
-msgstr ""
+msgstr "არქივის სახელი"
 
 #: tools/libertine-container-manager.in:613
 msgid "Archive name to be added or removed."
@@ -1172,7 +1172,7 @@ msgstr ""
 
 #: tools/libertine-container-manager.in:616
 msgid "Public key file"
-msgstr ""
+msgstr "საჯარო გასაღების ფაილი"
 
 #: tools/libertine-container-manager.in:617
 msgid ""
@@ -1190,7 +1190,7 @@ msgstr ""
 
 #: tools/libertine-container-manager.in:628
 msgid "Mount path"
-msgstr ""
+msgstr "მიმაგრების ბილიკი"
 
 #: tools/libertine-container-manager.in:629
 msgid "The absolute host path to bind-mount."
@@ -1216,11 +1216,11 @@ msgstr ""
 
 #: tools/libertine-container-manager.in:662
 msgid "Container id"
-msgstr ""
+msgstr "კონტეინერის ID"
 
 #: tools/libertine-container-manager.in:666
 msgid "Clear the default container."
-msgstr ""
+msgstr "ნაგულისხმები კონტეინერის გასუფთავება."
 
 #: tools/libertine-container-manager.in:672
 msgid ""
@@ -1244,15 +1244,15 @@ msgstr ""
 
 #: tools/libertine-shell.in:43
 msgid "Container identifier"
-msgstr ""
+msgstr "კონტეინერის იდენტიფიკატორი"
 
 #: tools/libertine-shell.in:45
 msgid "Container username"
-msgstr ""
+msgstr "კონტეინერის მომხმარებლის სახელი"
 
 #: tools/libertine-shell.in:47
 msgid "SSH key to be used"
-msgstr ""
+msgstr "SSH გასაღები"
 
 #: tools/libertine-shell.in:50
 msgid "Assume yes to all prompts"
@@ -1290,12 +1290,12 @@ msgstr ""
 #: tools/libertine-shell.in:165 tools/libertine-shell.in:209
 #: tools/libertine-shell.in:243
 msgid "Y"
-msgstr ""
+msgstr "წ"
 
 #: tools/libertine-shell.in:165 tools/libertine-shell.in:209
 #: tools/libertine-shell.in:243
 msgid "y"
-msgstr ""
+msgstr "იო"
 
 #: tools/libertine-shell.in:190
 msgid ""
