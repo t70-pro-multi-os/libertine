@@ -8,13 +8,16 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2023-06-28 04:33+0000\n"
+"Last-Translator: \"Rudra Harsh V.Singh\" <rudraHarsh45@proton.me>\n"
+"Language-Team: English (Canada) <https://hosted.weblate.org/projects/lomiri/"
+"libertine/en_CA/>\n"
 "Language: en_CA\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.1\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -495,7 +498,7 @@ msgstr ""
 #: qml/common/ContainerOptionsDialog.qml:80
 #: qml/common/SearchPackagesDialog.qml:45
 msgid "Cancel"
-msgstr ""
+msgstr "Cancel"
 
 #: qml/common/ContainerEditView.qml:77
 msgid "Install"
@@ -623,7 +626,7 @@ msgstr ""
 
 #: qml/common/ContainerOptionsDialog.qml:87
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #: qml/common/ContainersList.qml:43 qml/common/ContainersList.qml:170
 msgid "Container Unavailable"
