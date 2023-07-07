@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: 2020-11-28 09:25+0000\n"
-"Last-Translator: M.Sugahara <equaaqua@hotmail.com>\n"
-"Language-Team: Japanese <https://translate.ubports.com/projects/ubports/"
+"PO-Revision-Date: 2023-07-14 02:18+0000\n"
+"Last-Translator: NPL <alterlinuxer@gmail.com>\n"
+"Language-Team: Japanese <https://hosted.weblate.org/projects/lomiri/"
 "libertine/ja/>\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 3.11.3\n"
+"X-Generator: Weblate 5.0-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -205,10 +205,8 @@ msgid "Container id '{container_id}' does not exist."
 msgstr "コンテナID {container_id} はすでに使用されています。"
 
 #: python/libertine/ContainersConfig.py:257
-#, fuzzy
-#| msgid "Container username"
 msgid "No default container available."
-msgstr "コンテナユーザー名"
+msgstr "使用可能なデフォルトのコンテナはありません。"
 
 #: python/libertine/ContainersConfig.py:301
 #, fuzzy
@@ -286,16 +284,13 @@ msgid "File '{package_name}' does not exist."
 msgstr "{package_name} は存在しません。"
 
 #: python/libertine/Libertine.py:383 python/libertine/LxcContainer.py:95
-#, fuzzy
-#| msgid "%1 failed to start"
 msgid "Container failed to start."
-msgstr "%1 を起動できませんでした"
+msgstr "コンテナの起動に失敗しました。"
 
 #: python/libertine/Libertine.py:418
-#, fuzzy, python-brace-format
-#| msgid "No container with id '{container_id}'"
+#, python-brace-format
 msgid "Unsupported container type '{container_type}'"
-msgstr "ID {container_id} のコンテナが存在しません"
+msgstr "サポートされていないコンテナの種類 '{container_type}'"
 
 #: python/libertine/LxcContainer.py:74
 #, python-brace-format
@@ -303,10 +298,8 @@ msgid "Could not open LXC log file: {logfile}"
 msgstr ""
 
 #: python/libertine/LxcContainer.py:99
-#, fuzzy
-#| msgid "Container identifier"
 msgid "Container failed to unfreeze."
-msgstr "コンテナID"
+msgstr "コンテナの凍結解除に失敗しました。"
 
 #: python/libertine/LxcContainer.py:103
 msgid "Container failed to enter the RUNNING state."
@@ -336,10 +329,8 @@ msgid "Failed to force container to stop. Canceling destruction."
 msgstr ""
 
 #: python/libertine/LxcContainer.py:325
-#, fuzzy
-#| msgid "Failed to create container"
 msgid "starting container ..."
-msgstr "コンテナを作成できませんでした"
+msgstr "コンテナを起動中…"
 
 #: python/libertine/LxcContainer.py:363
 msgid "stopping container ..."
@@ -355,22 +346,19 @@ msgid "Creating mount update shell script"
 msgstr ""
 
 #: python/libertine/LxdContainer.py:140
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Container '{container_id}' failed to start"
-msgstr "コンテナID {container_id} はすでに使用されています。"
+msgstr "コンテナ '{container_id}' の起動に失敗"
 
 #: python/libertine/LxdContainer.py:159
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Container '{container_id}' failed to freeze"
-msgstr "コンテナID {container_id} はすでに使用されています。"
+msgstr "コンテナ '{container_id}' の凍結解除に失敗"
 
 #: python/libertine/LxdContainer.py:162
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Container '{container_id}' failed to stop"
-msgstr "コンテナID {container_id} はすでに使用されています。"
+msgstr "コンテナ '{container_id}' の停止に失敗"
 
 #: python/libertine/LxdContainer.py:181
 #, python-brace-format
@@ -438,24 +426,19 @@ msgid "Container already exists"
 msgstr "コンテナユーザー名"
 
 #: python/libertine/LxdContainer.py:407
-#, fuzzy, python-brace-format
-#| msgid "No container with id '{container_id}'"
+#, python-brace-format
 msgid "Creating container '{container_id}' with distro '{container_distro}'"
-msgstr "ID {container_id} のコンテナが存在しません"
+msgstr "コンテナ '{container_id}' を ディストロ '{container_distro}' で作成する"
 
 #: python/libertine/LxdContainer.py:413
-#, fuzzy, python-brace-format
-#| msgid ""
-#| "Search for '{query_string}' in container '{container_id}' exited with non-"
-#| "zero status"
+#, python-brace-format
 msgid "Creating container '{container_id}' failed with code '{error_code}'"
-msgstr "コンテナ '{container_id}' 内の検索 '{query_string}' が異常終了しました"
+msgstr "コンテナ '{container_id}' の作成がコード'{error_code}' で失敗しました"
 
 #: python/libertine/LxdContainer.py:437
-#, fuzzy, python-brace-format
-#| msgid "i386 multiarch support is already {enabled_or_disabled}"
+#, python-brace-format
 msgid "Adding i386 multiarch support to container '{container_id}'"
-msgstr "i386 multiarch サポートは {enabled_or_disabled} になっています"
+msgstr "コンテナ '{container_id}' にi386 multiarchサポートを追加"
 
 #: python/libertine/LxdContainer.py:443
 #, fuzzy, python-brace-format
@@ -614,10 +597,8 @@ msgid "Package Info"
 msgstr "パッケージバージョン"
 
 #: qml/common/ContainerEditView.qml:284
-#, fuzzy
-#| msgid "Package '{package_name}' is already installed."
 msgid "No packages are installed"
-msgstr "パッケージ '{package_name}' はすでにインストールされています。"
+msgstr "パッケージがインストールされていません"
 
 #: qml/common/ContainerInfoView.qml:30
 #, fuzzy
@@ -651,7 +632,7 @@ msgstr ""
 
 #: qml/common/ContainerInfoView.qml:93 qml/common/PackageInfoView.qml:74
 msgid "None"
-msgstr ""
+msgstr "なし"
 
 #: qml/common/ContainerInfoView.qml:99 qml/common/PackageInfoView.qml:80
 msgid "Operation details"
@@ -946,10 +927,8 @@ msgid "Return to Apps Page"
 msgstr ""
 
 #: qml/common/SearchResultsView.qml:98
-#, fuzzy
-#| msgid "Search for packages"
 msgid "Searching for packages…"
-msgstr "パッケージを検索"
+msgstr "パッケージを検索…"
 
 #: qml/gui/ContainersView.qml:35
 #, fuzzy
