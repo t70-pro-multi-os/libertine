@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: 2023-07-14 02:18+0000\n"
+"PO-Revision-Date: 2023-08-08 18:04+0000\n"
 "Last-Translator: NPL <alterlinuxer@gmail.com>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/lomiri/"
 "libertine/ja/>\n"
@@ -46,7 +46,7 @@ msgstr "%1 を削除できませんでした"
 
 #: common/ContainerManager.cpp:29
 msgid "Searching for query %1 failed"
-msgstr ""
+msgstr "クエリ %1 の検索に失敗"
 
 #: common/ContainerManager.cpp:30
 #, fuzzy
@@ -62,23 +62,23 @@ msgstr "コンテナの情報"
 
 #: common/ContainerManager.cpp:32
 msgid "Destroying container %1 failed"
-msgstr ""
+msgstr "コンテナ %1 の破壊に失敗"
 
 #: common/ContainerManager.cpp:33
 msgid "Running command %1 failed"
-msgstr ""
+msgstr "実行コマンド %1 に失敗"
 
 #: common/ContainerManager.cpp:34
 msgid "Attempt to configure container %1 failed"
-msgstr ""
+msgstr "コンテナ %1 の構成に失敗"
 
 #: common/ContainerManager.cpp:35
 msgid "Attempt to set container as default failed"
-msgstr ""
+msgstr "コンテナをデフォルトとしての構成に失敗"
 
 #: common/ContainerManager.cpp:36
 msgid "An error occurred"
-msgstr ""
+msgstr "エラーが発生しました"
 
 #: common/ContainersConfig.cpp:25
 msgid "new"
@@ -165,25 +165,26 @@ msgstr "コンテナを作成できませんでした"
 
 #: python/libertine/ChrootContainer.py:98
 msgid "Fixing chroot symlinks..."
-msgstr ""
+msgstr "chroot symlinkを修整中…"
 
 #: python/libertine/ChrootContainer.py:121
 msgid "Updating chroot's sources.list entries..."
-msgstr ""
+msgstr "chrootのsources.listエントリを更新中…"
 
 #: python/libertine/ChrootContainer.py:133 python/libertine/LxcContainer.py:349
 msgid "Adding i386 multiarch support..."
-msgstr ""
+msgstr "i386マルチアーキサポートを追加中…"
 
 #: python/libertine/ChrootContainer.py:136 python/libertine/LxcContainer.py:352
+#, fuzzy
 msgid "Updating the contents of the container after creation..."
-msgstr ""
+msgstr "コンテナ作成後のコンテナの内容を更新中…"
 
 #: python/libertine/ChrootContainer.py:141 python/libertine/LxcContainer.py:357
 #: python/libertine/LxdContainer.py:446
 #, python-brace-format
 msgid "Failure installing '{package_name}' during container creation"
-msgstr ""
+msgstr "コンテナ作成中'{package_name}'のインストールに失敗"
 
 #: python/libertine/ChrootContainer.py:178
 msgid "executable bwrap not found"
@@ -191,12 +192,12 @@ msgstr ""
 
 #: python/libertine/ContainerControlClient.py:41
 msgid "Libraries required by the the \"libertine\" service are not installed."
-msgstr ""
+msgstr "\"libertine\"サービスに必要なライブラリがインストールされていません。"
 
 #: python/libertine/ContainerControlClient.py:43
 #, python-brace-format
 msgid "Exception raised while discovering D-Bus service: {error}"
-msgstr ""
+msgstr "D-Busサービスの検出中に例外が発生しました: {error}"
 
 #: python/libertine/ContainersConfig.py:252
 #, fuzzy, python-brace-format
@@ -216,7 +217,7 @@ msgstr "続けるには、公開鍵をコンテナに追加してください。
 
 #: python/libertine/HostInfo.py:76
 msgid "Failed to determine the local architecture."
-msgstr ""
+msgstr "ローカルのアーキテクチャを判断できませんでした。"
 
 #: python/libertine/launcher/config.py:128
 msgid "Launch an application natively or in a Libertine container"
@@ -295,7 +296,7 @@ msgstr "サポートされていないコンテナの種類 '{container_type}'"
 #: python/libertine/LxcContainer.py:74
 #, python-brace-format
 msgid "Could not open LXC log file: {logfile}"
-msgstr ""
+msgstr "LXCログファイルを開くことができませんでした: {logfile}"
 
 #: python/libertine/LxcContainer.py:99
 msgid "Container failed to unfreeze."
@@ -303,15 +304,15 @@ msgstr "コンテナの凍結解除に失敗しました。"
 
 #: python/libertine/LxcContainer.py:103
 msgid "Container failed to enter the RUNNING state."
-msgstr ""
+msgstr "コンテナは実行状態に入ることができませんでした。"
 
 #: python/libertine/LxcContainer.py:116
 msgid "Container failed to enter the FROZEN state."
-msgstr ""
+msgstr "コンテナは凍結状態に入ることができませんでした。"
 
 #: python/libertine/LxcContainer.py:121
 msgid "Container failed to enter the STOPPED state."
-msgstr ""
+msgstr "コンテナは停止状態に入ることができませんでした。"
 
 #: python/libertine/LxcContainer.py:243 python/libertine/LxdContainer.py:562
 #, fuzzy, python-brace-format
