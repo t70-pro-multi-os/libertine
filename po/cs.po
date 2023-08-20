@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: 2023-08-08 18:04+0000\n"
+"PO-Revision-Date: 2023-08-27 14:55+0000\n"
 "Last-Translator: Milan Korecky <milan.korecky@gmail.com>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/lomiri/libertine/"
 "cs/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 5.0-dev\n"
+"X-Generator: Weblate 5.0.1-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -659,7 +659,7 @@ msgstr "Údaje o kontejneru"
 
 #: qml/common/ContainersList.qml:105
 msgid "edit"
-msgstr "editovat"
+msgstr "upravit"
 
 #: qml/common/ContainersList.qml:106
 msgid "Container Apps"
@@ -751,7 +751,7 @@ msgstr ""
 
 #: qml/common/GenericErrorDialog.qml:39
 msgid "Dismiss"
-msgstr "Zrušit"
+msgstr "Odmítnout"
 
 #: qml/common/GenericErrorDialog.qml:45
 msgid "Copy to Clipboard"
