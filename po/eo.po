@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: 2023-02-21 13:36+0000\n"
+"PO-Revision-Date: 2023-10-18 05:57+0000\n"
 "Last-Translator: phlostically <phlostically@mailinator.com>\n"
 "Language-Team: Esperanto <https://hosted.weblate.org/projects/lomiri/"
 "libertine/eo/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.16-dev\n"
+"X-Generator: Weblate 5.1\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -74,24 +74,24 @@ msgstr ""
 
 #: common/ContainersConfig.cpp:25
 msgid "new"
-msgstr ""
+msgstr "nova"
 
 #: common/ContainersConfig.cpp:26 qml/common/ContainerEditView.qml:241
 #: qml/common/ContainersList.qml:67 qml/common/ExtraArchivesView.qml:68
 msgid "installing"
-msgstr ""
+msgstr "instalante"
 
 #: common/ContainersConfig.cpp:27
 msgid "installed"
-msgstr ""
+msgstr "instalita"
 
 #: common/ContainersConfig.cpp:28 qml/common/ContainersList.qml:69
 msgid "installing packages"
-msgstr ""
+msgstr "instalante pakojn"
 
 #: common/ContainersConfig.cpp:29 qml/common/ContainersList.qml:70
 msgid "removing packages"
-msgstr ""
+msgstr "forigante pakojn"
 
 #: common/ContainersConfig.cpp:30
 msgid "starting"
@@ -120,29 +120,27 @@ msgstr ""
 #: common/ContainersConfig.cpp:36 qml/common/ContainersList.qml:107
 #: qml/common/ManageContainer.qml:193
 msgid "ready"
-msgstr ""
+msgstr "preta"
 
 #: common/ContainersConfig.cpp:37 qml/common/ContainersList.qml:71
 #: qml/common/ContainersList.qml:108 qml/common/ManageContainer.qml:131
 #: qml/common/ManageContainer.qml:189
 msgid "updating"
-msgstr ""
+msgstr "ĝisdatiganta"
 
 #: common/ContainersConfig.cpp:38 qml/common/ContainerEditView.qml:242
 #: qml/common/ContainersList.qml:68 qml/common/ExtraArchivesView.qml:69
 msgid "removing"
-msgstr ""
+msgstr "foriganta"
 
 #: common/ContainersConfig.cpp:39 qml/common/ContainerInfoView.qml:159
 #: qml/common/PackageInfoView.qml:102
 msgid "removed"
-msgstr ""
+msgstr "forigita"
 
 #: common/ContainersConfig.cpp:40
-#, fuzzy
-#| msgid "Unknown"
 msgid "unknown"
-msgstr "Nekonato"
+msgstr "nekonata"
 
 #: python/libertine/ChrootContainer.py:93 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
