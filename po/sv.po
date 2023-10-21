@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: 2023-09-07 04:54+0000\n"
-"Last-Translator: bittin1ddc447d824349b2 <bittin@reimu.nl>\n"
+"PO-Revision-Date: 2023-10-29 05:18+0000\n"
+"Last-Translator: Kristoffer Grundström <swedishsailfishosuser@tutanota.com>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/lomiri/libertine/"
 "sv/>\n"
 "Language: sv\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.0.1-dev\n"
+"X-Generator: Weblate 5.2-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -72,16 +72,16 @@ msgstr "Försök att ställa in containern som standard misslyckades"
 
 #: common/ContainerManager.cpp:36
 msgid "An error occurred"
-msgstr ""
+msgstr "Ett fel inträffade"
 
 #: common/ContainersConfig.cpp:25
 msgid "new"
-msgstr ""
+msgstr "ny"
 
 #: common/ContainersConfig.cpp:26 qml/common/ContainerEditView.qml:241
 #: qml/common/ContainersList.qml:67 qml/common/ExtraArchivesView.qml:68
 msgid "installing"
-msgstr ""
+msgstr "installerar"
 
 #: common/ContainersConfig.cpp:27
 msgid "installed"
@@ -93,7 +93,7 @@ msgstr ""
 
 #: common/ContainersConfig.cpp:29 qml/common/ContainersList.qml:70
 msgid "removing packages"
-msgstr ""
+msgstr "tar bort paketen"
 
 #: common/ContainersConfig.cpp:30
 msgid "starting"
@@ -109,7 +109,7 @@ msgstr ""
 
 #: common/ContainersConfig.cpp:33
 msgid "stopped"
-msgstr ""
+msgstr "stoppades"
 
 #: common/ContainersConfig.cpp:34
 msgid "freezing"
@@ -122,27 +122,27 @@ msgstr ""
 #: common/ContainersConfig.cpp:36 qml/common/ContainersList.qml:107
 #: qml/common/ManageContainer.qml:193
 msgid "ready"
-msgstr ""
+msgstr "redo"
 
 #: common/ContainersConfig.cpp:37 qml/common/ContainersList.qml:71
 #: qml/common/ContainersList.qml:108 qml/common/ManageContainer.qml:131
 #: qml/common/ManageContainer.qml:189
 msgid "updating"
-msgstr ""
+msgstr "uppdaterar"
 
 #: common/ContainersConfig.cpp:38 qml/common/ContainerEditView.qml:242
 #: qml/common/ContainersList.qml:68 qml/common/ExtraArchivesView.qml:69
 msgid "removing"
-msgstr ""
+msgstr "tar bort"
 
 #: common/ContainersConfig.cpp:39 qml/common/ContainerInfoView.qml:159
 #: qml/common/PackageInfoView.qml:102
 msgid "removed"
-msgstr ""
+msgstr "togs bort"
 
 #: common/ContainersConfig.cpp:40
 msgid "unknown"
-msgstr ""
+msgstr "okänd"
 
 #: python/libertine/ChrootContainer.py:93 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
@@ -151,7 +151,7 @@ msgstr ""
 
 #: python/libertine/ChrootContainer.py:98
 msgid "Fixing chroot symlinks..."
-msgstr ""
+msgstr "Fixar symlänkar för chroot..."
 
 #: python/libertine/ChrootContainer.py:121
 msgid "Updating chroot's sources.list entries..."
@@ -159,7 +159,7 @@ msgstr ""
 
 #: python/libertine/ChrootContainer.py:133 python/libertine/LxcContainer.py:349
 msgid "Adding i386 multiarch support..."
-msgstr ""
+msgstr "Lägger till i386 multiarkitekturstöd..."
 
 #: python/libertine/ChrootContainer.py:136 python/libertine/LxcContainer.py:352
 msgid "Updating the contents of the container after creation..."
@@ -173,11 +173,11 @@ msgstr ""
 
 #: python/libertine/ChrootContainer.py:178
 msgid "executable bwrap not found"
-msgstr ""
+msgstr "körbar bwrap hittades inte"
 
 #: python/libertine/ContainerControlClient.py:41
 msgid "Libraries required by the the \"libertine\" service are not installed."
-msgstr ""
+msgstr "Biblioteken som krävs av \"libertine\"-tjänsten är inte installerade."
 
 #: python/libertine/ContainerControlClient.py:43
 #, python-brace-format
@@ -191,7 +191,7 @@ msgstr ""
 
 #: python/libertine/ContainersConfig.py:257
 msgid "No default container available."
-msgstr ""
+msgstr "Ingen standard-container tillgänglig."
 
 #: python/libertine/ContainersConfig.py:301
 msgid "Unable to delete container. No containers defined."
@@ -199,7 +199,7 @@ msgstr ""
 
 #: python/libertine/HostInfo.py:76
 msgid "Failed to determine the local architecture."
-msgstr ""
+msgstr "Den lokala arkitekturen kunde inte fastställas."
 
 #: python/libertine/launcher/config.py:128
 msgid "Launch an application natively or in a Libertine container"
@@ -211,7 +211,7 @@ msgstr ""
 
 #: python/libertine/launcher/config.py:135
 msgid "Set an environment variable"
-msgstr ""
+msgstr "Ställ in en miljövariabel"
 
 #: python/libertine/launcher/config.py:138
 msgid "exec line"
@@ -229,7 +229,7 @@ msgstr ""
 #: python/libertine/launcher/session.py:172
 #, python-brace-format
 msgid "launching {launch_task}"
-msgstr ""
+msgstr "laddar {launch_task}"
 
 #: python/libertine/launcher/session.py:332
 msgid "SIGCHLD received"
@@ -241,7 +241,7 @@ msgstr ""
 
 #: python/libertine/launcher/session.py:336
 msgid "SIGINT received"
-msgstr ""
+msgstr "tog emot SIGINT"
 
 #: python/libertine/launcher/session.py:337
 msgid "keyboard interrupt"
@@ -249,7 +249,7 @@ msgstr ""
 
 #: python/libertine/launcher/session.py:339
 msgid "SIGTERM received"
-msgstr ""
+msgstr "tog emot SIGTERM"
 
 #: python/libertine/launcher/session.py:340
 msgid "terminate"
@@ -263,7 +263,7 @@ msgstr ""
 #: python/libertine/Libertine.py:242
 #, python-brace-format
 msgid "File '{package_name}' does not exist."
-msgstr ""
+msgstr "Filen '{package_name}' existerar inte."
 
 #: python/libertine/Libertine.py:383 python/libertine/LxcContainer.py:95
 msgid "Container failed to start."
@@ -277,7 +277,7 @@ msgstr ""
 #: python/libertine/LxcContainer.py:74
 #, python-brace-format
 msgid "Could not open LXC log file: {logfile}"
-msgstr ""
+msgstr "Kunde inte öppna LXG-loggfil: {logfile}"
 
 #: python/libertine/LxcContainer.py:99
 msgid "Container failed to unfreeze."
@@ -311,11 +311,11 @@ msgstr ""
 
 #: python/libertine/LxcContainer.py:325
 msgid "starting container ..."
-msgstr ""
+msgstr "startar container ..."
 
 #: python/libertine/LxcContainer.py:363
 msgid "stopping container ..."
-msgstr ""
+msgstr "stoppar container ..."
 
 #: python/libertine/LxdContainer.py:65
 msgid ""
