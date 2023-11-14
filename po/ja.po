@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: 2023-08-08 18:04+0000\n"
+"PO-Revision-Date: 2023-11-18 05:29+0000\n"
 "Last-Translator: NPL <alterlinuxer@gmail.com>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/lomiri/"
 "libertine/ja/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.0-dev\n"
+"X-Generator: Weblate 5.2\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -113,23 +113,23 @@ msgstr "更新中"
 
 #: common/ContainersConfig.cpp:31
 msgid "running"
-msgstr ""
+msgstr "実行中"
 
 #: common/ContainersConfig.cpp:32
 msgid "stopping"
-msgstr ""
+msgstr "停止中"
 
 #: common/ContainersConfig.cpp:33
 msgid "stopped"
-msgstr ""
+msgstr "停止しています"
 
 #: common/ContainersConfig.cpp:34
 msgid "freezing"
-msgstr ""
+msgstr "凍結中"
 
 #: common/ContainersConfig.cpp:35
 msgid "frozen"
-msgstr ""
+msgstr "凍結されています"
 
 #: common/ContainersConfig.cpp:36 qml/common/ContainersList.qml:107
 #: qml/common/ManageContainer.qml:193
@@ -153,8 +153,6 @@ msgid "removed"
 msgstr "削除済み"
 
 #: common/ContainersConfig.cpp:40
-#, fuzzy
-#| msgid "Unknown"
 msgid "unknown"
 msgstr "不明"
 
@@ -200,20 +198,17 @@ msgid "Exception raised while discovering D-Bus service: {error}"
 msgstr "D-Busサービスの検出中に例外が発生しました: {error}"
 
 #: python/libertine/ContainersConfig.py:252
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Container id '{container_id}' does not exist."
-msgstr "コンテナID {container_id} はすでに使用されています。"
+msgstr "コンテナID {container_id} は存在しません。"
 
 #: python/libertine/ContainersConfig.py:257
 msgid "No default container available."
 msgstr "使用可能なデフォルトのコンテナはありません。"
 
 #: python/libertine/ContainersConfig.py:301
-#, fuzzy
-#| msgid "Public key must be added to container to continue."
 msgid "Unable to delete container. No containers defined."
-msgstr "続けるには、公開鍵をコンテナに追加してください。"
+msgstr "コンテナを削除できません。コンテナが未定義です。"
 
 #: python/libertine/HostInfo.py:76
 msgid "Failed to determine the local architecture."
@@ -279,10 +274,9 @@ msgid "unknown signal {signal} received"
 msgstr "未知の {signal} シグナルを受信しました"
 
 #: python/libertine/Libertine.py:242
-#, fuzzy, python-brace-format
-#| msgid "{package_name} does not exist."
+#, python-brace-format
 msgid "File '{package_name}' does not exist."
-msgstr "{package_name} は存在しません。"
+msgstr "ファイル '{package_name}' は存在しません。"
 
 #: python/libertine/Libertine.py:383 python/libertine/LxcContainer.py:95
 msgid "Container failed to start."
@@ -335,7 +329,7 @@ msgstr "コンテナを起動中…"
 
 #: python/libertine/LxcContainer.py:363
 msgid "stopping container ..."
-msgstr ""
+msgstr "コンテナを停止中…"
 
 #: python/libertine/LxdContainer.py:65
 msgid ""
