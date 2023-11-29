@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
 "PO-Revision-Date: 2023-12-06 00:23+0000\n"
-"Last-Translator: bittin1ddc447d824349b2 <bittin@reimu.nl>\n"
+"Last-Translator: Kristoffer Grundström <swedishsailfishosuser@tutanota.com>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/lomiri/libertine/"
 "sv/>\n"
 "Language: sv\n"
@@ -25,10 +25,8 @@ msgstr "Libertine hanterare"
 
 #: data/libertine-manager-app.desktop.in:5
 #: data/libertine-manager-app.desktop.in:11
-#, fuzzy
-#| msgid "Application Sandbox"
 msgid "X11 Application Sandbox"
-msgstr "Applikations sandlåda"
+msgstr "Sandlåda för X11-applikation"
 
 #: common/ContainerManager.cpp:26
 msgid "%1 failed to start"
@@ -89,7 +87,7 @@ msgstr "installerad"
 
 #: common/ContainersConfig.cpp:28 qml/common/ContainersList.qml:69
 msgid "installing packages"
-msgstr ""
+msgstr "installerar paketen"
 
 #: common/ContainersConfig.cpp:29 qml/common/ContainersList.qml:70
 msgid "removing packages"
@@ -97,15 +95,15 @@ msgstr "tar bort paketen"
 
 #: common/ContainersConfig.cpp:30
 msgid "starting"
-msgstr ""
+msgstr "startar"
 
 #: common/ContainersConfig.cpp:31
 msgid "running"
-msgstr ""
+msgstr "körs"
 
 #: common/ContainersConfig.cpp:32
 msgid "stopping"
-msgstr ""
+msgstr "stoppar"
 
 #: common/ContainersConfig.cpp:33
 msgid "stopped"
@@ -147,7 +145,7 @@ msgstr "okänd"
 #: python/libertine/ChrootContainer.py:93 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
 msgid "Failed to create container"
-msgstr ""
+msgstr "Skapandet av container misslyckades"
 
 #: python/libertine/ChrootContainer.py:98
 msgid "Fixing chroot symlinks..."
@@ -155,7 +153,7 @@ msgstr "Fixar symlänkar för chroot..."
 
 #: python/libertine/ChrootContainer.py:121
 msgid "Updating chroot's sources.list entries..."
-msgstr ""
+msgstr "Uppdaterar sources.list-poster för chroot..."
 
 #: python/libertine/ChrootContainer.py:133 python/libertine/LxcContainer.py:349
 msgid "Adding i386 multiarch support..."
@@ -163,7 +161,7 @@ msgstr "Lägger till i386 multiarkitekturstöd..."
 
 #: python/libertine/ChrootContainer.py:136 python/libertine/LxcContainer.py:352
 msgid "Updating the contents of the container after creation..."
-msgstr ""
+msgstr "Uppdaterar containerns innehåll efter skapandet..."
 
 #: python/libertine/ChrootContainer.py:141 python/libertine/LxcContainer.py:357
 #: python/libertine/LxdContainer.py:446
@@ -234,7 +232,7 @@ msgstr "laddar {launch_task}"
 
 #: python/libertine/launcher/session.py:332
 msgid "SIGCHLD received"
-msgstr ""
+msgstr "Tog emot SIGCHLD"
 
 #: python/libertine/launcher/session.py:334
 msgid "launched program exited"
@@ -246,7 +244,7 @@ msgstr "tog emot SIGINT"
 
 #: python/libertine/launcher/session.py:337
 msgid "keyboard interrupt"
-msgstr ""
+msgstr "tangentbordsavbrott"
 
 #: python/libertine/launcher/session.py:339
 msgid "SIGTERM received"
@@ -254,7 +252,7 @@ msgstr "tog emot SIGTERM"
 
 #: python/libertine/launcher/session.py:340
 msgid "terminate"
-msgstr ""
+msgstr "avsluta"
 
 #: python/libertine/launcher/session.py:342
 #, python-brace-format
