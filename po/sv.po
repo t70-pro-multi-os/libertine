@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: 2023-10-29 05:18+0000\n"
-"Last-Translator: Kristoffer Grundström <swedishsailfishosuser@tutanota.com>\n"
+"PO-Revision-Date: 2023-12-06 00:23+0000\n"
+"Last-Translator: bittin1ddc447d824349b2 <bittin@reimu.nl>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/lomiri/libertine/"
 "sv/>\n"
 "Language: sv\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.2-dev\n"
+"X-Generator: Weblate 5.3-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -85,7 +85,7 @@ msgstr "installerar"
 
 #: common/ContainersConfig.cpp:27
 msgid "installed"
-msgstr ""
+msgstr "installerad"
 
 #: common/ContainersConfig.cpp:28 qml/common/ContainersList.qml:69
 msgid "installing packages"
@@ -113,11 +113,11 @@ msgstr "stoppades"
 
 #: common/ContainersConfig.cpp:34
 msgid "freezing"
-msgstr ""
+msgstr "frysning"
 
 #: common/ContainersConfig.cpp:35
 msgid "frozen"
-msgstr ""
+msgstr "fryst"
 
 #: common/ContainersConfig.cpp:36 qml/common/ContainersList.qml:107
 #: qml/common/ManageContainer.qml:193
@@ -170,6 +170,7 @@ msgstr ""
 #, python-brace-format
 msgid "Failure installing '{package_name}' during container creation"
 msgstr ""
+"Misslyckades att installera '{package_name}' under skapandet av container"
 
 #: python/libertine/ChrootContainer.py:178
 msgid "executable bwrap not found"
@@ -182,12 +183,12 @@ msgstr "Biblioteken som krävs av \"libertine\"-tjänsten är inte installerade.
 #: python/libertine/ContainerControlClient.py:43
 #, python-brace-format
 msgid "Exception raised while discovering D-Bus service: {error}"
-msgstr ""
+msgstr "Undantag uppstod när D-Bus-tjänsten upptäcktes: {error}"
 
 #: python/libertine/ContainersConfig.py:252
 #, python-brace-format
 msgid "Container id '{container_id}' does not exist."
-msgstr ""
+msgstr "Container id '{container_id}' existerar inte."
 
 #: python/libertine/ContainersConfig.py:257
 msgid "No default container available."
@@ -195,7 +196,7 @@ msgstr "Ingen standard-container tillgänglig."
 
 #: python/libertine/ContainersConfig.py:301
 msgid "Unable to delete container. No containers defined."
-msgstr ""
+msgstr "Det gick inte att ta bort container. Inga containers definierade."
 
 #: python/libertine/HostInfo.py:76
 msgid "Failed to determine the local architecture."
@@ -203,11 +204,11 @@ msgstr "Den lokala arkitekturen kunde inte fastställas."
 
 #: python/libertine/launcher/config.py:128
 msgid "Launch an application natively or in a Libertine container"
-msgstr ""
+msgstr "Starta en applikation inbyggt eller i en Libertine-container"
 
 #: python/libertine/launcher/config.py:130
 msgid "Container identifier when launching containerized apps"
-msgstr ""
+msgstr "Container identifierare när du startar appar i containers"
 
 #: python/libertine/launcher/config.py:135
 msgid "Set an environment variable"
@@ -215,16 +216,16 @@ msgstr "Ställ in en miljövariabel"
 
 #: python/libertine/launcher/config.py:138
 msgid "exec line"
-msgstr ""
+msgstr "exec-rad"
 
 #: python/libertine/launcher/config.py:142
 msgid "Must specify an exec line"
-msgstr ""
+msgstr "Måste specifera en exec-rad"
 
 #: python/libertine/launcher/session.py:103
 #, python-brace-format
 msgid "close detected on {socket}"
-msgstr ""
+msgstr "stängning upptäcktes på {socket}"
 
 #: python/libertine/launcher/session.py:172
 #, python-brace-format
@@ -237,7 +238,7 @@ msgstr ""
 
 #: python/libertine/launcher/session.py:334
 msgid "launched program exited"
-msgstr ""
+msgstr "startat program avslutades"
 
 #: python/libertine/launcher/session.py:336
 msgid "SIGINT received"
@@ -258,7 +259,7 @@ msgstr ""
 #: python/libertine/launcher/session.py:342
 #, python-brace-format
 msgid "unknown signal {signal} received"
-msgstr ""
+msgstr "okänd signal {signal} mottagen"
 
 #: python/libertine/Libertine.py:242
 #, python-brace-format
@@ -267,12 +268,12 @@ msgstr "Filen '{package_name}' existerar inte."
 
 #: python/libertine/Libertine.py:383 python/libertine/LxcContainer.py:95
 msgid "Container failed to start."
-msgstr ""
+msgstr "Container misslyckades att starta."
 
 #: python/libertine/Libertine.py:418
 #, python-brace-format
 msgid "Unsupported container type '{container_type}'"
-msgstr ""
+msgstr "Containertyp stöds inte '{container_type}'"
 
 #: python/libertine/LxcContainer.py:74
 #, python-brace-format
@@ -281,33 +282,35 @@ msgstr "Kunde inte öppna LXG-loggfil: {logfile}"
 
 #: python/libertine/LxcContainer.py:99
 msgid "Container failed to unfreeze."
-msgstr ""
+msgstr "Container misslyckades med att avfrysa."
 
 #: python/libertine/LxcContainer.py:103
 msgid "Container failed to enter the RUNNING state."
-msgstr ""
+msgstr "Container misslyckades med att gå in i KÖRANDE läge."
 
 #: python/libertine/LxcContainer.py:116
 msgid "Container failed to enter the FROZEN state."
-msgstr ""
+msgstr "Container misslyckades att gå in i FRYST LÄGE."
 
 #: python/libertine/LxcContainer.py:121
 msgid "Container failed to enter the STOPPED state."
-msgstr ""
+msgstr "Container misslyckades att gå in i STOPPAT läge."
 
 #: python/libertine/LxcContainer.py:243 python/libertine/LxdContainer.py:562
 #, python-brace-format
 msgid "Container '{container_id}' is not frozen. Cannot restart."
-msgstr ""
+msgstr "Container '{container_id}' är inte fryst. Kan inte starta om."
 
 #: python/libertine/LxcContainer.py:269 python/libertine/LxdContainer.py:485
 msgid ""
 "Canceling destruction due to running container. Use --force to override."
 msgstr ""
+"Avbryter förstörelse på grund av körande container. Använd --force för att "
+"åsidosätta."
 
 #: python/libertine/LxcContainer.py:273
 msgid "Failed to force container to stop. Canceling destruction."
-msgstr ""
+msgstr "Misslyckades att tvinga containern att stoppa. Avbryter förstörelse."
 
 #: python/libertine/LxcContainer.py:325
 msgid "starting container ..."
@@ -321,148 +324,150 @@ msgstr "stoppar container ..."
 msgid ""
 "Snapped libertine detected, you may need to run `sudo lxd init` manually."
 msgstr ""
+"Snappad libertine upptäcktes, du kan behöva köra `sudo lxd init` manuellt."
 
 #: python/libertine/LxdContainer.py:95
 msgid "Creating mount update shell script"
-msgstr ""
+msgstr "Skapar skalskript för monteringsuppdatering"
 
 #: python/libertine/LxdContainer.py:140
 #, python-brace-format
 msgid "Container '{container_id}' failed to start"
-msgstr ""
+msgstr "Container '{container_id}' misslyckades att starta"
 
 #: python/libertine/LxdContainer.py:159
 #, python-brace-format
 msgid "Container '{container_id}' failed to freeze"
-msgstr ""
+msgstr "Container '{container_id}' misslyckades att frysas"
 
 #: python/libertine/LxdContainer.py:162
 #, python-brace-format
 msgid "Container '{container_id}' failed to stop"
-msgstr ""
+msgstr "Container '{container_id}' misslyckades att stoppa"
 
 #: python/libertine/LxdContainer.py:181
 #, python-brace-format
 msgid "Syncing applications directory: {sync_path}"
-msgstr ""
+msgstr "Synkroniserar applikationskatalog: {sync_path}"
 
 #: python/libertine/LxdContainer.py:197
 #, python-brace-format
 msgid "Syncing file: {container_path}:{host_path}"
-msgstr ""
+msgstr "Synkroniserar fil: {container_path}:{host_path}"
 
 #: python/libertine/LxdContainer.py:233
 msgid "Link mismatch while trying to fix symbolic links."
-msgstr ""
+msgstr "Länken matchar inte när man försöker fixa symboliska länkar."
 
 #: python/libertine/LxdContainer.py:248
 #, python-brace-format
 msgid "Error during symlink copy of {container_path}: {error}"
-msgstr ""
+msgstr "Fel under kopiering av symbolisk länk {container_path}:{error}"
 
 #: python/libertine/LxdContainer.py:262
 msgid "Finding local files to remove failed."
-msgstr ""
+msgstr "Att hitta lokala filer att ta bort misslyckades."
 
 #: python/libertine/LxdContainer.py:275
 msgid "Checking for missing files failed."
-msgstr ""
+msgstr "Det misslyckades att leta efter saknade filer."
 
 #: python/libertine/LxdContainer.py:282
 #, python-brace-format
 msgid "Error while trying to remove local file {filepath}: {error}"
-msgstr ""
+msgstr "Ett fel uppstod vid försök att ta bort lokala fil {filepath}:{error}"
 
 #: python/libertine/LxdContainer.py:288
 msgid "Looking for local empty directories failed."
-msgstr ""
+msgstr "Att leta efter lokala tomma kataloger misslyckades."
 
 #: python/libertine/LxdContainer.py:334
 #, python-brace-format
 msgid "Bind-mount path '{mount_path}' does not exist."
-msgstr ""
+msgstr "Bind-monterad sökväg '{mount_path}' existerar inte."
 
 #: python/libertine/LxdContainer.py:353
 #, python-brace-format
 msgid "Saving bind mounts for container '{container_id}' raised:"
-msgstr ""
+msgstr "Sparar bind montering för container '{container_id}' höjdes:"
 
 #: python/libertine/LxdContainer.py:372
 msgid "Updating existing lxd profile."
-msgstr ""
+msgstr "Uppdaterar befintlig lxd-profil."
 
 #: python/libertine/LxdContainer.py:376
 msgid "Saving libertine lxd profile raised:"
-msgstr ""
+msgstr "Sparar libertine lxd-profil höjd:"
 
 #: python/libertine/LxdContainer.py:378
 msgid "Creating libertine lxd profile."
-msgstr ""
+msgstr "Skapar libertine lxd-profil."
 
 #: python/libertine/LxdContainer.py:402
 msgid "Container already exists"
-msgstr ""
+msgstr "Container finns redan"
 
 #: python/libertine/LxdContainer.py:407
 #, python-brace-format
 msgid "Creating container '{container_id}' with distro '{container_distro}'"
-msgstr ""
+msgstr "Skapar container '{container_id}' med distribution '{container_distro}'"
 
 #: python/libertine/LxdContainer.py:413
 #, python-brace-format
 msgid "Creating container '{container_id}' failed with code '{error_code}'"
 msgstr ""
+"Skapande av container '{container_id}' misslyckades med felkod '{error_code}'"
 
 #: python/libertine/LxdContainer.py:437
 #, python-brace-format
 msgid "Adding i386 multiarch support to container '{container_id}'"
-msgstr ""
+msgstr "Lägger till i386 multiarch stöd till container '{container_id}'"
 
 #: python/libertine/LxdContainer.py:443
 #, python-brace-format
 msgid "Installing package '{package_name}' in container '{container_id}'"
-msgstr ""
+msgstr "Installerar paket '{package_name}' i container '{container_id}'"
 
 #: python/libertine/LxdContainer.py:468
 msgid "Re-syncing timezones"
-msgstr ""
+msgstr "Synkroniserar om tidszoner"
 
 #: python/libertine/LxdContainer.py:481
 #, python-brace-format
 msgid "No such container '{container_id}'"
-msgstr ""
+msgstr "Ingen sådan container '{container_id}'"
 
 #: python/libertine/LxdContainer.py:533
 #, python-brace-format
 msgid "Network unavailable in container '{container_id}'"
-msgstr ""
+msgstr "Nätverket är inte tillgängligt i container '{container_id}'"
 
 #: python/libertine/LxdContainer.py:572
 #, python-brace-format
 msgid "Could not get container '{container_id}'"
-msgstr ""
+msgstr "Kunde inte få container '{container_id}'"
 
 #: python/libertine/service/container_control_client.py:43
 #, python-brace-format
 msgid "Container app '{application_name}' is not valid."
-msgstr ""
+msgstr "Container app '{application_name}' är inte giltig."
 
 #: python/libertine/service/container.py:35
 msgid "Using AptCache not currently supported in snap environment"
-msgstr ""
+msgstr "Användning av AptCache stöds för närvarande inte i snap-miljö"
 
 #: python/libertine/utils.py.in:170
 #, python-brace-format
 msgid "Exception caught while setting session dbus address: {error}"
-msgstr ""
+msgstr "Undantag fångade vid inställning av sessionens dbus-adress: {error}"
 
 #: qml/common/AddExtraArchiveView.qml:27
 msgid "Add Archive"
-msgstr ""
+msgstr "Lägg till arkiv"
 
 #: qml/common/AddExtraArchiveView.qml:44
 msgid "New archive identifier, e.g."
-msgstr ""
+msgstr "Ny arkividentifierare, t.ex."
 
 #: qml/common/AddExtraArchiveView.qml:52
 msgid ""
@@ -470,30 +475,33 @@ msgid ""
 "ppa:user/repository\n"
 "deb http(s)://myserver/repo stable repo"
 msgstr ""
+"multiverse\n"
+"ppa:användare/arkiv\n"
+"deb http(s)://minserver/arkiv stable arkiv"
 
 #: qml/common/AddExtraArchiveView.qml:75
 msgid "(Optional) Public signing-key for archive"
-msgstr ""
+msgstr "(Valfritt) Offentlig signeringsnyckel för arkiv"
 
 #: qml/common/AddExtraArchiveView.qml:92
 msgid "Add"
-msgstr ""
+msgstr "Lägg till"
 
 #: qml/common/ContainerEditView.qml:30
 msgid "%1 - All Apps"
-msgstr ""
+msgstr "%1 - Alla Appar"
 
 #: qml/common/ContainerEditView.qml:49 qml/common/ContainerEditView.qml:133
 msgid "Install new package"
-msgstr ""
+msgstr "Installera nytt paket"
 
 #: qml/common/ContainerEditView.qml:50
 msgid "Enter exact package name or full path to a Debian package file"
-msgstr ""
+msgstr "Ange exakt paketnamn eller fullständig sökväg till en Debian-paketfil"
 
 #: qml/common/ContainerEditView.qml:60
 msgid "Package name or Debian package path"
-msgstr ""
+msgstr "Paketnamn eller Debians paketsökväg"
 
 #: qml/common/ContainerEditView.qml:70 qml/common/ContainerEditView.qml:122
 #: qml/common/ContainerEditView.qml:164
@@ -509,83 +517,83 @@ msgstr "Installera"
 #: qml/common/ContainerEditView.qml:87
 msgid ""
 "The %1 package is already installed. Please try a different package name."
-msgstr ""
+msgstr "Paketet %1 är redan installerat. Försök med ett annat paketnamn."
 
 #: qml/common/ContainerEditView.qml:104
 msgid "Container Actions"
-msgstr ""
+msgstr "Container Åtgärder"
 
 #: qml/common/ContainerEditView.qml:107
 msgid "Manage Container"
-msgstr ""
+msgstr "Hantera Container"
 
 #: qml/common/ContainerEditView.qml:115
 msgid "Container Information"
-msgstr ""
+msgstr "Container Information"
 
 #: qml/common/ContainerEditView.qml:134
 msgid "Choose a package installation method"
-msgstr ""
+msgstr "Välj en paketinstallationsmetod"
 
 #: qml/common/ContainerEditView.qml:138
 msgid "Enter package name or Debian file"
-msgstr ""
+msgstr "Ange paketnamn eller Debian-fil"
 
 #: qml/common/ContainerEditView.qml:147
 msgid "Choose Debian package to install"
-msgstr ""
+msgstr "Välj Debian-paketet att installera"
 
 #: qml/common/ContainerEditView.qml:156
 msgid "Search archives for a package"
-msgstr ""
+msgstr "Sök i arkiv efter ett paket"
 
 #: qml/common/ContainerEditView.qml:254 qml/common/ContainersList.qml:81
 msgid "delete"
-msgstr ""
+msgstr "ta bort"
 
 #: qml/common/ContainerEditView.qml:255
 msgid "Remove Package"
-msgstr ""
+msgstr "Ta bort paket"
 
 #: qml/common/ContainerEditView.qml:266 qml/common/ContainersList.qml:96
 msgid "info"
-msgstr ""
+msgstr "information"
 
 #: qml/common/ContainerEditView.qml:267
 msgid "Package Info"
-msgstr ""
+msgstr "Paketinformation"
 
 #: qml/common/ContainerEditView.qml:284
 msgid "No packages are installed"
-msgstr ""
+msgstr "Inga paket är installerade"
 
 #: qml/common/ContainerInfoView.qml:30
 msgid "Container Info: %1"
-msgstr ""
+msgstr "Container information: %1"
 
 #: qml/common/ContainerInfoView.qml:58
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #: qml/common/ContainerInfoView.qml:66
 msgid "Name"
-msgstr ""
+msgstr "Namn"
 
 #: qml/common/ContainerInfoView.qml:74
 msgid "Distribution"
-msgstr ""
+msgstr "Distribution"
 
 #: qml/common/ContainerInfoView.qml:82
 msgid "Status"
-msgstr ""
+msgstr "Status"
 
 #: qml/common/ContainerInfoView.qml:92
 msgid "Hide"
-msgstr ""
+msgstr "Dölj"
 
 #: qml/common/ContainerInfoView.qml:92
 msgid "Show"
-msgstr ""
+msgstr "Visa"
 
 #: qml/common/ContainerInfoView.qml:93 qml/common/PackageInfoView.qml:74
 msgid "None"
@@ -593,27 +601,27 @@ msgstr "Ingen"
 
 #: qml/common/ContainerInfoView.qml:99 qml/common/PackageInfoView.qml:80
 msgid "Operation details"
-msgstr ""
+msgstr "Operationsdetaljer"
 
 #: qml/common/ContainerOptionsDialog.qml:27
 msgid "Container Options"
-msgstr ""
+msgstr "Container alternativ"
 
 #: qml/common/ContainerOptionsDialog.qml:28
 msgid "Configure options for container creation."
-msgstr ""
+msgstr "Konfigurationsalternativ för container skapande."
 
 #: qml/common/ContainerOptionsDialog.qml:41 qml/common/ManageContainer.qml:71
 msgid "i386 multiarch support"
-msgstr ""
+msgstr "i386 multiarch stöd"
 
 #: qml/common/ContainerOptionsDialog.qml:51
 msgid "Enter a name for the container or leave blank for default name:"
-msgstr ""
+msgstr "Ange ett namn för containern eller lämna tomt för standardnamn:"
 
 #: qml/common/ContainerOptionsDialog.qml:57
 msgid "container name"
-msgstr ""
+msgstr "container namn"
 
 #: qml/common/ContainerOptionsDialog.qml:64
 #: tools/libertine-container-manager.in:101
@@ -621,10 +629,12 @@ msgid ""
 "Enter password for your user in the Libertine container or leave blank for "
 "no password:"
 msgstr ""
+"Ange lösenord för din användare i Libertine-containern eller lämna tomt för "
+"utan lösenord:"
 
 #: qml/common/ContainerOptionsDialog.qml:71
 msgid "password"
-msgstr ""
+msgstr "lösenord"
 
 #: qml/common/ContainerOptionsDialog.qml:87
 msgid "OK"
@@ -632,19 +642,19 @@ msgstr "OK"
 
 #: qml/common/ContainersList.qml:43 qml/common/ContainersList.qml:170
 msgid "Container Unavailable"
-msgstr ""
+msgstr "Container Inte tillgänglig"
 
 #: qml/common/ContainersList.qml:43
 msgid "Container is being destroyed and is no longer editable."
-msgstr ""
+msgstr "Container håller på att förstöras och går inte längre att redigera."
 
 #: qml/common/ContainersList.qml:82
 msgid "Delete Container"
-msgstr ""
+msgstr "Ta bort Container"
 
 #: qml/common/ContainersList.qml:97
 msgid "Container Info"
-msgstr ""
+msgstr "Container information"
 
 #: qml/common/ContainersList.qml:105
 msgid "edit"
@@ -652,11 +662,11 @@ msgstr "redigera"
 
 #: qml/common/ContainersList.qml:106
 msgid "Container Apps"
-msgstr ""
+msgstr "Container Appar"
 
 #: qml/common/ContainersList.qml:131
 msgid "Welcome to Libertine - the X11 Sandbox Application Manager."
-msgstr ""
+msgstr "Välkommen till Libertine - X11 Sandlåda applikationshanterare."
 
 #: qml/common/ContainersList.qml:139
 msgid ""
@@ -664,64 +674,69 @@ msgid ""
 "Downloading and setting up the required environment may take some time and "
 "network bandwidth."
 msgstr ""
+"Du har inte konfigurerat stöd för klassiska applikationer just nu. Att ladda "
+"ner och ställa in den nödvändiga miljön kan ta lite tid och "
+"nätverksbandbredd."
 
 #: qml/common/ContainersList.qml:146
 msgid "Get started"
-msgstr ""
+msgstr "Kom igång"
 
 #: qml/common/ContainersList.qml:171
 msgid ""
 "This container has been destroyed and is no longer valid. You have been "
 "returned to the containers overview."
 msgstr ""
+"Denna container har förstörts och är inte längre giltig. Du har återvänt "
+"till containeröversikten."
 
 #: qml/common/DebianPackagePicker.qml:28
 msgid "Available Debian Packages to Install"
-msgstr ""
+msgstr "Tillgängliga Debian-paket att installera"
 
 #: qml/common/DebianPackagePicker.qml:71 qml/common/SearchResults.qml:63
 msgid "Install Package"
-msgstr ""
+msgstr "Installera paket"
 
 #: qml/common/DebianPackagePicker.qml:88
 msgid "No Debian packages available"
-msgstr ""
+msgstr "Inga tillgängliga Debian-paket"
 
 #: qml/common/ExtraArchivesView.qml:28
 msgid "Additional Archives"
-msgstr ""
+msgstr "Ytterligare arkiv"
 
 #: qml/common/ExtraArchivesView.qml:32 qml/common/ExtraBindMountsView.qml:28
 msgid "add"
-msgstr ""
+msgstr "lägg till"
 
 #: qml/common/ExtraArchivesView.qml:33
 msgid "Add a new archive"
-msgstr ""
+msgstr "Lägg till nytt arkiv"
 
 #: qml/common/ExtraArchivesView.qml:76 qml/common/ExtraBindMountsView.qml:64
 msgid "remove"
-msgstr ""
+msgstr "ta bort"
 
 #: qml/common/ExtraArchivesView.qml:77
 msgid "Remove extra archive"
-msgstr ""
+msgstr "Ta bort extra arkiv"
 
 #: qml/common/ExtraArchivesView.qml:94
 msgid "No additional archives or PPAs have been added"
-msgstr ""
+msgstr "Inga ytterligare arkiv eller PPA har lagts till"
 
 #: qml/common/ExtraBindMountsView.qml:24
 msgid "Mapped Directories"
-msgstr ""
+msgstr "Mappade kataloger"
 
 #: qml/common/ExtraBindMountsView.qml:29
 msgid "Add a new bind-mount"
-msgstr ""
+msgstr "Lägg till en ny bind-montering"
 
 #: qml/common/ExtraBindMountsView.qml:65
 msgid "Remove mapped directory"
-msgstr ""
+msgstr "Ta bort mappade kataloger"
 
 #: qml/common/ExtraBindMountsView.qml:82
 msgid ""
@@ -729,78 +744,81 @@ msgid ""
 "Adding a directory here will allow you to modify its contents within this "
 "container."
 msgstr ""
+"Inga anpassade bind-montering har lagts till i den här containern.\n"
+"Om du lägger till en katalog här kan du ändra dess innehåll i den här "
+"containern."
 
 #: qml/common/GenericErrorDialog.qml:39
 msgid "Dismiss"
-msgstr ""
+msgstr "Avvisa"
 
 #: qml/common/GenericErrorDialog.qml:45
 msgid "Copy to Clipboard"
-msgstr ""
+msgstr "Kopiera till Urklipp"
 
 #: qml/common/ManageContainer.qml:29
 msgid "Manage %1"
-msgstr ""
+msgstr "Hantera %1"
 
 #: qml/common/ManageContainer.qml:95
 msgid "Freeze on stop"
-msgstr ""
+msgstr "Frys vid stopp"
 
 #: qml/common/ManageContainer.qml:99
 msgid "Additional archives and PPAs"
-msgstr ""
+msgstr "Ytterligare arkiv och PPAs"
 
 #: qml/common/ManageContainer.qml:108 tools/libertine-container-manager.in:620
 msgid "Additional bind-mounts"
-msgstr ""
+msgstr "Ytterligare bind-monteringar"
 
 #: qml/common/ManageContainer.qml:119
 msgid "Update…"
-msgstr ""
+msgstr "Uppdatera…"
 
 #: qml/common/ManageContainer.qml:134
 msgid "Update container"
-msgstr ""
+msgstr "Uppdatera container"
 
 #: qml/common/ManageContainer.qml:152
 msgid "Default container"
-msgstr ""
+msgstr "Standard container"
 
 #: qml/common/PackageExistsDialog.qml:28
 msgid "The %1 package is already installed."
-msgstr ""
+msgstr "Paketet %1 är redan installerat."
 
 #: qml/common/PackageExistsDialog.qml:29
 msgid "Search again or return to search results."
-msgstr ""
+msgstr "Sök igen eller återgå till sökresultaten."
 
 #: qml/common/PackageExistsDialog.qml:33
 msgid "Search again"
-msgstr ""
+msgstr "Sök igen"
 
 #: qml/common/PackageExistsDialog.qml:43
 msgid "Return to search results"
-msgstr ""
+msgstr "Återgå till sökresultat"
 
 #: qml/common/PackageInfoView.qml:30
 msgid "%1 - %2"
-msgstr ""
+msgstr "%1 - %2"
 
 #: qml/common/PackageInfoView.qml:35
 msgid "Obtaining package version…"
-msgstr ""
+msgstr "Hämtar paketversion…"
 
 #: qml/common/PackageInfoView.qml:55
 msgid "Package version"
-msgstr ""
+msgstr "Paketversion"
 
 #: qml/common/PackageInfoView.qml:63
 msgid "Install status"
-msgstr ""
+msgstr "Installationsstatus"
 
 #: qml/common/PackageInfoView.qml:73
 msgid "View"
-msgstr ""
+msgstr "Visa"
 
 #: qml/common/PackageInfoView.qml:113
 msgid "Unknown"
@@ -808,11 +826,11 @@ msgstr "Okänd"
 
 #: qml/common/SearchPackagesDialog.qml:26
 msgid "Search for a package"
-msgstr ""
+msgstr "Sök efter ett paket"
 
 #: qml/common/SearchPackagesDialog.qml:27
 msgid "Search for a package in the archives by name"
-msgstr ""
+msgstr "Sök efter ett paket i arkivet efter namn"
 
 #: qml/common/SearchPackagesDialog.qml:35
 #: qml/common/SearchPackagesDialog.qml:54 qml/common/SearchResultsView.qml:34
@@ -821,35 +839,35 @@ msgstr "Sök"
 
 #: qml/common/SearchResultsView.qml:30
 msgid "Package Search Results"
-msgstr ""
+msgstr "Resultat för paketsökning"
 
 #: qml/common/SearchResultsView.qml:35
 msgid "Search for packages"
-msgstr ""
+msgstr "Sök efter paket"
 
 #: qml/common/SearchResultsView.qml:54
 msgid "No Search Results Found"
-msgstr ""
+msgstr "Inga sökresultat hittades"
 
 #: qml/common/SearchResultsView.qml:59
 msgid "Search Again"
-msgstr ""
+msgstr "Sök igen"
 
 #: qml/common/SearchResultsView.qml:69
 msgid "Return to Apps Page"
-msgstr ""
+msgstr "Återgå till appsidan"
 
 #: qml/common/SearchResultsView.qml:98
 msgid "Searching for packages…"
-msgstr ""
+msgstr "Söker efter paket…"
 
 #: qml/gui/ContainersView.qml:35
 msgid "My Containers"
-msgstr ""
+msgstr "Mina Containers"
 
 #: qml/plugin/MainSettingsPage.qml:30
 msgid "Manage Libertine Containers"
-msgstr ""
+msgstr "Hantera Libertine Containers"
 
 #: tools/libertine-container-manager.in:46 tools/libertine-launch.in:42
 #, python-brace-format
@@ -857,16 +875,18 @@ msgid ""
 "Backend for container '{id}' not installed. Install 'python3-libertine-"
 "{type}' and try again."
 msgstr ""
+"Backend för container '{id}' inte installerad. Installera "
+"'python3-libertine-{type}' och försök igen."
 
 #: tools/libertine-container-manager.in:62
 #, python-brace-format
 msgid "Invalid distro {distro}"
-msgstr ""
+msgstr "Ogiltig distribution {distro}"
 
 #: tools/libertine-container-manager.in:66
 #, python-brace-format
 msgid "Container id '{container_id}' is already used."
-msgstr ""
+msgstr "Container id '{container_id}' används redan."
 
 #: tools/libertine-container-manager.in:69
 #, python-brace-format
@@ -874,6 +894,8 @@ msgid ""
 "Container id '{container_id}' invalid. ID must be of form ([a-z0-9][a-"
 "z0-9+.-]+)."
 msgstr ""
+"Container id '{container_id}' ogiltigt. ID måste vara av form "
+"([a-z0-9][a-z0-9+.-]+)."
 
 #: tools/libertine-container-manager.in:78
 #, python-brace-format
@@ -881,6 +903,8 @@ msgid ""
 "System kernel does not support {container_type} type containers. Please "
 "either use chroot or omit the -t option."
 msgstr ""
+"Systemkärnan stöder inte {container_type} typ containers. Använd antingen "
+"chroot eller utelämna -t-alternativet."
 
 #: tools/libertine-container-manager.in:89
 #, python-brace-format
@@ -889,38 +913,45 @@ msgid ""
 "based containers. Please either use '{host_distro}' or omit the -d/--distro "
 "option."
 msgstr ""
+"Containerdistributionen måste matcha värddistributionen för chrootbaserade "
+"containers. Använd antingen '{host_distro}' eller utelämna alternativet -d/"
+"--distro."
 
 #: tools/libertine-container-manager.in:126
 #, python-brace-format
 msgid "Failed to create container: '{error}'"
-msgstr ""
+msgstr "Misslyckades att skapa container: '{error}'"
 
 #: tools/libertine-container-manager.in:168
 #, python-brace-format
 msgid "{package_name} does not exist."
-msgstr ""
+msgstr "{package_name} existerar inte."
 
 #: tools/libertine-container-manager.in:176
 #, python-brace-format
 msgid "Package '{package_name}' is already installed."
-msgstr ""
+msgstr "Paket '{package_name}' är redan installerat."
 
 #: tools/libertine-container-manager.in:184
 #, python-brace-format
 msgid ""
 "Package '{package_name}' failed to install in container '{container_id}'"
 msgstr ""
+"Paket '{package_name}' misslyckades att installeras i container "
+"'{container_id}'"
 
 #: tools/libertine-container-manager.in:219
 #, python-brace-format
 msgid "Package '{package_name}' is not installed."
-msgstr ""
+msgstr "Paket '{package_name}' är inte installerat."
 
 #: tools/libertine-container-manager.in:224
 #, python-brace-format
 msgid ""
 "Package '{package_name}' failed to be removed from container '{container_id}'"
 msgstr ""
+"Paket '{package_name}' misslyckades att tas bort från container "
+"'{container_id}'"
 
 #: tools/libertine-container-manager.in:237
 #, python-brace-format
@@ -928,38 +959,43 @@ msgid ""
 "Search for '{query_string}' in container '{container_id}' exited with non-"
 "zero status"
 msgstr ""
+"Sökning efter '{query_string}' i container '{container_id}' avslutades med "
+"status som inte är noll"
 
 #: tools/libertine-container-manager.in:296
 #, python-brace-format
 msgid "i386 multiarch support is already {enabled_or_disabled}"
-msgstr ""
+msgstr "i386 multiarch stöd är redan {enabled_or_disabled}"
 
 #: tools/libertine-container-manager.in:306
 msgid ""
 "Configure archive called with no archive name. See configure --help for "
 "usage."
 msgstr ""
+"Konfigurera anropat arkiv utan arkivnamn. Se configure --help för användning."
 
 #: tools/libertine-container-manager.in:314
 #, python-brace-format
 msgid "{archive_name} already added in container."
-msgstr ""
+msgstr "{archive_name} har redan lagt till i container."
 
 #: tools/libertine-container-manager.in:327
 #, python-brace-format
 msgid "{archive_name} is not added in container."
-msgstr ""
+msgstr "{archive_name} är inte tillagt i container."
 
 #: tools/libertine-container-manager.in:332
 #, python-brace-format
 msgid "{archive_name} was not properly deleted."
-msgstr ""
+msgstr "{archive_name} togs inte bort korrekt."
 
 #: tools/libertine-container-manager.in:337
 msgid ""
 "Configure bind-mounts called without mount path. See configure --help for "
 "usage"
 msgstr ""
+"Konfiguera bind-monteringar som kallas utan monteringssökväg. Se configure --"
+"help för användning"
 
 #: tools/libertine-container-manager.in:344
 #, python-brace-format
@@ -967,97 +1003,116 @@ msgid ""
 "Cannot mount {mount_path}, mount path must be in {home_dir} or /media/"
 "{username}."
 msgstr ""
+"Kan inte montera {mount_path}, monteringssökväg måste vara i {home_dir} "
+"eller /media/{username}."
 
 #: tools/libertine-container-manager.in:350
 msgid "/media mounts not currently supported in lxc."
-msgstr ""
+msgstr "/media monteringar stöds för närvarande inte i lxc."
 
 #: tools/libertine-container-manager.in:353
 #, python-brace-format
 msgid "Cannot mount '{mount_path}', mount path must be an existing directory."
 msgstr ""
+"Kan inte montera '{mount_path}', monteringssökväg måste vara en existerande "
+"katalog."
 
 #: tools/libertine-container-manager.in:361
 #, python-brace-format
 msgid "Cannot add mount '{mount_path}', bind-mount already exists."
 msgstr ""
+"Kan inte lägga till montering '{mount_path}', bind-monteringar existerar "
+"redan."
 
 #: tools/libertine-container-manager.in:367
 #, python-brace-format
 msgid "Cannot remove mount '{mount_path}', bind-mount does not exist."
 msgstr ""
+"Kan inte ta bort montering '{mount_path}', bind-montering existerar inte."
 
 #: tools/libertine-container-manager.in:377
 msgid ""
 "Container cannot be restarted at this time.  You will need to restart the "
 "container at a later time using the 'restart' subcommand."
 msgstr ""
+"Container kan inte startas om just nu. Du måste starta om containern vid ett "
+"senare tillfälle med hjälp av \"starta om\". delkommandot."
 
 #: tools/libertine-container-manager.in:384
 msgid "Configuring freeze is only valid on LXC and LXD container types."
 msgstr ""
+"Konfigurering av frysning är endast giltig på LXC och LXD-containertyper."
 
 #: tools/libertine-container-manager.in:390
 msgid "Configure called with no subcommand. See configure --help for usage."
 msgstr ""
+"Konfigurera anropade utan delkommando. Se configure --help för användning."
 
 #: tools/libertine-container-manager.in:431
 msgid "The restart subcommand is only valid for LXC and LXD type containers."
 msgstr ""
+"omstart delkommandot är endast giltigt för containers av LXC och LXD-typ."
 
 #: tools/libertine-container-manager.in:440
 msgid "Classic X application support for Lomiri"
-msgstr ""
+msgstr "Stöd för Klassiska X-applikationer för Lomiri"
 
 #: tools/libertine-container-manager.in:446 tools/libertined.in:39
 msgid "disables all non-vital output"
-msgstr ""
+msgstr "inaktiverar all icke-vital utdata"
 
 #: tools/libertine-container-manager.in:449 tools/libertined.in:42
 msgid "enables debug output"
-msgstr ""
+msgstr "aktiverar felsökningsutdata"
 
 #: tools/libertine-container-manager.in:457
 msgid "Create a new Libertine container."
-msgstr ""
+msgstr "Skapa en ny Libertine container."
 
 #: tools/libertine-container-manager.in:461
 msgid "Container identifier of form ([a-z0-9][a-z0-9+.-]+). Required."
-msgstr ""
+msgstr "Containeridentifierare av form ([a-z0-9][a-z0-9+.-]+). Nödvändig."
 
 #: tools/libertine-container-manager.in:464
 msgid "Type of Libertine container to create. Either 'lxd', 'lxc' or 'chroot'."
 msgstr ""
+"Typ av Libertine container att skapa. Antingen 'lxd', 'lxc' eller 'chroot'."
 
 #: tools/libertine-container-manager.in:467
 msgid "Ubuntu distro series to create."
-msgstr ""
+msgstr "Ubuntu distribution-serie att skapa."
 
 #: tools/libertine-container-manager.in:470
 msgid "User friendly container name."
-msgstr ""
+msgstr "Användarvänligt container namn."
 
 #: tools/libertine-container-manager.in:473
 msgid ""
 "Force the installation of the given valid Ubuntu distro even if it is no "
 "longer supported."
 msgstr ""
+"Framtvinga installationen av den angivna giltiga Ubuntu-distributionen även "
+"om den inte längre stöds."
 
 #: tools/libertine-container-manager.in:477
 msgid ""
 "Add i386 support to amd64 Libertine containers.  This option has no effect "
 "when the Libertine container is i386."
 msgstr ""
+"Lägg till i386 stöd till amd64 Libertine containers . Detta alternativ har "
+"ingen effekt när Libertine-containern är i386."
 
 #: tools/libertine-container-manager.in:481
 msgid ""
 "Pass in the user's password when creating an LXC container.  This is "
 "intended for testing only and is very insecure."
 msgstr ""
+"Skicka in användarens lösenord när du skapar en LXC-container. Detta är "
+"endast avsett för testning och är väldigt osäkert."
 
 #: tools/libertine-container-manager.in:488
 msgid "Destroy any existing environment entirely."
-msgstr ""
+msgstr "Förstör alla befintliga miljöer helt och hållet."
 
 #: tools/libertine-container-manager.in:491
 #: tools/libertine-container-manager.in:509
@@ -1070,46 +1125,53 @@ msgstr ""
 #: tools/libertine-container-manager.in:663
 #: tools/libertine-container-manager.in:676
 msgid "Container identifier.  Default container is used if omitted."
-msgstr ""
+msgstr "Container identifierare. Standardcontainern används om den utelämnas."
 
 #: tools/libertine-container-manager.in:494
 msgid "Force destroy.  Forces running containers to stop before destruction."
 msgstr ""
+"Tvinga förstöra. Tvingar körande containrar att stanna innan de förstörs."
 
 #: tools/libertine-container-manager.in:500
 msgid "Install a package or packages in the specified Libertine container."
-msgstr ""
+msgstr "Installera ett eller flera paket i den angivna Libertine-containern."
 
 #: tools/libertine-container-manager.in:505
 msgid ""
 "Name of package or full path to a Debian package. Multiple packages can be "
 "entered, separated by a space. Required."
 msgstr ""
+"Namn på paket eller fullständig sökväg till ett Debian-paket. Flera paket "
+"kan anges, åtskilda av ett mellanslag. Nödvändig."
 
 #: tools/libertine-container-manager.in:512
 #: tools/libertine-container-manager.in:530
 msgid "No dialog mode. Use text-based frontend during debconf interactions."
 msgstr ""
+"Inget dialogläge. Använd textbaserad frontend under debconf-interaktioner."
 
 #: tools/libertine-container-manager.in:518
 msgid "Remove a package in the specified Libertine container."
-msgstr ""
+msgstr "Ta bort ett paket i den angivna Libertine-containern."
 
 #: tools/libertine-container-manager.in:523
 msgid ""
 "Name of package to remove. Multiple packages can be entered, separated by a "
 "space. Required."
 msgstr ""
+"Namn på paketet som ska tas bort. Flera paket kan anges, åtskilda av ett "
+"mellanslag. Nödvändig."
 
 #: tools/libertine-container-manager.in:536
 msgid ""
 "Search for packages based on the search string in the specified Libertine "
 "container."
 msgstr ""
+"Sök efter paket baserat på söksträngen i den angivna Libertine-containern."
 
 #: tools/libertine-container-manager.in:540
 msgid "String to search for in the package cache. Required."
-msgstr ""
+msgstr "Sträng att söka efter i paketcachen. Nödvändig."
 
 #: tools/libertine-container-manager.in:549
 msgid ""
@@ -1117,160 +1179,177 @@ msgid ""
 "container's locale and installs necessary language packs if the host's "
 "locale has changed."
 msgstr ""
+"Uppdatera paketen i Libertine-containern. Uppdaterar även containerns språk "
+"och installerar nödvändiga språkpaket om värdens språk har ändrats."
 
 #: tools/libertine-container-manager.in:559
 msgid "List all Libertine containers."
-msgstr ""
+msgstr "Lista alla Libertine containers."
 
 #: tools/libertine-container-manager.in:565
 msgid "List available app launchers in a container."
-msgstr ""
+msgstr "Lista tillgängliga appstartare i en container."
 
 #: tools/libertine-container-manager.in:572
 msgid "use JSON output format."
-msgstr ""
+msgstr "använd JSON-utdataformat."
 
 #: tools/libertine-container-manager.in:585
 msgid "The command to run in the specified container."
-msgstr ""
+msgstr "Kommandot som ska köras i den angivna containern."
 
 #: tools/libertine-container-manager.in:591
 msgid "Configure various options in the specified Libertine container."
-msgstr ""
+msgstr "Konfigurera olika alternativ i den angivna Libertine-containern."
 
 #: tools/libertine-container-manager.in:595
 msgid "Multiarch support"
-msgstr ""
+msgstr "Multiarch stöd"
 
 #: tools/libertine-container-manager.in:596
 msgid "Enable or disable multiarch support for a container."
-msgstr ""
+msgstr "Aktivera eller inaktivera multiarch-stöd för en container."
 
 #: tools/libertine-container-manager.in:600
 msgid ""
 "Enables or disables i386 multiarch support for amd64 Libertine containers. "
 "This option has no effect when the Libertine container is i386."
 msgstr ""
+"Aktiverar eller inaktiverar i386 multiarch-stöd för amd64 Libertine-"
+"containers. Detta alternativ har ingen effekt när Libertine-containern är "
+"i386."
 
 #: tools/libertine-container-manager.in:604
 msgid "Additional archive support"
-msgstr ""
+msgstr "Ytterligare arkivstöd"
 
 #: tools/libertine-container-manager.in:605
 msgid "Add or delete an additional archive (PPA)."
-msgstr ""
+msgstr "Lägg till eller ta bort ett ytterligare arkiv (PPA)."
 
 #: tools/libertine-container-manager.in:609
 msgid "Adds or removes an archive (PPA) in the specified Libertine container."
 msgstr ""
+"Lägger till eller tar bort ett arkiv (PPA) i den angivna Libertine-"
+"containern."
 
 #: tools/libertine-container-manager.in:612
 msgid "Archive name"
-msgstr ""
+msgstr "Arkivnamn"
 
 #: tools/libertine-container-manager.in:613
 msgid "Archive name to be added or removed."
-msgstr ""
+msgstr "Arkivnamn som ska läggas till eller tas bort."
 
 #: tools/libertine-container-manager.in:616
 msgid "Public key file"
-msgstr ""
+msgstr "Publik nyckelfil"
 
 #: tools/libertine-container-manager.in:617
 msgid ""
 "File containing the key used to sign the given archive. Useful for third-"
 "party or private archives."
 msgstr ""
+"Fil som innehåller nyckeln som användes för att signera det givna arkivet. "
+"Användbar för tredje parts eller privata arkiv."
 
 #: tools/libertine-container-manager.in:621
 msgid "Add or delete an additional bind-mount."
-msgstr ""
+msgstr "Lägg till eller ta bort ett extra bind-monteringar."
 
 #: tools/libertine-container-manager.in:625
 msgid "Adds or removes a bind-mount in the specified Libertine container."
 msgstr ""
+"Lägger till eller tar bort en bind-montering i den angivna Libertine-"
+"containern."
 
 #: tools/libertine-container-manager.in:628
 msgid "Mount path"
-msgstr ""
+msgstr "Monterings sökväg"
 
 #: tools/libertine-container-manager.in:629
 msgid "The absolute host path to bind-mount."
-msgstr ""
+msgstr "Den absoluta värdsökvägen till bind-montering."
 
 #: tools/libertine-container-manager.in:631
 msgid "Freeze container support"
-msgstr ""
+msgstr "Frys container stöd"
 
 #: tools/libertine-container-manager.in:632
 msgid "Enable or disable freezing LXC/LXD containers when not in use."
 msgstr ""
+"Aktivera eller inaktivera frysning av LXC/LXD-containers när de inte används."
 
 #: tools/libertine-container-manager.in:636
 msgid ""
 "Enables or disables freezing of LXC/LXD containers when not in use. When "
 "disabled, the container will stop."
 msgstr ""
+"Aktiverar eller inaktiverar frysning av LXC/LXD-containers när de inte "
+"används. När det är inaktiverad stannar containern."
 
 #: tools/libertine-container-manager.in:659
 msgid "Set the default container."
-msgstr ""
+msgstr "Ställ in standardcontainer."
 
 #: tools/libertine-container-manager.in:662
 msgid "Container id"
-msgstr ""
+msgstr "Container id"
 
 #: tools/libertine-container-manager.in:666
 msgid "Clear the default container."
-msgstr ""
+msgstr "Rensa standardcontainer."
 
 #: tools/libertine-container-manager.in:672
 msgid ""
 "Restart a frozen Libertine container.  This only works on LXC and LXD type "
 "containers."
 msgstr ""
+"Starta om en frusen Libertine-container. Detta fungerar endast på LXC- och "
+"LXD-container."
 
 #: tools/libertine-container-manager.in:683
 #, python-brace-format
 msgid "Please do not run '{program_name}' using sudo"
-msgstr ""
+msgstr "Snälla kör inte '{program_name}' med sudo"
 
 #: tools/libertine-launch.in:34
 #, python-brace-format
 msgid "No container with id '{container_id}'"
-msgstr ""
+msgstr "Ingen container med id '{container_id}'"
 
 #: tools/libertine-shell.in:41
 msgid "Launch an SSH session within a lxc/lxd Libertine container"
-msgstr ""
+msgstr "Starta en SSH-session i en lxc/lxd Libertine-container"
 
 #: tools/libertine-shell.in:43
 msgid "Container identifier"
-msgstr ""
+msgstr "Containeridentifierare"
 
 #: tools/libertine-shell.in:45
 msgid "Container username"
-msgstr ""
+msgstr "Container användarnamn"
 
 #: tools/libertine-shell.in:47
 msgid "SSH key to be used"
-msgstr ""
+msgstr "SSH-nyckel som ska användas"
 
 #: tools/libertine-shell.in:50
 msgid "Assume yes to all prompts"
-msgstr ""
+msgstr "Anta ja till alla uppmaningar"
 
 #: tools/libertine-shell.in:72
 msgid "Identity file not found at '{}'. Leave blank for default."
-msgstr ""
+msgstr "Identitetsfil hittades inte på '{}'. Lämna tomt för standard."
 
 #: tools/libertine-shell.in:78
 msgid "Corresponding public key not found for '{}'."
-msgstr ""
+msgstr "Motsvarande publik nyckel hittades inte för '{}'."
 
 #: tools/libertine-shell.in:111
 msgid "Configured identity file or public key matching '{}' do not exist."
 msgstr ""
+"Konfigurerad identitetsfil eller publik nyckel som matchar '{}' finns inte."
 
 #: tools/libertine-shell.in:139
 msgid ""
@@ -1278,84 +1357,97 @@ msgid ""
 "You can use the following command to generate an appropriate key:\n"
 "\tssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
 msgstr ""
+"Det verkar som att inga SSH-nycklar är inställda. Generera en nyckel och "
+"försök igen. Du kan använda följande kommando för att generera en lämplig "
+"nyckel:\n"
+"\tssh-keygen -t rsa -b 4096 -C 'din_epost@exempel.com'"
 
 #: tools/libertine-shell.in:160
 msgid ""
 "Always use '{}' as identity file and username '{}' when connecting to '{}'? "
 "[Yn]"
 msgstr ""
+"Använd alltid '{}' som identitetsfil och användarnamn '{}' när du ansluter "
+"till '{}'? [Jn]"
 
 #: tools/libertine-shell.in:163
 msgid "Always use '{}' as identity file when connecting to '{}'? [Yn]"
-msgstr ""
+msgstr "Använd alltid '{}' som identitetsfil när du ansluter till '{}'? [Jn]"
 
 #: tools/libertine-shell.in:165 tools/libertine-shell.in:209
 #: tools/libertine-shell.in:243
 msgid "Y"
-msgstr ""
+msgstr "J"
 
 #: tools/libertine-shell.in:165 tools/libertine-shell.in:209
 #: tools/libertine-shell.in:243
 msgid "y"
-msgstr ""
+msgstr "j"
 
 #: tools/libertine-shell.in:190
 msgid ""
 "No sshd found. You can install openssh with the following command:\n"
 "\tapt install openssh-client"
 msgstr ""
+"Ingen sshd hittades. Du kan installera openssh med följande kommando:\n"
+"\tapt install openssh-client"
 
 #: tools/libertine-shell.in:197
 msgid ""
 "'{}' is a '{}' container. Only 'lxd' or 'lxc' containers are able to use "
 "this tool."
 msgstr ""
+"'{}' är en '{}'-container. Endast 'lxd' eller 'lxc'-containers kan använda "
+"detta verktyg."
 
 #: tools/libertine-shell.in:208
 msgid "openssh-server not detected in container '{}'. Install now? [Yn]"
-msgstr ""
+msgstr "openssh-server hittades inte i containern '{}'. Installera nu? [Jn]"
 
 #: tools/libertine-shell.in:214
 msgid "Failed to install openssh-server"
-msgstr ""
+msgstr "Misslyckades att installera openssh-server"
 
 #: tools/libertine-shell.in:220 tools/libertine-shell.in:227
 msgid "Unable to get IP address for '{}'"
-msgstr ""
+msgstr "Kunde inte hämta IP-adress för '{}'"
 
 #: tools/libertine-shell.in:242
 msgid "OK to add public key '{}' to container '{}'? [Yn]"
 msgstr ""
+"OK att lägga till den offentliga nyckeln '{}' till containern '{}'? [Jn]"
 
 #: tools/libertine-shell.in:244
 msgid "Public key must be added to container to continue."
-msgstr ""
+msgstr "Publik nyckel måste läggas till containern för att fortsätta."
 
 #: tools/libertine-shell.in:248
 msgid "Failed to add public key to container's authorized keys."
 msgstr ""
+"Misslyckades att lägga till publik nyckel till containerns auktoriserade "
+"nycklar."
 
 #: tools/libertined.in:36
 msgid "Libertine Store service"
-msgstr ""
+msgstr "Libertine Store-tjänst"
 
 #: tools/libertined.in:60
 msgid "shutting service down"
-msgstr ""
+msgstr "stänger av tjänst"
 
 #: tools/libertined.in:71
 msgid "Initializing libertined..."
-msgstr ""
+msgstr "Initierar libertined..."
 
 #: tools/libertined.in:79
 msgid "service is already running"
-msgstr ""
+msgstr "tjänsten körs redan"
 
 #: tools/libertined.in:87
 msgid "libertined ready"
-msgstr ""
+msgstr "libertined redo"
 
 #: tools/libertined.in:92
 #, python-brace-format
 msgid "Unexpected exception occurred: '{error}'"
-msgstr ""
+msgstr "Oväntat undantag inträffade: '{error}'"
