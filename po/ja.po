@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: 2023-11-18 05:29+0000\n"
+"PO-Revision-Date: 2023-12-26 12:02+0000\n"
 "Last-Translator: NPL <alterlinuxer@gmail.com>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/lomiri/"
 "libertine/ja/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.2\n"
+"X-Generator: Weblate 5.4-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -33,32 +33,24 @@ msgid "%1 failed to start"
 msgstr "%1 を起動できませんでした"
 
 #: common/ContainerManager.cpp:27
-#, fuzzy
-#| msgid "installing"
 msgid "Installation of packages failed"
-msgstr "インストール中"
+msgstr "パッケージのインストールに失敗"
 
 #: common/ContainerManager.cpp:28
-#, fuzzy
-#| msgid "Removal of package %1 failed"
 msgid "Removal of packages failed"
-msgstr "%1 を削除できませんでした"
+msgstr "パッケージの削除に失敗"
 
 #: common/ContainerManager.cpp:29
 msgid "Searching for query %1 failed"
 msgstr "クエリ %1 の検索に失敗"
 
 #: common/ContainerManager.cpp:30
-#, fuzzy
-#| msgid "Failed to create container"
 msgid "Updating container %1 failed"
-msgstr "コンテナを作成できませんでした"
+msgstr "コンテナ %1 のアップデートに失敗"
 
 #: common/ContainerManager.cpp:31
-#, fuzzy
-#| msgid "Container Info"
 msgid "Creating container %1 failed"
-msgstr "コンテナの情報"
+msgstr "コンテナ %1 の作成に失敗"
 
 #: common/ContainerManager.cpp:32
 msgid "Destroying container %1 failed"
@@ -94,22 +86,16 @@ msgid "installed"
 msgstr "インストール済み"
 
 #: common/ContainersConfig.cpp:28 qml/common/ContainersList.qml:69
-#, fuzzy
-#| msgid "installing"
 msgid "installing packages"
-msgstr "インストール中"
+msgstr "パッケージのインストール中"
 
 #: common/ContainersConfig.cpp:29 qml/common/ContainersList.qml:70
-#, fuzzy
-#| msgid "removing"
 msgid "removing packages"
-msgstr "削除中"
+msgstr "パッケージの削除中"
 
 #: common/ContainersConfig.cpp:30
-#, fuzzy
-#| msgid "updating"
 msgid "starting"
-msgstr "更新中"
+msgstr "起動中"
 
 #: common/ContainersConfig.cpp:31
 msgid "running"
@@ -309,10 +295,9 @@ msgid "Container failed to enter the STOPPED state."
 msgstr "コンテナは停止状態に入ることができませんでした。"
 
 #: python/libertine/LxcContainer.py:243 python/libertine/LxdContainer.py:562
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Container '{container_id}' is not frozen. Cannot restart."
-msgstr "コンテナID {container_id} はすでに使用されています。"
+msgstr "コンテナ '{container_id}' は凍結されません。再起動できません."
 
 #: python/libertine/LxcContainer.py:269 python/libertine/LxdContainer.py:485
 msgid ""
@@ -400,7 +385,7 @@ msgstr ""
 #, fuzzy, python-brace-format
 #| msgid "Container id '{container_id}' is already used."
 msgid "Saving bind mounts for container '{container_id}' raised:"
-msgstr "コンテナID {container_id} はすでに使用されています。"
+msgstr "コンテナ {container_id} のバインドマウントを保存中:"
 
 #: python/libertine/LxdContainer.py:372
 msgid "Updating existing lxd profile."
@@ -415,10 +400,8 @@ msgid "Creating libertine lxd profile."
 msgstr ""
 
 #: python/libertine/LxdContainer.py:402
-#, fuzzy
-#| msgid "Container username"
 msgid "Container already exists"
-msgstr "コンテナユーザー名"
+msgstr "コンテナは既に存在します"
 
 #: python/libertine/LxdContainer.py:407
 #, python-brace-format
@@ -436,35 +419,28 @@ msgid "Adding i386 multiarch support to container '{container_id}'"
 msgstr "コンテナ '{container_id}' にi386 multiarchサポートを追加"
 
 #: python/libertine/LxdContainer.py:443
-#, fuzzy, python-brace-format
-#| msgid ""
-#| "Package '{package_name}' failed to install in container '{container_id}'"
+#, python-brace-format
 msgid "Installing package '{package_name}' in container '{container_id}'"
-msgstr ""
-"パッケージ '{package_name}' をコンテナ '{container_id}' にインストールできま"
-"せんでした"
+msgstr "パッケージ '{package_name}' をコンテナ '{container_id}' にインストール中"
 
 #: python/libertine/LxdContainer.py:468
 msgid "Re-syncing timezones"
 msgstr ""
 
 #: python/libertine/LxdContainer.py:481
-#, fuzzy, python-brace-format
-#| msgid "No container with id '{container_id}'"
+#, python-brace-format
 msgid "No such container '{container_id}'"
-msgstr "ID {container_id} のコンテナが存在しません"
+msgstr "コンテナ {container_id} が存在しません"
 
 #: python/libertine/LxdContainer.py:533
-#, fuzzy, python-brace-format
-#| msgid "No container with id '{container_id}'"
+#, python-brace-format
 msgid "Network unavailable in container '{container_id}'"
-msgstr "ID {container_id} のコンテナが存在しません"
+msgstr "コンテナ {container_id} でネットワークが利用できません"
 
 #: python/libertine/LxdContainer.py:572
-#, fuzzy, python-brace-format
-#| msgid "No container with id '{container_id}'"
+#, python-brace-format
 msgid "Could not get container '{container_id}'"
-msgstr "ID {container_id} のコンテナが存在しません"
+msgstr "コンテナ {container_id} を取得できません"
 
 #: python/libertine/service/container_control_client.py:43
 #, python-brace-format
@@ -508,10 +484,8 @@ msgid "%1 - All Apps"
 msgstr ""
 
 #: qml/common/ContainerEditView.qml:49 qml/common/ContainerEditView.qml:133
-#, fuzzy
-#| msgid "Installation of package %1 failed"
 msgid "Install new package"
-msgstr "%1 のインストールに失敗しました"
+msgstr "新規パッケージのインストール"
 
 #: qml/common/ContainerEditView.qml:50
 msgid "Enter exact package name or full path to a Debian package file"
@@ -538,20 +512,14 @@ msgid ""
 msgstr ""
 
 #: qml/common/ContainerEditView.qml:104
-#, fuzzy
-#| msgid "Container Info"
 msgid "Container Actions"
-msgstr "コンテナの情報"
+msgstr "コンテナアクション"
 
 #: qml/common/ContainerEditView.qml:107
-#, fuzzy
-#| msgid "Container Info"
 msgid "Manage Container"
-msgstr "コンテナの情報"
+msgstr "コンテナの管理"
 
 #: qml/common/ContainerEditView.qml:115
-#, fuzzy
-#| msgid "Container Info"
 msgid "Container Information"
 msgstr "コンテナの情報"
 
@@ -568,8 +536,6 @@ msgid "Choose Debian package to install"
 msgstr ""
 
 #: qml/common/ContainerEditView.qml:156
-#, fuzzy
-#| msgid "Search archives for packages"
 msgid "Search archives for a package"
 msgstr "アーカイブのパッケージを検索"
 
@@ -586,20 +552,16 @@ msgid "info"
 msgstr "情報"
 
 #: qml/common/ContainerEditView.qml:267
-#, fuzzy
-#| msgid "Package version"
 msgid "Package Info"
-msgstr "パッケージバージョン"
+msgstr "パッケージ情報"
 
 #: qml/common/ContainerEditView.qml:284
 msgid "No packages are installed"
 msgstr "パッケージがインストールされていません"
 
 #: qml/common/ContainerInfoView.qml:30
-#, fuzzy
-#| msgid "Container Info"
 msgid "Container Info: %1"
-msgstr "コンテナの情報"
+msgstr "コンテナ情報: %1"
 
 #: qml/common/ContainerInfoView.qml:58
 msgid "ID"
@@ -634,10 +596,8 @@ msgid "Operation details"
 msgstr ""
 
 #: qml/common/ContainerOptionsDialog.qml:27
-#, fuzzy
-#| msgid "Container Info"
 msgid "Container Options"
-msgstr "コンテナの情報"
+msgstr "コンテナのオプション"
 
 #: qml/common/ContainerOptionsDialog.qml:28
 msgid "Configure options for container creation."
@@ -648,20 +608,12 @@ msgid "i386 multiarch support"
 msgstr ""
 
 #: qml/common/ContainerOptionsDialog.qml:51
-#, fuzzy
-#| msgid ""
-#| "Enter password for your user in the Libertine container or leave blank "
-#| "for no password:"
 msgid "Enter a name for the container or leave blank for default name:"
-msgstr ""
-"Libertine コンテナのユーザーのパスワードを入力してください。そのままにする"
-"と、空のパスワードを使用します。"
+msgstr "コンテナの名前を入力するか、空白のままデフォルト名にします:"
 
 #: qml/common/ContainerOptionsDialog.qml:57
-#, fuzzy
-#| msgid "Container username"
 msgid "container name"
-msgstr "コンテナユーザー名"
+msgstr "コンテナ名"
 
 #: qml/common/ContainerOptionsDialog.qml:64
 #: tools/libertine-container-manager.in:101
@@ -681,24 +633,18 @@ msgid "OK"
 msgstr "OK"
 
 #: qml/common/ContainersList.qml:43 qml/common/ContainersList.qml:170
-#, fuzzy
-#| msgid "Container username"
 msgid "Container Unavailable"
-msgstr "コンテナユーザー名"
+msgstr "コンテナ利用不可"
 
 #: qml/common/ContainersList.qml:43
 msgid "Container is being destroyed and is no longer editable."
 msgstr ""
 
 #: qml/common/ContainersList.qml:82
-#, fuzzy
-#| msgid "Container Info"
 msgid "Delete Container"
-msgstr "コンテナの情報"
+msgstr "コンテナを削除"
 
 #: qml/common/ContainersList.qml:97
-#, fuzzy
-#| msgid "Container Info"
 msgid "Container Info"
 msgstr "コンテナの情報"
 
@@ -707,10 +653,8 @@ msgid "edit"
 msgstr "編集"
 
 #: qml/common/ContainersList.qml:106
-#, fuzzy
-#| msgid "Container Info"
 msgid "Container Apps"
-msgstr "コンテナの情報"
+msgstr "コンテナアプリ"
 
 #: qml/common/ContainersList.qml:131
 msgid "Welcome to Libertine - the X11 Sandbox Application Manager."
@@ -738,10 +682,8 @@ msgid "Available Debian Packages to Install"
 msgstr ""
 
 #: qml/common/DebianPackagePicker.qml:71 qml/common/SearchResults.qml:63
-#, fuzzy
-#| msgid "Install"
 msgid "Install Package"
-msgstr "インストール"
+msgstr "パッケージのインストール"
 
 #: qml/common/DebianPackagePicker.qml:88
 msgid "No Debian packages available"
@@ -752,8 +694,6 @@ msgid "Additional Archives"
 msgstr ""
 
 #: qml/common/ExtraArchivesView.qml:32 qml/common/ExtraBindMountsView.qml:28
-#, fuzzy
-#| msgid "Add"
 msgid "add"
 msgstr "追加"
 
@@ -762,10 +702,8 @@ msgid "Add a new archive"
 msgstr ""
 
 #: qml/common/ExtraArchivesView.qml:76 qml/common/ExtraBindMountsView.qml:64
-#, fuzzy
-#| msgid "removed"
 msgid "remove"
-msgstr "削除済み"
+msgstr "削除"
 
 #: qml/common/ExtraArchivesView.qml:77
 msgid "Remove extra archive"
@@ -807,10 +745,8 @@ msgid "Manage %1"
 msgstr ""
 
 #: qml/common/ManageContainer.qml:95
-#, fuzzy
-#| msgid "Delete Container"
 msgid "Freeze on stop"
-msgstr "コンテナを削除"
+msgstr "停止して凍結"
 
 #: qml/common/ManageContainer.qml:99
 msgid "Additional archives and PPAs"
@@ -825,32 +761,24 @@ msgid "Update…"
 msgstr ""
 
 #: qml/common/ManageContainer.qml:134
-#, fuzzy
-#| msgid "Failed to create container"
 msgid "Update container"
-msgstr "コンテナを作成できませんでした"
+msgstr "コンテナをアップデート"
 
 #: qml/common/ManageContainer.qml:152
-#, fuzzy
-#| msgid "Failed to create container"
 msgid "Default container"
-msgstr "コンテナを作成できませんでした"
+msgstr "デフォルトのコンテナ"
 
 #: qml/common/PackageExistsDialog.qml:28
-#, fuzzy
-#| msgid "Package '{package_name}' is already installed."
 msgid "The %1 package is already installed."
-msgstr "パッケージ '{package_name}' はすでにインストールされています。"
+msgstr "%1 パッケージはすでにインストールされています。"
 
 #: qml/common/PackageExistsDialog.qml:29
 msgid "Search again or return to search results."
 msgstr ""
 
 #: qml/common/PackageExistsDialog.qml:33
-#, fuzzy
-#| msgid "Search"
 msgid "Search again"
-msgstr "検索"
+msgstr "再度検索"
 
 #: qml/common/PackageExistsDialog.qml:43
 msgid "Return to search results"
@@ -869,10 +797,8 @@ msgid "Package version"
 msgstr "パッケージバージョン"
 
 #: qml/common/PackageInfoView.qml:63
-#, fuzzy
-#| msgid "Install"
 msgid "Install status"
-msgstr "インストール"
+msgstr "インストール状況"
 
 #: qml/common/PackageInfoView.qml:73
 msgid "View"
@@ -883,16 +809,12 @@ msgid "Unknown"
 msgstr "不明"
 
 #: qml/common/SearchPackagesDialog.qml:26
-#, fuzzy
-#| msgid "Search for packages"
 msgid "Search for a package"
 msgstr "パッケージを検索"
 
 #: qml/common/SearchPackagesDialog.qml:27
-#, fuzzy
-#| msgid "Search for packages"
 msgid "Search for a package in the archives by name"
-msgstr "パッケージを検索"
+msgstr "アーカイブから名前でパッケージを検索"
 
 #: qml/common/SearchPackagesDialog.qml:35
 #: qml/common/SearchPackagesDialog.qml:54 qml/common/SearchResultsView.qml:34
@@ -912,10 +834,8 @@ msgid "No Search Results Found"
 msgstr ""
 
 #: qml/common/SearchResultsView.qml:59
-#, fuzzy
-#| msgid "Search"
 msgid "Search Again"
-msgstr "検索"
+msgstr "再度検索"
 
 #: qml/common/SearchResultsView.qml:69
 msgid "Return to Apps Page"
@@ -926,10 +846,8 @@ msgid "Searching for packages…"
 msgstr "パッケージを検索…"
 
 #: qml/gui/ContainersView.qml:35
-#, fuzzy
-#| msgid "Container Info"
 msgid "My Containers"
-msgstr "コンテナの情報"
+msgstr "自分のコンテナ"
 
 #: qml/plugin/MainSettingsPage.qml:30
 msgid "Manage Libertine Containers"
@@ -1296,10 +1214,8 @@ msgid "The absolute host path to bind-mount."
 msgstr ""
 
 #: tools/libertine-container-manager.in:631
-#, fuzzy
-#| msgid "Delete Container"
 msgid "Freeze container support"
-msgstr "コンテナを削除"
+msgstr "コンテナの凍結のサポート"
 
 #: tools/libertine-container-manager.in:632
 msgid "Enable or disable freezing LXC/LXD containers when not in use."
@@ -1316,10 +1232,8 @@ msgid "Set the default container."
 msgstr ""
 
 #: tools/libertine-container-manager.in:662
-#, fuzzy
-#| msgid "Container Info"
 msgid "Container id"
-msgstr "コンテナの情報"
+msgstr "コンテナID"
 
 #: tools/libertine-container-manager.in:666
 msgid "Clear the default container."
