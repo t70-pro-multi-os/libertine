@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: 2023-12-26 12:02+0000\n"
+"PO-Revision-Date: 2024-01-04 16:35+0000\n"
 "Last-Translator: Eryk Michalak <gnu.ewm@protonmail.com>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/lomiri/libertine/"
 "pl/>\n"
@@ -390,10 +390,11 @@ msgid "Bind-mount path '{mount_path}' does not exist."
 msgstr "Ścieżka bind-mount '{mount_path}' nie istnieje."
 
 #: python/libertine/LxdContainer.py:353
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Saving bind mounts for container '{container_id}' raised:"
-msgstr "Identyfikator kontenera '{container_id}' jest już używany."
+msgstr ""
+"Wystąpił błąd podczas zapisywania punktów montowania bind kontenera "
+"'{container_id}':"
 
 #: python/libertine/LxdContainer.py:372
 msgid "Updating existing lxd profile."
