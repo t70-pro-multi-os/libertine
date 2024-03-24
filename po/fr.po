@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: 2024-01-26 02:44+0000\n"
-"Last-Translator: Vlad Nirky <vlad.nirky@laposte.net>\n"
+"PO-Revision-Date: 2024-03-24 21:15+0000\n"
+"Last-Translator: Steve <steve.kueffer.ch@gmail.com>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/lomiri/libertine/"
 "fr/>\n"
 "Language: fr\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.4-dev\n"
+"X-Generator: Weblate 5.5-dev\n"
 "X-Launchpad-Export-Date: 2017-03-19 06:49+0000\n"
 
 #: data/libertine-manager-app.desktop.in:4
@@ -359,7 +359,7 @@ msgstr "Synchronisation du répertoire des applications : {sync_path}"
 #: python/libertine/LxdContainer.py:197
 #, python-brace-format
 msgid "Syncing file: {container_path}:{host_path}"
-msgstr "Synchronisation du fichier: {container_path}:{host_path}"
+msgstr "Synchronisation du fichier : {container_path} :{host_path}"
 
 #: python/libertine/LxdContainer.py:233
 msgid "Link mismatch while trying to fix symbolic links."
@@ -368,7 +368,8 @@ msgstr "Incompatibilité des liens lors de la correction des liens symboliques."
 #: python/libertine/LxdContainer.py:248
 #, python-brace-format
 msgid "Error during symlink copy of {container_path}: {error}"
-msgstr "Erreur lors de la copie du lien symbolique de {container_path}: {error}"
+msgstr ""
+"Erreur lors de la copie du lien symbolique de {container_path} : {error}"
 
 #: python/libertine/LxdContainer.py:262
 msgid "Finding local files to remove failed."
@@ -381,7 +382,7 @@ msgstr "Le contrôle des fichiers manquants a échoué."
 #: python/libertine/LxdContainer.py:282
 #, python-brace-format
 msgid "Error while trying to remove local file {filepath}: {error}"
-msgstr "Erreur lors de la suppression d'un fichier local {filepath}: {error}"
+msgstr "Erreur lors de la suppression d'un fichier local {filepath} : {error}"
 
 #: python/libertine/LxdContainer.py:288
 msgid "Looking for local empty directories failed."
