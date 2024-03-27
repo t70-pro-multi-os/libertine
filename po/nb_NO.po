@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: 2023-03-28 21:38+0000\n"
+"PO-Revision-Date: 2024-03-28 21:21+0000\n"
 "Last-Translator: Allan Nordhøy <epost@anotheragency.no>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/lomiri/"
 "libertine/nb_NO/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.17-dev\n"
+"X-Generator: Weblate 5.5-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 #, fuzzy
@@ -1458,7 +1458,7 @@ msgid ""
 msgstr ""
 "Det virker som SSH nøkkel ikke er satt opp. Vennligst generer en nøkkel og "
 "prøv på nytt. Bruk følgende kommando for å generere nøkkelen:\n"
-"\tssh-keygen -t rsa -b 4096 -C 'din_epost@eksempel.com'"
+"\tssh-keygen -t rsa -b 4096 -C 'din_e-post@eksempel.com'"
 
 #: tools/libertine-shell.in:160
 msgid ""
