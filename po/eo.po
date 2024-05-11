@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: 2023-10-18 05:57+0000\n"
+"PO-Revision-Date: 2024-05-11 20:00+0000\n"
 "Last-Translator: phlostically <phlostically@mailinator.com>\n"
 "Language-Team: Esperanto <https://hosted.weblate.org/projects/lomiri/"
 "libertine/eo/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.1\n"
+"X-Generator: Weblate 5.5.4-rc\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -70,7 +70,7 @@ msgstr ""
 
 #: common/ContainerManager.cpp:36
 msgid "An error occurred"
-msgstr ""
+msgstr "Okazis eraro"
 
 #: common/ContainersConfig.cpp:25
 msgid "new"
@@ -99,15 +99,15 @@ msgstr ""
 
 #: common/ContainersConfig.cpp:31
 msgid "running"
-msgstr ""
+msgstr "rulante"
 
 #: common/ContainersConfig.cpp:32
 msgid "stopping"
-msgstr ""
+msgstr "ĉezigante"
 
 #: common/ContainersConfig.cpp:33
 msgid "stopped"
-msgstr ""
+msgstr "ĉezigite"
 
 #: common/ContainersConfig.cpp:34
 msgid "freezing"
@@ -239,7 +239,7 @@ msgstr ""
 
 #: python/libertine/launcher/session.py:336
 msgid "SIGINT received"
-msgstr ""
+msgstr "Ricevis SIGINT"
 
 #: python/libertine/launcher/session.py:337
 msgid "keyboard interrupt"
@@ -247,7 +247,7 @@ msgstr ""
 
 #: python/libertine/launcher/session.py:339
 msgid "SIGTERM received"
-msgstr ""
+msgstr "Ricevis SIGTERM"
 
 #: python/libertine/launcher/session.py:340
 msgid "terminate"
@@ -502,7 +502,7 @@ msgstr "Nuligi"
 
 #: qml/common/ContainerEditView.qml:77
 msgid "Install"
-msgstr ""
+msgstr "Instali"
 
 #: qml/common/ContainerEditView.qml:87
 msgid ""
@@ -547,7 +547,7 @@ msgstr ""
 
 #: qml/common/ContainerEditView.qml:266 qml/common/ContainersList.qml:96
 msgid "info"
-msgstr ""
+msgstr "informo"
 
 #: qml/common/ContainerEditView.qml:267
 msgid "Package Info"
@@ -567,7 +567,7 @@ msgstr ""
 
 #: qml/common/ContainerInfoView.qml:66
 msgid "Name"
-msgstr ""
+msgstr "Nomo"
 
 #: qml/common/ContainerInfoView.qml:74
 msgid "Distribution"
@@ -579,11 +579,11 @@ msgstr ""
 
 #: qml/common/ContainerInfoView.qml:92
 msgid "Hide"
-msgstr ""
+msgstr "Kaŝi"
 
 #: qml/common/ContainerInfoView.qml:92
 msgid "Show"
-msgstr ""
+msgstr "Malkaŝi"
 
 #: qml/common/ContainerInfoView.qml:93 qml/common/PackageInfoView.qml:74
 msgid "None"
@@ -622,7 +622,7 @@ msgstr ""
 
 #: qml/common/ContainerOptionsDialog.qml:71
 msgid "password"
-msgstr ""
+msgstr "pasvorto"
 
 #: qml/common/ContainerOptionsDialog.qml:87
 msgid "OK"
@@ -646,7 +646,7 @@ msgstr ""
 
 #: qml/common/ContainersList.qml:105
 msgid "edit"
-msgstr ""
+msgstr "redakti"
 
 #: qml/common/ContainersList.qml:106
 msgid "Container Apps"
@@ -699,7 +699,7 @@ msgstr ""
 
 #: qml/common/ExtraArchivesView.qml:76 qml/common/ExtraBindMountsView.qml:64
 msgid "remove"
-msgstr ""
+msgstr "forigi"
 
 #: qml/common/ExtraArchivesView.qml:77
 msgid "Remove extra archive"
