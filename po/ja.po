@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
 "PO-Revision-Date: 2024-08-08 10:05+0000\n"
-"Last-Translator: umesaburo sagawa <atowa-notonare-yamatonare427@pm.me>\n"
+"Last-Translator: NPL <alterlinuxer@gmail.com>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/lomiri/"
 "libertine/ja/>\n"
 "Language: ja\n"
@@ -26,7 +26,7 @@ msgstr "リバティーンマネージャー"
 #: data/libertine-manager-app.desktop.in:5
 #: data/libertine-manager-app.desktop.in:11
 msgid "X11 Application Sandbox"
-msgstr ""
+msgstr "X11アプリケーションサンドボックス"
 
 #: common/ContainerManager.cpp:26
 msgid "%1 failed to start"
