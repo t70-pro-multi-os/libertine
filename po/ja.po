@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: 2024-08-08 10:05+0000\n"
-"Last-Translator: NPL <alterlinuxer@gmail.com>\n"
+"PO-Revision-Date: 2024-08-14 12:07+0000\n"
+"Last-Translator: umesaburo sagawa <atowa-notonare-yamatonare427@pm.me>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/lomiri/"
 "libertine/ja/>\n"
 "Language: ja\n"
@@ -160,7 +160,6 @@ msgid "Adding i386 multiarch support..."
 msgstr "i386マルチアーキサポートを追加中…"
 
 #: python/libertine/ChrootContainer.py:136 python/libertine/LxcContainer.py:352
-#, fuzzy
 msgid "Updating the contents of the container after creation..."
 msgstr "コンテナ作成後のコンテナの内容を更新中…"
 
@@ -172,7 +171,7 @@ msgstr "コンテナ作成中'{package_name}'のインストールに失敗"
 
 #: python/libertine/ChrootContainer.py:178
 msgid "executable bwrap not found"
-msgstr ""
+msgstr "実行ファイルbwrapが見つかりません"
 
 #: python/libertine/ContainerControlClient.py:41
 msgid "Libraries required by the the \"libertine\" service are not installed."
@@ -302,11 +301,11 @@ msgstr "コンテナ '{container_id}' は凍結されません。再起動でき
 #: python/libertine/LxcContainer.py:269 python/libertine/LxdContainer.py:485
 msgid ""
 "Canceling destruction due to running container. Use --force to override."
-msgstr ""
+msgstr "実行中のコンテナによる破壊のキャンセル。上書きするには --force を使う。"
 
 #: python/libertine/LxcContainer.py:273
 msgid "Failed to force container to stop. Canceling destruction."
-msgstr ""
+msgstr "コンテナの強制停止に失敗しました。破壊をキャンセルする。"
 
 #: python/libertine/LxcContainer.py:325
 msgid "starting container ..."
@@ -319,11 +318,12 @@ msgstr "コンテナを停止中…"
 #: python/libertine/LxdContainer.py:65
 msgid ""
 "Snapped libertine detected, you may need to run `sudo lxd init` manually."
-msgstr ""
+msgstr "スナップされたリベルタンを発見した場合、手動で `sudo lxd init` "
+"を実行する必要があるかもしれない。"
 
 #: python/libertine/LxdContainer.py:95
 msgid "Creating mount update shell script"
-msgstr ""
+msgstr "マウント・アップデート・シェル・スクリプトの作成"
 
 #: python/libertine/LxdContainer.py:140
 #, python-brace-format
@@ -343,61 +343,60 @@ msgstr "コンテナ '{container_id}' の停止に失敗"
 #: python/libertine/LxdContainer.py:181
 #, python-brace-format
 msgid "Syncing applications directory: {sync_path}"
-msgstr ""
+msgstr "アプリケーション・ディレクトリを同期する: {同期パス}"
 
 #: python/libertine/LxdContainer.py:197
 #, python-brace-format
 msgid "Syncing file: {container_path}:{host_path}"
-msgstr ""
+msgstr "同期ファイル: {コンテナパス}:{ホストパス}"
 
 #: python/libertine/LxdContainer.py:233
 msgid "Link mismatch while trying to fix symbolic links."
-msgstr ""
+msgstr "シンボリックリンクの修正中にリンクの不一致が発生した。"
 
 #: python/libertine/LxdContainer.py:248
 #, python-brace-format
 msgid "Error during symlink copy of {container_path}: {error}"
-msgstr ""
+msgstr "{コンテナーパス}:{エラー}のシンボリックリンクコピー中にエラーが発生した。"
 
 #: python/libertine/LxdContainer.py:262
 msgid "Finding local files to remove failed."
-msgstr ""
+msgstr "削除するローカルファイルの検索に失敗しました。"
 
 #: python/libertine/LxdContainer.py:275
 msgid "Checking for missing files failed."
-msgstr ""
+msgstr "見つからないファイルのチェックに失敗しました。"
 
 #: python/libertine/LxdContainer.py:282
 #, python-brace-format
 msgid "Error while trying to remove local file {filepath}: {error}"
-msgstr ""
+msgstr "ローカルファイルを削除しようとしてエラーが発生した{ファイルパス}:{エラー}"
 
 #: python/libertine/LxdContainer.py:288
 msgid "Looking for local empty directories failed."
-msgstr ""
+msgstr "ローカルの空のディレクトリの検索に失敗しました。"
 
 #: python/libertine/LxdContainer.py:334
 #, python-brace-format
 msgid "Bind-mount path '{mount_path}' does not exist."
-msgstr ""
+msgstr "バインド マウントパス '{mount_path}' が存在しません。"
 
 #: python/libertine/LxdContainer.py:353
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Saving bind mounts for container '{container_id}' raised:"
 msgstr "コンテナ {container_id} のバインドマウントを保存中:"
 
 #: python/libertine/LxdContainer.py:372
 msgid "Updating existing lxd profile."
-msgstr ""
+msgstr "既存のlxdプロファイルの更新。"
 
 #: python/libertine/LxdContainer.py:376
 msgid "Saving libertine lxd profile raised:"
-msgstr ""
+msgstr "リベルタンLXDのプロフィールを保存："
 
 #: python/libertine/LxdContainer.py:378
 msgid "Creating libertine lxd profile."
-msgstr ""
+msgstr "libertine lxd プロファイルの作成。"
 
 #: python/libertine/LxdContainer.py:402
 msgid "Container already exists"
@@ -425,7 +424,7 @@ msgstr "パッケージ '{package_name}' をコンテナ '{container_id}' にイ
 
 #: python/libertine/LxdContainer.py:468
 msgid "Re-syncing timezones"
-msgstr ""
+msgstr "タイムゾーンを再同期する"
 
 #: python/libertine/LxdContainer.py:481
 #, python-brace-format
@@ -454,15 +453,15 @@ msgstr "Snap 環境での AptCache の使用はサポートされていません
 #: python/libertine/utils.py.in:170
 #, python-brace-format
 msgid "Exception caught while setting session dbus address: {error}"
-msgstr ""
+msgstr "セッション dbus アドレスの設定中に例外が発生しました： {エラー｝"
 
 #: qml/common/AddExtraArchiveView.qml:27
 msgid "Add Archive"
-msgstr ""
+msgstr "アーカイブの追加"
 
 #: qml/common/AddExtraArchiveView.qml:44
 msgid "New archive identifier, e.g."
-msgstr ""
+msgstr "新しいアーカイブ識別子。"
 
 #: qml/common/AddExtraArchiveView.qml:52
 msgid ""
@@ -470,10 +469,13 @@ msgid ""
 "ppa:user/repository\n"
 "deb http(s)://myserver/repo stable repo"
 msgstr ""
+"マルチバース\n"
+"ppa:ユーザー/リポジトリ\n"
+"deb http(s)://myserver/repo 安定したレポ"
 
 #: qml/common/AddExtraArchiveView.qml:75
 msgid "(Optional) Public signing-key for archive"
-msgstr ""
+msgstr "(オプション) アーカイブの公開署名キー"
 
 #: qml/common/AddExtraArchiveView.qml:92
 msgid "Add"
@@ -481,7 +483,7 @@ msgstr "追加"
 
 #: qml/common/ContainerEditView.qml:30
 msgid "%1 - All Apps"
-msgstr ""
+msgstr "全てのアプリ"
 
 #: qml/common/ContainerEditView.qml:49 qml/common/ContainerEditView.qml:133
 msgid "Install new package"
@@ -489,11 +491,12 @@ msgstr "新規パッケージのインストール"
 
 #: qml/common/ContainerEditView.qml:50
 msgid "Enter exact package name or full path to a Debian package file"
-msgstr ""
+msgstr "正確なパッケージ名または Debian "
+"パッケージファイルへのフルパスを入力してください"
 
 #: qml/common/ContainerEditView.qml:60
 msgid "Package name or Debian package path"
-msgstr ""
+msgstr "パッケージ名または Debian パッケージパス"
 
 #: qml/common/ContainerEditView.qml:70 qml/common/ContainerEditView.qml:122
 #: qml/common/ContainerEditView.qml:164
@@ -509,7 +512,7 @@ msgstr "インストール"
 #: qml/common/ContainerEditView.qml:87
 msgid ""
 "The %1 package is already installed. Please try a different package name."
-msgstr ""
+msgstr "パッケージは既にインストールされています。別のパッケージ名を試してください。"
 
 #: qml/common/ContainerEditView.qml:104
 msgid "Container Actions"
@@ -525,15 +528,15 @@ msgstr "コンテナの情報"
 
 #: qml/common/ContainerEditView.qml:134
 msgid "Choose a package installation method"
-msgstr ""
+msgstr "パッケージのインストール方法を選択する"
 
 #: qml/common/ContainerEditView.qml:138
 msgid "Enter package name or Debian file"
-msgstr ""
+msgstr "パッケージ名またはDebianファイルを入力"
 
 #: qml/common/ContainerEditView.qml:147
 msgid "Choose Debian package to install"
-msgstr ""
+msgstr "インストールするDebianパッケージを選択する"
 
 #: qml/common/ContainerEditView.qml:156
 msgid "Search archives for a package"
@@ -541,11 +544,11 @@ msgstr "アーカイブのパッケージを検索"
 
 #: qml/common/ContainerEditView.qml:254 qml/common/ContainersList.qml:81
 msgid "delete"
-msgstr ""
+msgstr "削除"
 
 #: qml/common/ContainerEditView.qml:255
 msgid "Remove Package"
-msgstr ""
+msgstr "パッケージの削除"
 
 #: qml/common/ContainerEditView.qml:266 qml/common/ContainersList.qml:96
 msgid "info"
@@ -565,7 +568,7 @@ msgstr "コンテナ情報: %1"
 
 #: qml/common/ContainerInfoView.qml:58
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #: qml/common/ContainerInfoView.qml:66
 msgid "Name"
@@ -573,7 +576,7 @@ msgstr "名前"
 
 #: qml/common/ContainerInfoView.qml:74
 msgid "Distribution"
-msgstr ""
+msgstr "分配"
 
 #: qml/common/ContainerInfoView.qml:82
 msgid "Status"
@@ -581,11 +584,11 @@ msgstr "状態"
 
 #: qml/common/ContainerInfoView.qml:92
 msgid "Hide"
-msgstr ""
+msgstr "非表示"
 
 #: qml/common/ContainerInfoView.qml:92
 msgid "Show"
-msgstr ""
+msgstr "表示"
 
 #: qml/common/ContainerInfoView.qml:93 qml/common/PackageInfoView.qml:74
 msgid "None"
@@ -593,7 +596,7 @@ msgstr "なし"
 
 #: qml/common/ContainerInfoView.qml:99 qml/common/PackageInfoView.qml:80
 msgid "Operation details"
-msgstr ""
+msgstr "運営内容"
 
 #: qml/common/ContainerOptionsDialog.qml:27
 msgid "Container Options"
@@ -601,11 +604,11 @@ msgstr "コンテナのオプション"
 
 #: qml/common/ContainerOptionsDialog.qml:28
 msgid "Configure options for container creation."
-msgstr ""
+msgstr "コンテナ作成のオプションを設定する。"
 
 #: qml/common/ContainerOptionsDialog.qml:41 qml/common/ManageContainer.qml:71
 msgid "i386 multiarch support"
-msgstr ""
+msgstr "i386マルチアークのサポート"
 
 #: qml/common/ContainerOptionsDialog.qml:51
 msgid "Enter a name for the container or leave blank for default name:"
@@ -626,7 +629,7 @@ msgstr ""
 
 #: qml/common/ContainerOptionsDialog.qml:71
 msgid "password"
-msgstr ""
+msgstr "パスワード"
 
 #: qml/common/ContainerOptionsDialog.qml:87
 msgid "OK"
@@ -638,7 +641,7 @@ msgstr "コンテナ利用不可"
 
 #: qml/common/ContainersList.qml:43
 msgid "Container is being destroyed and is no longer editable."
-msgstr ""
+msgstr "コンテナは破棄され、編集不可能になりました。"
 
 #: qml/common/ContainersList.qml:82
 msgid "Delete Container"
@@ -658,7 +661,7 @@ msgstr "コンテナアプリ"
 
 #: qml/common/ContainersList.qml:131
 msgid "Welcome to Libertine - the X11 Sandbox Application Manager."
-msgstr ""
+msgstr "Libertineへようこそ - X11サンドボックスアプリケーションマネージャー。"
 
 #: qml/common/ContainersList.qml:139
 msgid ""
@@ -666,20 +669,23 @@ msgid ""
 "Downloading and setting up the required environment may take some time and "
 "network bandwidth."
 msgstr ""
+"現在、クラシック・アプリケーション・サポートは設定されていません。必要な環境"
+"のダウンロードとセットアップには、時間とネットワーク帯域幅がかかる場合があり"
+"ます。"
 
 #: qml/common/ContainersList.qml:146
 msgid "Get started"
-msgstr ""
+msgstr "スタート"
 
 #: qml/common/ContainersList.qml:171
 msgid ""
 "This container has been destroyed and is no longer valid. You have been "
 "returned to the containers overview."
-msgstr ""
+msgstr "このコンテナは破棄され、無効となりました。コンテナの概要に戻されました。"
 
 #: qml/common/DebianPackagePicker.qml:28
 msgid "Available Debian Packages to Install"
-msgstr ""
+msgstr "インストール可能な Debian パッケージ"
 
 #: qml/common/DebianPackagePicker.qml:71 qml/common/SearchResults.qml:63
 msgid "Install Package"
@@ -687,11 +693,11 @@ msgstr "パッケージのインストール"
 
 #: qml/common/DebianPackagePicker.qml:88
 msgid "No Debian packages available"
-msgstr ""
+msgstr "Debianパッケージはありません"
 
 #: qml/common/ExtraArchivesView.qml:28
 msgid "Additional Archives"
-msgstr ""
+msgstr "追加アーカイブ"
 
 #: qml/common/ExtraArchivesView.qml:32 qml/common/ExtraBindMountsView.qml:28
 msgid "add"
@@ -699,7 +705,7 @@ msgstr "追加"
 
 #: qml/common/ExtraArchivesView.qml:33
 msgid "Add a new archive"
-msgstr ""
+msgstr "新しいアーカイブを追加"
 
 #: qml/common/ExtraArchivesView.qml:76 qml/common/ExtraBindMountsView.qml:64
 msgid "remove"
@@ -707,23 +713,23 @@ msgstr "削除"
 
 #: qml/common/ExtraArchivesView.qml:77
 msgid "Remove extra archive"
-msgstr ""
+msgstr "余分なアーカイブを削除する"
 
 #: qml/common/ExtraArchivesView.qml:94
 msgid "No additional archives or PPAs have been added"
-msgstr ""
+msgstr "アーカイブやPPAは追加されていない"
 
 #: qml/common/ExtraBindMountsView.qml:24
 msgid "Mapped Directories"
-msgstr ""
+msgstr "マップされたディレクトリ"
 
 #: qml/common/ExtraBindMountsView.qml:29
 msgid "Add a new bind-mount"
-msgstr ""
+msgstr "新しいバインドマウントの追加"
 
 #: qml/common/ExtraBindMountsView.qml:65
 msgid "Remove mapped directory"
-msgstr ""
+msgstr "マップされたディレクトリを削除する"
 
 #: qml/common/ExtraBindMountsView.qml:82
 msgid ""
@@ -731,6 +737,9 @@ msgid ""
 "Adding a directory here will allow you to modify its contents within this "
 "container."
 msgstr ""
+"このコンテナにはカスタムバインドマウントは追加されていない。\n"
+"ここにディレクトリを追加すると、このコンテナ内でその内容を変更できるようにな"
+"る。"
 
 #: qml/common/GenericErrorDialog.qml:39
 msgid "Dismiss"
@@ -738,11 +747,11 @@ msgstr "無視"
 
 #: qml/common/GenericErrorDialog.qml:45
 msgid "Copy to Clipboard"
-msgstr ""
+msgstr "クリップボードにコピーする"
 
 #: qml/common/ManageContainer.qml:29
 msgid "Manage %1"
-msgstr ""
+msgstr "管理"
 
 #: qml/common/ManageContainer.qml:95
 msgid "Freeze on stop"
@@ -750,15 +759,15 @@ msgstr "停止して凍結"
 
 #: qml/common/ManageContainer.qml:99
 msgid "Additional archives and PPAs"
-msgstr ""
+msgstr "追加のアーカイブとPPA"
 
 #: qml/common/ManageContainer.qml:108 tools/libertine-container-manager.in:620
 msgid "Additional bind-mounts"
-msgstr ""
+msgstr "バインドマウントの追加"
 
 #: qml/common/ManageContainer.qml:119
 msgid "Update…"
-msgstr ""
+msgstr "アップデート…"
 
 #: qml/common/ManageContainer.qml:134
 msgid "Update container"
@@ -774,7 +783,7 @@ msgstr "%1 パッケージはすでにインストールされています。"
 
 #: qml/common/PackageExistsDialog.qml:29
 msgid "Search again or return to search results."
-msgstr ""
+msgstr "もう一度検索するか、検索結果に戻ります。"
 
 #: qml/common/PackageExistsDialog.qml:33
 msgid "Search again"
@@ -782,11 +791,11 @@ msgstr "再度検索"
 
 #: qml/common/PackageExistsDialog.qml:43
 msgid "Return to search results"
-msgstr ""
+msgstr "検索結果一覧へ戻る"
 
 #: qml/common/PackageInfoView.qml:30
 msgid "%1 - %2"
-msgstr ""
+msgstr "1%-2%"
 
 #: qml/common/PackageInfoView.qml:35
 msgid "Obtaining package version…"
@@ -802,7 +811,7 @@ msgstr "インストール状況"
 
 #: qml/common/PackageInfoView.qml:73
 msgid "View"
-msgstr ""
+msgstr "表示する"
 
 #: qml/common/PackageInfoView.qml:113
 msgid "Unknown"
@@ -823,7 +832,7 @@ msgstr "検索"
 
 #: qml/common/SearchResultsView.qml:30
 msgid "Package Search Results"
-msgstr ""
+msgstr "パッケージの検索結果"
 
 #: qml/common/SearchResultsView.qml:35
 msgid "Search for packages"
@@ -831,7 +840,7 @@ msgstr "パッケージを検索"
 
 #: qml/common/SearchResultsView.qml:54
 msgid "No Search Results Found"
-msgstr ""
+msgstr "検索結果が見つかりません"
 
 #: qml/common/SearchResultsView.qml:59
 msgid "Search Again"
@@ -839,7 +848,7 @@ msgstr "再度検索"
 
 #: qml/common/SearchResultsView.qml:69
 msgid "Return to Apps Page"
-msgstr ""
+msgstr "アプリのページに戻る"
 
 #: qml/common/SearchResultsView.qml:98
 msgid "Searching for packages…"
@@ -851,7 +860,7 @@ msgstr "自分のコンテナ"
 
 #: qml/plugin/MainSettingsPage.qml:30
 msgid "Manage Libertine Containers"
-msgstr ""
+msgstr "Libertineコンテナの管理"
 
 #: tools/libertine-container-manager.in:46 tools/libertine-launch.in:42
 #, python-brace-format
@@ -953,126 +962,135 @@ msgstr "i386 multiarch サポートは {enabled_or_disabled} になっていま�
 msgid ""
 "Configure archive called with no archive name. See configure --help for "
 "usage."
-msgstr ""
+msgstr "アーカイブ名を指定せずに呼び出されたアーカイブを設定する。使い方は configure "
+"--help を参照のこと。"
 
 #: tools/libertine-container-manager.in:314
 #, python-brace-format
 msgid "{archive_name} already added in container."
-msgstr ""
+msgstr "{archive_name}はコンテナに追加済みです。"
 
 #: tools/libertine-container-manager.in:327
 #, python-brace-format
 msgid "{archive_name} is not added in container."
-msgstr ""
+msgstr "{archive_name}がコンテナに追加されていません。"
 
 #: tools/libertine-container-manager.in:332
 #, python-brace-format
 msgid "{archive_name} was not properly deleted."
-msgstr ""
+msgstr "{archive_name}が正しく削除されませんでした。"
 
 #: tools/libertine-container-manager.in:337
 msgid ""
 "Configure bind-mounts called without mount path. See configure --help for "
 "usage"
-msgstr ""
+msgstr "マウントパスなしで呼び出されるバインドマウントの設定。使用法は configure --"
+"help を参照"
 
 #: tools/libertine-container-manager.in:344
 #, python-brace-format
 msgid ""
 "Cannot mount {mount_path}, mount path must be in {home_dir} or /media/"
 "{username}."
-msgstr ""
+msgstr "mount_path}をマウントできません。マウント・パスは{home_dir}または/media/"
+"{username}になければなりません。"
 
 #: tools/libertine-container-manager.in:350
 msgid "/media mounts not currently supported in lxc."
-msgstr ""
+msgstr "現在、/mediaマウントはlxcでサポートされていません。"
 
 #: tools/libertine-container-manager.in:353
 #, python-brace-format
 msgid "Cannot mount '{mount_path}', mount path must be an existing directory."
-msgstr ""
+msgstr "'{mount_path}'をマウントできません、 "
+"マウント・パスは既存のディレクトリでなければなりません。"
 
 #: tools/libertine-container-manager.in:361
 #, python-brace-format
 msgid "Cannot add mount '{mount_path}', bind-mount already exists."
-msgstr ""
+msgstr "マウント '{mount_path}' を追加できません。bind-mount はすでに存在します。"
 
 #: tools/libertine-container-manager.in:367
 #, python-brace-format
 msgid "Cannot remove mount '{mount_path}', bind-mount does not exist."
-msgstr ""
+msgstr "マウント '{mount_path}' を削除できません。bind-mount が存在しません。"
 
 #: tools/libertine-container-manager.in:377
 msgid ""
 "Container cannot be restarted at this time.  You will need to restart the "
 "container at a later time using the 'restart' subcommand."
-msgstr ""
+msgstr "この時点でコンテナを再起動することはできません。'restart'サブコマンドを使用し"
+"て、後でコンテナを再起動する必要があります。"
 
 #: tools/libertine-container-manager.in:384
 msgid "Configuring freeze is only valid on LXC and LXD container types."
-msgstr ""
+msgstr "フリーズの設定は、LXC と LXD コンテナタイプでのみ有効です。"
 
 #: tools/libertine-container-manager.in:390
 msgid "Configure called with no subcommand. See configure --help for usage."
-msgstr ""
+msgstr "サブコマンドなしで呼ばれる設定。使い方はconfigure --helpを参照。"
 
 #: tools/libertine-container-manager.in:431
 msgid "The restart subcommand is only valid for LXC and LXD type containers."
-msgstr ""
+msgstr "restartサブコマンドは、LXCおよびLXDタイプのコンテナに対してのみ有効である。"
 
 #: tools/libertine-container-manager.in:440
 msgid "Classic X application support for Lomiri"
-msgstr ""
+msgstr "ロミリのクラシックXアプリケーションのサポート"
 
 #: tools/libertine-container-manager.in:446 tools/libertined.in:39
 msgid "disables all non-vital output"
-msgstr ""
+msgstr "すべての非バイタル出力を無効にする"
 
 #: tools/libertine-container-manager.in:449 tools/libertined.in:42
 msgid "enables debug output"
-msgstr ""
+msgstr "デバッグ出力を有効にする"
 
 #: tools/libertine-container-manager.in:457
 msgid "Create a new Libertine container."
-msgstr ""
+msgstr "新しいLibertineコンテナを作成する。"
 
 #: tools/libertine-container-manager.in:461
 msgid "Container identifier of form ([a-z0-9][a-z0-9+.-]+). Required."
-msgstr ""
+msgstr "([a-z0-9][a-z0-9+.-]+)形式のコンテナ識別子。必須。"
 
 #: tools/libertine-container-manager.in:464
 msgid "Type of Libertine container to create. Either 'lxd', 'lxc' or 'chroot'."
-msgstr ""
+msgstr "作成するLibertineコンテナのタイプ。「lxd」、「lxc」、「chroot」のいずれか。"
 
 #: tools/libertine-container-manager.in:467
 msgid "Ubuntu distro series to create."
-msgstr ""
+msgstr "Ubuntuのディストロ・シリーズを作成する。"
 
 #: tools/libertine-container-manager.in:470
 msgid "User friendly container name."
-msgstr ""
+msgstr "ユーザーフレンドリーなコンテナ名。"
 
 #: tools/libertine-container-manager.in:473
 msgid ""
 "Force the installation of the given valid Ubuntu distro even if it is no "
 "longer supported."
-msgstr ""
+msgstr "指定された有効なUbuntuディストロがサポートされなくなっても、強制的にインスト"
+"ールする。"
 
 #: tools/libertine-container-manager.in:477
 msgid ""
 "Add i386 support to amd64 Libertine containers.  This option has no effect "
 "when the Libertine container is i386."
 msgstr ""
+"amd64 Libertine コンテナに i386 サポートを追加する。このオプションは、Liberti"
+"neコンテナがi386の場合は効果がない。"
 
 #: tools/libertine-container-manager.in:481
 msgid ""
 "Pass in the user's password when creating an LXC container.  This is "
 "intended for testing only and is very insecure."
-msgstr ""
+msgstr "LXCコンテナを作成する際に、ユーザーのパスワードが必要です。これはテストのみを"
+"目的としており、非常に安全性に欠けます。"
 
 #: tools/libertine-container-manager.in:488
 msgid "Destroy any existing environment entirely."
-msgstr ""
+msgstr "既存の環境を完全に破壊します。"
 
 #: tools/libertine-container-manager.in:491
 #: tools/libertine-container-manager.in:509
@@ -1085,46 +1103,49 @@ msgstr ""
 #: tools/libertine-container-manager.in:663
 #: tools/libertine-container-manager.in:676
 msgid "Container identifier.  Default container is used if omitted."
-msgstr ""
+msgstr "コンテナの識別子。 省略時はデフォルトのコンテナが使用されます。"
 
 #: tools/libertine-container-manager.in:494
 msgid "Force destroy.  Forces running containers to stop before destruction."
-msgstr ""
+msgstr "強制破棄。 実行中のコンテナを強制的に破壊前に停止させます。"
 
 #: tools/libertine-container-manager.in:500
 msgid "Install a package or packages in the specified Libertine container."
-msgstr ""
+msgstr "指定した Libertine コンテナにパッケージをインストールします。"
 
 #: tools/libertine-container-manager.in:505
 msgid ""
 "Name of package or full path to a Debian package. Multiple packages can be "
 "entered, separated by a space. Required."
-msgstr ""
+msgstr "パッケージ名または Debian パッケージへのフルパス。必須 "
+"スペースで区切って複数のパッケージを入力できます。"
 
 #: tools/libertine-container-manager.in:512
 #: tools/libertine-container-manager.in:530
 msgid "No dialog mode. Use text-based frontend during debconf interactions."
-msgstr ""
+msgstr "ダイアログモードなし。debconf "
+"インタラクション中はテキストベースのフロントエンドを使用。"
 
 #: tools/libertine-container-manager.in:518
 msgid "Remove a package in the specified Libertine container."
-msgstr ""
+msgstr "指定された Libertine コンテナ内のパッケージを取り出します。"
 
 #: tools/libertine-container-manager.in:523
 msgid ""
 "Name of package to remove. Multiple packages can be entered, separated by a "
 "space. Required."
-msgstr ""
+msgstr "削除するパッケージの名前。必須 "
+"スペースで区切って複数のパッケージを入力できます。"
 
 #: tools/libertine-container-manager.in:536
 msgid ""
 "Search for packages based on the search string in the specified Libertine "
 "container."
-msgstr ""
+msgstr "指定した Libertine コンテナで、検索文字列に基づいてパッケージを検索する。"
 
 #: tools/libertine-container-manager.in:540
 msgid "String to search for in the package cache. Required."
-msgstr ""
+msgstr "必須 パッケージ・キャッシュで検索する文字列。"
 
 #: tools/libertine-container-manager.in:549
 msgid ""
@@ -1132,86 +1153,92 @@ msgid ""
 "container's locale and installs necessary language packs if the host's "
 "locale has changed."
 msgstr ""
+"Libertineコンテナ内のパッケージを更新します。また、コンテナのロケールを更新し"
+"、ホストのロケールが変更されている場合は、必要な言語パックをインストールしま"
+"す。"
 
 #: tools/libertine-container-manager.in:559
 msgid "List all Libertine containers."
-msgstr ""
+msgstr "Libertineのコンテナをすべてリストアップします。"
 
 #: tools/libertine-container-manager.in:565
 msgid "List available app launchers in a container."
-msgstr ""
+msgstr "コンテナ内の利用可能なアプリランチャーをリストアップします。"
 
 #: tools/libertine-container-manager.in:572
 msgid "use JSON output format."
-msgstr ""
+msgstr "JSON出力形式を使用します。"
 
 #: tools/libertine-container-manager.in:585
 msgid "The command to run in the specified container."
-msgstr ""
+msgstr "指定されたコンテナ内で実行するコマンド。"
 
 #: tools/libertine-container-manager.in:591
 msgid "Configure various options in the specified Libertine container."
-msgstr ""
+msgstr "指定した Libertine コンテナのさまざまなオプションを設定します。"
 
 #: tools/libertine-container-manager.in:595
 msgid "Multiarch support"
-msgstr ""
+msgstr "Multiarch 対応"
 
 #: tools/libertine-container-manager.in:596
 msgid "Enable or disable multiarch support for a container."
-msgstr ""
+msgstr "コンテナの multiarch サポートを有効または無効にします。"
 
 #: tools/libertine-container-manager.in:600
 msgid ""
 "Enables or disables i386 multiarch support for amd64 Libertine containers. "
 "This option has no effect when the Libertine container is i386."
 msgstr ""
+"amd64 Libertine コンテナの i386 multiarch サポートを有効または無効にします。"
+"このオプションは、Libertineコンテナがi386の場合は効果がありません。"
 
 #: tools/libertine-container-manager.in:604
 msgid "Additional archive support"
-msgstr ""
+msgstr "アーカイブの追加サポート"
 
 #: tools/libertine-container-manager.in:605
 msgid "Add or delete an additional archive (PPA)."
-msgstr ""
+msgstr "追加アーカイブ(PPA)を追加または削除します。"
 
 #: tools/libertine-container-manager.in:609
 msgid "Adds or removes an archive (PPA) in the specified Libertine container."
-msgstr ""
+msgstr "指定した Libertine コンテナにアーカイブ (PPA) を追加または削除します。"
 
 #: tools/libertine-container-manager.in:612
 msgid "Archive name"
-msgstr ""
+msgstr "アーカイブ名"
 
 #: tools/libertine-container-manager.in:613
 msgid "Archive name to be added or removed."
-msgstr ""
+msgstr "追加または削除するアーカイブ名。"
 
 #: tools/libertine-container-manager.in:616
 msgid "Public key file"
-msgstr ""
+msgstr "公開キーファイル"
 
 #: tools/libertine-container-manager.in:617
 msgid ""
 "File containing the key used to sign the given archive. Useful for third-"
 "party or private archives."
-msgstr ""
+msgstr "指定されたアーカイブの署名に使用されたキーを含むファイル。サードパーティや個"
+"人のアーカイブに便利です。"
 
 #: tools/libertine-container-manager.in:621
 msgid "Add or delete an additional bind-mount."
-msgstr ""
+msgstr "バインドマウントを追加または削除します。"
 
 #: tools/libertine-container-manager.in:625
 msgid "Adds or removes a bind-mount in the specified Libertine container."
-msgstr ""
+msgstr "指定した Libertine コンテナにバインドマウントを追加または削除します。"
 
 #: tools/libertine-container-manager.in:628
 msgid "Mount path"
-msgstr ""
+msgstr "マウントパス"
 
 #: tools/libertine-container-manager.in:629
 msgid "The absolute host path to bind-mount."
-msgstr ""
+msgstr "バインドマウントするホストの絶対パス。"
 
 #: tools/libertine-container-manager.in:631
 msgid "Freeze container support"
@@ -1219,17 +1246,18 @@ msgstr "コンテナの凍結のサポート"
 
 #: tools/libertine-container-manager.in:632
 msgid "Enable or disable freezing LXC/LXD containers when not in use."
-msgstr ""
+msgstr "LXC/LXDコンテナを使用しないときに凍結することを有効または無効にします。"
 
 #: tools/libertine-container-manager.in:636
 msgid ""
 "Enables or disables freezing of LXC/LXD containers when not in use. When "
 "disabled, the container will stop."
-msgstr ""
+msgstr "LXC/LXD コンテナを使用していないときにフリーズさせるかどうかを設定します。無"
+"効にするとコンテナは停止します。"
 
 #: tools/libertine-container-manager.in:659
 msgid "Set the default container."
-msgstr ""
+msgstr "デフォルトのコンテナを設定します。"
 
 #: tools/libertine-container-manager.in:662
 msgid "Container id"
@@ -1237,18 +1265,19 @@ msgstr "コンテナID"
 
 #: tools/libertine-container-manager.in:666
 msgid "Clear the default container."
-msgstr ""
+msgstr "デフォルトコンテナをクリアする。"
 
 #: tools/libertine-container-manager.in:672
 msgid ""
 "Restart a frozen Libertine container.  This only works on LXC and LXD type "
 "containers."
-msgstr ""
+msgstr "凍結したLibertineコンテナを再起動します。これはLXCとLXDタイプのコンテナでのみ"
+"機能します。"
 
 #: tools/libertine-container-manager.in:683
 #, python-brace-format
 msgid "Please do not run '{program_name}' using sudo"
-msgstr ""
+msgstr "sudoを使用して'{program_name}'を実行しないでください"
 
 #: tools/libertine-launch.in:34
 #, python-brace-format
@@ -1362,28 +1391,28 @@ msgstr "公開鍵をコンテナの承認済み鍵に追加できませんでし
 
 #: tools/libertined.in:36
 msgid "Libertine Store service"
-msgstr ""
+msgstr "Libertineストアのサービス"
 
 #: tools/libertined.in:60
 msgid "shutting service down"
-msgstr ""
+msgstr "サービス停止"
 
 #: tools/libertined.in:71
 msgid "Initializing libertined..."
-msgstr ""
+msgstr "libertinedの初期化中..."
 
 #: tools/libertined.in:79
 msgid "service is already running"
-msgstr ""
+msgstr "サービスはすでに実行中です"
 
 #: tools/libertined.in:87
 msgid "libertined ready"
-msgstr ""
+msgstr "libertined 準備完了"
 
 #: tools/libertined.in:92
 #, python-brace-format
 msgid "Unexpected exception occurred: '{error}'"
-msgstr ""
+msgstr "予期しない例外が発生しました： '{error}'"
 
 #~ msgid "failed"
 #~ msgstr "エラー"
