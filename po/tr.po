@@ -8,213 +8,218 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2024-08-23 11:07+0000\n"
+"Last-Translator: Jack Torrent <mertgor@masscollabs.xyz>\n"
+"Language-Team: Turkish <https://hosted.weblate.org/projects/lomiri/libertine/"
+"tr/>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.7.1-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
-msgstr ""
+msgstr "Libertine Yöneticisi"
 
 #: data/libertine-manager-app.desktop.in:5
 #: data/libertine-manager-app.desktop.in:11
 msgid "X11 Application Sandbox"
-msgstr ""
+msgstr "X11 Uygulama Sandbox'ı"
 
 #: common/ContainerManager.cpp:26
 msgid "%1 failed to start"
-msgstr ""
+msgstr "%1 aşamasında kaldı ve başlatılamadı"
 
 #: common/ContainerManager.cpp:27
 msgid "Installation of packages failed"
-msgstr ""
+msgstr "Paketlerin kurulumu başarısız oldu"
 
 #: common/ContainerManager.cpp:28
 msgid "Removal of packages failed"
-msgstr ""
+msgstr "Paketlerin kaldırılması başarısız oldu"
 
 #: common/ContainerManager.cpp:29
 msgid "Searching for query %1 failed"
-msgstr ""
+msgstr "%1 sorgusu aranamadı"
 
 #: common/ContainerManager.cpp:30
 msgid "Updating container %1 failed"
-msgstr ""
+msgstr "%1 konteynerini güncelleme başarısız oldu"
 
 #: common/ContainerManager.cpp:31
 msgid "Creating container %1 failed"
-msgstr ""
+msgstr "%1 konteyneri oluşturulamadı"
 
 #: common/ContainerManager.cpp:32
 msgid "Destroying container %1 failed"
-msgstr ""
+msgstr "%1 konteynerinin imhası başarısız oldu"
 
 #: common/ContainerManager.cpp:33
 msgid "Running command %1 failed"
-msgstr ""
+msgstr "%1 komutu çalıştırılamadı"
 
 #: common/ContainerManager.cpp:34
 msgid "Attempt to configure container %1 failed"
-msgstr ""
+msgstr "%1 konteynerini yapılandırma girişimi başarısız oldu"
 
 #: common/ContainerManager.cpp:35
 msgid "Attempt to set container as default failed"
-msgstr ""
+msgstr "Konteyneri varsayılan olarak ayarlama girişimi başarısız oldu"
 
 #: common/ContainerManager.cpp:36
 msgid "An error occurred"
-msgstr ""
+msgstr "Bir hata oluştu"
 
 #: common/ContainersConfig.cpp:25
 msgid "new"
-msgstr ""
+msgstr "yeni"
 
 #: common/ContainersConfig.cpp:26 qml/common/ContainerEditView.qml:241
 #: qml/common/ContainersList.qml:67 qml/common/ExtraArchivesView.qml:68
 msgid "installing"
-msgstr ""
+msgstr "kurulum"
 
 #: common/ContainersConfig.cpp:27
 msgid "installed"
-msgstr ""
+msgstr "kuruldu"
 
 #: common/ContainersConfig.cpp:28 qml/common/ContainersList.qml:69
 msgid "installing packages"
-msgstr ""
+msgstr "paketler yükleniyor"
 
 #: common/ContainersConfig.cpp:29 qml/common/ContainersList.qml:70
 msgid "removing packages"
-msgstr ""
+msgstr "paketler kaldırılıyor"
 
 #: common/ContainersConfig.cpp:30
 msgid "starting"
-msgstr ""
+msgstr "başlatılıyor"
 
 #: common/ContainersConfig.cpp:31
 msgid "running"
-msgstr ""
+msgstr "çalıştırılıyor"
 
 #: common/ContainersConfig.cpp:32
 msgid "stopping"
-msgstr ""
+msgstr "durduruluyor"
 
 #: common/ContainersConfig.cpp:33
 msgid "stopped"
-msgstr ""
+msgstr "durduruldu"
 
 #: common/ContainersConfig.cpp:34
 msgid "freezing"
-msgstr ""
+msgstr "donduruldu"
 
 #: common/ContainersConfig.cpp:35
 msgid "frozen"
-msgstr ""
+msgstr "donduruldu"
 
 #: common/ContainersConfig.cpp:36 qml/common/ContainersList.qml:107
 #: qml/common/ManageContainer.qml:193
 msgid "ready"
-msgstr ""
+msgstr "hazır"
 
 #: common/ContainersConfig.cpp:37 qml/common/ContainersList.qml:71
 #: qml/common/ContainersList.qml:108 qml/common/ManageContainer.qml:131
 #: qml/common/ManageContainer.qml:189
 msgid "updating"
-msgstr ""
+msgstr "güncelleniyor"
 
 #: common/ContainersConfig.cpp:38 qml/common/ContainerEditView.qml:242
 #: qml/common/ContainersList.qml:68 qml/common/ExtraArchivesView.qml:69
 msgid "removing"
-msgstr ""
+msgstr "kaldırılıyor"
 
 #: common/ContainersConfig.cpp:39 qml/common/ContainerInfoView.qml:159
 #: qml/common/PackageInfoView.qml:102
 msgid "removed"
-msgstr ""
+msgstr "kaldırıldı"
 
 #: common/ContainersConfig.cpp:40
 msgid "unknown"
-msgstr ""
+msgstr "bilinmiyor"
 
 #: python/libertine/ChrootContainer.py:93 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
 msgid "Failed to create container"
-msgstr ""
+msgstr "Konteyner oluşturulamadı"
 
 #: python/libertine/ChrootContainer.py:98
 msgid "Fixing chroot symlinks..."
-msgstr ""
+msgstr "Chroot sembolik bağlantıları düzeltiliyor..."
 
 #: python/libertine/ChrootContainer.py:121
 msgid "Updating chroot's sources.list entries..."
-msgstr ""
+msgstr "Chroot'un resources.list girdileri güncelleniyor..."
 
 #: python/libertine/ChrootContainer.py:133 python/libertine/LxcContainer.py:349
 msgid "Adding i386 multiarch support..."
-msgstr ""
+msgstr "i386 çoklu mimari desteği ekleniyor..."
 
 #: python/libertine/ChrootContainer.py:136 python/libertine/LxcContainer.py:352
 msgid "Updating the contents of the container after creation..."
-msgstr ""
+msgstr "Oluşturulduktan sonra konteynerin içeriği güncelleniyor..."
 
 #: python/libertine/ChrootContainer.py:141 python/libertine/LxcContainer.py:357
 #: python/libertine/LxdContainer.py:446
 #, python-brace-format
 msgid "Failure installing '{package_name}' during container creation"
-msgstr ""
+msgstr "Konteyner oluşturma sırasında '{package_name}' kurulumunda hata oluştu"
 
 #: python/libertine/ChrootContainer.py:178
 msgid "executable bwrap not found"
-msgstr ""
+msgstr "çalıştırılabilir bwrap bulunamadı"
 
 #: python/libertine/ContainerControlClient.py:41
 msgid "Libraries required by the the \"libertine\" service are not installed."
-msgstr ""
+msgstr "\"Libertine\" servisinin ihtiyaç duyduğu kütüphaneler kurulu değil."
 
 #: python/libertine/ContainerControlClient.py:43
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Exception raised while discovering D-Bus service: {error}"
-msgstr ""
+msgstr "D-Bus hizmeti keşfedilirken exception oluştu: {hata}"
 
 #: python/libertine/ContainersConfig.py:252
 #, python-brace-format
 msgid "Container id '{container_id}' does not exist."
-msgstr ""
+msgstr "Konteyner kimliği '{container_id}' mevcut değil."
 
 #: python/libertine/ContainersConfig.py:257
 msgid "No default container available."
-msgstr ""
+msgstr "Varsayılan konteyner bulunamadı."
 
 #: python/libertine/ContainersConfig.py:301
 msgid "Unable to delete container. No containers defined."
-msgstr ""
+msgstr "Konteyner silinemiyor. Tanımlanmış konteyner yok."
 
 #: python/libertine/HostInfo.py:76
 msgid "Failed to determine the local architecture."
-msgstr ""
+msgstr "Yerel mimari belirlenemedi."
 
 #: python/libertine/launcher/config.py:128
 msgid "Launch an application natively or in a Libertine container"
-msgstr ""
+msgstr "Bir uygulamayı yerel olarak veya bir Libertine konteynerinde başlatın"
 
 #: python/libertine/launcher/config.py:130
 msgid "Container identifier when launching containerized apps"
-msgstr ""
+msgstr "Konteynerleştirilmiş uygulamaları başlatırken konteyner tanımlayıcısı"
 
 #: python/libertine/launcher/config.py:135
 msgid "Set an environment variable"
-msgstr ""
+msgstr "Bir ortam değişkeni ayarlayın"
 
 #: python/libertine/launcher/config.py:138
+#, fuzzy
 msgid "exec line"
-msgstr ""
+msgstr "ikili yolu"
 
 #: python/libertine/launcher/config.py:142
+#, fuzzy
 msgid "Must specify an exec line"
-msgstr ""
+msgstr "Bir ikili yolu belirtilmelidir"
 
 #: python/libertine/launcher/session.py:103
 #, python-brace-format
