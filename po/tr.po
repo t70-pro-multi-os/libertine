@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: 2024-08-23 11:07+0000\n"
+"PO-Revision-Date: 2024-08-30 14:09+0000\n"
 "Last-Translator: Jack Torrent <mertgor@masscollabs.xyz>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/lomiri/libertine/"
 "tr/>\n"
@@ -222,38 +222,38 @@ msgid "Must specify an exec line"
 msgstr "Bir ikili yolu belirtilmelidir"
 
 #: python/libertine/launcher/session.py:103
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "close detected on {socket}"
-msgstr ""
+msgstr "{socket}'de kapanma süreci algılandı"
 
 #: python/libertine/launcher/session.py:172
 #, python-brace-format
 msgid "launching {launch_task}"
-msgstr ""
+msgstr "{launch_task} başlatılıyor"
 
 #: python/libertine/launcher/session.py:332
 msgid "SIGCHLD received"
-msgstr ""
+msgstr "SIGCHLD alındı"
 
 #: python/libertine/launcher/session.py:334
 msgid "launched program exited"
-msgstr ""
+msgstr "başlatılan programdan çıkıldı"
 
 #: python/libertine/launcher/session.py:336
 msgid "SIGINT received"
-msgstr ""
+msgstr "SIGINT alındı"
 
 #: python/libertine/launcher/session.py:337
 msgid "keyboard interrupt"
-msgstr ""
+msgstr "klavye kesintisi"
 
 #: python/libertine/launcher/session.py:339
 msgid "SIGTERM received"
-msgstr ""
+msgstr "SIGTERM alındı"
 
 #: python/libertine/launcher/session.py:340
 msgid "terminate"
-msgstr ""
+msgstr "sonlandırmak"
 
 #: python/libertine/launcher/session.py:342
 #, python-brace-format
