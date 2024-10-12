@@ -8,171 +8,178 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2024-10-12 15:31+0000\n"
+"Last-Translator: ikozyris <ioannis.kozyris@outlook.com>\n"
+"Language-Team: Greek <https://hosted.weblate.org/projects/lomiri/libertine/"
+"el/>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.8-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
-msgstr ""
+msgstr "Διαχειριστής Libertine"
 
 #: data/libertine-manager-app.desktop.in:5
 #: data/libertine-manager-app.desktop.in:11
 msgid "X11 Application Sandbox"
-msgstr ""
+msgstr "Sandbox εφαρμογών X11"
 
 #: common/ContainerManager.cpp:26
 msgid "%1 failed to start"
-msgstr ""
+msgstr "%1 απέτυχε να ξεκινήσει"
 
 #: common/ContainerManager.cpp:27
+#, fuzzy
 msgid "Installation of packages failed"
-msgstr ""
+msgstr "Εγκατάσταση πακέτων απέτυχε"
 
 #: common/ContainerManager.cpp:28
 msgid "Removal of packages failed"
-msgstr ""
+msgstr "Η αφαίρεση των πακέτων απέτυχε"
 
 #: common/ContainerManager.cpp:29
 msgid "Searching for query %1 failed"
-msgstr ""
+msgstr "Αναζήτηση για το ερώτημα %1 απέτυχε"
 
 #: common/ContainerManager.cpp:30
 msgid "Updating container %1 failed"
-msgstr ""
+msgstr "Ενημέρωση container %1 απέτυχε"
 
 #: common/ContainerManager.cpp:31
 msgid "Creating container %1 failed"
-msgstr ""
+msgstr "Δημιουργία container %1 απέτυχε"
 
 #: common/ContainerManager.cpp:32
 msgid "Destroying container %1 failed"
-msgstr ""
+msgstr "Καταστροφή container %1 απέτυχε"
 
 #: common/ContainerManager.cpp:33
 msgid "Running command %1 failed"
-msgstr ""
+msgstr "Εκτέλεση εντολής %1 απέτυχε"
 
 #: common/ContainerManager.cpp:34
 msgid "Attempt to configure container %1 failed"
-msgstr ""
+msgstr "Προσπάθεια ρύθμισης container %1 απέτυχε"
 
 #: common/ContainerManager.cpp:35
 msgid "Attempt to set container as default failed"
-msgstr ""
+msgstr "Προσπάθεια ορισμού container ως προεπιλογή απέτυχε"
 
 #: common/ContainerManager.cpp:36
 msgid "An error occurred"
-msgstr ""
+msgstr "Έγινε σφάλμα"
 
 #: common/ContainersConfig.cpp:25
 msgid "new"
-msgstr ""
+msgstr "νέο"
 
 #: common/ContainersConfig.cpp:26 qml/common/ContainerEditView.qml:241
 #: qml/common/ContainersList.qml:67 qml/common/ExtraArchivesView.qml:68
 msgid "installing"
-msgstr ""
+msgstr "γίνεται εγκατάσταση"
 
 #: common/ContainersConfig.cpp:27
 msgid "installed"
-msgstr ""
+msgstr "εγκαταστάθηκε"
 
 #: common/ContainersConfig.cpp:28 qml/common/ContainersList.qml:69
 msgid "installing packages"
-msgstr ""
+msgstr "εγκατάσταση πακέτων"
 
 #: common/ContainersConfig.cpp:29 qml/common/ContainersList.qml:70
 msgid "removing packages"
-msgstr ""
+msgstr "αφαίρεση πακέτων"
 
 #: common/ContainersConfig.cpp:30
 msgid "starting"
-msgstr ""
+msgstr "έναρξη"
 
 #: common/ContainersConfig.cpp:31
 msgid "running"
-msgstr ""
+msgstr "τρέχει"
 
 #: common/ContainersConfig.cpp:32
 msgid "stopping"
-msgstr ""
+msgstr "σταματά"
 
 #: common/ContainersConfig.cpp:33
 msgid "stopped"
-msgstr ""
+msgstr "σταμάτησε"
 
 #: common/ContainersConfig.cpp:34
 msgid "freezing"
-msgstr ""
+msgstr "καταψύχεται"
 
 #: common/ContainersConfig.cpp:35
 msgid "frozen"
-msgstr ""
+msgstr "κατεψυγμένο"
 
 #: common/ContainersConfig.cpp:36 qml/common/ContainersList.qml:107
 #: qml/common/ManageContainer.qml:193
 msgid "ready"
-msgstr ""
+msgstr "έτοιμο"
 
 #: common/ContainersConfig.cpp:37 qml/common/ContainersList.qml:71
 #: qml/common/ContainersList.qml:108 qml/common/ManageContainer.qml:131
 #: qml/common/ManageContainer.qml:189
 msgid "updating"
-msgstr ""
+msgstr "ενημερώνεται"
 
 #: common/ContainersConfig.cpp:38 qml/common/ContainerEditView.qml:242
 #: qml/common/ContainersList.qml:68 qml/common/ExtraArchivesView.qml:69
 msgid "removing"
-msgstr ""
+msgstr "αφαιρείται"
 
 #: common/ContainersConfig.cpp:39 qml/common/ContainerInfoView.qml:159
 #: qml/common/PackageInfoView.qml:102
 msgid "removed"
-msgstr ""
+msgstr "αφαιρέθηκε"
 
 #: common/ContainersConfig.cpp:40
 msgid "unknown"
-msgstr ""
+msgstr "άγνωστο"
 
 #: python/libertine/ChrootContainer.py:93 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
 msgid "Failed to create container"
-msgstr ""
+msgstr "Αποτυχία δημιουργίας container"
 
 #: python/libertine/ChrootContainer.py:98
 msgid "Fixing chroot symlinks..."
-msgstr ""
+msgstr "Διόρθωση συμβολικών δεσμών chroot..."
 
 #: python/libertine/ChrootContainer.py:121
 msgid "Updating chroot's sources.list entries..."
-msgstr ""
+msgstr "Ενημερώνονται οι εγγραφές sources.list του chroot..."
 
 #: python/libertine/ChrootContainer.py:133 python/libertine/LxcContainer.py:349
 msgid "Adding i386 multiarch support..."
-msgstr ""
+msgstr "Προσθήκη υποστήριξης i386 multiarch..."
 
 #: python/libertine/ChrootContainer.py:136 python/libertine/LxcContainer.py:352
 msgid "Updating the contents of the container after creation..."
-msgstr ""
+msgstr "Αναβάθμιση των περιεχομένων του container μετά τη δημιουργία..."
 
 #: python/libertine/ChrootContainer.py:141 python/libertine/LxcContainer.py:357
 #: python/libertine/LxdContainer.py:446
 #, python-brace-format
 msgid "Failure installing '{package_name}' during container creation"
 msgstr ""
+"Αποτυχία εγκατάστασης του «{package_name}» κατά τη δημιουργία του container"
 
 #: python/libertine/ChrootContainer.py:178
 msgid "executable bwrap not found"
-msgstr ""
+msgstr "δεν βρέθηκε το εκτελέσιμο bwrap"
 
 #: python/libertine/ContainerControlClient.py:41
 msgid "Libraries required by the the \"libertine\" service are not installed."
 msgstr ""
+"Οι βιβλιοθήκες που απαιτούνται από την υπηρεσία \"libertine\" δεν είναι "
+"εγκατεστημένες."
 
 #: python/libertine/ContainerControlClient.py:43
 #, python-brace-format
