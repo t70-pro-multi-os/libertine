@@ -52,7 +52,7 @@ class TestLibertineCLI(TestCase):
         if os.path.exists(self.get_container_config_file()):
             shutil.rmtree(self.get_container_config_path())
 
-        cli_cmd = self.cmake_source_dir + '/tools/libertine-container-manager create -i test -n Test -t mock'
+        cli_cmd = self.cmake_binary_dir + '/tools/libertine-container-manager create -i test -n Test -t mock'
         args = shlex.split(cli_cmd)
 
         subprocess.Popen(args).wait()
@@ -67,7 +67,7 @@ class TestLibertineCLI(TestCase):
 
     def test_02_create_second_container(self):
         os.environ['XDG_DATA_HOME'] = self.get_container_config_path()
-        cli_cmd = self.cmake_source_dir + '/tools/libertine-container-manager create -i test2 -n Test2 -t mock'
+        cli_cmd = self.cmake_binary_dir + '/tools/libertine-container-manager create -i test2 -n Test2 -t mock'
         args = shlex.split(cli_cmd)
 
         subprocess.Popen(args).wait()
@@ -82,7 +82,7 @@ class TestLibertineCLI(TestCase):
 
     def test_03_create_existing_container(self):
         os.environ['XDG_DATA_HOME'] = self.get_container_config_path()
-        cli_cmd = self.cmake_source_dir + '/tools/libertine-container-manager create -i test -n Test -t mock'
+        cli_cmd = self.cmake_binary_dir + '/tools/libertine-container-manager create -i test -n Test -t mock'
         args = shlex.split(cli_cmd)
 
         p = subprocess.Popen(args)
@@ -94,7 +94,7 @@ class TestLibertineCLI(TestCase):
     def test_04_add_package_to_initial_container(self):
         os.environ['XDG_DATA_HOME'] = self.get_container_config_path()
 
-        cli_cmd = self.cmake_source_dir + '/tools/libertine-container-manager install-package -i test -p firefox'
+        cli_cmd = self.cmake_binary_dir + '/tools/libertine-container-manager install-package -i test -p firefox'
         args = shlex.split(cli_cmd)
 
         subprocess.Popen(args).wait()
@@ -108,7 +108,7 @@ class TestLibertineCLI(TestCase):
     def test_05_add_second_package_to_initial_container(self):
         os.environ['XDG_DATA_HOME'] = self.get_container_config_path()
 
-        cli_cmd = self.cmake_source_dir + '/tools/libertine-container-manager install-package -i test -p libreoffice'
+        cli_cmd = self.cmake_binary_dir + '/tools/libertine-container-manager install-package -i test -p libreoffice'
         args = shlex.split(cli_cmd)
 
         subprocess.Popen(args).wait()
@@ -122,7 +122,7 @@ class TestLibertineCLI(TestCase):
     def test_06_add_package_to_second_container(self):
         os.environ['XDG_DATA_HOME'] = self.get_container_config_path()
 
-        cli_cmd = self.cmake_source_dir + '/tools/libertine-container-manager install-package -i test2 -p gedit'
+        cli_cmd = self.cmake_binary_dir + '/tools/libertine-container-manager install-package -i test2 -p gedit'
         args = shlex.split(cli_cmd)
 
         subprocess.Popen(args).wait()
@@ -136,7 +136,7 @@ class TestLibertineCLI(TestCase):
     def test_07_add_existing_package_to_initial_container(self):
         os.environ['XDG_DATA_HOME'] = self.get_container_config_path()
 
-        cli_cmd = self.cmake_source_dir + '/tools/libertine-container-manager install-package -i test -p firefox'
+        cli_cmd = self.cmake_binary_dir + '/tools/libertine-container-manager install-package -i test -p firefox'
         args = shlex.split(cli_cmd)
 
         p = subprocess.Popen(args)
@@ -148,7 +148,7 @@ class TestLibertineCLI(TestCase):
     def test_08_remove_package_from_second_container(self):
         os.environ['XDG_DATA_HOME'] = self.get_container_config_path()
 
-        cli_cmd = self.cmake_source_dir + '/tools/libertine-container-manager remove-package -i test2 -p gedit'
+        cli_cmd = self.cmake_binary_dir + '/tools/libertine-container-manager remove-package -i test2 -p gedit'
         args = shlex.split(cli_cmd)
 
         subprocess.Popen(args).wait()
@@ -161,7 +161,7 @@ class TestLibertineCLI(TestCase):
     def test_09_remove_package_from_initial_container(self):
         os.environ['XDG_DATA_HOME'] = self.get_container_config_path()
 
-        cli_cmd = self.cmake_source_dir + '/tools/libertine-container-manager remove-package -i test -p firefox'
+        cli_cmd = self.cmake_binary_dir + '/tools/libertine-container-manager remove-package -i test -p firefox'
         args = shlex.split(cli_cmd)
 
         subprocess.Popen(args).wait()
@@ -175,7 +175,7 @@ class TestLibertineCLI(TestCase):
     def test_10_remove_initial_container(self):
         os.environ['XDG_DATA_HOME'] = self.get_container_config_path()
 
-        cli_cmd = self.cmake_source_dir + '/tools/libertine-container-manager destroy -i test'
+        cli_cmd = self.cmake_binary_dir + '/tools/libertine-container-manager destroy -i test'
         args = shlex.split(cli_cmd)
 
         subprocess.Popen(args).wait()
@@ -190,7 +190,7 @@ class TestLibertineCLI(TestCase):
     def test_11_remove_last_container(self):
         os.environ['XDG_DATA_HOME'] = self.get_container_config_path()
 
-        cli_cmd = self.cmake_source_dir + '/tools/libertine-container-manager destroy -i test2'
+        cli_cmd = self.cmake_binary_dir + '/tools/libertine-container-manager destroy -i test2'
         args = shlex.split(cli_cmd)
 
         subprocess.Popen(args).wait()
