@@ -31,7 +31,7 @@ def get_logger():
     logger = logging.getLogger('__libertine_logger__')
 
     # If someone else sets a handler before this, we wont run this!
-    if not logger.hasHandlers():
+    if len(logger.handlers) == 0:
         stream_handler = logging.StreamHandler()
         formatter = logging.Formatter('%(filename)s:'
                                       '%(lineno)d: '
