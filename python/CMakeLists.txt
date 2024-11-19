@@ -3,4 +3,5 @@ configure_file(libertine/utils.py.in ${CMAKE_CURRENT_SOURCE_DIR}/libertine/utils
 find_package(Python3 REQUIRED)
 
 install(DIRECTORY libertine
-        DESTINATION ${Python3_SITELIB})
+        DESTINATION ${Python3_SITELIB}
+        FILES_MATCHING PATTERN "*.py")
