@@ -27,7 +27,8 @@ Build-Depends: cmake,
                python3-pytest,
                python3-testtools,
                python3-xdg,
-               qtdeclarative5-dev
+               qtdeclarative5-dev,
+               systemd-dev,
 Standards-Version: 3.9.8
 Homepage: https://launchpad.net/libertine
 
