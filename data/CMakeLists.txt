@@ -20,6 +20,7 @@ install(FILES libertine-lxc-sudo libertine-lxd-sudo
 # libertined
 install(FILES com.lomiri.libertine.Service.service
         DESTINATION ${CMAKE_INSTALL_DATADIR}/dbus-1/services)
+pkg_check_modules(SYSTEMD REQUIRED systemd)
 pkg_get_variable(SYSTEMD_USER_DIR systemd systemduserunitdir)
 install(FILES libertine.service
         DESTINATION ${SYSTEMD_USER_DIR}/)
