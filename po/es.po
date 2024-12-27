@@ -423,8 +423,8 @@ msgstr ""
 #, python-brace-format
 msgid "Creating container '{container_id}' failed with code '{error_code}'"
 msgstr ""
-"La creación del contenedor \"{container_id}\" ha fallado con el código \""
-"{error_code}\""
+"La creación del contenedor \"{container_id}\" ha fallado con el código "
+"\"{error_code}\""
 
 #: python/libertine/LxdContainer.py:437
 #, python-brace-format

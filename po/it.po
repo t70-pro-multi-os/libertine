@@ -475,8 +475,8 @@ msgstr "L'utilizzo di AptCache non è ancora supportato in ambiente snap"
 #, python-brace-format
 msgid "Exception caught while setting session dbus address: {error}"
 msgstr ""
-"Eccezione rilevata durante l'impostazione dell'indirizzo dbus della sessione:"
-" {error}"
+"Eccezione rilevata durante l'impostazione dell'indirizzo dbus della "
+"sessione: {error}"
 
 #: qml/common/AddExtraArchiveView.qml:27
 msgid "Add Archive"

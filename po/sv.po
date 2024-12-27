@@ -408,7 +408,8 @@ msgstr "Container finns redan"
 #: python/libertine/LxdContainer.py:407
 #, python-brace-format
 msgid "Creating container '{container_id}' with distro '{container_distro}'"
-msgstr "Skapar container '{container_id}' med distribution '{container_distro}'"
+msgstr ""
+"Skapar container '{container_id}' med distribution '{container_distro}'"
 
 #: python/libertine/LxdContainer.py:413
 #, python-brace-format
@@ -873,8 +874,8 @@ msgid ""
 "Backend for container '{id}' not installed. Install 'python3-libertine-"
 "{type}' and try again."
 msgstr ""
-"Backend för container '{id}' inte installerad. Installera "
-"'python3-libertine-{type}' och försök igen."
+"Backend för container '{id}' inte installerad. Installera 'python3-libertine-"
+"{type}' och försök igen."
 
 #: tools/libertine-container-manager.in:62
 #, python-brace-format
@@ -892,8 +893,8 @@ msgid ""
 "Container id '{container_id}' invalid. ID must be of form ([a-z0-9][a-"
 "z0-9+.-]+)."
 msgstr ""
-"Container id '{container_id}' ogiltigt. ID måste vara av form "
-"([a-z0-9][a-z0-9+.-]+)."
+"Container id '{container_id}' ogiltigt. ID måste vara av form ([a-z0-9][a-"
+"z0-9+.-]+)."
 
 #: tools/libertine-container-manager.in:78
 #, python-brace-format
@@ -912,8 +913,8 @@ msgid ""
 "option."
 msgstr ""
 "Containerdistributionen måste matcha värddistributionen för chrootbaserade "
-"containers. Använd antingen '{host_distro}' eller utelämna alternativet -d/"
-"--distro."
+"containers. Använd antingen '{host_distro}' eller utelämna alternativet -d/--"
+"distro."
 
 #: tools/libertine-container-manager.in:126
 #, python-brace-format

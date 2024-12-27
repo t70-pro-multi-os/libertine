@@ -683,8 +683,8 @@ msgstr "Container-Anwendungen"
 #: qml/common/ContainersList.qml:131
 msgid "Welcome to Libertine - the X11 Sandbox Application Manager."
 msgstr ""
-"Willkommen bei Libertine - der Verwaltungsapplikation für geschützte "
-"X11-Umgebungen."
+"Willkommen bei Libertine - der Verwaltungsapplikation für geschützte X11-"
+"Umgebungen."
 
 #: qml/common/ContainersList.qml:139
 msgid ""

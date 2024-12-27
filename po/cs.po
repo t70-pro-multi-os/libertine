@@ -1336,7 +1336,8 @@ msgstr "Předpokládat ano u všech výzev"
 
 #: tools/libertine-shell.in:72
 msgid "Identity file not found at '{}'. Leave blank for default."
-msgstr "Soubor s identitou nebyl v „{}“ nelezen. Jako výchozí ponechte prázdné."
+msgstr ""
+"Soubor s identitou nebyl v „{}“ nelezen. Jako výchozí ponechte prázdné."
 
 #: tools/libertine-shell.in:78
 msgid "Corresponding public key not found for '{}'."
@@ -1398,7 +1399,8 @@ msgstr ""
 
 #: tools/libertine-shell.in:208
 msgid "openssh-server not detected in container '{}'. Install now? [Yn]"
-msgstr "v kontejneru „{}“ nebyl zjištěn openssh-server. Nainstalovat nyní? [Yn]"
+msgstr ""
+"v kontejneru „{}“ nebyl zjištěn openssh-server. Nainstalovat nyní? [Yn]"
 
 #: tools/libertine-shell.in:214
 msgid "Failed to install openssh-server"
