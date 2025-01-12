@@ -8,456 +8,467 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2025-01-13 20:00+0000\n"
+"Last-Translator: தமிழ்நேரம் <anishprabu.t@gmail.com>\n"
+"Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/libertine/"
+"ta/>\n"
 "Language: ta\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.10-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
-msgstr ""
+msgstr "லிபர்டைன் மேலாளர்"
 
 #: data/libertine-manager-app.desktop.in:5
 #: data/libertine-manager-app.desktop.in:11
 msgid "X11 Application Sandbox"
-msgstr ""
+msgstr "X11 பயன்பாட்டு சாண்ட்பாக்ச்"
 
 #: common/ContainerManager.cpp:26
 msgid "%1 failed to start"
-msgstr ""
+msgstr "%1 தொடங்கத் தவறிவிட்டது"
 
 #: common/ContainerManager.cpp:27
 msgid "Installation of packages failed"
-msgstr ""
+msgstr "தொகுப்புகளின் நிறுவல் தோல்வியடைந்தது"
 
 #: common/ContainerManager.cpp:28
 msgid "Removal of packages failed"
-msgstr ""
+msgstr "தொகுப்புகளை அகற்றுவது தோல்வியடைந்தது"
 
 #: common/ContainerManager.cpp:29
 msgid "Searching for query %1 failed"
-msgstr ""
+msgstr "வினவலைத் தேடுவது %1 தோல்வியுற்றது"
 
 #: common/ContainerManager.cpp:30
 msgid "Updating container %1 failed"
-msgstr ""
+msgstr "கொள்கலன் %1 புதுப்பித்தல் தோல்வியுற்றது"
 
 #: common/ContainerManager.cpp:31
 msgid "Creating container %1 failed"
-msgstr ""
+msgstr "கொள்கலனை உருவாக்குதல் %1 தோல்வியுற்றது"
 
 #: common/ContainerManager.cpp:32
 msgid "Destroying container %1 failed"
-msgstr ""
+msgstr "கொள்கலன் %1 ஐ அழிப்பது தோல்வியடைந்தது"
 
 #: common/ContainerManager.cpp:33
 msgid "Running command %1 failed"
-msgstr ""
+msgstr "இயக்கும் கட்டளை %1 தோல்வியடைந்தது"
 
 #: common/ContainerManager.cpp:34
 msgid "Attempt to configure container %1 failed"
-msgstr ""
+msgstr "கொள்கலன் %1 கட்டமைக்க முயற்சி தோல்வியடைந்தது"
 
 #: common/ContainerManager.cpp:35
 msgid "Attempt to set container as default failed"
-msgstr ""
+msgstr "இயல்புநிலை தோல்வியுற்றதால் கொள்கலனை அமைக்க முயற்சி"
 
 #: common/ContainerManager.cpp:36
 msgid "An error occurred"
-msgstr ""
+msgstr "பிழை ஏற்பட்டது"
 
 #: common/ContainersConfig.cpp:25
 msgid "new"
-msgstr ""
+msgstr "புதிய"
 
 #: common/ContainersConfig.cpp:26 qml/common/ContainerEditView.qml:241
 #: qml/common/ContainersList.qml:67 qml/common/ExtraArchivesView.qml:68
 msgid "installing"
-msgstr ""
+msgstr "நிறுவுதல்"
 
 #: common/ContainersConfig.cpp:27
 msgid "installed"
-msgstr ""
+msgstr "நிறுவப்பட்டது"
 
 #: common/ContainersConfig.cpp:28 qml/common/ContainersList.qml:69
 msgid "installing packages"
-msgstr ""
+msgstr "தொகுப்புகளை நிறுவுதல்"
 
 #: common/ContainersConfig.cpp:29 qml/common/ContainersList.qml:70
 msgid "removing packages"
-msgstr ""
+msgstr "தொகுப்புகளை நீக்குதல்"
 
 #: common/ContainersConfig.cpp:30
 msgid "starting"
-msgstr ""
+msgstr "தொடங்குகிறது"
 
 #: common/ContainersConfig.cpp:31
 msgid "running"
-msgstr ""
+msgstr "இயங்கும்"
 
 #: common/ContainersConfig.cpp:32
 msgid "stopping"
-msgstr ""
+msgstr "நிறுத்துதல்"
 
 #: common/ContainersConfig.cpp:33
 msgid "stopped"
-msgstr ""
+msgstr "நிறுத்தப்பட்டது"
 
 #: common/ContainersConfig.cpp:34
 msgid "freezing"
-msgstr ""
+msgstr "உறைபனி"
 
 #: common/ContainersConfig.cpp:35
 msgid "frozen"
-msgstr ""
+msgstr "உறைந்த"
 
 #: common/ContainersConfig.cpp:36 qml/common/ContainersList.qml:107
 #: qml/common/ManageContainer.qml:193
 msgid "ready"
-msgstr ""
+msgstr "ஆயத்தம்"
 
 #: common/ContainersConfig.cpp:37 qml/common/ContainersList.qml:71
 #: qml/common/ContainersList.qml:108 qml/common/ManageContainer.qml:131
 #: qml/common/ManageContainer.qml:189
 msgid "updating"
-msgstr ""
+msgstr "புதுப்பித்தல்"
 
 #: common/ContainersConfig.cpp:38 qml/common/ContainerEditView.qml:242
 #: qml/common/ContainersList.qml:68 qml/common/ExtraArchivesView.qml:69
 msgid "removing"
-msgstr ""
+msgstr "நீக்குதல்"
 
 #: common/ContainersConfig.cpp:39 qml/common/ContainerInfoView.qml:159
 #: qml/common/PackageInfoView.qml:102
 msgid "removed"
-msgstr ""
+msgstr "அகற்றப்பட்டது"
 
 #: common/ContainersConfig.cpp:40
 msgid "unknown"
-msgstr ""
+msgstr "தெரியவில்லை"
 
 #: python/libertine/ChrootContainer.py:93 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
 msgid "Failed to create container"
-msgstr ""
+msgstr "கொள்கலனை உருவாக்குவதில் தோல்வி"
 
 #: python/libertine/ChrootContainer.py:98
 msgid "Fixing chroot symlinks..."
-msgstr ""
+msgstr "க்ரூட் சிம்லிங்க்களை சரிசெய்தல் ..."
 
 #: python/libertine/ChrootContainer.py:121
 msgid "Updating chroot's sources.list entries..."
-msgstr ""
+msgstr "Chroot இன் ஆதாரங்களை புதுப்பித்தல். பட்டியல் உள்ளீடுகள் ..."
 
 #: python/libertine/ChrootContainer.py:133 python/libertine/LxcContainer.py:349
 msgid "Adding i386 multiarch support..."
-msgstr ""
+msgstr "I386 மல்டிய்ச் ஆதரவைச் சேர்ப்பது ..."
 
 #: python/libertine/ChrootContainer.py:136 python/libertine/LxcContainer.py:352
 msgid "Updating the contents of the container after creation..."
-msgstr ""
+msgstr "படைப்புக்குப் பிறகு கொள்கலனின் உள்ளடக்கங்களைப் புதுப்பித்தல் ..."
 
 #: python/libertine/ChrootContainer.py:141 python/libertine/LxcContainer.py:357
 #: python/libertine/LxdContainer.py:446
 #, python-brace-format
 msgid "Failure installing '{package_name}' during container creation"
-msgstr ""
+msgstr "கொள்கலன் உருவாக்கத்தின் போது '{package_name}' நிறுவும் தோல்வி"
 
 #: python/libertine/ChrootContainer.py:178
 msgid "executable bwrap not found"
-msgstr ""
+msgstr "இயங்கக்கூடிய BWRAP கிடைக்கவில்லை"
 
 #: python/libertine/ContainerControlClient.py:41
 msgid "Libraries required by the the \"libertine\" service are not installed."
-msgstr ""
+msgstr "\"லிபர்டைன்\" சேவையால் தேவைப்படும் நூலகங்கள் நிறுவப்படவில்லை."
 
 #: python/libertine/ContainerControlClient.py:43
 #, python-brace-format
 msgid "Exception raised while discovering D-Bus service: {error}"
-msgstr ""
+msgstr "டி-பச் சேவையைக் கண்டறியும் போது விதிவிலக்கு எழுப்பப்பட்டது: {error}"
 
 #: python/libertine/ContainersConfig.py:252
 #, python-brace-format
 msgid "Container id '{container_id}' does not exist."
-msgstr ""
+msgstr "கொள்கலன் ஐடி '{container_id}' இல்லை."
 
 #: python/libertine/ContainersConfig.py:257
 msgid "No default container available."
-msgstr ""
+msgstr "இயல்புநிலை கொள்கலன் எதுவும் கிடைக்கவில்லை."
 
 #: python/libertine/ContainersConfig.py:301
 msgid "Unable to delete container. No containers defined."
-msgstr ""
+msgstr "கொள்கலனை நீக்க முடியவில்லை. கொள்கலன்கள் வரையறுக்கப்படவில்லை."
 
 #: python/libertine/HostInfo.py:76
 msgid "Failed to determine the local architecture."
-msgstr ""
+msgstr "உள்ளக கட்டிடக்கலை தீர்மானிக்கத் தவறிவிட்டது."
 
 #: python/libertine/launcher/config.py:128
 msgid "Launch an application natively or in a Libertine container"
-msgstr ""
+msgstr "ஒரு பயன்பாட்டை சொந்தமாக அல்லது லிபர்டைன் கொள்கலனில் தொடங்கவும்"
 
 #: python/libertine/launcher/config.py:130
 msgid "Container identifier when launching containerized apps"
-msgstr ""
+msgstr "கொள்கலன் அடையாளங்காட்டி கொள்கலன் பயன்பாடுகளைத் தொடங்கும்போது"
 
 #: python/libertine/launcher/config.py:135
 msgid "Set an environment variable"
-msgstr ""
+msgstr "சுற்றுச்சூழல் மாறியை அமைக்கவும்"
 
 #: python/libertine/launcher/config.py:138
 msgid "exec line"
-msgstr ""
+msgstr "Exec வரி"
 
 #: python/libertine/launcher/config.py:142
 msgid "Must specify an exec line"
-msgstr ""
+msgstr "ஒரு EXEC வரியைக் குறிப்பிட வேண்டும்"
 
 #: python/libertine/launcher/session.py:103
 #, python-brace-format
 msgid "close detected on {socket}"
-msgstr ""
+msgstr "{சாக்கெட் at இல் கண்டறியப்பட்டது"
 
 #: python/libertine/launcher/session.py:172
 #, python-brace-format
 msgid "launching {launch_task}"
-msgstr ""
+msgstr "தொடங்குகிறது {launch_task}"
 
 #: python/libertine/launcher/session.py:332
 msgid "SIGCHLD received"
-msgstr ""
+msgstr "Sigchld பெற்றது"
 
 #: python/libertine/launcher/session.py:334
 msgid "launched program exited"
-msgstr ""
+msgstr "தொடங்கப்பட்ட நிரல் வெளியேறியது"
 
 #: python/libertine/launcher/session.py:336
 msgid "SIGINT received"
-msgstr ""
+msgstr "SIGINT பெறப்பட்டது"
 
 #: python/libertine/launcher/session.py:337
 msgid "keyboard interrupt"
-msgstr ""
+msgstr "விசைப்பலகை குறுக்கீடு"
 
 #: python/libertine/launcher/session.py:339
 msgid "SIGTERM received"
-msgstr ""
+msgstr "பார்வைகள் பெறப்பட்டன"
 
 #: python/libertine/launcher/session.py:340
 msgid "terminate"
-msgstr ""
+msgstr "நிறுத்தவும்"
 
 #: python/libertine/launcher/session.py:342
 #, python-brace-format
 msgid "unknown signal {signal} received"
-msgstr ""
+msgstr "அறியப்படாத சமிக்ஞை {signal} பெறப்பட்டது"
 
 #: python/libertine/Libertine.py:242
 #, python-brace-format
 msgid "File '{package_name}' does not exist."
-msgstr ""
+msgstr "'{package_name}' கோப்பு இல்லை."
 
 #: python/libertine/Libertine.py:383 python/libertine/LxcContainer.py:95
 msgid "Container failed to start."
-msgstr ""
+msgstr "கொள்கலன் தொடங்கத் தவறிவிட்டது."
 
 #: python/libertine/Libertine.py:418
 #, python-brace-format
 msgid "Unsupported container type '{container_type}'"
-msgstr ""
+msgstr "ஆதரிக்கப்படாத கொள்கலன் வகை '{container_type}'"
 
 #: python/libertine/LxcContainer.py:74
 #, python-brace-format
 msgid "Could not open LXC log file: {logfile}"
-msgstr ""
+msgstr "LXC பதிவு கோப்பைத் திறக்க முடியவில்லை: {logfile}"
 
 #: python/libertine/LxcContainer.py:99
 msgid "Container failed to unfreeze."
-msgstr ""
+msgstr "கொள்கலன் முடக்குவதில் தோல்வியுற்றது."
 
 #: python/libertine/LxcContainer.py:103
 msgid "Container failed to enter the RUNNING state."
-msgstr ""
+msgstr "இயங்கும் நிலைக்குள் நுழைய கொள்கலன் தவறிவிட்டது."
 
 #: python/libertine/LxcContainer.py:116
 msgid "Container failed to enter the FROZEN state."
-msgstr ""
+msgstr "உறைந்த நிலைக்குள் நுழைய கொள்கலன் தவறிவிட்டது."
 
 #: python/libertine/LxcContainer.py:121
 msgid "Container failed to enter the STOPPED state."
-msgstr ""
+msgstr "நிறுத்தப்பட்ட நிலைக்குள் நுழைய கொள்கலன் தவறிவிட்டது."
 
 #: python/libertine/LxcContainer.py:243 python/libertine/LxdContainer.py:562
 #, python-brace-format
 msgid "Container '{container_id}' is not frozen. Cannot restart."
 msgstr ""
+"கொள்கலன் '{container_id}' உறைந்திருக்கவில்லை. மறுதொடக்கம் செய்ய முடியாது."
 
 #: python/libertine/LxcContainer.py:269 python/libertine/LxdContainer.py:485
 msgid ""
 "Canceling destruction due to running container. Use --force to override."
 msgstr ""
+"இயங்கும் கொள்கலன் காரணமாக அழிவை ரத்து செய்தல். பயன்படுத்த -மேலெழுத -சக்தி."
 
 #: python/libertine/LxcContainer.py:273
 msgid "Failed to force container to stop. Canceling destruction."
-msgstr ""
+msgstr "கொள்கலனை நிறுத்த கட்டாயப்படுத்துவதில் தோல்வி. அழிவை ரத்து செய்தல்."
 
 #: python/libertine/LxcContainer.py:325
 msgid "starting container ..."
-msgstr ""
+msgstr "தொடக்க கொள்கலன் ..."
 
 #: python/libertine/LxcContainer.py:363
 msgid "stopping container ..."
-msgstr ""
+msgstr "கொள்கலன் நிறுத்துதல் ..."
 
 #: python/libertine/LxdContainer.py:65
 msgid ""
 "Snapped libertine detected, you may need to run `sudo lxd init` manually."
 msgstr ""
+"குறைக்கப்பட்ட லிபர்டைன் கண்டறியப்பட்டது, நீங்கள் `sudo lxd init` கைமுறையாக இயக்க "
+"வேண்டியிருக்கும்."
 
 #: python/libertine/LxdContainer.py:95
 msgid "Creating mount update shell script"
-msgstr ""
+msgstr "மவுண்ட் புதுப்பிப்பு செல் ச்கிரிப்டை உருவாக்குதல்"
 
 #: python/libertine/LxdContainer.py:140
 #, python-brace-format
 msgid "Container '{container_id}' failed to start"
-msgstr ""
+msgstr "கொள்கலன் '{container_id}' தொடங்கத் தவறிவிட்டது"
 
 #: python/libertine/LxdContainer.py:159
 #, python-brace-format
 msgid "Container '{container_id}' failed to freeze"
-msgstr ""
+msgstr "கொள்கலன் '{container_id}' உறைய வைக்கத் தவறிவிட்டது"
 
 #: python/libertine/LxdContainer.py:162
 #, python-brace-format
 msgid "Container '{container_id}' failed to stop"
-msgstr ""
+msgstr "கொள்கலன் '{container_id}' நிறுத்தத் தவறிவிட்டது"
 
 #: python/libertine/LxdContainer.py:181
 #, python-brace-format
 msgid "Syncing applications directory: {sync_path}"
-msgstr ""
+msgstr "பயன்பாடுகளை ஒத்திசைத்தல் அடைவு: {sync_path}"
 
 #: python/libertine/LxdContainer.py:197
 #, python-brace-format
 msgid "Syncing file: {container_path}:{host_path}"
-msgstr ""
+msgstr "கோப்பு: {container_path}: {host_path}"
 
 #: python/libertine/LxdContainer.py:233
 msgid "Link mismatch while trying to fix symbolic links."
 msgstr ""
+"குறியீட்டு இணைப்புகளை சரிசெய்ய முயற்சிக்கும்போது பொருந்தாததை இணைக்கவும்."
 
 #: python/libertine/LxdContainer.py:248
 #, python-brace-format
 msgid "Error during symlink copy of {container_path}: {error}"
-msgstr ""
+msgstr "{கொள்கலன்_பாத் of இன் சிம்லிங்க் நகலின் போது பிழை: {container_path}"
 
 #: python/libertine/LxdContainer.py:262
 msgid "Finding local files to remove failed."
-msgstr ""
+msgstr "நீக்க உள்ளக கோப்புகளைக் கண்டறிவது தோல்வியுற்றது."
 
 #: python/libertine/LxdContainer.py:275
 msgid "Checking for missing files failed."
-msgstr ""
+msgstr "காணாமல் போன கோப்புகளைச் சரிபார்ப்பது தோல்வியடைந்தது."
 
 #: python/libertine/LxdContainer.py:282
 #, python-brace-format
 msgid "Error while trying to remove local file {filepath}: {error}"
-msgstr ""
+msgstr "உள்ளக கோப்பை அகற்ற முயற்சிக்கும் போது பிழை {filepath}: {error}"
 
 #: python/libertine/LxdContainer.py:288
 msgid "Looking for local empty directories failed."
-msgstr ""
+msgstr "உள்ளக வெற்று கோப்பகங்களைத் தேடுவது தோல்வியடைந்தது."
 
 #: python/libertine/LxdContainer.py:334
 #, python-brace-format
 msgid "Bind-mount path '{mount_path}' does not exist."
-msgstr ""
+msgstr "பிணைப்பு-மவுண்ட் பாதை '{mount_path}' இல்லை."
 
 #: python/libertine/LxdContainer.py:353
 #, python-brace-format
 msgid "Saving bind mounts for container '{container_id}' raised:"
 msgstr ""
+"கொள்கலனுக்கான பிணைப்பு ஏற்றங்களை சேமித்தல் '{container_id}' உயர்த்தப்பட்டது:"
 
 #: python/libertine/LxdContainer.py:372
 msgid "Updating existing lxd profile."
-msgstr ""
+msgstr "ஏற்கனவே உள்ள LXD சுயவிவரத்தைப் புதுப்பித்தல்."
 
 #: python/libertine/LxdContainer.py:376
 msgid "Saving libertine lxd profile raised:"
-msgstr ""
+msgstr "லிபர்டைன் எல்எக்ச்.டி சுயவிவரத்தை சேமிக்கிறது:"
 
 #: python/libertine/LxdContainer.py:378
 msgid "Creating libertine lxd profile."
-msgstr ""
+msgstr "லிபர்டைன் எல்எக்ச்.டி சுயவிவரத்தை உருவாக்குதல்."
 
 #: python/libertine/LxdContainer.py:402
 msgid "Container already exists"
-msgstr ""
+msgstr "கொள்கலன் ஏற்கனவே உள்ளது"
 
 #: python/libertine/LxdContainer.py:407
 #, python-brace-format
 msgid "Creating container '{container_id}' with distro '{container_distro}'"
 msgstr ""
+"டிச்ட்ரோ '{container_id}' உடன் '{container_distro}' கொள்கலனை உருவாக்குதல்"
 
 #: python/libertine/LxdContainer.py:413
 #, python-brace-format
 msgid "Creating container '{container_id}' failed with code '{error_code}'"
 msgstr ""
+"'{container_id}' குறியீட்டை உருவாக்குதல் '{error_code}' குறியீட்டில் தோல்வியுற்றது"
 
 #: python/libertine/LxdContainer.py:437
 #, python-brace-format
 msgid "Adding i386 multiarch support to container '{container_id}'"
-msgstr ""
+msgstr "'{container_id}' என்ற கொள்கலனுக்கு I386 மல்டியர்ச் ஆதரவைச் சேர்ப்பது"
 
 #: python/libertine/LxdContainer.py:443
 #, python-brace-format
 msgid "Installing package '{package_name}' in container '{container_id}'"
-msgstr ""
+msgstr "கொள்கலனில் '{package_name}' என்ற தொகுப்பை நிறுவுதல் '{container_id}'"
 
 #: python/libertine/LxdContainer.py:468
 msgid "Re-syncing timezones"
-msgstr ""
+msgstr "நேர மண்டலங்களை மீண்டும் ஒத்திசைக்கிறது"
 
 #: python/libertine/LxdContainer.py:481
 #, python-brace-format
 msgid "No such container '{container_id}'"
-msgstr ""
+msgstr "அத்தகைய கொள்கலன் இல்லை '{container_id}'"
 
 #: python/libertine/LxdContainer.py:533
 #, python-brace-format
 msgid "Network unavailable in container '{container_id}'"
-msgstr ""
+msgstr "பிணையம் '{container_id}' கொள்கலனில் கிடைக்கவில்லை"
 
 #: python/libertine/LxdContainer.py:572
 #, python-brace-format
 msgid "Could not get container '{container_id}'"
-msgstr ""
+msgstr "கொள்கலன் '{container_id}' பெற முடியவில்லை"
 
 #: python/libertine/service/container_control_client.py:43
 #, python-brace-format
 msgid "Container app '{application_name}' is not valid."
-msgstr ""
+msgstr "கொள்கலன் பயன்பாடு '{application_name}' செல்லுபடியாகாது."
 
 #: python/libertine/service/container.py:35
 msgid "Using AptCache not currently supported in snap environment"
-msgstr ""
+msgstr "SNAP சூழலில் தற்போது ஆதரிக்கப்படாத APTCACHE ஐப் பயன்படுத்துதல்"
 
 #: python/libertine/utils.py.in:170
 #, python-brace-format
 msgid "Exception caught while setting session dbus address: {error}"
-msgstr ""
+msgstr "அமர்வு dbus முகவரியை அமைக்கும் போது விதிவிலக்கு பிடிபட்டது: {error}"
 
 #: qml/common/AddExtraArchiveView.qml:27
 msgid "Add Archive"
-msgstr ""
+msgstr "காப்பகத்தைச் சேர்க்கவும்"
 
 #: qml/common/AddExtraArchiveView.qml:44
 msgid "New archive identifier, e.g."
-msgstr ""
+msgstr "புதிய காப்பக அடையாளங்காட்டி, எ.கா."
 
 #: qml/common/AddExtraArchiveView.qml:52
 msgid ""
@@ -465,150 +476,156 @@ msgid ""
 "ppa:user/repository\n"
 "deb http(s)://myserver/repo stable repo"
 msgstr ""
+"மல்டிவர்ச்\n"
+" பிபிஏ: பயனர்/களஞ்சியம்\n"
+" deb http (கள்): // myserver/repo stable களஞ்சி"
 
 #: qml/common/AddExtraArchiveView.qml:75
 msgid "(Optional) Public signing-key for archive"
-msgstr ""
+msgstr "(விரும்பினால்) காப்பகத்திற்கான பொது கையொப்பமிடுதல்-விசை"
 
 #: qml/common/AddExtraArchiveView.qml:92
 msgid "Add"
-msgstr ""
+msgstr "கூட்டு"
 
 #: qml/common/ContainerEditView.qml:30
 msgid "%1 - All Apps"
-msgstr ""
+msgstr "%1 - அனைத்து பயன்பாடுகளும்"
 
 #: qml/common/ContainerEditView.qml:49 qml/common/ContainerEditView.qml:133
 msgid "Install new package"
-msgstr ""
+msgstr "புதிய தொகுப்பை நிறுவவும்"
 
 #: qml/common/ContainerEditView.qml:50
 msgid "Enter exact package name or full path to a Debian package file"
 msgstr ""
+"டெபியன் தொகுப்பு கோப்புக்கு சரியான தொகுப்பு பெயர் அல்லது முழு பாதையை உள்ளிடவும்"
 
 #: qml/common/ContainerEditView.qml:60
 msgid "Package name or Debian package path"
-msgstr ""
+msgstr "தொகுப்பு பெயர் அல்லது டெபியன் தொகுப்பு பாதை"
 
 #: qml/common/ContainerEditView.qml:70 qml/common/ContainerEditView.qml:122
 #: qml/common/ContainerEditView.qml:164
 #: qml/common/ContainerOptionsDialog.qml:80
 #: qml/common/SearchPackagesDialog.qml:45
 msgid "Cancel"
-msgstr ""
+msgstr "ரத்துசெய்"
 
 #: qml/common/ContainerEditView.qml:77
 msgid "Install"
-msgstr ""
+msgstr "நிறுவவும்"
 
 #: qml/common/ContainerEditView.qml:87
 msgid ""
 "The %1 package is already installed. Please try a different package name."
 msgstr ""
+"%1 தொகுப்பு ஏற்கனவே நிறுவப்பட்டுள்ளது. வேறு தொகுப்பு பெயரை முயற்சிக்கவும்."
 
 #: qml/common/ContainerEditView.qml:104
 msgid "Container Actions"
-msgstr ""
+msgstr "கொள்கலன் செயல்கள்"
 
 #: qml/common/ContainerEditView.qml:107
 msgid "Manage Container"
-msgstr ""
+msgstr "கொள்கலன் நிர்வகிக்கவும்"
 
 #: qml/common/ContainerEditView.qml:115
 msgid "Container Information"
-msgstr ""
+msgstr "கொள்கலன் செய்தி"
 
 #: qml/common/ContainerEditView.qml:134
 msgid "Choose a package installation method"
-msgstr ""
+msgstr "தொகுப்பு நிறுவல் முறையைத் தேர்வுசெய்க"
 
 #: qml/common/ContainerEditView.qml:138
 msgid "Enter package name or Debian file"
-msgstr ""
+msgstr "தொகுப்பு பெயர் அல்லது டெபியன் கோப்பை உள்ளிடவும்"
 
 #: qml/common/ContainerEditView.qml:147
 msgid "Choose Debian package to install"
-msgstr ""
+msgstr "நிறுவ டெபியன் தொகுப்பைத் தேர்வுசெய்க"
 
 #: qml/common/ContainerEditView.qml:156
 msgid "Search archives for a package"
-msgstr ""
+msgstr "ஒரு தொகுப்புக்கு காப்பகங்களைத் தேடுங்கள்"
 
 #: qml/common/ContainerEditView.qml:254 qml/common/ContainersList.qml:81
 msgid "delete"
-msgstr ""
+msgstr "நீக்கு"
 
 #: qml/common/ContainerEditView.qml:255
 msgid "Remove Package"
-msgstr ""
+msgstr "தொகுப்பை அகற்று"
 
 #: qml/common/ContainerEditView.qml:266 qml/common/ContainersList.qml:96
 msgid "info"
-msgstr ""
+msgstr "தகவல்"
 
 #: qml/common/ContainerEditView.qml:267
 msgid "Package Info"
-msgstr ""
+msgstr "தொகுப்பு செய்தி"
 
 #: qml/common/ContainerEditView.qml:284
 msgid "No packages are installed"
-msgstr ""
+msgstr "தொகுப்புகள் எதுவும் நிறுவப்படவில்லை"
 
 #: qml/common/ContainerInfoView.qml:30
 msgid "Container Info: %1"
-msgstr ""
+msgstr "கொள்கலன் தகவல்: %1"
 
 #: qml/common/ContainerInfoView.qml:58
 msgid "ID"
-msgstr ""
+msgstr "ஐடி"
 
 #: qml/common/ContainerInfoView.qml:66
 msgid "Name"
-msgstr ""
+msgstr "பெயர்"
 
 #: qml/common/ContainerInfoView.qml:74
 msgid "Distribution"
-msgstr ""
+msgstr "பரவல்"
 
 #: qml/common/ContainerInfoView.qml:82
 msgid "Status"
-msgstr ""
+msgstr "நிலை"
 
 #: qml/common/ContainerInfoView.qml:92
 msgid "Hide"
-msgstr ""
+msgstr "மறை"
 
 #: qml/common/ContainerInfoView.qml:92
 msgid "Show"
-msgstr ""
+msgstr "காட்டு"
 
 #: qml/common/ContainerInfoView.qml:93 qml/common/PackageInfoView.qml:74
 msgid "None"
-msgstr ""
+msgstr "எதுவுமில்லை"
 
 #: qml/common/ContainerInfoView.qml:99 qml/common/PackageInfoView.qml:80
 msgid "Operation details"
-msgstr ""
+msgstr "செயல்பாட்டு விவரங்கள்"
 
 #: qml/common/ContainerOptionsDialog.qml:27
 msgid "Container Options"
-msgstr ""
+msgstr "கொள்கலன் விருப்பங்கள்"
 
 #: qml/common/ContainerOptionsDialog.qml:28
 msgid "Configure options for container creation."
-msgstr ""
+msgstr "கொள்கலன் உருவாக்கத்திற்கான விருப்பங்களை உள்ளமைக்கவும்."
 
 #: qml/common/ContainerOptionsDialog.qml:41 qml/common/ManageContainer.qml:71
 msgid "i386 multiarch support"
-msgstr ""
+msgstr "I386 மல்டிய்ச் உதவி"
 
 #: qml/common/ContainerOptionsDialog.qml:51
 msgid "Enter a name for the container or leave blank for default name:"
 msgstr ""
+"கொள்கலனுக்கான பெயரை உள்ளிடவும் அல்லது இயல்புநிலை பெயருக்கு காலியாக விடவும்:"
 
 #: qml/common/ContainerOptionsDialog.qml:57
 msgid "container name"
-msgstr ""
+msgstr "கொள்கலன் பெயர்"
 
 #: qml/common/ContainerOptionsDialog.qml:64
 #: tools/libertine-container-manager.in:101
@@ -616,42 +633,44 @@ msgid ""
 "Enter password for your user in the Libertine container or leave blank for "
 "no password:"
 msgstr ""
+"லிபர்டைன் கொள்கலனில் உங்கள் பயனருக்கான கடவுச்சொல்லை உள்ளிடவும் அல்லது கடவுச்சொல் இல்லாததால் "
+"காலியாக விடவும்:"
 
 #: qml/common/ContainerOptionsDialog.qml:71
 msgid "password"
-msgstr ""
+msgstr "கடவுச்சொல்"
 
 #: qml/common/ContainerOptionsDialog.qml:87
 msgid "OK"
-msgstr ""
+msgstr "சரி"
 
 #: qml/common/ContainersList.qml:43 qml/common/ContainersList.qml:170
 msgid "Container Unavailable"
-msgstr ""
+msgstr "கொள்கலன் கிடைக்கவில்லை"
 
 #: qml/common/ContainersList.qml:43
 msgid "Container is being destroyed and is no longer editable."
-msgstr ""
+msgstr "கொள்கலன் அழிக்கப்படுகிறது, இனி திருத்த முடியாது."
 
 #: qml/common/ContainersList.qml:82
 msgid "Delete Container"
-msgstr ""
+msgstr "கொள்கலன் நீக்கு"
 
 #: qml/common/ContainersList.qml:97
 msgid "Container Info"
-msgstr ""
+msgstr "கொள்கலன் செய்தி"
 
 #: qml/common/ContainersList.qml:105
 msgid "edit"
-msgstr ""
+msgstr "தொகு"
 
 #: qml/common/ContainersList.qml:106
 msgid "Container Apps"
-msgstr ""
+msgstr "கொள்கலன் பயன்பாடுகள்"
 
 #: qml/common/ContainersList.qml:131
 msgid "Welcome to Libertine - the X11 Sandbox Application Manager."
-msgstr ""
+msgstr "லிபர்டைனுக்கு வருக - ஃச் 11 சாண்ட்பாக்ச் பயன்பாட்டு மேலாளர்."
 
 #: qml/common/ContainersList.qml:139
 msgid ""
@@ -659,64 +678,68 @@ msgid ""
 "Downloading and setting up the required environment may take some time and "
 "network bandwidth."
 msgstr ""
+"இந்த நேரத்தில் உன்னதமான பயன்பாட்டு உதவி கட்டமைக்கப்படவில்லை. தேவையான சூழலைப் பதிவிறக்கி "
+"அமைப்பது சிறிது நேரம் மற்றும் பிணையம் அலைவரிசை ஆகலாம்."
 
 #: qml/common/ContainersList.qml:146
 msgid "Get started"
-msgstr ""
+msgstr "தொடங்கவும்"
 
 #: qml/common/ContainersList.qml:171
 msgid ""
 "This container has been destroyed and is no longer valid. You have been "
 "returned to the containers overview."
 msgstr ""
+"இந்த கொள்கலன் அழிக்கப்பட்டு இனி செல்லுபடியாகாது. நீங்கள் கொள்கலன்களின் கண்ணோட்டத்திற்கு "
+"திருப்பி அனுப்பப்பட்டுள்ளீர்கள்."
 
 #: qml/common/DebianPackagePicker.qml:28
 msgid "Available Debian Packages to Install"
-msgstr ""
+msgstr "நிறுவ டெபியன் தொகுப்புகள் கிடைக்கின்றன"
 
 #: qml/common/DebianPackagePicker.qml:71 qml/common/SearchResults.qml:63
 msgid "Install Package"
-msgstr ""
+msgstr "தொகுப்பை நிறுவவும்"
 
 #: qml/common/DebianPackagePicker.qml:88
 msgid "No Debian packages available"
-msgstr ""
+msgstr "டெபியன் தொகுப்புகள் எதுவும் கிடைக்கவில்லை"
 
 #: qml/common/ExtraArchivesView.qml:28
 msgid "Additional Archives"
-msgstr ""
+msgstr "கூடுதல் காப்பகங்கள்"
 
 #: qml/common/ExtraArchivesView.qml:32 qml/common/ExtraBindMountsView.qml:28
 msgid "add"
-msgstr ""
+msgstr "கூட்டு"
 
 #: qml/common/ExtraArchivesView.qml:33
 msgid "Add a new archive"
-msgstr ""
+msgstr "புதிய காப்பகத்தைச் சேர்க்கவும்"
 
 #: qml/common/ExtraArchivesView.qml:76 qml/common/ExtraBindMountsView.qml:64
 msgid "remove"
-msgstr ""
+msgstr "அகற்று"
 
 #: qml/common/ExtraArchivesView.qml:77
 msgid "Remove extra archive"
-msgstr ""
+msgstr "கூடுதல் காப்பகத்தை அகற்று"
 
 #: qml/common/ExtraArchivesView.qml:94
 msgid "No additional archives or PPAs have been added"
-msgstr ""
+msgstr "கூடுதல் காப்பகங்கள் அல்லது பிபிஏக்கள் எதுவும் சேர்க்கப்படவில்லை"
 
 #: qml/common/ExtraBindMountsView.qml:24
 msgid "Mapped Directories"
-msgstr ""
+msgstr "வரைபட கோப்பகங்கள்"
 
 #: qml/common/ExtraBindMountsView.qml:29
 msgid "Add a new bind-mount"
-msgstr ""
+msgstr "புதிய பிணைப்பு-ஏற்றம் சேர்க்கவும்"
 
 #: qml/common/ExtraBindMountsView.qml:65
 msgid "Remove mapped directory"
-msgstr ""
+msgstr "வரைபட கோப்பகத்தை அகற்று"
 
 #: qml/common/ExtraBindMountsView.qml:82
 msgid ""
@@ -724,127 +747,129 @@ msgid ""
 "Adding a directory here will allow you to modify its contents within this "
 "container."
 msgstr ""
+"இந்த கொள்கலனில் தனிப்பயன் பிணைப்பு-ஏற்றங்கள் எதுவும் சேர்க்கப்படவில்லை.\n"
+" இங்கே ஒரு கோப்பகத்தைச் சேர்ப்பது இந்த கொள்கலனுக்குள் அதன் உள்ளடக்கங்களை மாற்ற அனுமதிக்கும்."
 
 #: qml/common/GenericErrorDialog.qml:39
 msgid "Dismiss"
-msgstr ""
+msgstr "தள்ளுபடி"
 
 #: qml/common/GenericErrorDialog.qml:45
 msgid "Copy to Clipboard"
-msgstr ""
+msgstr "இடைநிலைப்பலகைக்கு நகலெடுக்கவும்"
 
 #: qml/common/ManageContainer.qml:29
 msgid "Manage %1"
-msgstr ""
+msgstr "%1 ஐ நிர்வகிக்கவும்"
 
 #: qml/common/ManageContainer.qml:95
 msgid "Freeze on stop"
-msgstr ""
+msgstr "நிறுத்தத்தில் முடக்கம்"
 
 #: qml/common/ManageContainer.qml:99
 msgid "Additional archives and PPAs"
-msgstr ""
+msgstr "கூடுதல் காப்பகங்கள் மற்றும் பிபிஏக்கள்"
 
 #: qml/common/ManageContainer.qml:108 tools/libertine-container-manager.in:620
 msgid "Additional bind-mounts"
-msgstr ""
+msgstr "கூடுதல் பிணைப்பு-ஏற்றங்கள்"
 
 #: qml/common/ManageContainer.qml:119
 msgid "Update…"
-msgstr ""
+msgstr "புதுப்பிப்பு…"
 
 #: qml/common/ManageContainer.qml:134
 msgid "Update container"
-msgstr ""
+msgstr "கொள்கலன் புதுப்பிக்கவும்"
 
 #: qml/common/ManageContainer.qml:152
 msgid "Default container"
-msgstr ""
+msgstr "இயல்புநிலை கொள்கலன்"
 
 #: qml/common/PackageExistsDialog.qml:28
 msgid "The %1 package is already installed."
-msgstr ""
+msgstr "%1 தொகுப்பு ஏற்கனவே நிறுவப்பட்டுள்ளது."
 
 #: qml/common/PackageExistsDialog.qml:29
 msgid "Search again or return to search results."
-msgstr ""
+msgstr "மீண்டும் தேடுங்கள் அல்லது தேடல் முடிவுகளுக்குத் திரும்புக."
 
 #: qml/common/PackageExistsDialog.qml:33
 msgid "Search again"
-msgstr ""
+msgstr "மீண்டும் தேடுங்கள்"
 
 #: qml/common/PackageExistsDialog.qml:43
 msgid "Return to search results"
-msgstr ""
+msgstr "தேடல் முடிவுகளுக்குத் திரும்புக"
 
 #: qml/common/PackageInfoView.qml:30
 msgid "%1 - %2"
-msgstr ""
+msgstr "%1 - %2"
 
 #: qml/common/PackageInfoView.qml:35
 msgid "Obtaining package version…"
-msgstr ""
+msgstr "தொகுப்பு பதிப்பைப் பெறுதல்…"
 
 #: qml/common/PackageInfoView.qml:55
 msgid "Package version"
-msgstr ""
+msgstr "தொகுப்பு பதிப்பு"
 
 #: qml/common/PackageInfoView.qml:63
 msgid "Install status"
-msgstr ""
+msgstr "நிலையை நிறுவவும்"
 
 #: qml/common/PackageInfoView.qml:73
 msgid "View"
-msgstr ""
+msgstr "பார்வை"
 
 #: qml/common/PackageInfoView.qml:113
 msgid "Unknown"
-msgstr ""
+msgstr "தெரியவில்லை"
 
 #: qml/common/SearchPackagesDialog.qml:26
 msgid "Search for a package"
-msgstr ""
+msgstr "ஒரு தொகுப்பைத் தேடுங்கள்"
 
 #: qml/common/SearchPackagesDialog.qml:27
 msgid "Search for a package in the archives by name"
-msgstr ""
+msgstr "பெயரால் காப்பகங்களில் ஒரு தொகுப்பைத் தேடுங்கள்"
 
 #: qml/common/SearchPackagesDialog.qml:35
 #: qml/common/SearchPackagesDialog.qml:54 qml/common/SearchResultsView.qml:34
 msgid "Search"
-msgstr ""
+msgstr "தேடல்"
 
 #: qml/common/SearchResultsView.qml:30
 msgid "Package Search Results"
-msgstr ""
+msgstr "தொகுப்பு தேடல் முடிவுகள்"
 
 #: qml/common/SearchResultsView.qml:35
 msgid "Search for packages"
-msgstr ""
+msgstr "தொகுப்புகளைத் தேடுங்கள்"
 
 #: qml/common/SearchResultsView.qml:54
 msgid "No Search Results Found"
-msgstr ""
+msgstr "தேடல் முடிவுகள் எதுவும் கிடைக்கவில்லை"
 
 #: qml/common/SearchResultsView.qml:59
 msgid "Search Again"
-msgstr ""
+msgstr "மீண்டும் தேடுங்கள்"
 
 #: qml/common/SearchResultsView.qml:69
 msgid "Return to Apps Page"
-msgstr ""
+msgstr "பயன்பாடுகள் பக்கத்திற்குத் திரும்பு"
 
 #: qml/common/SearchResultsView.qml:98
 msgid "Searching for packages…"
-msgstr ""
+msgstr "தொகுப்புகளைத் தேடுகிறது…"
 
 #: qml/gui/ContainersView.qml:35
 msgid "My Containers"
-msgstr ""
+msgstr "எனது கொள்கலன்கள்"
 
 #: qml/plugin/MainSettingsPage.qml:30
 msgid "Manage Libertine Containers"
-msgstr ""
+msgstr "லிபர்டைன் கொள்கலன்களை நிர்வகிக்கவும்"
 
 #: tools/libertine-container-manager.in:46 tools/libertine-launch.in:42
 #, python-brace-format
@@ -852,16 +877,18 @@ msgid ""
 "Backend for container '{id}' not installed. Install 'python3-libertine-"
 "{type}' and try again."
 msgstr ""
+"கொள்கலனுக்கான பின்தளத்தில் '{id}' நிறுவப்படவில்லை. 'பைதான் 3-லிபர்டைன்- {type}' ஐ "
+"நிறுவி மீண்டும் முயற்சிக்கவும்."
 
 #: tools/libertine-container-manager.in:62
 #, python-brace-format
 msgid "Invalid distro {distro}"
-msgstr ""
+msgstr "தவறான டிச்ட்ரோ {distro}"
 
 #: tools/libertine-container-manager.in:66
 #, python-brace-format
 msgid "Container id '{container_id}' is already used."
-msgstr ""
+msgstr "கொள்கலன் ஐடி '{container_id}' ஏற்கனவே பயன்படுத்தப்பட்டுள்ளது."
 
 #: tools/libertine-container-manager.in:69
 #, python-brace-format
@@ -869,6 +896,8 @@ msgid ""
 "Container id '{container_id}' invalid. ID must be of form ([a-z0-9][a-"
 "z0-9+.-]+)."
 msgstr ""
+"கொள்கலன் ஐடி '{container_id}' தவறானது. ஐடி வடிவமாக இருக்க வேண்டும் ([A-Z0-9] "
+"[A-Z0-9+.-]+)."
 
 #: tools/libertine-container-manager.in:78
 #, python-brace-format
@@ -876,6 +905,8 @@ msgid ""
 "System kernel does not support {container_type} type containers. Please "
 "either use chroot or omit the -t option."
 msgstr ""
+"கணினி கர்னல் {container_type} வகை கொள்கலன்களை ஆதரிக்காது. தயவுசெய்து Chroot ஐப் "
+"பயன்படுத்தவும் அல்லது -t விருப்பத்தை தவிர்க்கவும்."
 
 #: tools/libertine-container-manager.in:89
 #, python-brace-format
@@ -884,38 +915,43 @@ msgid ""
 "based containers. Please either use '{host_distro}' or omit the -d/--distro "
 "option."
 msgstr ""
+"கொள்கலன் வழங்கல் க்ரூட் அடிப்படையிலான கொள்கலன்களுக்கான புரவலன் விநியோகத்துடன் பொருந்த "
+"வேண்டும். தயவுசெய்து '{host_distro}' ஐப் பயன்படுத்தவும் அல்லது -d/-டிச்ட்ரோ விருப்பத்தை "
+"தவிர்க்கவும்."
 
 #: tools/libertine-container-manager.in:126
 #, python-brace-format
 msgid "Failed to create container: '{error}'"
-msgstr ""
+msgstr "கொள்கலனை உருவாக்குவதில் தோல்வி: '{error}'"
 
 #: tools/libertine-container-manager.in:168
 #, python-brace-format
 msgid "{package_name} does not exist."
-msgstr ""
+msgstr "{package_name} இல்லை."
 
 #: tools/libertine-container-manager.in:176
 #, python-brace-format
 msgid "Package '{package_name}' is already installed."
-msgstr ""
+msgstr "தொகுப்பு '{package_name}' ஏற்கனவே நிறுவப்பட்டுள்ளது."
 
 #: tools/libertine-container-manager.in:184
 #, python-brace-format
 msgid ""
 "Package '{package_name}' failed to install in container '{container_id}'"
 msgstr ""
+"தொகுப்பு '{package_name}' கொள்கலனில் நிறுவத் தவறிவிட்டது '{container_id}'"
 
 #: tools/libertine-container-manager.in:219
 #, python-brace-format
 msgid "Package '{package_name}' is not installed."
-msgstr ""
+msgstr "தொகுப்பு '{package_name}' நிறுவப்படவில்லை."
 
 #: tools/libertine-container-manager.in:224
 #, python-brace-format
 msgid ""
 "Package '{package_name}' failed to be removed from container '{container_id}'"
 msgstr ""
+"தொகுப்பு '{package_name}' கொள்கலனில் இருந்து அகற்றத் தவறிவிட்டது '{container_id}'"
 
 #: tools/libertine-container-manager.in:237
 #, python-brace-format
@@ -923,38 +959,44 @@ msgid ""
 "Search for '{query_string}' in container '{container_id}' exited with non-"
 "zero status"
 msgstr ""
+"கொள்கலனில் '{query_string}' ஐத் தேடுங்கள் '{container_id}' பூச்சியமற்ற நிலையுடன் "
+"வெளியேறும்"
 
 #: tools/libertine-container-manager.in:296
 #, python-brace-format
 msgid "i386 multiarch support is already {enabled_or_disabled}"
-msgstr ""
+msgstr "I386 மல்டியர்ச் உதவி ஏற்கனவே {enabled_or_disabled}"
 
 #: tools/libertine-container-manager.in:306
 msgid ""
 "Configure archive called with no archive name. See configure --help for "
 "usage."
 msgstr ""
+"காப்பக பெயர் இல்லாமல் அழைக்கப்படும் காப்பகத்தை உள்ளமைக்கவும். பயன்பாட்டிற்கு உள்ளமை -உதவியைப் "
+"பார்க்கவும்."
 
 #: tools/libertine-container-manager.in:314
 #, python-brace-format
 msgid "{archive_name} already added in container."
-msgstr ""
+msgstr "{archive_name} ஏற்கனவே கொள்கலனில் சேர்க்கப்பட்டுள்ளது."
 
 #: tools/libertine-container-manager.in:327
 #, python-brace-format
 msgid "{archive_name} is not added in container."
-msgstr ""
+msgstr "{archive_name} கொள்கலனில் சேர்க்கப்படவில்லை."
 
 #: tools/libertine-container-manager.in:332
 #, python-brace-format
 msgid "{archive_name} was not properly deleted."
-msgstr ""
+msgstr "{archive_name} சரியாக நீக்கப்படவில்லை."
 
 #: tools/libertine-container-manager.in:337
 msgid ""
 "Configure bind-mounts called without mount path. See configure --help for "
 "usage"
 msgstr ""
+"மவுண்ட் பாதை இல்லாமல் அழைக்கப்படும் பிணைப்பு-ஏற்றங்களை உள்ளமைக்கவும். பயன்பாட்டிற்கு உள்ளமை "
+"-உதவியைப் பார்க்கவும்"
 
 #: tools/libertine-container-manager.in:344
 #, python-brace-format
@@ -962,97 +1004,112 @@ msgid ""
 "Cannot mount {mount_path}, mount path must be in {home_dir} or /media/"
 "{username}."
 msgstr ""
+"{mount_path}, மவுண்ட் பாதை {home_dir} அல்லது /மீடியா /{username} இல் இருக்க வேண்டும்."
 
 #: tools/libertine-container-manager.in:350
 msgid "/media mounts not currently supported in lxc."
-msgstr ""
+msgstr "/மீடியா ஏற்றங்கள் தற்போது எல்.எக்ச்.சி."
 
 #: tools/libertine-container-manager.in:353
 #, python-brace-format
 msgid "Cannot mount '{mount_path}', mount path must be an existing directory."
 msgstr ""
+"'{mount_path}' ஐ ஏற்ற முடியாது, மவுண்ட் பாதை ஏற்கனவே உள்ள கோப்பகமாக இருக்க வேண்டும்."
 
 #: tools/libertine-container-manager.in:361
 #, python-brace-format
 msgid "Cannot add mount '{mount_path}', bind-mount already exists."
 msgstr ""
+"'{mount_path}' மலையைச் சேர்க்க முடியாது, பிணைப்பு-மவுண்ட் ஏற்கனவே உள்ளது."
 
 #: tools/libertine-container-manager.in:367
 #, python-brace-format
 msgid "Cannot remove mount '{mount_path}', bind-mount does not exist."
-msgstr ""
+msgstr "'{mount_path}' மலையை அகற்ற முடியாது, பிணைப்பு-ஏற்றம் இல்லை."
 
 #: tools/libertine-container-manager.in:377
 msgid ""
 "Container cannot be restarted at this time.  You will need to restart the "
 "container at a later time using the 'restart' subcommand."
 msgstr ""
+"இந்த நேரத்தில் கொள்கலனை மறுதொடக்கம் செய்ய முடியாது. 'மறுதொடக்கம்' துணைக் கட்டளையைப் "
+"பயன்படுத்தி நீங்கள் பின்னர் கொள்கலனை மறுதொடக்கம் செய்ய வேண்டும்."
 
 #: tools/libertine-container-manager.in:384
 msgid "Configuring freeze is only valid on LXC and LXD container types."
 msgstr ""
+"ஃப்ரீசை உள்ளமைப்பது எல்எக்ச்சி மற்றும் எல்எக்ச்.டி கொள்கலன் வகைகளில் மட்டுமே செல்லுபடியாகும்."
 
 #: tools/libertine-container-manager.in:390
 msgid "Configure called with no subcommand. See configure --help for usage."
 msgstr ""
+"துணைக் கட்டளை இல்லாமல் அழைக்கவும். பயன்பாட்டிற்கு உள்ளமை -உதவியைப் பார்க்கவும்."
 
 #: tools/libertine-container-manager.in:431
 msgid "The restart subcommand is only valid for LXC and LXD type containers."
 msgstr ""
+"மறுதொடக்கம் துணைக் கட்டளை எல்எக்ச்சி மற்றும் எல்எக்ச்.டி வகை கொள்கலன்களுக்கு மட்டுமே "
+"செல்லுபடியாகும்."
 
 #: tools/libertine-container-manager.in:440
 msgid "Classic X application support for Lomiri"
-msgstr ""
+msgstr "லோமிரிக்கு கிளாசிக் ஃச் பயன்பாட்டு உதவி"
 
 #: tools/libertine-container-manager.in:446 tools/libertined.in:39
 msgid "disables all non-vital output"
-msgstr ""
+msgstr "அனைத்து முக்கிய அல்லாத வெளியீட்டையும் முடக்குகிறது"
 
 #: tools/libertine-container-manager.in:449 tools/libertined.in:42
 msgid "enables debug output"
-msgstr ""
+msgstr "பிழைத்திருத்த வெளியீட்டை இயக்குகிறது"
 
 #: tools/libertine-container-manager.in:457
 msgid "Create a new Libertine container."
-msgstr ""
+msgstr "புதிய லிபர்டைன் கொள்கலனை உருவாக்கவும்."
 
 #: tools/libertine-container-manager.in:461
 msgid "Container identifier of form ([a-z0-9][a-z0-9+.-]+). Required."
-msgstr ""
+msgstr "படிவத்தின் கொள்கலன் அடையாளங்காட்டி ([A-Z0-9] [A-Z0-9+.-]+). தேவை."
 
 #: tools/libertine-container-manager.in:464
 msgid "Type of Libertine container to create. Either 'lxd', 'lxc' or 'chroot'."
-msgstr ""
+msgstr "உருவாக்க லிபர்டைன் கொள்கலன் வகை. ஒன்று 'LXD', 'LXC' அல்லது 'Chroot'."
 
 #: tools/libertine-container-manager.in:467
 msgid "Ubuntu distro series to create."
-msgstr ""
+msgstr "உருவாக்க உபுண்டு டிச்ட்ரோ தொடர்."
 
 #: tools/libertine-container-manager.in:470
 msgid "User friendly container name."
-msgstr ""
+msgstr "பயனர் நட்பு கொள்கலன் பெயர்."
 
 #: tools/libertine-container-manager.in:473
 msgid ""
 "Force the installation of the given valid Ubuntu distro even if it is no "
 "longer supported."
 msgstr ""
+"கொடுக்கப்பட்ட செல்லுபடியாகும் உபுண்டு டிச்ட்ரோவை இனி ஆதரிக்கவில்லை என்றாலும் அதை "
+"நிறுவுமாறு கட்டாயப்படுத்துங்கள்."
 
 #: tools/libertine-container-manager.in:477
 msgid ""
 "Add i386 support to amd64 Libertine containers.  This option has no effect "
 "when the Libertine container is i386."
 msgstr ""
+"AMD64 லிபர்டைன் கொள்கலன்களில் I386 ஆதரவைச் சேர்க்கவும். லிபர்டைன் கொள்கலன் I386 ஆக "
+"இருக்கும்போது இந்த விருப்பம் எந்த விளைவையும் ஏற்படுத்தாது."
 
 #: tools/libertine-container-manager.in:481
 msgid ""
 "Pass in the user's password when creating an LXC container.  This is "
 "intended for testing only and is very insecure."
 msgstr ""
+"எல்.எக்ச்.சி கொள்கலனை உருவாக்கும்போது பயனரின் கடவுச்சொல்லை அனுப்பவும். இது சோதனைக்கு "
+"மட்டுமே நோக்கம் கொண்டது மற்றும் மிகவும் பாதுகாப்பற்றது."
 
 #: tools/libertine-container-manager.in:488
 msgid "Destroy any existing environment entirely."
-msgstr ""
+msgstr "இருக்கும் எந்த சூழலையும் முழுவதுமாக அழிக்கவும்."
 
 #: tools/libertine-container-manager.in:491
 #: tools/libertine-container-manager.in:509
@@ -1066,45 +1123,54 @@ msgstr ""
 #: tools/libertine-container-manager.in:676
 msgid "Container identifier.  Default container is used if omitted."
 msgstr ""
+"கொள்கலன் அடையாளங்காட்டி. தவிர்க்கப்பட்டால் இயல்புநிலை கொள்கலன் பயன்படுத்தப்படுகிறது."
 
 #: tools/libertine-container-manager.in:494
 msgid "Force destroy.  Forces running containers to stop before destruction."
-msgstr ""
+msgstr "படை அழிக்க. அழிவுக்கு முன் நிறுத்தும் கொள்கலன்களை இயக்கும் சக்திகள்."
 
 #: tools/libertine-container-manager.in:500
 msgid "Install a package or packages in the specified Libertine container."
 msgstr ""
+"குறிப்பிட்ட லிபர்டைன் கொள்கலனில் ஒரு தொகுப்பு அல்லது தொகுப்புகளை நிறுவவும்."
 
 #: tools/libertine-container-manager.in:505
 msgid ""
 "Name of package or full path to a Debian package. Multiple packages can be "
 "entered, separated by a space. Required."
 msgstr ""
+"தொகுப்பின் பெயர் அல்லது டெபியன் தொகுப்புக்கான முழு பாதை. பல தொகுப்புகளை உள்ளிடலாம், இது"
+" ஒரு இடத்தால் பிரிக்கப்படுகிறது. தேவை."
 
 #: tools/libertine-container-manager.in:512
 #: tools/libertine-container-manager.in:530
 msgid "No dialog mode. Use text-based frontend during debconf interactions."
 msgstr ""
+"உரையாடல் பயன்முறை இல்லை. டெப்கான்ஃப் இடைவினைகளின் போது உரை அடிப்படையிலான முன்பக்கத்தைப் "
+"பயன்படுத்தவும்."
 
 #: tools/libertine-container-manager.in:518
 msgid "Remove a package in the specified Libertine container."
-msgstr ""
+msgstr "குறிப்பிட்ட லிபர்டைன் கொள்கலனில் ஒரு தொகுப்பை அகற்றவும்."
 
 #: tools/libertine-container-manager.in:523
 msgid ""
 "Name of package to remove. Multiple packages can be entered, separated by a "
 "space. Required."
 msgstr ""
+"அகற்ற தொகுப்பின் பெயர். பல தொகுப்புகளை உள்ளிடலாம், இது ஒரு இடத்தால் பிரிக்கப்படுகிறது. "
+"தேவை."
 
 #: tools/libertine-container-manager.in:536
 msgid ""
 "Search for packages based on the search string in the specified Libertine "
 "container."
 msgstr ""
+"குறிப்பிட்ட லிபர்டைன் கொள்கலனில் உள்ள தேடல் சரத்தின் அடிப்படையில் தொகுப்புகளைத் தேடுங்கள்."
 
 #: tools/libertine-container-manager.in:540
 msgid "String to search for in the package cache. Required."
-msgstr ""
+msgstr "தொகுப்பு தற்காலிக சேமிப்பில் தேட சரம். தேவை."
 
 #: tools/libertine-container-manager.in:549
 msgid ""
@@ -1112,160 +1178,174 @@ msgid ""
 "container's locale and installs necessary language packs if the host's "
 "locale has changed."
 msgstr ""
+"லிபர்டைன் கொள்கலனில் உள்ள தொகுப்புகளைப் புதுப்பிக்கவும். கொள்கலனின் இருப்பிடத்தையும் "
+"புதுப்பித்து, ஓச்டின் இருப்பிடம் மாறிவிட்டால் தேவையான மொழி பொதிகளை நிறுவுகிறது."
 
 #: tools/libertine-container-manager.in:559
 msgid "List all Libertine containers."
-msgstr ""
+msgstr "அனைத்து லிபர்டைன் கொள்கலன்களையும் பட்டியலிடுங்கள்."
 
 #: tools/libertine-container-manager.in:565
 msgid "List available app launchers in a container."
-msgstr ""
+msgstr "ஒரு கொள்கலனில் கிடைக்கக்கூடிய பயன்பாட்டு துவக்கிகள் பட்டியல்."
 
 #: tools/libertine-container-manager.in:572
 msgid "use JSON output format."
-msgstr ""
+msgstr "சாதொபொகு வெளியீட்டு வடிவமைப்பைப் பயன்படுத்தவும்."
 
 #: tools/libertine-container-manager.in:585
 msgid "The command to run in the specified container."
-msgstr ""
+msgstr "குறிப்பிட்ட கொள்கலனில் இயக்க கட்டளை."
 
 #: tools/libertine-container-manager.in:591
 msgid "Configure various options in the specified Libertine container."
-msgstr ""
+msgstr "குறிப்பிட்ட லிபர்டைன் கொள்கலனில் பல்வேறு விருப்பங்களை உள்ளமைக்கவும்."
 
 #: tools/libertine-container-manager.in:595
 msgid "Multiarch support"
-msgstr ""
+msgstr "மல்டியார்ச் உதவி"
 
 #: tools/libertine-container-manager.in:596
 msgid "Enable or disable multiarch support for a container."
-msgstr ""
+msgstr "ஒரு கொள்கலனுக்கான மல்டிய்ச் ஆதரவை இயக்கவும் அல்லது முடக்கவும்."
 
 #: tools/libertine-container-manager.in:600
 msgid ""
 "Enables or disables i386 multiarch support for amd64 Libertine containers. "
 "This option has no effect when the Libertine container is i386."
 msgstr ""
+"AMD64 லிபர்டைன் கொள்கலன்களுக்கான I386 மல்டியர்ச் ஆதரவை இயக்குகிறது அல்லது முடக்குகிறது. "
+"லிபர்டைன் கொள்கலன் I386 ஆக இருக்கும்போது இந்த விருப்பம் எந்த விளைவையும் ஏற்படுத்தாது."
 
 #: tools/libertine-container-manager.in:604
 msgid "Additional archive support"
-msgstr ""
+msgstr "கூடுதல் காப்பக உதவி"
 
 #: tools/libertine-container-manager.in:605
 msgid "Add or delete an additional archive (PPA)."
-msgstr ""
+msgstr "கூடுதல் காப்பகத்தை (பிபிஏ) சேர்க்கவும் அல்லது நீக்கவும்."
 
 #: tools/libertine-container-manager.in:609
 msgid "Adds or removes an archive (PPA) in the specified Libertine container."
 msgstr ""
+"குறிப்பிட்ட லிபர்டைன் கொள்கலனில் ஒரு காப்பகத்தை (பிபிஏ) சேர்க்கிறது அல்லது நீக்குகிறது."
 
 #: tools/libertine-container-manager.in:612
 msgid "Archive name"
-msgstr ""
+msgstr "காப்பக பெயர்"
 
 #: tools/libertine-container-manager.in:613
 msgid "Archive name to be added or removed."
-msgstr ""
+msgstr "காப்பக பெயர் சேர்க்கப்பட வேண்டும் அல்லது அகற்றப்பட வேண்டும்."
 
 #: tools/libertine-container-manager.in:616
 msgid "Public key file"
-msgstr ""
+msgstr "பொது விசை கோப்பு"
 
 #: tools/libertine-container-manager.in:617
 msgid ""
 "File containing the key used to sign the given archive. Useful for third-"
 "party or private archives."
 msgstr ""
+"கொடுக்கப்பட்ட காப்பகத்தில் கையொப்பமிடப் பயன்படுத்தப்படும் விசையைக் கொண்ட கோப்பு. மூன்றாம் "
+"தரப்பு அல்லது தனியார் காப்பகங்களுக்கு பயனுள்ளதாக இருக்கும்."
 
 #: tools/libertine-container-manager.in:621
 msgid "Add or delete an additional bind-mount."
-msgstr ""
+msgstr "கூடுதல் பிணைப்பு-ஏற்றத்தை சேர்க்கவும் அல்லது நீக்கவும்."
 
 #: tools/libertine-container-manager.in:625
 msgid "Adds or removes a bind-mount in the specified Libertine container."
 msgstr ""
+"குறிப்பிட்ட லிபர்டைன் கொள்கலனில் பிணைப்பு-ஏற்றத்தை சேர்க்கிறது அல்லது நீக்குகிறது."
 
 #: tools/libertine-container-manager.in:628
 msgid "Mount path"
-msgstr ""
+msgstr "மவுண்ட் பாதை"
 
 #: tools/libertine-container-manager.in:629
 msgid "The absolute host path to bind-mount."
-msgstr ""
+msgstr "பிணைப்பு-ஏற்றத்திற்கான முழுமையான புரவலன் பாதை."
 
 #: tools/libertine-container-manager.in:631
 msgid "Freeze container support"
-msgstr ""
+msgstr "கொள்கலன் உதவி முடக்கம்"
 
 #: tools/libertine-container-manager.in:632
 msgid "Enable or disable freezing LXC/LXD containers when not in use."
 msgstr ""
+"பயன்பாட்டில் இல்லாதபோது உறைபனி LXC/LXD கொள்கலன்களை இயக்கவும் அல்லது முடக்கவும்."
 
 #: tools/libertine-container-manager.in:636
 msgid ""
 "Enables or disables freezing of LXC/LXD containers when not in use. When "
 "disabled, the container will stop."
 msgstr ""
+"பயன்பாட்டில் இல்லாதபோது எல்.எக்ச்.சி/எல்.எக்ச்.டி கொள்கலன்களை முடக்குவதை செயல்படுத்துகிறது "
+"அல்லது முடக்குகிறது. முடக்கப்பட்டால், கொள்கலன் நிறுத்தப்படும்."
 
 #: tools/libertine-container-manager.in:659
 msgid "Set the default container."
-msgstr ""
+msgstr "இயல்புநிலை கொள்கலனை அமைக்கவும்."
 
 #: tools/libertine-container-manager.in:662
 msgid "Container id"
-msgstr ""
+msgstr "கொள்கலன் ஐடி"
 
 #: tools/libertine-container-manager.in:666
 msgid "Clear the default container."
-msgstr ""
+msgstr "இயல்புநிலை கொள்கலனை அழிக்கவும்."
 
 #: tools/libertine-container-manager.in:672
 msgid ""
 "Restart a frozen Libertine container.  This only works on LXC and LXD type "
 "containers."
 msgstr ""
+"உறைந்த லிபர்டைன் கொள்கலனை மறுதொடக்கம் செய்யுங்கள். இது LXC மற்றும் LXD வகை கொள்கலன்களில் "
+"மட்டுமே வேலை செய்கிறது."
 
 #: tools/libertine-container-manager.in:683
 #, python-brace-format
 msgid "Please do not run '{program_name}' using sudo"
-msgstr ""
+msgstr "சூடோவைப் பயன்படுத்தி '{program_name}' ஐ இயக்க வேண்டாம்"
 
 #: tools/libertine-launch.in:34
 #, python-brace-format
 msgid "No container with id '{container_id}'"
-msgstr ""
+msgstr "ஐடி '{container_id}' உடன் கொள்கலன் இல்லை"
 
 #: tools/libertine-shell.in:41
 msgid "Launch an SSH session within a lxc/lxd Libertine container"
 msgstr ""
+"எல்.எக்ச்.சி/எல்.எக்ச்.டி லிபர்டைன் கொள்கலனுக்குள் ஒரு எச்.எச்.எச் அமர்வைத் தொடங்கவும்"
 
 #: tools/libertine-shell.in:43
 msgid "Container identifier"
-msgstr ""
+msgstr "கொள்கலன் அடையாளங்காட்டி"
 
 #: tools/libertine-shell.in:45
 msgid "Container username"
-msgstr ""
+msgstr "கொள்கலன் பயனர்பெயர்"
 
 #: tools/libertine-shell.in:47
 msgid "SSH key to be used"
-msgstr ""
+msgstr "பாஓடு விசை பயன்படுத்தப்பட வேண்டும்"
 
 #: tools/libertine-shell.in:50
 msgid "Assume yes to all prompts"
-msgstr ""
+msgstr "எல்லா தூண்டுதல்களுக்கும் ஆம் என்று வைத்துக் கொள்ளுங்கள்"
 
 #: tools/libertine-shell.in:72
 msgid "Identity file not found at '{}'. Leave blank for default."
-msgstr ""
+msgstr "அடையாள கோப்பு '{}' இல் காணப்படவில்லை. இயல்புநிலைக்கு காலியாக விடவும்."
 
 #: tools/libertine-shell.in:78
 msgid "Corresponding public key not found for '{}'."
-msgstr ""
+msgstr "'{}' க்கு தொடர்புடைய பொது விசை காணப்படவில்லை."
 
 #: tools/libertine-shell.in:111
 msgid "Configured identity file or public key matching '{}' do not exist."
-msgstr ""
+msgstr "கட்டமைக்கப்பட்ட அடையாள கோப்பு அல்லது பொது விசை பொருத்தம் '{}' இல்லை."
 
 #: tools/libertine-shell.in:139
 msgid ""
@@ -1273,84 +1353,96 @@ msgid ""
 "You can use the following command to generate an appropriate key:\n"
 "\tssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
 msgstr ""
+"பாஓடு விசைகள் எதுவும் அமைக்கப்படவில்லை என்று தெரிகிறது. தயவுசெய்து ஒரு விசையை "
+"உருவாக்கி மீண்டும் முயற்சிக்கவும். பொருத்தமான விசையை உருவாக்க பின்வரும் கட்டளையைப் "
+"பயன்படுத்தலாம்:\n"
+" பாஓடு -keygen -t rsa -b 4096 -c 'your_email@example.com'"
 
 #: tools/libertine-shell.in:160
 msgid ""
 "Always use '{}' as identity file and username '{}' when connecting to '{}'? "
 "[Yn]"
 msgstr ""
+"'{}' உடன் இணைக்கும்போது எப்போதும் '{}' அடையாளக் கோப்பாகவும் பயனர்பெயர் '{}' ஐப் "
+"பயன்படுத்தவும்? [Yn]"
 
 #: tools/libertine-shell.in:163
 msgid "Always use '{}' as identity file when connecting to '{}'? [Yn]"
 msgstr ""
+"'{}' உடன் இணைக்கும்போது எப்போதும் '{}' அடையாளக் கோப்பாக பயன்படுத்தவா? [Yn]"
 
 #: tools/libertine-shell.in:165 tools/libertine-shell.in:209
 #: tools/libertine-shell.in:243
 msgid "Y"
-msgstr ""
+msgstr "ஒய்"
 
 #: tools/libertine-shell.in:165 tools/libertine-shell.in:209
 #: tools/libertine-shell.in:243
 msgid "y"
-msgstr ""
+msgstr "ஒய்"
 
 #: tools/libertine-shell.in:190
 msgid ""
 "No sshd found. You can install openssh with the following command:\n"
 "\tapt install openssh-client"
 msgstr ""
+"SSHD எதுவும் கிடைக்கவில்லை. பின்வரும் கட்டளையுடன் நீங்கள் திறந்தபாஓடு ஐ நிறுவலாம்:\n"
+" openssh-Client ஐ நிறுவவும்"
 
 #: tools/libertine-shell.in:197
 msgid ""
 "'{}' is a '{}' container. Only 'lxd' or 'lxc' containers are able to use "
 "this tool."
 msgstr ""
+"'{}' என்பது ஒரு '{}' கொள்கலன். 'LXD' அல்லது 'LXC' கொள்கலன்கள் மட்டுமே இந்த கருவியைப் "
+"பயன்படுத்த முடியும்."
 
 #: tools/libertine-shell.in:208
 msgid "openssh-server not detected in container '{}'. Install now? [Yn]"
-msgstr ""
+msgstr "'{}' கொள்கலனில் OpenSSH-Server கண்டறியப்படவில்லை. இப்போது நிறுவவா? [Yn]"
 
 #: tools/libertine-shell.in:214
 msgid "Failed to install openssh-server"
-msgstr ""
+msgstr "OpenSSH-Server ஐ நிறுவுவதில் தோல்வி"
 
 #: tools/libertine-shell.in:220 tools/libertine-shell.in:227
 msgid "Unable to get IP address for '{}'"
-msgstr ""
+msgstr "'{}' க்கான ஐபி முகவரியைப் பெற முடியவில்லை"
 
 #: tools/libertine-shell.in:242
 msgid "OK to add public key '{}' to container '{}'? [Yn]"
-msgstr ""
+msgstr "'{}' என்ற கொள்கலனில் '{}' ஐ சேர்க்க சரியா? [Yn]"
 
 #: tools/libertine-shell.in:244
 msgid "Public key must be added to container to continue."
-msgstr ""
+msgstr "தொடர பொது விசையை கொள்கலனில் சேர்க்க வேண்டும்."
 
 #: tools/libertine-shell.in:248
 msgid "Failed to add public key to container's authorized keys."
 msgstr ""
+"கொள்கலனின் அங்கீகரிக்கப்பட்ட விசைகளுக்கு பொது விசையைச் சேர்க்கத் தவறிவிட்டது."
 
 #: tools/libertined.in:36
 msgid "Libertine Store service"
-msgstr ""
+msgstr "லிபர்டைன் கடை பணி"
 
 #: tools/libertined.in:60
 msgid "shutting service down"
-msgstr ""
+msgstr "சேவையை நிறுத்துங்கள்"
 
 #: tools/libertined.in:71
 msgid "Initializing libertined..."
-msgstr ""
+msgstr "சுதந்திரத்தைத் தொடங்குதல் ..."
 
 #: tools/libertined.in:79
 msgid "service is already running"
-msgstr ""
+msgstr "பணி ஏற்கனவே இயங்குகிறது"
 
 #: tools/libertined.in:87
 msgid "libertined ready"
-msgstr ""
+msgstr "விடுதலை தயாராக உள்ளது"
 
 #: tools/libertined.in:92
 #, python-brace-format
 msgid "Unexpected exception occurred: '{error}'"
-msgstr ""
+msgstr "எதிர்பாராத விதிவிலக்கு ஏற்பட்டது: '{error}'"
