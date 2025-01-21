@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-03-17 20:04+0000\n"
-"PO-Revision-Date: 2025-01-20 22:58+0000\n"
+"PO-Revision-Date: 2025-01-22 08:21+0000\n"
 "Last-Translator: Ricky Tigg <ricky.tigg@gmail.com>\n"
 "Language-Team: Finnish <https://hosted.weblate.org/projects/lomiri/libertine/"
 "fi/>\n"
@@ -20,31 +20,25 @@ msgstr ""
 "X-Generator: Weblate 5.10-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
-#, fuzzy
-#| msgid "Manage Container"
 msgid "Libertine Manager"
-msgstr "Hallinnoi säiliötä"
+msgstr "Libertine-hallinta"
 
 #: data/libertine-manager-app.desktop.in:5
 #: data/libertine-manager-app.desktop.in:11
 msgid "X11 Application Sandbox"
-msgstr ""
+msgstr "X11-sovelluksen hiekkalaatikko"
 
 #: common/ContainerManager.cpp:26
 msgid "%1 failed to start"
 msgstr "%1 käynnistäminen epäonnistui"
 
 #: common/ContainerManager.cpp:27
-#, fuzzy
-#| msgid "Installation of package %1 failed"
 msgid "Installation of packages failed"
-msgstr "Paketin %1 asennus epäonnistui"
+msgstr "Pakettien asennus epäonnistui"
 
 #: common/ContainerManager.cpp:28
-#, fuzzy
-#| msgid "Removal of package %1 failed"
 msgid "Removal of packages failed"
-msgstr "Paketin %1 poistaminen epäonnistui"
+msgstr "Pakettien poistaminen epäonnistui"
 
 #: common/ContainerManager.cpp:29
 msgid "Searching for query %1 failed"
@@ -76,7 +70,7 @@ msgstr "Säiliön oletukseksiasettamisyritys epäonnistui"
 
 #: common/ContainerManager.cpp:36
 msgid "An error occurred"
-msgstr ""
+msgstr "Tapahtui virhe"
 
 #: common/ContainersConfig.cpp:25
 msgid "new"
@@ -92,42 +86,36 @@ msgid "installed"
 msgstr "asennettu"
 
 #: common/ContainersConfig.cpp:28 qml/common/ContainersList.qml:69
-#, fuzzy
-#| msgid "Install new package"
 msgid "installing packages"
-msgstr "Asenna uusi paketti"
+msgstr "pakettien asentaminen"
 
 #: common/ContainersConfig.cpp:29 qml/common/ContainersList.qml:70
-#, fuzzy
-#| msgid "Remove Package"
 msgid "removing packages"
-msgstr "Poista paketti"
+msgstr "pakettien poistaminen"
 
 #: common/ContainersConfig.cpp:30
-#, fuzzy
-#| msgid "updating"
 msgid "starting"
-msgstr "päivitetään"
+msgstr "käynnistetään"
 
 #: common/ContainersConfig.cpp:31
 msgid "running"
-msgstr ""
+msgstr "käynnissä"
 
 #: common/ContainersConfig.cpp:32
 msgid "stopping"
-msgstr ""
+msgstr "pysäytetään"
 
 #: common/ContainersConfig.cpp:33
 msgid "stopped"
-msgstr ""
+msgstr "pysäytetty"
 
 #: common/ContainersConfig.cpp:34
 msgid "freezing"
-msgstr ""
+msgstr "jäädytetään"
 
 #: common/ContainersConfig.cpp:35
 msgid "frozen"
-msgstr ""
+msgstr "jäätynyt"
 
 #: common/ContainersConfig.cpp:36 qml/common/ContainersList.qml:107
 #: qml/common/ManageContainer.qml:193
@@ -151,134 +139,124 @@ msgid "removed"
 msgstr "poistettu"
 
 #: common/ContainersConfig.cpp:40
-#, fuzzy
-#| msgid "Unknown"
 msgid "unknown"
-msgstr "Tuntematon"
+msgstr "tuntematon"
 
 #: python/libertine/ChrootContainer.py:93 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
-#, fuzzy
-#| msgid "Update container"
 msgid "Failed to create container"
-msgstr "Päivitä säiliö"
+msgstr "Kontin luominen epäonnistui"
 
 #: python/libertine/ChrootContainer.py:98
 msgid "Fixing chroot symlinks..."
-msgstr ""
+msgstr "Korjataan chrootin symbolisia linkkejä..."
 
 #: python/libertine/ChrootContainer.py:121
 msgid "Updating chroot's sources.list entries..."
-msgstr ""
+msgstr "Päivitetään chrootin sources.list-merkintöjä..."
 
 #: python/libertine/ChrootContainer.py:133 python/libertine/LxcContainer.py:349
-#, fuzzy
-#| msgid "i386 multiarch support"
 msgid "Adding i386 multiarch support..."
-msgstr "i386 moniarkkitehtuurituki"
+msgstr "Lisätään i386-moniarkkitehtuuritukea..."
 
 #: python/libertine/ChrootContainer.py:136 python/libertine/LxcContainer.py:352
-#, fuzzy
-#| msgid "Configure options for container creation."
 msgid "Updating the contents of the container after creation..."
-msgstr "Määritä vaihtoehdot säiliön luontia varten."
+msgstr "Päivitetään kontin sisältöä luomisen jälkeen..."
 
 #: python/libertine/ChrootContainer.py:141 python/libertine/LxcContainer.py:357
 #: python/libertine/LxdContainer.py:446
 #, python-brace-format
 msgid "Failure installing '{package_name}' during container creation"
-msgstr ""
+msgstr "Virhe paketin {package_name} asentamisessa kontin luonnin aikana"
 
 #: python/libertine/ChrootContainer.py:178
 msgid "executable bwrap not found"
-msgstr ""
+msgstr "suoritettavaa bwrap ei löytynyt"
 
 #: python/libertine/ContainerControlClient.py:41
 msgid "Libraries required by the the \"libertine\" service are not installed."
-msgstr ""
+msgstr "\"libertine\"-palvelun edellyttämiä kirjastoja ei ole asennettu."
 
 #: python/libertine/ContainerControlClient.py:43
 #, python-brace-format
 msgid "Exception raised while discovering D-Bus service: {error}"
-msgstr ""
+msgstr "Poikkeus havaittiin D-Bus-palvelun löytämisen yhteydessä: {error}"
 
 #: python/libertine/ContainersConfig.py:252
 #, python-brace-format
 msgid "Container id '{container_id}' does not exist."
-msgstr ""
+msgstr "Kontin tunnusta {container_id} ei ole olemassa."
 
 #: python/libertine/ContainersConfig.py:257
-#, fuzzy
-#| msgid "container name"
 msgid "No default container available."
-msgstr "säiliönnimi"
+msgstr "Oletuskonttia ei ole saatavilla."
 
 #: python/libertine/ContainersConfig.py:301
 msgid "Unable to delete container. No containers defined."
-msgstr ""
+msgstr "Konttia ei voi poistaa. Ei määriteltyjä kontteja."
 
 #: python/libertine/HostInfo.py:76
 msgid "Failed to determine the local architecture."
-msgstr ""
+msgstr "Paikallisen arkkitehtuurin määrittäminen epäonnistui."
 
 #: python/libertine/launcher/config.py:128
 msgid "Launch an application natively or in a Libertine container"
-msgstr ""
+msgstr "Käynnistä sovellus alkuperäisesti tai Libertine-kontissa"
 
 #: python/libertine/launcher/config.py:130
 msgid "Container identifier when launching containerized apps"
-msgstr ""
+msgstr "Kontin tunniste käynnistettäessä sovelluksia kontteina"
 
 #: python/libertine/launcher/config.py:135
 msgid "Set an environment variable"
-msgstr ""
+msgstr "Aseta ympäristömuuttuja"
 
 #: python/libertine/launcher/config.py:138
 msgid "exec line"
-msgstr ""
+msgstr "exec-rivi"
 
 #: python/libertine/launcher/config.py:142
 msgid "Must specify an exec line"
-msgstr ""
+msgstr "On määritettävä exec-rivi"
 
 #: python/libertine/launcher/session.py:103
 #, python-brace-format
 msgid "close detected on {socket}"
-msgstr ""
+msgstr "sulku havaittu {socket}:sta"
 
 #: python/libertine/launcher/session.py:172
 #, python-brace-format
 msgid "launching {launch_task}"
-msgstr ""
+msgstr "käynnistetään {launch_task}"
 
 #: python/libertine/launcher/session.py:332
 msgid "SIGCHLD received"
-msgstr ""
+msgstr "SIGCHLD vastaanotettu"
 
 #: python/libertine/launcher/session.py:334
 msgid "launched program exited"
-msgstr ""
+msgstr "käynnistetty ohjelma poistui"
 
 #: python/libertine/launcher/session.py:336
 msgid "SIGINT received"
-msgstr ""
+msgstr "SIGINT vastaanotettu"
 
 #: python/libertine/launcher/session.py:337
 msgid "keyboard interrupt"
-msgstr ""
+msgstr "näppäimistön keskeytys"
 
 #: python/libertine/launcher/session.py:339
 msgid "SIGTERM received"
-msgstr ""
+msgstr "SIGTERM vastaanotettu"
 
 #: python/libertine/launcher/session.py:340
 msgid "terminate"
-msgstr ""
+msgstr "lopeta"
 
 #: python/libertine/launcher/session.py:342
 #, python-brace-format
 msgid "unknown signal {signal} received"
-msgstr ""
+msgstr "tuntematon signaali {signal} vastaanotettu"
 
 #: python/libertine/Libertine.py:242
 #, python-brace-format
@@ -286,73 +264,69 @@ msgid "File '{package_name}' does not exist."
 msgstr "Tiedostoa {package_name} ei ole olemassa."
 
 #: python/libertine/Libertine.py:383 python/libertine/LxcContainer.py:95
-#, fuzzy
-#| msgid "%1 failed to start"
 msgid "Container failed to start."
-msgstr "%1 käynnistäminen epäonnistui"
+msgstr "Kontin käynnistyminen epäonnistui."
 
 #: python/libertine/Libertine.py:418
 #, python-brace-format
 msgid "Unsupported container type '{container_type}'"
-msgstr ""
+msgstr "Konttityyppiä '{container_type}' ei tueta"
 
 #: python/libertine/LxcContainer.py:74
 #, python-brace-format
 msgid "Could not open LXC log file: {logfile}"
-msgstr ""
+msgstr "LXC-lokitiedostoa ei voitu avata: {logfile}"
 
 #: python/libertine/LxcContainer.py:99
-#, fuzzy
-#| msgid "Container Info"
 msgid "Container failed to unfreeze."
-msgstr "Säiliön tiedot"
+msgstr "Kontin jäätymisen purkaminen epäonnistui."
 
 #: python/libertine/LxcContainer.py:103
 msgid "Container failed to enter the RUNNING state."
-msgstr ""
+msgstr "kontti epäonnistui siirtymään KÄYNNISSÄ-tilaan."
 
 #: python/libertine/LxcContainer.py:116
 msgid "Container failed to enter the FROZEN state."
-msgstr ""
+msgstr "Kontti epäonnistui siirtymään JÄÄDETTY-tilaan."
 
 #: python/libertine/LxcContainer.py:121
 msgid "Container failed to enter the STOPPED state."
-msgstr ""
+msgstr "Kontti epäonnistui siirtymään PYSÄYTETTY-tilaan."
 
 #: python/libertine/LxcContainer.py:243 python/libertine/LxdContainer.py:562
 #, python-brace-format
 msgid "Container '{container_id}' is not frozen. Cannot restart."
-msgstr ""
+msgstr "Kontti {container_id} ei ole jäädytetty. Ei voi käynnistää uudelleen."
 
 #: python/libertine/LxcContainer.py:269 python/libertine/LxdContainer.py:485
 msgid ""
 "Canceling destruction due to running container. Use --force to override."
 msgstr ""
+"Peruutetaan tuhoaminen käynnissä olevan kontin vuoksi. Käytä '--force' "
+"ohittaaksesi."
 
 #: python/libertine/LxcContainer.py:273
 msgid "Failed to force container to stop. Canceling destruction."
-msgstr ""
+msgstr "Kontin pysähtymisen pakottaminen epäonnistui. Tuhoaminen peruutetaan."
 
 #: python/libertine/LxcContainer.py:325
-#, fuzzy
-#| msgid "Destroying container %1 failed"
 msgid "starting container ..."
-msgstr "Säiliön %1 tuhoaminen epäonnistui"
+msgstr "kontti käynnistetään..."
 
 #: python/libertine/LxcContainer.py:363
-#, fuzzy
-#| msgid "Destroying container %1 failed"
 msgid "stopping container ..."
-msgstr "Säiliön %1 tuhoaminen epäonnistui"
+msgstr "kontti pysäytetään..."
 
 #: python/libertine/LxdContainer.py:65
 msgid ""
 "Snapped libertine detected, you may need to run `sudo lxd init` manually."
 msgstr ""
+"Pysäytetty libertine havaittu, saatat joutua suorittamaan `sudo lxd init` "
+"manuaalisesti."
 
 #: python/libertine/LxdContainer.py:95
 msgid "Creating mount update shell script"
-msgstr ""
+msgstr "Luodaan liitospäivityksen komentotulkin komentosarjaa"
 
 #: python/libertine/LxdContainer.py:140
 #, python-brace-format
@@ -362,7 +336,7 @@ msgstr "Kontin {container_id} käynnistäminen epäonnistui"
 #: python/libertine/LxdContainer.py:159
 #, python-brace-format
 msgid "Container '{container_id}' failed to freeze"
-msgstr ""
+msgstr "Kontin {container_id} jäätyminen epäonnistui"
 
 #: python/libertine/LxdContainer.py:162
 #, python-brace-format
@@ -372,85 +346,79 @@ msgstr "Kontin {container_id} pysäyttäminen epäonnistui"
 #: python/libertine/LxdContainer.py:181
 #, python-brace-format
 msgid "Syncing applications directory: {sync_path}"
-msgstr ""
+msgstr "Synkronoidaan sovellusten hakemisto: {sync_path}"
 
 #: python/libertine/LxdContainer.py:197
 #, python-brace-format
 msgid "Syncing file: {container_path}:{host_path}"
-msgstr ""
+msgstr "Synkronoidaan tiedosto: {container_path}:{host_path}"
 
 #: python/libertine/LxdContainer.py:233
 msgid "Link mismatch while trying to fix symbolic links."
-msgstr ""
+msgstr "Linkkien yhteensopimattomuus yritettäessä korjata symbolisia linkkejä."
 
 #: python/libertine/LxdContainer.py:248
 #, python-brace-format
 msgid "Error during symlink copy of {container_path}: {error}"
-msgstr ""
+msgstr "Virhe {container_path}:n symbolisen linkin kopioinnin aikana: {error}"
 
 #: python/libertine/LxdContainer.py:262
 msgid "Finding local files to remove failed."
-msgstr ""
+msgstr "Poistettavien paikallisten tiedostojen löytäminen epäonnistui."
 
 #: python/libertine/LxdContainer.py:275
 msgid "Checking for missing files failed."
-msgstr ""
+msgstr "Puuttuvien tiedostojen tarkistaminen epäonnistui."
 
 #: python/libertine/LxdContainer.py:282
 #, python-brace-format
 msgid "Error while trying to remove local file {filepath}: {error}"
-msgstr ""
+msgstr "Virhe yritettäessä poistaa paikallista tiedostoa {filepath}: {error}"
 
 #: python/libertine/LxdContainer.py:288
 msgid "Looking for local empty directories failed."
-msgstr ""
+msgstr "Paikallisten tyhjien hakemistojen etsiminen epäonnistui."
 
 #: python/libertine/LxdContainer.py:334
 #, python-brace-format
 msgid "Bind-mount path '{mount_path}' does not exist."
-msgstr ""
+msgstr "Sidosliitospolkua {mount_path} ei ole olemassa."
 
 #: python/libertine/LxdContainer.py:353
 #, python-brace-format
 msgid "Saving bind mounts for container '{container_id}' raised:"
-msgstr ""
+msgstr "Tallennetaan sidontaliitoksia kontille {container_id} nostettu:"
 
 #: python/libertine/LxdContainer.py:372
-#, fuzzy
-#| msgid "Updating container %1 failed"
 msgid "Updating existing lxd profile."
-msgstr "Säiliön %1 päivittäminen epäonnistui"
+msgstr "Päivitetään olemassa olevaa lxd-profiilia."
 
 #: python/libertine/LxdContainer.py:376
 msgid "Saving libertine lxd profile raised:"
-msgstr ""
+msgstr "Tallennetaan libertine lxd -profiilia nostettu:"
 
 #: python/libertine/LxdContainer.py:378
-#, fuzzy
-#| msgid "Creating container %1 failed"
 msgid "Creating libertine lxd profile."
-msgstr "Säiliön %1 luonti epäonnistui"
+msgstr "Luodaan libertine lxd -profiilia."
 
 #: python/libertine/LxdContainer.py:402
-#, fuzzy
-#| msgid "container name"
 msgid "Container already exists"
-msgstr "säiliönnimi"
+msgstr "Kontti on jo olemassa"
 
 #: python/libertine/LxdContainer.py:407
 #, python-brace-format
 msgid "Creating container '{container_id}' with distro '{container_distro}'"
-msgstr ""
+msgstr "Luodaan konttia {container_id} jakelulla {container_distro}"
 
 #: python/libertine/LxdContainer.py:413
 #, python-brace-format
 msgid "Creating container '{container_id}' failed with code '{error_code}'"
-msgstr ""
+msgstr "Kontin {container_id} luominen epäonnistui koodilla {error_code}"
 
 #: python/libertine/LxdContainer.py:437
 #, python-brace-format
 msgid "Adding i386 multiarch support to container '{container_id}'"
-msgstr ""
+msgstr "Lisätään i386-moniarkkituki konttiin '{container_id}'"
 
 #: python/libertine/LxdContainer.py:443
 #, python-brace-format
@@ -459,36 +427,36 @@ msgstr "Asennetaan pakettia {package_name} konttiin {container_id}"
 
 #: python/libertine/LxdContainer.py:468
 msgid "Re-syncing timezones"
-msgstr ""
+msgstr "Aikavyöhykkeet uudelleensynkronoidaan"
 
 #: python/libertine/LxdContainer.py:481
 #, python-brace-format
 msgid "No such container '{container_id}'"
-msgstr ""
+msgstr "Ei tällaista konttia {container_id}"
 
 #: python/libertine/LxdContainer.py:533
 #, python-brace-format
 msgid "Network unavailable in container '{container_id}'"
-msgstr ""
+msgstr "Verkko ei ole käytettävissä kontissa {container_id}"
 
 #: python/libertine/LxdContainer.py:572
 #, python-brace-format
 msgid "Could not get container '{container_id}'"
-msgstr ""
+msgstr "Konttia {container_id} ei voitu hakea"
 
 #: python/libertine/service/container_control_client.py:43
 #, python-brace-format
 msgid "Container app '{application_name}' is not valid."
-msgstr ""
+msgstr "Konttisovellus '{application_name}' ei kelpaa."
 
 #: python/libertine/service/container.py:35
 msgid "Using AptCache not currently supported in snap environment"
-msgstr ""
+msgstr "AptCachen käyttöä ei tällä hetkellä tueta snap-ympäristössä"
 
 #: python/libertine/utils.py.in:170
 #, python-brace-format
 msgid "Exception caught while setting session dbus address: {error}"
-msgstr ""
+msgstr "Poikkeus havaittu asetettaessa istunnon dbus-osoitetta: {error}"
 
 #: qml/common/AddExtraArchiveView.qml:27
 msgid "Add Archive"
@@ -499,25 +467,18 @@ msgid "New archive identifier, e.g."
 msgstr "Uusi arkistontunnistaja, esim."
 
 #: qml/common/AddExtraArchiveView.qml:52
-#, fuzzy
-#| msgid ""
-#| "multiverse\n"
-#| "ppa:user/repository\n"
-#| "deb http://myserver/repo stable repo"
 msgid ""
 "multiverse\n"
 "ppa:user/repository\n"
 "deb http(s)://myserver/repo stable repo"
 msgstr ""
 "moniversumi\n"
-"ppa:käyttäjä/ohjelmistovarasto\n"
-"deb http://myserver/repo vakaa ohjelmistovarasto"
+"ppa:käyttäjä/tietovarasto\n"
+"deb http://palvelimeni/tietovarasto vakaa_tietovarasto"
 
 #: qml/common/AddExtraArchiveView.qml:75
-#, fuzzy
-#| msgid "(Optional) Public signing key for archive"
 msgid "(Optional) Public signing-key for archive"
-msgstr "(Valinnainen) arkiston julkinen allekirjoitusavain"
+msgstr "(Valinnainen) Julkinen allekirjoitusavain arkistointia varten"
 
 #: qml/common/AddExtraArchiveView.qml:92
 msgid "Add"
@@ -525,7 +486,7 @@ msgstr "Lisää"
 
 #: qml/common/ContainerEditView.qml:30
 msgid "%1 - All Apps"
-msgstr ""
+msgstr "%1 - Kaikki sovellukset"
 
 #: qml/common/ContainerEditView.qml:49 qml/common/ContainerEditView.qml:133
 msgid "Install new package"
@@ -557,10 +518,8 @@ msgid ""
 msgstr "Paketti %1 on jo asennettu. Kokeile eri paketin nimeä."
 
 #: qml/common/ContainerEditView.qml:104
-#, fuzzy
-#| msgid "Container Options"
 msgid "Container Actions"
-msgstr "Säiliön vaihtoehdot"
+msgstr "Kontin toiminnot"
 
 #: qml/common/ContainerEditView.qml:107
 msgid "Manage Container"
@@ -571,10 +530,8 @@ msgid "Container Information"
 msgstr "Säiliön tiedot"
 
 #: qml/common/ContainerEditView.qml:134
-#, fuzzy
-#| msgid "Choose Debian package to install"
 msgid "Choose a package installation method"
-msgstr "Valitse asennettava Debian-paketti"
+msgstr "Valitse paketin asennusmenetelmä"
 
 #: qml/common/ContainerEditView.qml:138
 msgid "Enter package name or Debian file"
@@ -609,10 +566,8 @@ msgid "No packages are installed"
 msgstr "Paketteja ei ole asennettuna"
 
 #: qml/common/ContainerInfoView.qml:30
-#, fuzzy
-#| msgid "Container Information"
 msgid "Container Info: %1"
-msgstr "Säiliön tiedot"
+msgstr "Kontin tiedot: %1"
 
 #: qml/common/ContainerInfoView.qml:58
 msgid "ID"
@@ -632,15 +587,15 @@ msgstr "Tila"
 
 #: qml/common/ContainerInfoView.qml:92
 msgid "Hide"
-msgstr ""
+msgstr "Piilota"
 
 #: qml/common/ContainerInfoView.qml:92
 msgid "Show"
-msgstr ""
+msgstr "Näytä"
 
 #: qml/common/ContainerInfoView.qml:93 qml/common/PackageInfoView.qml:74
 msgid "None"
-msgstr ""
+msgstr "Ei mitään"
 
 #: qml/common/ContainerInfoView.qml:99 qml/common/PackageInfoView.qml:80
 msgid "Operation details"
@@ -655,20 +610,16 @@ msgid "Configure options for container creation."
 msgstr "Määritä vaihtoehdot säiliön luontia varten."
 
 #: qml/common/ContainerOptionsDialog.qml:41 qml/common/ManageContainer.qml:71
-#, fuzzy
-#| msgid "i386 multiarch support"
 msgid "i386 multiarch support"
-msgstr "i386 moniarkkitehtuurituki"
+msgstr "i386-moniarkkitehtuurituki"
 
 #: qml/common/ContainerOptionsDialog.qml:51
 msgid "Enter a name for the container or leave blank for default name:"
 msgstr "Syötä säiliölle nimi tai jätä tyhjäksi vakionimeä varten:"
 
 #: qml/common/ContainerOptionsDialog.qml:57
-#, fuzzy
-#| msgid "container name"
 msgid "container name"
-msgstr "säiliönnimi"
+msgstr "kontin nimi"
 
 #: qml/common/ContainerOptionsDialog.qml:64
 #: tools/libertine-container-manager.in:101
@@ -688,26 +639,20 @@ msgid "OK"
 msgstr "Selvä"
 
 #: qml/common/ContainersList.qml:43 qml/common/ContainersList.qml:170
-#, fuzzy
-#| msgid "container name"
 msgid "Container Unavailable"
-msgstr "säiliönnimi"
+msgstr "Kontti ei käytettävissä"
 
 #: qml/common/ContainersList.qml:43
 msgid "Container is being destroyed and is no longer editable."
-msgstr ""
+msgstr "Konttia tuhotaan, eikä sitä voi enää muokata."
 
 #: qml/common/ContainersList.qml:82
-#, fuzzy
-#| msgid "My Containers"
 msgid "Delete Container"
-msgstr "Omat säiliöt"
+msgstr "Poista kontti"
 
 #: qml/common/ContainersList.qml:97
-#, fuzzy
-#| msgid "Container Information"
 msgid "Container Info"
-msgstr "Säiliön tiedot"
+msgstr "Kontin tiedot"
 
 #: qml/common/ContainersList.qml:105
 msgid "edit"
@@ -718,34 +663,30 @@ msgid "Container Apps"
 msgstr "Säiliö-sovellukset"
 
 #: qml/common/ContainersList.qml:131
-#, fuzzy
-#| msgid "Welcome to the Ubuntu Legacy Application Support Manager."
 msgid "Welcome to Libertine - the X11 Sandbox Application Manager."
-msgstr "Tervetuloa Ubuntun vanhoillissovellusten hallintatukeen."
+msgstr "Tervetuloa Libertineeseen – X11-hiekkalaatikkosovellusten hallitsin."
 
 #: qml/common/ContainersList.qml:139
-#, fuzzy
-#| msgid ""
-#| "You do not have Legacy Application Support configured at this time.  "
-#| "Downloading and setting up the required environment takes some time and "
-#| "network bandwidth."
 msgid ""
 "You do not have Classic Application Support configured at this time. "
 "Downloading and setting up the required environment may take some time and "
 "network bandwidth."
 msgstr ""
-"Et ole määrittänyt vanhoillissovellusten tukea tällä hetkellä. Tarvittavan "
-"ympäristön lataaminen ja asennus vie jonkin verran aikaa ja verkkokaistaa."
+"Sinulla ei ole tällä hetkellä määritetty klassista sovellustukea. "
+"Tarvittavan ympäristön lataaminen ja määrittäminen voi viedä jonkin aikaa ja "
+"kestää verkon kaistanleveyttä."
 
 #: qml/common/ContainersList.qml:146
 msgid "Get started"
-msgstr ""
+msgstr "Aloita"
 
 #: qml/common/ContainersList.qml:171
 msgid ""
 "This container has been destroyed and is no longer valid. You have been "
 "returned to the containers overview."
 msgstr ""
+"Tämä kontti on tuhoutunut, eikä se ole enää voimassa. Sinut on palautettu "
+"konttien yleiskatsaukseen."
 
 #: qml/common/DebianPackagePicker.qml:28
 msgid "Available Debian Packages to Install"
@@ -760,8 +701,6 @@ msgid "No Debian packages available"
 msgstr "Debian-paketteja ei saatavilla"
 
 #: qml/common/ExtraArchivesView.qml:28
-#, fuzzy
-#| msgid "Additional Archives"
 msgid "Additional Archives"
 msgstr "Lisäarkistot"
 
@@ -782,24 +721,20 @@ msgid "Remove extra archive"
 msgstr "Poista lisäarkisto"
 
 #: qml/common/ExtraArchivesView.qml:94
-#, fuzzy
-#| msgid "No additional archives and PPA's have been added"
 msgid "No additional archives or PPAs have been added"
-msgstr "Lisäarkistoja tai PPA:ta ei ole lisättynä"
+msgstr "Lisäarkistoja tai PPA:ta ei ole lisätty"
 
 #: qml/common/ExtraBindMountsView.qml:24
 msgid "Mapped Directories"
-msgstr ""
+msgstr "Kartoitetut hakemistot"
 
 #: qml/common/ExtraBindMountsView.qml:29
-#, fuzzy
-#| msgid "Additional Archives"
 msgid "Add a new bind-mount"
-msgstr "Lisäarkistot"
+msgstr "Lisää uusi sidosliitos"
 
 #: qml/common/ExtraBindMountsView.qml:65
 msgid "Remove mapped directory"
-msgstr ""
+msgstr "Poista kartoitettu hakemisto"
 
 #: qml/common/ExtraBindMountsView.qml:82
 msgid ""
@@ -807,6 +742,8 @@ msgid ""
 "Adding a directory here will allow you to modify its contents within this "
 "container."
 msgstr ""
+"Tähän konttin ei ole lisätty mukautettuja sidosliitoksia.\n"
+"Lisäämällä tähän hakemiston voit muokata sen sisältöä tässä kontissa."
 
 #: qml/common/GenericErrorDialog.qml:39
 msgid "Dismiss"
@@ -821,42 +758,30 @@ msgid "Manage %1"
 msgstr "Hallinnoi %1"
 
 #: qml/common/ManageContainer.qml:95
-#, fuzzy
-#| msgid "Delete Container"
 msgid "Freeze on stop"
-msgstr "Poista säiliö"
+msgstr "Jäähdytä pysähdyksen yhteydessä"
 
 #: qml/common/ManageContainer.qml:99
-#, fuzzy
-#| msgid "Additional Archives"
 msgid "Additional archives and PPAs"
-msgstr "Lisäarkistot"
+msgstr "Lisäarkistot ja PPA:t"
 
 #: qml/common/ManageContainer.qml:108 tools/libertine-container-manager.in:620
-#, fuzzy
-#| msgid "Additional Archives"
 msgid "Additional bind-mounts"
-msgstr "Lisäarkistot"
+msgstr "Lisäsidosliitokset"
 
 #: qml/common/ManageContainer.qml:119
 msgid "Update…"
 msgstr "Päivitä…"
 
 #: qml/common/ManageContainer.qml:134
-#, fuzzy
-#| msgid "Manage Container"
 msgid "Update container"
-msgstr "Hallinnoi säiliötä"
+msgstr "Päivitä kontti"
 
 #: qml/common/ManageContainer.qml:152
-#, fuzzy
-#| msgid "Default container"
 msgid "Default container"
-msgstr "Oletussäiliö"
+msgstr "Oletuskontti"
 
 #: qml/common/PackageExistsDialog.qml:28
-#, fuzzy
-#| msgid "The %1 package is already installed."
 msgid "The %1 package is already installed."
 msgstr "Paketti %1 on jo asennettu."
 
@@ -874,7 +799,7 @@ msgstr "Palaa hakutuloksiin"
 
 #: qml/common/PackageInfoView.qml:30
 msgid "%1 - %2"
-msgstr ""
+msgstr "%1 - %2"
 
 #: qml/common/PackageInfoView.qml:35
 msgid "Obtaining package version…"
@@ -890,23 +815,19 @@ msgstr "Asennuksen tila"
 
 #: qml/common/PackageInfoView.qml:73
 msgid "View"
-msgstr ""
+msgstr "Näytä"
 
 #: qml/common/PackageInfoView.qml:113
 msgid "Unknown"
 msgstr "Tuntematon"
 
 #: qml/common/SearchPackagesDialog.qml:26
-#, fuzzy
-#| msgid "Search for packages"
 msgid "Search for a package"
-msgstr "Hae paketteja"
+msgstr "Hae paketti"
 
 #: qml/common/SearchPackagesDialog.qml:27
-#, fuzzy
-#| msgid "Search for packages"
 msgid "Search for a package in the archives by name"
-msgstr "Hae paketteja"
+msgstr "Hae pakettia arkistosta nimellä"
 
 #: qml/common/SearchPackagesDialog.qml:35
 #: qml/common/SearchPackagesDialog.qml:54 qml/common/SearchResultsView.qml:34
@@ -942,10 +863,8 @@ msgid "My Containers"
 msgstr "Omat säiliöt"
 
 #: qml/plugin/MainSettingsPage.qml:30
-#, fuzzy
-#| msgid "Manage Container"
 msgid "Manage Libertine Containers"
-msgstr "Hallinnoi säiliötä"
+msgstr "Hallinnoi Libertine-kontteja"
 
 #: tools/libertine-container-manager.in:46 tools/libertine-launch.in:42
 #, python-brace-format
@@ -953,16 +872,18 @@ msgid ""
 "Backend for container '{id}' not installed. Install 'python3-libertine-"
 "{type}' and try again."
 msgstr ""
+"Takapäätä kontille '{id}' ei ole asennettu. Asenna 'python3-libertine-{type}"
+"' ja yritä uudelleen."
 
 #: tools/libertine-container-manager.in:62
 #, python-brace-format
 msgid "Invalid distro {distro}"
-msgstr ""
+msgstr "Virheellinen jakelu {distro}"
 
 #: tools/libertine-container-manager.in:66
 #, python-brace-format
 msgid "Container id '{container_id}' is already used."
-msgstr ""
+msgstr "Kontin tunnus {container_id} on jo käytössä."
 
 #: tools/libertine-container-manager.in:69
 #, python-brace-format
@@ -970,6 +891,8 @@ msgid ""
 "Container id '{container_id}' invalid. ID must be of form ([a-z0-9][a-"
 "z0-9+.-]+)."
 msgstr ""
+"Kontln tunnus {container_id} on virheellinen. Tunnuksen on oltava muotoa ("
+"[a-z0-9][a-z0-9+.-]+)."
 
 #: tools/libertine-container-manager.in:78
 #, python-brace-format
@@ -977,6 +900,8 @@ msgid ""
 "System kernel does not support {container_type} type containers. Please "
 "either use chroot or omit the -t option."
 msgstr ""
+"Järjestelmäydin ei tue {container_type}-tyyppisiä kontteja. Käytä joko "
+"chrootia tai jätä valitsin '-t' pois."
 
 #: tools/libertine-container-manager.in:89
 #, python-brace-format
@@ -985,16 +910,18 @@ msgid ""
 "based containers. Please either use '{host_distro}' or omit the -d/--distro "
 "option."
 msgstr ""
+"Konttijakelun on vastattava chroot-pohjaisten konttien isäntäjakelua. Käytä "
+"joko '{host_distro}' tai jätä valitsin '-d/--distro' pois."
 
 #: tools/libertine-container-manager.in:126
 #, python-brace-format
 msgid "Failed to create container: '{error}'"
-msgstr ""
+msgstr "Kontln luominen epäonnistui: '{error}'"
 
 #: tools/libertine-container-manager.in:168
 #, python-brace-format
 msgid "{package_name} does not exist."
-msgstr ""
+msgstr "{package_name} ei ole olemassa."
 
 #: tools/libertine-container-manager.in:176
 #, python-brace-format
@@ -1006,6 +933,7 @@ msgstr "Paketti {package_name} on jo asennettu."
 msgid ""
 "Package '{package_name}' failed to install in container '{container_id}'"
 msgstr ""
+"Paketin '{package_name}' asentaminen konttiln '{container_id}' epäonnistui"
 
 #: tools/libertine-container-manager.in:219
 #, python-brace-format
@@ -1017,6 +945,7 @@ msgstr "Pakettia '{package_name}' ei ole asennettu."
 msgid ""
 "Package '{package_name}' failed to be removed from container '{container_id}'"
 msgstr ""
+"Paketin '{package_name}' poistaminen kontista '{container_id}' epäonnistui"
 
 #: tools/libertine-container-manager.in:237
 #, python-brace-format
@@ -1024,38 +953,43 @@ msgid ""
 "Search for '{query_string}' in container '{container_id}' exited with non-"
 "zero status"
 msgstr ""
+"Haku '{query_string}' kontista '{container_id}' poistui ei-nolla-tilalla"
 
 #: tools/libertine-container-manager.in:296
 #, python-brace-format
 msgid "i386 multiarch support is already {enabled_or_disabled}"
-msgstr ""
+msgstr "i386:n moniarkkituki on jo {enabled_or_disabled}"
 
 #: tools/libertine-container-manager.in:306
 msgid ""
 "Configure archive called with no archive name. See configure --help for "
 "usage."
 msgstr ""
+"Määritä arkisto kutsuttu ilman arkiston nimeä. Katso configure --help "
+"käyttöä varten."
 
 #: tools/libertine-container-manager.in:314
 #, python-brace-format
 msgid "{archive_name} already added in container."
-msgstr ""
+msgstr "{archive_name} on jo lisätty konttiin."
 
 #: tools/libertine-container-manager.in:327
 #, python-brace-format
 msgid "{archive_name} is not added in container."
-msgstr ""
+msgstr "{archive_name} ei ole lisätty konttiin."
 
 #: tools/libertine-container-manager.in:332
 #, python-brace-format
 msgid "{archive_name} was not properly deleted."
-msgstr ""
+msgstr "{archive_name} ei poistettu oikein."
 
 #: tools/libertine-container-manager.in:337
 msgid ""
 "Configure bind-mounts called without mount path. See configure --help for "
 "usage"
 msgstr ""
+"Määritä sidosliitokset kutsuttu ilman liitospolkua. Katso configure --help "
+"käyttöä varten"
 
 #: tools/libertine-container-manager.in:344
 #, python-brace-format
@@ -1063,99 +997,111 @@ msgid ""
 "Cannot mount {mount_path}, mount path must be in {home_dir} or /media/"
 "{username}."
 msgstr ""
+"Ei voida liittää {mount_path}, liitoksen polun on oltava {home_dir}:ssa tai /"
+"media/{username}:ssa."
 
 #: tools/libertine-container-manager.in:350
 msgid "/media mounts not currently supported in lxc."
-msgstr ""
+msgstr "/media-liitoksia ei tällä hetkellä tueta lxc:ssa."
 
 #: tools/libertine-container-manager.in:353
 #, python-brace-format
 msgid "Cannot mount '{mount_path}', mount path must be an existing directory."
 msgstr ""
+"Ei voida liittää '{mount_path}', liitospolun on oltava olemassa oleva "
+"hakemisto."
 
 #: tools/libertine-container-manager.in:361
 #, python-brace-format
 msgid "Cannot add mount '{mount_path}', bind-mount already exists."
-msgstr ""
+msgstr "Liitosta '{mount_path}' ei voi lisätä, sidosliitos on jo olemassa."
 
 #: tools/libertine-container-manager.in:367
 #, python-brace-format
 msgid "Cannot remove mount '{mount_path}', bind-mount does not exist."
-msgstr ""
+msgstr "Liitosta '{mount_path}' ei voi poistaa, sidosliitosta ei ole olemassa."
 
 #: tools/libertine-container-manager.in:377
 msgid ""
 "Container cannot be restarted at this time.  You will need to restart the "
 "container at a later time using the 'restart' subcommand."
 msgstr ""
+"Konttia ei voi käynnistää uudelleen tällä hetkellä. Sinun on käynnistettävä "
+"kontti uudelleen myöhemmin käyttämällä alikomentoa 'restart'."
 
 #: tools/libertine-container-manager.in:384
 msgid "Configuring freeze is only valid on LXC and LXD container types."
 msgstr ""
+"Jäädyttämisen määrittäminen on voimassa vain LXC- ja LXD-konttityypeissä."
 
 #: tools/libertine-container-manager.in:390
 msgid "Configure called with no subcommand. See configure --help for usage."
 msgstr ""
+"Configure kutsuttu ilman alikomentoja. Katso configure --help käyttöä varten."
 
 #: tools/libertine-container-manager.in:431
 msgid "The restart subcommand is only valid for LXC and LXD type containers."
 msgstr ""
+"Alikomento 'restart' on voimassa vain LXC- ja LXD-tyyppisille konteille."
 
 #: tools/libertine-container-manager.in:440
 msgid "Classic X application support for Lomiri"
-msgstr ""
+msgstr "klassinen X-sovellustuki Lomirille"
 
 #: tools/libertine-container-manager.in:446 tools/libertined.in:39
 msgid "disables all non-vital output"
-msgstr ""
+msgstr "poistaa kaikki ei-tärkeät tulosteet käytöstä"
 
 #: tools/libertine-container-manager.in:449 tools/libertined.in:42
 msgid "enables debug output"
-msgstr ""
+msgstr "ottaa viankorjaustulosteen käyttöön"
 
 #: tools/libertine-container-manager.in:457
 msgid "Create a new Libertine container."
-msgstr ""
+msgstr "Luo uusi Libertine-kontti."
 
 #: tools/libertine-container-manager.in:461
 msgid "Container identifier of form ([a-z0-9][a-z0-9+.-]+). Required."
-msgstr ""
+msgstr "Kontin muotoinen tunniste ([a-z0-9][a-z0-9+.-]+). Vaadittu."
 
 #: tools/libertine-container-manager.in:464
 msgid "Type of Libertine container to create. Either 'lxd', 'lxc' or 'chroot'."
-msgstr ""
+msgstr "Luotavan Libertine-kontin tyyppi. Joko \"lxd\", \"lxc\" tai \"chroot\"."
 
 #: tools/libertine-container-manager.in:467
 msgid "Ubuntu distro series to create."
-msgstr ""
+msgstr "Luotava Ubuntu-jakelusarja."
 
 #: tools/libertine-container-manager.in:470
-#, fuzzy
-#| msgid "container name"
 msgid "User friendly container name."
-msgstr "säiliönnimi"
+msgstr "Käyttäjäystävällinen kontin nimi."
 
 #: tools/libertine-container-manager.in:473
 msgid ""
 "Force the installation of the given valid Ubuntu distro even if it is no "
 "longer supported."
 msgstr ""
+"Pakota tietyn kelvollisen Ubuntu-jakelun asennus, vaikka sitä ei enää tueta."
 
 #: tools/libertine-container-manager.in:477
 msgid ""
 "Add i386 support to amd64 Libertine containers.  This option has no effect "
 "when the Libertine container is i386."
 msgstr ""
+"Lisää i386-tuki amd64 Libertine -kontteihin. Tällä valinnalla ei ole "
+"vaikutusta, kun Libertine-kontti on i386."
 
 #: tools/libertine-container-manager.in:481
 msgid ""
 "Pass in the user's password when creating an LXC container.  This is "
 "intended for testing only and is very insecure."
 msgstr ""
+"Välitä käyttäjän salasana luodessasi LXC-konttia. Tämä on tarkoitettu vain "
+"testaukseen ja on erittäin epävarma."
 
 #: tools/libertine-container-manager.in:488
 msgid "Destroy any existing environment entirely."
-msgstr ""
+msgstr "Tuhoa olemassa oleva ympäristö kokonaan."
 
 #: tools/libertine-container-manager.in:491
 #: tools/libertine-container-manager.in:509
@@ -1168,46 +1114,56 @@ msgstr ""
 #: tools/libertine-container-manager.in:663
 #: tools/libertine-container-manager.in:676
 msgid "Container identifier.  Default container is used if omitted."
-msgstr ""
+msgstr "Kontin tunniste. Oletuskonttia käytetään, jos se jätetään pois."
 
 #: tools/libertine-container-manager.in:494
 msgid "Force destroy.  Forces running containers to stop before destruction."
 msgstr ""
+"Pakota tuhoaminen. Pakottaa käynnissä olevat kontit pysähtymään ennen "
+"tuhoamista."
 
 #: tools/libertine-container-manager.in:500
 msgid "Install a package or packages in the specified Libertine container."
-msgstr ""
+msgstr "Asenna paketti tai paketit määritettyyn Libertine-konttiin."
 
 #: tools/libertine-container-manager.in:505
 msgid ""
 "Name of package or full path to a Debian package. Multiple packages can be "
 "entered, separated by a space. Required."
 msgstr ""
+"Paketin nimi tai täydellinen polku Debian-pakettiin. Useita paketteja "
+"voidaan syöttää välilyönnillä erotettuina. Vaadittu."
 
 #: tools/libertine-container-manager.in:512
 #: tools/libertine-container-manager.in:530
 msgid "No dialog mode. Use text-based frontend during debconf interactions."
 msgstr ""
+"Ei dialogitilaa. Käytä tekstipohjaista käyttöliittymää debconf-"
+"vuorovaikutusten aikana."
 
 #: tools/libertine-container-manager.in:518
 msgid "Remove a package in the specified Libertine container."
-msgstr ""
+msgstr "Poista paketti määritellystä Libertine-kontista."
 
 #: tools/libertine-container-manager.in:523
 msgid ""
 "Name of package to remove. Multiple packages can be entered, separated by a "
 "space. Required."
 msgstr ""
+"Poistettavan paketin nimi. Useita paketteja voidaan syöttää välilyönnillä "
+"erotettuina. Vaadittu."
 
 #: tools/libertine-container-manager.in:536
 msgid ""
 "Search for packages based on the search string in the specified Libertine "
 "container."
 msgstr ""
+"Etsi paketteja määritetyn Libertine-kontissa olevan hakumerkkijonon "
+"perusteella."
 
 #: tools/libertine-container-manager.in:540
 msgid "String to search for in the package cache. Required."
-msgstr ""
+msgstr "Pakettivälimuistista haettava merkkijono. Vaadittu."
 
 #: tools/libertine-container-manager.in:549
 msgid ""
@@ -1215,180 +1171,175 @@ msgid ""
 "container's locale and installs necessary language packs if the host's "
 "locale has changed."
 msgstr ""
+"Päivitä Libertine-kontissa olevat paketit. Päivittää myös säilön maa-"
+"asetuksen ja asentaa tarvittavat kielipaketit, jos isännän kieliasetus on "
+"muuttunut."
 
 #: tools/libertine-container-manager.in:559
 msgid "List all Libertine containers."
-msgstr ""
+msgstr "Luettele kaikki Libertine-kontit."
 
 #: tools/libertine-container-manager.in:565
 msgid "List available app launchers in a container."
-msgstr ""
+msgstr "Luettele kontissa käytettävissä olevat sovellusten käynnistysohjelmat."
 
 #: tools/libertine-container-manager.in:572
 msgid "use JSON output format."
-msgstr ""
+msgstr "käytä JSON-tulostusmuotoa."
 
 #: tools/libertine-container-manager.in:585
 msgid "The command to run in the specified container."
-msgstr ""
+msgstr "Määritetyssä kontissa suoritettava komento."
 
 #: tools/libertine-container-manager.in:591
 msgid "Configure various options in the specified Libertine container."
-msgstr ""
+msgstr "Määritä erilaisia vaihtoehtoja määritetyssä Libertine-kontissa."
 
 #: tools/libertine-container-manager.in:595
-#, fuzzy
-#| msgid "i386 multiarch support"
 msgid "Multiarch support"
-msgstr "i386 moniarkkitehtuurituki"
+msgstr "Moniarkkituki"
 
 #: tools/libertine-container-manager.in:596
 msgid "Enable or disable multiarch support for a container."
-msgstr ""
+msgstr "Ota kontille moniarkkituki käyttöön tai poista se käytöstä."
 
 #: tools/libertine-container-manager.in:600
 msgid ""
 "Enables or disables i386 multiarch support for amd64 Libertine containers. "
 "This option has no effect when the Libertine container is i386."
 msgstr ""
+"Ottaa amd64 Libertine -kontiille i386-moniarkkituen käyttöön tai poistaa "
+"käytöstä. Tällä valinnalla ei ole vaikutusta, kun Libertine-kontti on i386."
 
 #: tools/libertine-container-manager.in:604
-#, fuzzy
-#| msgid "Additional Archives"
 msgid "Additional archive support"
-msgstr "Lisäarkistot"
+msgstr "Arkiston lisätuki"
 
 #: tools/libertine-container-manager.in:605
-#, fuzzy
-#| msgid "Additional archives and PPAs"
 msgid "Add or delete an additional archive (PPA)."
-msgstr "Lisäarkistot ja PPA:t"
+msgstr "Lisää tai poista lisäarkisto (PPA)."
 
 #: tools/libertine-container-manager.in:609
 msgid "Adds or removes an archive (PPA) in the specified Libertine container."
-msgstr ""
+msgstr "Lisää tai poistaa arkiston (PPA) määritettyyn Libertine-konttiin."
 
 #: tools/libertine-container-manager.in:612
-#, fuzzy
-#| msgid "container name"
 msgid "Archive name"
-msgstr "säiliönnimi"
+msgstr "Arkiston nimi"
 
 #: tools/libertine-container-manager.in:613
 msgid "Archive name to be added or removed."
-msgstr ""
+msgstr "Lisättävä tai poistettava arkiston nimi."
 
 #: tools/libertine-container-manager.in:616
 msgid "Public key file"
-msgstr ""
+msgstr "Julkinen avaintiedosto"
 
 #: tools/libertine-container-manager.in:617
 msgid ""
 "File containing the key used to sign the given archive. Useful for third-"
 "party or private archives."
 msgstr ""
+"Tiedosto, joka sisältää annetun arkiston allekirjoittamiseen käytetyn "
+"avaimen. Hyödyllinen kolmannen osapuolen tai yksityisille arkistoille."
 
 #: tools/libertine-container-manager.in:621
 msgid "Add or delete an additional bind-mount."
-msgstr ""
+msgstr "Lisää tai poista lisäsidosliitos."
 
 #: tools/libertine-container-manager.in:625
 msgid "Adds or removes a bind-mount in the specified Libertine container."
-msgstr ""
+msgstr "Lisää tai poistaa sidosliitoksen määritettyyn Libertine-konttiin."
 
 #: tools/libertine-container-manager.in:628
 msgid "Mount path"
-msgstr ""
+msgstr "Liitospolku"
 
 #: tools/libertine-container-manager.in:629
 msgid "The absolute host path to bind-mount."
-msgstr ""
+msgstr "Absoluuttinen isäntäpolku sidosliitokseen."
 
 #: tools/libertine-container-manager.in:631
-#, fuzzy
-#| msgid "Delete Container"
 msgid "Freeze container support"
-msgstr "Poista säiliö"
+msgstr "Jäädytä kontti -tuki"
 
 #: tools/libertine-container-manager.in:632
 msgid "Enable or disable freezing LXC/LXD containers when not in use."
 msgstr ""
+"Ota käyttöön tai poista käytöstä LXC/LXD-konttien jäädyttäminen, kun niitä "
+"ei käytetä."
 
 #: tools/libertine-container-manager.in:636
 msgid ""
 "Enables or disables freezing of LXC/LXD containers when not in use. When "
 "disabled, the container will stop."
 msgstr ""
+"Ottaa käyttöön tai poistaa käytöstä LXC/LXD-konttien jäädyttämisen, kun "
+"niitä ei käytetä. Kun se on poistettu käytöstä, kontti pysähtyy."
 
 #: tools/libertine-container-manager.in:659
-#, fuzzy
-#| msgid "Default container"
 msgid "Set the default container."
-msgstr "Oletussäiliö"
+msgstr "Aseta oletuskontti."
 
 #: tools/libertine-container-manager.in:662
-#, fuzzy
-#| msgid "Container Info"
 msgid "Container id"
-msgstr "Säiliön tiedot"
+msgstr "Kontin tunnus"
 
 #: tools/libertine-container-manager.in:666
-#, fuzzy
-#| msgid "Default container"
 msgid "Clear the default container."
-msgstr "Oletussäiliö"
+msgstr "Tyhjennä oletuskontti."
 
 #: tools/libertine-container-manager.in:672
 msgid ""
 "Restart a frozen Libertine container.  This only works on LXC and LXD type "
 "containers."
 msgstr ""
+"Käynnistä jäätynyt Libertine-kontti uudelleen. Tämä toimii vain LXC- ja LXD-"
+"tyyppisissä konteissa."
 
 #: tools/libertine-container-manager.in:683
 #, python-brace-format
 msgid "Please do not run '{program_name}' using sudo"
-msgstr ""
+msgstr "Älä suorita ohjelmaa {program_name} käyttämällä sudoa"
 
 #: tools/libertine-launch.in:34
 #, python-brace-format
 msgid "No container with id '{container_id}'"
-msgstr ""
+msgstr "Ei konttia tunnuksella '{container_id}'"
 
 #: tools/libertine-shell.in:41
 msgid "Launch an SSH session within a lxc/lxd Libertine container"
-msgstr ""
+msgstr "Käynnistä SSH-istunto lxc/lxd Libertine -kontin sisällä"
 
 #: tools/libertine-shell.in:43
-#, fuzzy
-#| msgid "Container Info"
 msgid "Container identifier"
-msgstr "Säiliön tiedot"
+msgstr "Kontin tunniste"
 
 #: tools/libertine-shell.in:45
-#, fuzzy
-#| msgid "container name"
 msgid "Container username"
-msgstr "säiliönnimi"
+msgstr "Kontin käyttäjänimi"
 
 #: tools/libertine-shell.in:47
 msgid "SSH key to be used"
-msgstr ""
+msgstr "Käytettävä SSH-avain"
 
 #: tools/libertine-shell.in:50
 msgid "Assume yes to all prompts"
-msgstr ""
+msgstr "Oletetaan \"kyllä\" kaikkiin kehotteisiin"
 
 #: tools/libertine-shell.in:72
 msgid "Identity file not found at '{}'. Leave blank for default."
-msgstr ""
+msgstr "Identiteettitiedostoa ei löytynyt {}:lta. Jätä tyhjäksi oletuksena."
 
 #: tools/libertine-shell.in:78
 msgid "Corresponding public key not found for '{}'."
-msgstr ""
+msgstr "Vastaavaa julkista avainta ei löytynyt '{}':lle."
 
 #: tools/libertine-shell.in:111
 msgid "Configured identity file or public key matching '{}' do not exist."
 msgstr ""
+"Määritettyä identiteettitiedostoa tai julkista avainta, joka vastaa '{}', ei "
+"ole olemassa."
 
 #: tools/libertine-shell.in:139
 msgid ""
@@ -1396,87 +1347,99 @@ msgid ""
 "You can use the following command to generate an appropriate key:\n"
 "\tssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
 msgstr ""
+"Näyttää siltä, että SSH-avaimia ei ole asetettu. Luo avain ja yritä "
+"uudelleen. Voit käyttää seuraavaa komentoa luodaksesi sopivan avaimen:\n"
+"\tssh-keygen -t rsa -b 4096 -C 'oma_sähköpostiosoitteesi@esimerkki.fi'"
 
 #: tools/libertine-shell.in:160
 msgid ""
 "Always use '{}' as identity file and username '{}' when connecting to '{}'? "
 "[Yn]"
 msgstr ""
+"Käytetäänkö aina '{}' identiteettitiedostona ja käyttäjänimeä '{}' "
+"muodostaessa yhteyden kohteeseen '{}'? [Yn]"
 
 #: tools/libertine-shell.in:163
 msgid "Always use '{}' as identity file when connecting to '{}'? [Yn]"
 msgstr ""
+"Käytetäänkö aina '{}' tunnistustiedostona, muodostaessa yhteyden kohteeseen "
+"'{}'? [Yn]"
 
 #: tools/libertine-shell.in:165 tools/libertine-shell.in:209
 #: tools/libertine-shell.in:243
 msgid "Y"
-msgstr ""
+msgstr "K"
 
 #: tools/libertine-shell.in:165 tools/libertine-shell.in:209
 #: tools/libertine-shell.in:243
 msgid "y"
-msgstr ""
+msgstr "k"
 
 #: tools/libertine-shell.in:190
 msgid ""
 "No sshd found. You can install openssh with the following command:\n"
 "\tapt install openssh-client"
 msgstr ""
+"Sshd:ta ei löytynyt. Voit asentaa openssh:n seuraavalla komennolla:\n"
+"\tapt install openssh-client"
 
 #: tools/libertine-shell.in:197
 msgid ""
 "'{}' is a '{}' container. Only 'lxd' or 'lxc' containers are able to use "
 "this tool."
 msgstr ""
+"'{}' on '{}'-kontti. Vain 'lxd' tai 'lxc' -kontit voivat käyttää tätä "
+"työkalua."
 
 #: tools/libertine-shell.in:208
 msgid "openssh-server not detected in container '{}'. Install now? [Yn]"
-msgstr ""
+msgstr "openssh-server:ta ei havaittu kontissa '{}'. Asennetaanko nyt? [Yn]"
 
 #: tools/libertine-shell.in:214
 msgid "Failed to install openssh-server"
-msgstr ""
+msgstr "openssh-serverin asentaminen epäonnistui"
 
 #: tools/libertine-shell.in:220 tools/libertine-shell.in:227
 msgid "Unable to get IP address for '{}'"
-msgstr ""
+msgstr "IP-osoitetta ei voi hakea '{}':lle"
 
 #: tools/libertine-shell.in:242
 msgid "OK to add public key '{}' to container '{}'? [Yn]"
-msgstr ""
+msgstr "Sopiiko julkisen avaimen '{}' lisääminen konttiin '{}'? [Yn]"
 
 #: tools/libertine-shell.in:244
 msgid "Public key must be added to container to continue."
-msgstr ""
+msgstr "Julkinen avain on lisättävä konttiin jatkaaksesi."
 
 #: tools/libertine-shell.in:248
 msgid "Failed to add public key to container's authorized keys."
 msgstr ""
+"Julkisen avaimen lisääminen kontin valtuutettuihin avaimiin epäonnistui."
 
 #: tools/libertined.in:36
 msgid "Libertine Store service"
-msgstr ""
+msgstr "Libertine Store -palvelu"
 
 #: tools/libertined.in:60
 msgid "shutting service down"
-msgstr ""
+msgstr "palvelu suljetaan"
 
 #: tools/libertined.in:71
 msgid "Initializing libertined..."
-msgstr ""
+msgstr "Alustetaan libertined..."
 
 #: tools/libertined.in:79
 msgid "service is already running"
-msgstr ""
+msgstr "palvelu on jo käynnissä"
 
 #: tools/libertined.in:87
 msgid "libertined ready"
-msgstr ""
+msgstr "libertined valmiina"
 
 #: tools/libertined.in:92
 #, python-brace-format
 msgid "Unexpected exception occurred: '{error}'"
-msgstr ""
+msgstr "Odottamaton poikkeus tapahtui: '{error}'"
 
 #~ msgid "failed"
 #~ msgstr "epäonnistui"
