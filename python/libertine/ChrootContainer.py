@@ -176,6 +176,11 @@ class LibertineChroot(BaseContainer):
             except FileNotFoundError:
                 pass
 
+        # "Unminimize" unpacked Ubuntu Base rootfs. `unminimize` is designed
+        # to be interactive, thus using `yes` command to simulate that.
+        self.run_in_container(f"{self.apt_command_prefix} install -y unminimize")
+        self.run_in_container("sh -c 'yes | fakeroot unminimize'")
+
         utils.get_logger().info(utils._("Updating the contents of the container after creation..."))
         self.update_packages()
 
