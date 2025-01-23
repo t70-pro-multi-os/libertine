@@ -476,7 +476,7 @@ class LibertineLXD(Libertine.BaseContainer):
 
         return super().update_packages(update_locale)
 
-    def destroy_libertine_container(self, force):
+    def destroy_libertine_container(self, force=True):
         if not self._try_get_container():
             utils.get_logger().error(utils._("No such container '{container_id}'").format(container_id=self.container_id))
             return False
