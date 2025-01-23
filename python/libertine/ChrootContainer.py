@@ -156,6 +156,25 @@ class LibertineChroot(BaseContainer):
             utils.get_logger().info(utils._("Adding i386 multiarch support..."))
             self.run_in_container(self.dpkg_command_prefix + " --add-architecture i386")
 
+        # Copy third-party Apt sources setup from the host.
+        for dir in [
+            "/etc/apt/sources.list.d",
+            "/etc/apt/trusted.gpg.d",
+            "/etc/apt/preferences.d",
+        ]:
+            os.makedirs(f"{self.root_path}/{dir}", exist_ok=True)
+
+            try:
+                for file in os.listdir(dir):
+                    if file.startswith('ubuntu'):
+                        # We want to leave those alone.
+                        continue
+
+                    shutil.copy(
+                        f"{dir}/{file}", f"{self.root_path}/{dir}/{file}")
+            except FileNotFoundError:
+                pass
+
         utils.get_logger().info(utils._("Updating the contents of the container after creation..."))
         self.update_packages()
 
@@ -164,16 +183,6 @@ class LibertineChroot(BaseContainer):
                 utils.get_logger().error(utils._("Failure installing '{package_name}' during container creation".format(package_name=package)))
                 self.destroy_libertine_container()
                 return False
-
-        # We need to add the UBports HTTPS repo after apt-transport-https is
-        # installed, so that update will not fail on not supporting HTTPS.
-        self.run_in_container('fakeroot apt-get install -y gnupg2 gpgv wget')
-        self.run_in_container('wget https://repo.ubports.com/keyring.gpg -O /tmp/ubports.key')
-        self.run_in_container('fakeroot apt-key add /tmp/ubports.key')
-        with open(os.path.join(self.root_path, 'etc', 'apt', 'sources.list.d', 'ubports.list'), 'w+') as fd:
-            fd.write('\n\n# UBports repo to match rootfs\n')
-            fd.write('deb https://repo2.ubports.com {} main\n'.format(self.installed_release))
-        self.update_packages()
 
         # Install libtls-padding.so and restore LD_PRELOAD if needed
         if 'libtls-padding.so' in ld_preload:
