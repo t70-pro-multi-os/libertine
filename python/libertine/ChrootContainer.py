@@ -150,6 +150,7 @@ class LibertineChroot(BaseContainer):
         # Make sure user-data dir exists before calling run_in_container
         self._create_libertine_user_data_dir()
 
+        self.run_in_container(f"{self.apt_command_prefix} install -y locales")
         self.update_locale()
 
         if multiarch and self.architecture == 'amd64':
