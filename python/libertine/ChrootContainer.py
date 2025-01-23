@@ -150,21 +150,6 @@ class LibertineChroot(BaseContainer):
         # Make sure user-data dir exists before calling run_in_container
         self._create_libertine_user_data_dir()
 
-        # Add universe, multiverse, and -updates to the chroot's sources.list
-        if (self.architecture == 'armhf' or self.architecture == 'arm64'):
-            archive = "deb http://ports.ubuntu.com/ubuntu-ports "
-        else:
-            archive = "deb http://archive.ubuntu.com/ubuntu "
-
-        utils.get_logger().info(utils._("Updating chroot's sources.list entries..."))
-
-        with open(os.path.join(self.root_path, 'etc', 'apt', 'sources.list'), 'a') as fd:
-            fd.write(archive + self.installed_release + "-updates main\n")
-            fd.write(archive + self.installed_release + " universe\n")
-            fd.write(archive + self.installed_release + "-updates universe\n")
-            fd.write(archive + self.installed_release + " multiverse\n")
-            fd.write(archive + self.installed_release + "-updates multiverse\n")
-
         self.update_locale()
 
         if multiarch and self.architecture == 'amd64':
