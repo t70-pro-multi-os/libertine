@@ -14,9 +14,13 @@
 
 import os
 import psutil
+import re
 import shlex
 import shutil
 import subprocess
+import tarfile
+
+import requests
 
 from .Libertine import BaseContainer
 from . import utils
@@ -50,7 +54,6 @@ class LibertineChroot(BaseContainer):
 
     def __init__(self, container_id, config, service):
         super().__init__(container_id, 'chroot', config, service)
-        os.environ['FAKECHROOT_CMD_SUBST'] = '$FAKECHROOT_CMD_SUBST:/usr/bin/chfn=/bin/true'
         os.environ['DEBIAN_FRONTEND'] = 'noninteractive'
         os.environ['FAKEROOTDONTTRYCHOWN'] = '1'
         os.environ['SYSTEMD_OFFLINE'] = '1'
@@ -70,21 +73,70 @@ class LibertineChroot(BaseContainer):
     def destroy_libertine_container(self, force=True):
         return self._delete_rootfs()
 
+    # We cannot simply substitute Ubuntu version into the URL, as the filename
+    # includes point release, something we don't easily have access to. So pull
+    # down SHA256SUMS and find out the latest tarball for the architecture.
+    def _get_ubuntu_base_tarball_url(self):
+        base_url = f"https://cdimage.ubuntu.com/ubuntu-base" \
+                   f"/releases/{self.installed_release}/release"
+        sha256sum_content = requests.get(f"{base_url}/SHA256SUMS").text
+
+        re_split = re.compile(r' [ *]') # '  ' or ' *'
+        tarball_filename = None
+        for line in sha256sum_content.splitlines():
+            _, filename = re_split.split(line)
+            if filename.endswith(f'-{self.architecture}.tar.gz'):
+                tarball_filename = filename
+                # Keep the last file matched, as that's the newest.
+
+        if not tarball_filename:
+            raise RuntimeError(utils._('Unable to find correct Ubuntu Base tarball'))
+
+        return f"{base_url}/{tarball_filename}"
+
+    def _bwrap_path(self):
+        bwrap_path = shutil.which('bwrap')
+        if not bwrap_path:
+            raise RuntimeError(utils._('executable bwrap not found'))
+
+        return bwrap_path
+
     def create_libertine_container(self, password=None, multiarch=False):
         # Save and temporary unset LD_PRELOAD to avoid missing libtls-padding.so spam
         ld_preload = os.environ.get('LD_PRELOAD', '')
         if 'libtls-padding.so' in ld_preload:
             del os.environ['LD_PRELOAD']
 
-        # Use fakechroot to create base rootfs
+        # Use Ubuntu Base as the starting point of our chroot.
+        tarball_url = self._get_ubuntu_base_tarball_url()
+        utils.get_logger().info(utils._("Downloading {tarball_url}").format(
+            tarball_url=tarball_url))
+
+        tarball_res = requests.get(tarball_url, stream=True)
+        tarball_tar = tarfile.open(fileobj=tarball_res.raw, mode='r|*')
+
+        os.makedirs(self.root_path, exist_ok=True)
+        tarball_tar.extractall(path=self.root_path)
+
+        # Install fakeroot inside the container.
+        # This is the only time we use bwrap to fake root permission.
+        # Because we didn't do newuidmap dance, setuid() and friends will fail.
+        # Thus, tell Apt not to bother.
         commands = [
-            # Create the actual chroot
-            "{} fakeroot debootstrap --verbose --variant=fakechroot {} {}".format(
-                self._build_fakechroot_command(), self.installed_release, self.root_path),
-            # Install fakeroot inside the container so it can run under bwrap
-            "{} fakeroot chroot {} apt-get install -y fakeroot".format(
-                self._build_fakechroot_command(), self.root_path),
+            f"{self._bwrap_path()}" \
+                f" --bind {self.root_path} /" \
+                f" --proc /proc --dev /dev" \
+                f" --ro-bind /etc/resolv.conf /etc/resolv.conf" \
+                f" --uid 0 --gid 0 --" \
+                f" apt-get -o APT::Sandbox::User=root update",
+            f"{self._bwrap_path()}" \
+                f" --bind {self.root_path} /" \
+                f" --proc /proc --dev /dev" \
+                f" --ro-bind /etc/resolv.conf /etc/resolv.conf" \
+                f" --uid 0 --gid 0 --" \
+                f" apt-get -o APT::Sandbox::User=root install -y fakeroot",
         ]
+
         for command_line in commands:
             args = shlex.split(command_line)
             cmd = subprocess.Popen(args)
@@ -95,23 +147,8 @@ class LibertineChroot(BaseContainer):
                 self.destroy_libertine_container()
                 return False
 
-        # Remove symlinks as they are wrong outside of fakechroot
-        utils.get_logger().info(utils._("Fixing chroot symlinks..."))
-        os.remove(os.path.join(self.root_path, 'dev'))
-        os.remove(os.path.join(self.root_path, 'proc'))
-
-        # Restore real ldconfig and ldd
-        ldconfig_path = os.path.join(self.root_path, 'usr/sbin/ldconfig')
-        os.rename(ldconfig_path + '.REAL', ldconfig_path)
-        ldd_path = os.path.join(self.root_path, 'usr/bin/ldd')
-        os.rename(ldd_path + '.REAL', ldd_path)
-
         # Make sure user-data dir exists before calling run_in_container
         self._create_libertine_user_data_dir()
-
-        # Fix dangling symlinks due to fakechroot
-        # See https://github.com/dex4er/fakechroot/issues/45
-        self.run_in_container('update-alternatives --all --skip-auto')
 
         # Add universe, multiverse, and -updates to the chroot's sources.list
         if (self.architecture == 'armhf' or self.architecture == 'arm64'):
@@ -165,18 +202,8 @@ class LibertineChroot(BaseContainer):
 
         return True
 
-    def _build_fakechroot_command(self):
-        cmd = 'fakechroot'
-
-        if utils.is_snap_environment():
-            cmd = "{} -b {}/usr/sbin".format(cmd, os.environ['SNAP'])
-
-        return cmd
-
     def _build_bwrap_command(self):
-        bwrap_cmd = shutil.which('bwrap')
-        if not bwrap_cmd:
-            raise RuntimeError(utils._('executable bwrap not found'))
+        bwrap_cmd = self._bwrap_path()
 
         bwrap_cmd += ' --bind "{}" /'.format(self.root_path)
         bwrap_cmd += ' --dev-bind /dev /dev --proc /proc --ro-bind /sys /sys'
