@@ -207,7 +207,7 @@ class LibertineChroot(BaseContainer):
 
         bwrap_cmd += ' --bind "{}" /'.format(self.root_path)
         bwrap_cmd += ' --dev-bind /dev /dev --proc /proc --ro-bind /sys /sys'
-        bwrap_cmd += ' --bind /run /run --bind /tmp /tmp'
+        bwrap_cmd += ' --tmpfs /run --bind /tmp /tmp'
         bwrap_cmd += ' --ro-bind /etc/resolv.conf /etc/resolv.conf'
 
         # Bind-mount extrausers on the phone
