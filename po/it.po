@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-03-17 20:04+0000\n"
+"POT-Creation-Date: 2025-01-24 11:25+0000\n"
 "PO-Revision-Date: 2024-03-03 21:21+0000\n"
 "Last-Translator: Ermete D'Oro <liberta-combattente@paranoici.org>\n"
 "Language-Team: Italian <https://hosted.weblate.org/projects/lomiri/libertine/"
@@ -143,38 +143,39 @@ msgstr "rimosso"
 msgid "unknown"
 msgstr "sconosciuto"
 
-#: python/libertine/ChrootContainer.py:93 python/libertine/LxcContainer.py:319
+#: python/libertine/ChrootContainer.py:93
+msgid "Unable to find correct Ubuntu Base tarball"
+msgstr ""
+
+#: python/libertine/ChrootContainer.py:100
+msgid "executable bwrap not found"
+msgstr "bwrap eseguibile non trovato"
+
+#: python/libertine/ChrootContainer.py:112
+#, python-brace-format
+msgid "Downloading {tarball_url}"
+msgstr ""
+
+#: python/libertine/ChrootContainer.py:146 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
 msgid "Failed to create container"
 msgstr "Impossibile creare il contenitore"
 
-#: python/libertine/ChrootContainer.py:98
-msgid "Fixing chroot symlinks..."
-msgstr "Correzione dei collegamenti simbolici chroot..."
-
-#: python/libertine/ChrootContainer.py:121
-msgid "Updating chroot's sources.list entries..."
-msgstr "Aggiornamento delle voci del file source.list di chroot in corso..."
-
-#: python/libertine/ChrootContainer.py:133 python/libertine/LxcContainer.py:349
+#: python/libertine/ChrootContainer.py:157 python/libertine/LxcContainer.py:349
 msgid "Adding i386 multiarch support..."
 msgstr "Aggiunta del supporto multiarchitettura i386 in corso..."
 
-#: python/libertine/ChrootContainer.py:136 python/libertine/LxcContainer.py:352
+#: python/libertine/ChrootContainer.py:184 python/libertine/LxcContainer.py:352
 msgid "Updating the contents of the container after creation..."
 msgstr "Aggiornamento dei contenuti del contenitore dopo la sua creazione..."
 
-#: python/libertine/ChrootContainer.py:141 python/libertine/LxcContainer.py:357
+#: python/libertine/ChrootContainer.py:189 python/libertine/LxcContainer.py:357
 #: python/libertine/LxdContainer.py:446
 #, python-brace-format
 msgid "Failure installing '{package_name}' during container creation"
 msgstr ""
 "Errore durante l'installazione di '{package_name}' durante la creazione del "
 "contenitore"
-
-#: python/libertine/ChrootContainer.py:178
-msgid "executable bwrap not found"
-msgstr "bwrap eseguibile non trovato"
 
 #: python/libertine/ContainerControlClient.py:41
 msgid "Libraries required by the the \"libertine\" service are not installed."
@@ -262,16 +263,16 @@ msgstr "termina"
 msgid "unknown signal {signal} received"
 msgstr "ricevuto segnale sconosciuto {signal}"
 
-#: python/libertine/Libertine.py:242
+#: python/libertine/Libertine.py:243
 #, python-brace-format
 msgid "File '{package_name}' does not exist."
 msgstr "Il file '{package_name}' non esiste."
 
-#: python/libertine/Libertine.py:383 python/libertine/LxcContainer.py:95
+#: python/libertine/Libertine.py:384 python/libertine/LxcContainer.py:95
 msgid "Container failed to start."
 msgstr "Avvio del contenitore non riuscito."
 
-#: python/libertine/Libertine.py:418
+#: python/libertine/Libertine.py:419
 #, python-brace-format
 msgid "Unsupported container type '{container_type}'"
 msgstr "Tipo di contenitore non supportato '{container_type}'"
@@ -1486,6 +1487,12 @@ msgstr "libertined pronto"
 #, python-brace-format
 msgid "Unexpected exception occurred: '{error}'"
 msgstr "Si è verificata un'eccezione imprevista: '{error}'"
+
+#~ msgid "Fixing chroot symlinks..."
+#~ msgstr "Correzione dei collegamenti simbolici chroot..."
+
+#~ msgid "Updating chroot's sources.list entries..."
+#~ msgstr "Aggiornamento delle voci del file source.list di chroot in corso..."
 
 #~ msgid "failed"
 #~ msgstr "fallito"

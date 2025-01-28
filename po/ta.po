@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-03-17 20:04+0000\n"
+"POT-Creation-Date: 2025-01-24 11:25+0000\n"
 "PO-Revision-Date: 2025-01-13 20:00+0000\n"
 "Last-Translator: தமிழ்நேரம் <anishprabu.t@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/lomiri/libertine/"
@@ -142,36 +142,37 @@ msgstr "அகற்றப்பட்டது"
 msgid "unknown"
 msgstr "தெரியவில்லை"
 
-#: python/libertine/ChrootContainer.py:93 python/libertine/LxcContainer.py:319
+#: python/libertine/ChrootContainer.py:93
+msgid "Unable to find correct Ubuntu Base tarball"
+msgstr ""
+
+#: python/libertine/ChrootContainer.py:100
+msgid "executable bwrap not found"
+msgstr "இயங்கக்கூடிய BWRAP கிடைக்கவில்லை"
+
+#: python/libertine/ChrootContainer.py:112
+#, python-brace-format
+msgid "Downloading {tarball_url}"
+msgstr ""
+
+#: python/libertine/ChrootContainer.py:146 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
 msgid "Failed to create container"
 msgstr "கொள்கலனை உருவாக்குவதில் தோல்வி"
 
-#: python/libertine/ChrootContainer.py:98
-msgid "Fixing chroot symlinks..."
-msgstr "க்ரூட் சிம்லிங்க்களை சரிசெய்தல் ..."
-
-#: python/libertine/ChrootContainer.py:121
-msgid "Updating chroot's sources.list entries..."
-msgstr "Chroot இன் ஆதாரங்களை புதுப்பித்தல். பட்டியல் உள்ளீடுகள் ..."
-
-#: python/libertine/ChrootContainer.py:133 python/libertine/LxcContainer.py:349
+#: python/libertine/ChrootContainer.py:157 python/libertine/LxcContainer.py:349
 msgid "Adding i386 multiarch support..."
 msgstr "I386 மல்டிய்ச் ஆதரவைச் சேர்ப்பது ..."
 
-#: python/libertine/ChrootContainer.py:136 python/libertine/LxcContainer.py:352
+#: python/libertine/ChrootContainer.py:184 python/libertine/LxcContainer.py:352
 msgid "Updating the contents of the container after creation..."
 msgstr "படைப்புக்குப் பிறகு கொள்கலனின் உள்ளடக்கங்களைப் புதுப்பித்தல் ..."
 
-#: python/libertine/ChrootContainer.py:141 python/libertine/LxcContainer.py:357
+#: python/libertine/ChrootContainer.py:189 python/libertine/LxcContainer.py:357
 #: python/libertine/LxdContainer.py:446
 #, python-brace-format
 msgid "Failure installing '{package_name}' during container creation"
 msgstr "கொள்கலன் உருவாக்கத்தின் போது '{package_name}' நிறுவும் தோல்வி"
-
-#: python/libertine/ChrootContainer.py:178
-msgid "executable bwrap not found"
-msgstr "இயங்கக்கூடிய BWRAP கிடைக்கவில்லை"
 
 #: python/libertine/ContainerControlClient.py:41
 msgid "Libraries required by the the \"libertine\" service are not installed."
@@ -258,16 +259,16 @@ msgstr "நிறுத்தவும்"
 msgid "unknown signal {signal} received"
 msgstr "அறியப்படாத சமிக்ஞை {signal} பெறப்பட்டது"
 
-#: python/libertine/Libertine.py:242
+#: python/libertine/Libertine.py:243
 #, python-brace-format
 msgid "File '{package_name}' does not exist."
 msgstr "'{package_name}' கோப்பு இல்லை."
 
-#: python/libertine/Libertine.py:383 python/libertine/LxcContainer.py:95
+#: python/libertine/Libertine.py:384 python/libertine/LxcContainer.py:95
 msgid "Container failed to start."
 msgstr "கொள்கலன் தொடங்கத் தவறிவிட்டது."
 
-#: python/libertine/Libertine.py:418
+#: python/libertine/Libertine.py:419
 #, python-brace-format
 msgid "Unsupported container type '{container_type}'"
 msgstr "ஆதரிக்கப்படாத கொள்கலன் வகை '{container_type}'"
@@ -296,14 +297,12 @@ msgstr "நிறுத்தப்பட்ட நிலைக்குள் �
 #: python/libertine/LxcContainer.py:243 python/libertine/LxdContainer.py:562
 #, python-brace-format
 msgid "Container '{container_id}' is not frozen. Cannot restart."
-msgstr ""
-"கொள்கலன் '{container_id}' உறைந்திருக்கவில்லை. மறுதொடக்கம் செய்ய முடியாது."
+msgstr "கொள்கலன் '{container_id}' உறைந்திருக்கவில்லை. மறுதொடக்கம் செய்ய முடியாது."
 
 #: python/libertine/LxcContainer.py:269 python/libertine/LxdContainer.py:485
 msgid ""
 "Canceling destruction due to running container. Use --force to override."
-msgstr ""
-"இயங்கும் கொள்கலன் காரணமாக அழிவை ரத்து செய்தல். பயன்படுத்த -மேலெழுத -சக்தி."
+msgstr "இயங்கும் கொள்கலன் காரணமாக அழிவை ரத்து செய்தல். பயன்படுத்த -மேலெழுத -சக்தி."
 
 #: python/libertine/LxcContainer.py:273
 msgid "Failed to force container to stop. Canceling destruction."
@@ -355,8 +354,7 @@ msgstr "கோப்பு: {container_path}: {host_path}"
 
 #: python/libertine/LxdContainer.py:233
 msgid "Link mismatch while trying to fix symbolic links."
-msgstr ""
-"குறியீட்டு இணைப்புகளை சரிசெய்ய முயற்சிக்கும்போது பொருந்தாததை இணைக்கவும்."
+msgstr "குறியீட்டு இணைப்புகளை சரிசெய்ய முயற்சிக்கும்போது பொருந்தாததை இணைக்கவும்."
 
 #: python/libertine/LxdContainer.py:248
 #, python-brace-format
@@ -388,8 +386,7 @@ msgstr "பிணைப்பு-மவுண்ட் பாதை '{mount_path
 #: python/libertine/LxdContainer.py:353
 #, python-brace-format
 msgid "Saving bind mounts for container '{container_id}' raised:"
-msgstr ""
-"கொள்கலனுக்கான பிணைப்பு ஏற்றங்களை சேமித்தல் '{container_id}' உயர்த்தப்பட்டது:"
+msgstr "கொள்கலனுக்கான பிணைப்பு ஏற்றங்களை சேமித்தல் '{container_id}' உயர்த்தப்பட்டது:"
 
 #: python/libertine/LxdContainer.py:372
 msgid "Updating existing lxd profile."
@@ -410,8 +407,7 @@ msgstr "கொள்கலன் ஏற்கனவே உள்ளது"
 #: python/libertine/LxdContainer.py:407
 #, python-brace-format
 msgid "Creating container '{container_id}' with distro '{container_distro}'"
-msgstr ""
-"டிச்ட்ரோ '{container_id}' உடன் '{container_distro}' கொள்கலனை உருவாக்குதல்"
+msgstr "டிச்ட்ரோ '{container_id}' உடன் '{container_distro}' கொள்கலனை உருவாக்குதல்"
 
 #: python/libertine/LxdContainer.py:413
 #, python-brace-format
@@ -498,8 +494,7 @@ msgstr "புதிய தொகுப்பை நிறுவவும்"
 
 #: qml/common/ContainerEditView.qml:50
 msgid "Enter exact package name or full path to a Debian package file"
-msgstr ""
-"டெபியன் தொகுப்பு கோப்புக்கு சரியான தொகுப்பு பெயர் அல்லது முழு பாதையை உள்ளிடவும்"
+msgstr "டெபியன் தொகுப்பு கோப்புக்கு சரியான தொகுப்பு பெயர் அல்லது முழு பாதையை உள்ளிடவும்"
 
 #: qml/common/ContainerEditView.qml:60
 msgid "Package name or Debian package path"
@@ -519,8 +514,7 @@ msgstr "நிறுவவும்"
 #: qml/common/ContainerEditView.qml:87
 msgid ""
 "The %1 package is already installed. Please try a different package name."
-msgstr ""
-"%1 தொகுப்பு ஏற்கனவே நிறுவப்பட்டுள்ளது. வேறு தொகுப்பு பெயரை முயற்சிக்கவும்."
+msgstr "%1 தொகுப்பு ஏற்கனவே நிறுவப்பட்டுள்ளது. வேறு தொகுப்பு பெயரை முயற்சிக்கவும்."
 
 #: qml/common/ContainerEditView.qml:104
 msgid "Container Actions"
@@ -620,8 +614,7 @@ msgstr "I386 மல்டிய்ச் உதவி"
 
 #: qml/common/ContainerOptionsDialog.qml:51
 msgid "Enter a name for the container or leave blank for default name:"
-msgstr ""
-"கொள்கலனுக்கான பெயரை உள்ளிடவும் அல்லது இயல்புநிலை பெயருக்கு காலியாக விடவும்:"
+msgstr "கொள்கலனுக்கான பெயரை உள்ளிடவும் அல்லது இயல்புநிலை பெயருக்கு காலியாக விடவும்:"
 
 #: qml/common/ContainerOptionsDialog.qml:57
 msgid "container name"
@@ -896,8 +889,8 @@ msgid ""
 "Container id '{container_id}' invalid. ID must be of form ([a-z0-9][a-"
 "z0-9+.-]+)."
 msgstr ""
-"கொள்கலன் ஐடி '{container_id}' தவறானது. ஐடி வடிவமாக இருக்க வேண்டும் ([A-Z0-9] "
-"[A-Z0-9+.-]+)."
+"கொள்கலன் ஐடி '{container_id}' தவறானது. ஐடி வடிவமாக இருக்க வேண்டும் ([A-Z0-9] [A-"
+"Z0-9+.-]+)."
 
 #: tools/libertine-container-manager.in:78
 #, python-brace-format
@@ -938,8 +931,7 @@ msgstr "தொகுப்பு '{package_name}' ஏற்கனவே நி�
 #, python-brace-format
 msgid ""
 "Package '{package_name}' failed to install in container '{container_id}'"
-msgstr ""
-"தொகுப்பு '{package_name}' கொள்கலனில் நிறுவத் தவறிவிட்டது '{container_id}'"
+msgstr "தொகுப்பு '{package_name}' கொள்கலனில் நிறுவத் தவறிவிட்டது '{container_id}'"
 
 #: tools/libertine-container-manager.in:219
 #, python-brace-format
@@ -995,8 +987,8 @@ msgid ""
 "Configure bind-mounts called without mount path. See configure --help for "
 "usage"
 msgstr ""
-"மவுண்ட் பாதை இல்லாமல் அழைக்கப்படும் பிணைப்பு-ஏற்றங்களை உள்ளமைக்கவும். பயன்பாட்டிற்கு உள்ளமை "
-"-உதவியைப் பார்க்கவும்"
+"மவுண்ட் பாதை இல்லாமல் அழைக்கப்படும் பிணைப்பு-ஏற்றங்களை உள்ளமைக்கவும். பயன்பாட்டிற்கு உள்ளமை -"
+"உதவியைப் பார்க்கவும்"
 
 #: tools/libertine-container-manager.in:344
 #, python-brace-format
@@ -1019,8 +1011,7 @@ msgstr ""
 #: tools/libertine-container-manager.in:361
 #, python-brace-format
 msgid "Cannot add mount '{mount_path}', bind-mount already exists."
-msgstr ""
-"'{mount_path}' மலையைச் சேர்க்க முடியாது, பிணைப்பு-மவுண்ட் ஏற்கனவே உள்ளது."
+msgstr "'{mount_path}' மலையைச் சேர்க்க முடியாது, பிணைப்பு-மவுண்ட் ஏற்கனவே உள்ளது."
 
 #: tools/libertine-container-manager.in:367
 #, python-brace-format
@@ -1042,8 +1033,7 @@ msgstr ""
 
 #: tools/libertine-container-manager.in:390
 msgid "Configure called with no subcommand. See configure --help for usage."
-msgstr ""
-"துணைக் கட்டளை இல்லாமல் அழைக்கவும். பயன்பாட்டிற்கு உள்ளமை -உதவியைப் பார்க்கவும்."
+msgstr "துணைக் கட்டளை இல்லாமல் அழைக்கவும். பயன்பாட்டிற்கு உள்ளமை -உதவியைப் பார்க்கவும்."
 
 #: tools/libertine-container-manager.in:431
 msgid "The restart subcommand is only valid for LXC and LXD type containers."
@@ -1122,8 +1112,7 @@ msgstr "இருக்கும் எந்த சூழலையும் ம
 #: tools/libertine-container-manager.in:663
 #: tools/libertine-container-manager.in:676
 msgid "Container identifier.  Default container is used if omitted."
-msgstr ""
-"கொள்கலன் அடையாளங்காட்டி. தவிர்க்கப்பட்டால் இயல்புநிலை கொள்கலன் பயன்படுத்தப்படுகிறது."
+msgstr "கொள்கலன் அடையாளங்காட்டி. தவிர்க்கப்பட்டால் இயல்புநிலை கொள்கலன் பயன்படுத்தப்படுகிறது."
 
 #: tools/libertine-container-manager.in:494
 msgid "Force destroy.  Forces running containers to stop before destruction."
@@ -1131,16 +1120,15 @@ msgstr "படை அழிக்க. அழிவுக்கு முன் �
 
 #: tools/libertine-container-manager.in:500
 msgid "Install a package or packages in the specified Libertine container."
-msgstr ""
-"குறிப்பிட்ட லிபர்டைன் கொள்கலனில் ஒரு தொகுப்பு அல்லது தொகுப்புகளை நிறுவவும்."
+msgstr "குறிப்பிட்ட லிபர்டைன் கொள்கலனில் ஒரு தொகுப்பு அல்லது தொகுப்புகளை நிறுவவும்."
 
 #: tools/libertine-container-manager.in:505
 msgid ""
 "Name of package or full path to a Debian package. Multiple packages can be "
 "entered, separated by a space. Required."
 msgstr ""
-"தொகுப்பின் பெயர் அல்லது டெபியன் தொகுப்புக்கான முழு பாதை. பல தொகுப்புகளை உள்ளிடலாம், இது"
-" ஒரு இடத்தால் பிரிக்கப்படுகிறது. தேவை."
+"தொகுப்பின் பெயர் அல்லது டெபியன் தொகுப்புக்கான முழு பாதை. பல தொகுப்புகளை உள்ளிடலாம், "
+"இது ஒரு இடத்தால் பிரிக்கப்படுகிறது. தேவை."
 
 #: tools/libertine-container-manager.in:512
 #: tools/libertine-container-manager.in:530
@@ -1256,8 +1244,7 @@ msgstr "கூடுதல் பிணைப்பு-ஏற்றத்தை 
 
 #: tools/libertine-container-manager.in:625
 msgid "Adds or removes a bind-mount in the specified Libertine container."
-msgstr ""
-"குறிப்பிட்ட லிபர்டைன் கொள்கலனில் பிணைப்பு-ஏற்றத்தை சேர்க்கிறது அல்லது நீக்குகிறது."
+msgstr "குறிப்பிட்ட லிபர்டைன் கொள்கலனில் பிணைப்பு-ஏற்றத்தை சேர்க்கிறது அல்லது நீக்குகிறது."
 
 #: tools/libertine-container-manager.in:628
 msgid "Mount path"
@@ -1273,8 +1260,7 @@ msgstr "கொள்கலன் உதவி முடக்கம்"
 
 #: tools/libertine-container-manager.in:632
 msgid "Enable or disable freezing LXC/LXD containers when not in use."
-msgstr ""
-"பயன்பாட்டில் இல்லாதபோது உறைபனி LXC/LXD கொள்கலன்களை இயக்கவும் அல்லது முடக்கவும்."
+msgstr "பயன்பாட்டில் இல்லாதபோது உறைபனி LXC/LXD கொள்கலன்களை இயக்கவும் அல்லது முடக்கவும்."
 
 #: tools/libertine-container-manager.in:636
 msgid ""
@@ -1316,8 +1302,7 @@ msgstr "ஐடி '{container_id}' உடன் கொள்கலன் இல�
 
 #: tools/libertine-shell.in:41
 msgid "Launch an SSH session within a lxc/lxd Libertine container"
-msgstr ""
-"எல்.எக்ச்.சி/எல்.எக்ச்.டி லிபர்டைன் கொள்கலனுக்குள் ஒரு எச்.எச்.எச் அமர்வைத் தொடங்கவும்"
+msgstr "எல்.எக்ச்.சி/எல்.எக்ச்.டி லிபர்டைன் கொள்கலனுக்குள் ஒரு எச்.எச்.எச் அமர்வைத் தொடங்கவும்"
 
 #: tools/libertine-shell.in:43
 msgid "Container identifier"
@@ -1368,8 +1353,7 @@ msgstr ""
 
 #: tools/libertine-shell.in:163
 msgid "Always use '{}' as identity file when connecting to '{}'? [Yn]"
-msgstr ""
-"'{}' உடன் இணைக்கும்போது எப்போதும் '{}' அடையாளக் கோப்பாக பயன்படுத்தவா? [Yn]"
+msgstr "'{}' உடன் இணைக்கும்போது எப்போதும் '{}' அடையாளக் கோப்பாக பயன்படுத்தவா? [Yn]"
 
 #: tools/libertine-shell.in:165 tools/libertine-shell.in:209
 #: tools/libertine-shell.in:243
@@ -1419,8 +1403,7 @@ msgstr "தொடர பொது விசையை கொள்கலனில
 
 #: tools/libertine-shell.in:248
 msgid "Failed to add public key to container's authorized keys."
-msgstr ""
-"கொள்கலனின் அங்கீகரிக்கப்பட்ட விசைகளுக்கு பொது விசையைச் சேர்க்கத் தவறிவிட்டது."
+msgstr "கொள்கலனின் அங்கீகரிக்கப்பட்ட விசைகளுக்கு பொது விசையைச் சேர்க்கத் தவறிவிட்டது."
 
 #: tools/libertined.in:36
 msgid "Libertine Store service"
@@ -1446,3 +1429,9 @@ msgstr "விடுதலை தயாராக உள்ளது"
 #, python-brace-format
 msgid "Unexpected exception occurred: '{error}'"
 msgstr "எதிர்பாராத விதிவிலக்கு ஏற்பட்டது: '{error}'"
+
+#~ msgid "Fixing chroot symlinks..."
+#~ msgstr "க்ரூட் சிம்லிங்க்களை சரிசெய்தல் ..."
+
+#~ msgid "Updating chroot's sources.list entries..."
+#~ msgstr "Chroot இன் ஆதாரங்களை புதுப்பித்தல். பட்டியல் உள்ளீடுகள் ..."

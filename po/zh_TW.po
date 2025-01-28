@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-03-17 20:04+0000\n"
+"POT-Creation-Date: 2025-01-24 11:25+0000\n"
 "PO-Revision-Date: 2021-02-21 02:14+0000\n"
 "Last-Translator: louies0623 <louies0623@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.ubports.com/projects/"
@@ -156,39 +156,40 @@ msgstr "已移除"
 msgid "unknown"
 msgstr "未知"
 
-#: python/libertine/ChrootContainer.py:93 python/libertine/LxcContainer.py:319
+#: python/libertine/ChrootContainer.py:93
+msgid "Unable to find correct Ubuntu Base tarball"
+msgstr ""
+
+#: python/libertine/ChrootContainer.py:100
+msgid "executable bwrap not found"
+msgstr ""
+
+#: python/libertine/ChrootContainer.py:112
+#, python-brace-format
+msgid "Downloading {tarball_url}"
+msgstr ""
+
+#: python/libertine/ChrootContainer.py:146 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
 msgid "Failed to create container"
 msgstr "無法建立容器"
 
-#: python/libertine/ChrootContainer.py:98
-msgid "Fixing chroot symlinks..."
-msgstr ""
-
-#: python/libertine/ChrootContainer.py:121
-msgid "Updating chroot's sources.list entries..."
-msgstr ""
-
-#: python/libertine/ChrootContainer.py:133 python/libertine/LxcContainer.py:349
+#: python/libertine/ChrootContainer.py:157 python/libertine/LxcContainer.py:349
 #, fuzzy
 #| msgid "Multiarch support"
 msgid "Adding i386 multiarch support..."
 msgstr "多重結構支援"
 
-#: python/libertine/ChrootContainer.py:136 python/libertine/LxcContainer.py:352
+#: python/libertine/ChrootContainer.py:184 python/libertine/LxcContainer.py:352
 #, fuzzy
 #| msgid "Configure options for container creation."
 msgid "Updating the contents of the container after creation..."
 msgstr "配置新建容器的選項。"
 
-#: python/libertine/ChrootContainer.py:141 python/libertine/LxcContainer.py:357
+#: python/libertine/ChrootContainer.py:189 python/libertine/LxcContainer.py:357
 #: python/libertine/LxdContainer.py:446
 #, python-brace-format
 msgid "Failure installing '{package_name}' during container creation"
-msgstr ""
-
-#: python/libertine/ChrootContainer.py:178
-msgid "executable bwrap not found"
 msgstr ""
 
 #: python/libertine/ContainerControlClient.py:41
@@ -281,19 +282,19 @@ msgstr "終止"
 msgid "unknown signal {signal} received"
 msgstr "收到未知訊號「{signal}」"
 
-#: python/libertine/Libertine.py:242
+#: python/libertine/Libertine.py:243
 #, fuzzy, python-brace-format
 #| msgid "{package_name} does not exist."
 msgid "File '{package_name}' does not exist."
 msgstr "「{package_name}」並不存在。"
 
-#: python/libertine/Libertine.py:383 python/libertine/LxcContainer.py:95
+#: python/libertine/Libertine.py:384 python/libertine/LxcContainer.py:95
 #, fuzzy
 #| msgid "%1 failed to start"
 msgid "Container failed to start."
 msgstr "%1 無法啟動"
 
-#: python/libertine/Libertine.py:418
+#: python/libertine/Libertine.py:419
 #, fuzzy, python-brace-format
 #| msgid "No container with id '{container_id}'"
 msgid "Unsupported container type '{container_type}'"

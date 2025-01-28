@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-03-17 20:04+0000\n"
+"POT-Creation-Date: 2025-01-24 11:25+0000\n"
 "PO-Revision-Date: 2025-01-22 08:21+0000\n"
 "Last-Translator: Ricky Tigg <ricky.tigg@gmail.com>\n"
 "Language-Team: Finnish <https://hosted.weblate.org/projects/lomiri/libertine/"
@@ -142,36 +142,37 @@ msgstr "poistettu"
 msgid "unknown"
 msgstr "tuntematon"
 
-#: python/libertine/ChrootContainer.py:93 python/libertine/LxcContainer.py:319
+#: python/libertine/ChrootContainer.py:93
+msgid "Unable to find correct Ubuntu Base tarball"
+msgstr ""
+
+#: python/libertine/ChrootContainer.py:100
+msgid "executable bwrap not found"
+msgstr "suoritettavaa bwrap ei löytynyt"
+
+#: python/libertine/ChrootContainer.py:112
+#, python-brace-format
+msgid "Downloading {tarball_url}"
+msgstr ""
+
+#: python/libertine/ChrootContainer.py:146 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
 msgid "Failed to create container"
 msgstr "Kontin luominen epäonnistui"
 
-#: python/libertine/ChrootContainer.py:98
-msgid "Fixing chroot symlinks..."
-msgstr "Korjataan chrootin symbolisia linkkejä..."
-
-#: python/libertine/ChrootContainer.py:121
-msgid "Updating chroot's sources.list entries..."
-msgstr "Päivitetään chrootin sources.list-merkintöjä..."
-
-#: python/libertine/ChrootContainer.py:133 python/libertine/LxcContainer.py:349
+#: python/libertine/ChrootContainer.py:157 python/libertine/LxcContainer.py:349
 msgid "Adding i386 multiarch support..."
 msgstr "Lisätään i386-moniarkkitehtuuritukea..."
 
-#: python/libertine/ChrootContainer.py:136 python/libertine/LxcContainer.py:352
+#: python/libertine/ChrootContainer.py:184 python/libertine/LxcContainer.py:352
 msgid "Updating the contents of the container after creation..."
 msgstr "Päivitetään kontin sisältöä luomisen jälkeen..."
 
-#: python/libertine/ChrootContainer.py:141 python/libertine/LxcContainer.py:357
+#: python/libertine/ChrootContainer.py:189 python/libertine/LxcContainer.py:357
 #: python/libertine/LxdContainer.py:446
 #, python-brace-format
 msgid "Failure installing '{package_name}' during container creation"
 msgstr "Virhe paketin {package_name} asentamisessa kontin luonnin aikana"
-
-#: python/libertine/ChrootContainer.py:178
-msgid "executable bwrap not found"
-msgstr "suoritettavaa bwrap ei löytynyt"
 
 #: python/libertine/ContainerControlClient.py:41
 msgid "Libraries required by the the \"libertine\" service are not installed."
@@ -258,16 +259,16 @@ msgstr "lopeta"
 msgid "unknown signal {signal} received"
 msgstr "tuntematon signaali {signal} vastaanotettu"
 
-#: python/libertine/Libertine.py:242
+#: python/libertine/Libertine.py:243
 #, python-brace-format
 msgid "File '{package_name}' does not exist."
 msgstr "Tiedostoa {package_name} ei ole olemassa."
 
-#: python/libertine/Libertine.py:383 python/libertine/LxcContainer.py:95
+#: python/libertine/Libertine.py:384 python/libertine/LxcContainer.py:95
 msgid "Container failed to start."
 msgstr "Kontin käynnistyminen epäonnistui."
 
-#: python/libertine/Libertine.py:418
+#: python/libertine/Libertine.py:419
 #, python-brace-format
 msgid "Unsupported container type '{container_type}'"
 msgstr "Konttityyppiä '{container_type}' ei tueta"
@@ -872,8 +873,8 @@ msgid ""
 "Backend for container '{id}' not installed. Install 'python3-libertine-"
 "{type}' and try again."
 msgstr ""
-"Takapäätä kontille '{id}' ei ole asennettu. Asenna 'python3-libertine-{type}"
-"' ja yritä uudelleen."
+"Takapäätä kontille '{id}' ei ole asennettu. Asenna 'python3-libertine-"
+"{type}' ja yritä uudelleen."
 
 #: tools/libertine-container-manager.in:62
 #, python-brace-format
@@ -891,8 +892,8 @@ msgid ""
 "Container id '{container_id}' invalid. ID must be of form ([a-z0-9][a-"
 "z0-9+.-]+)."
 msgstr ""
-"Kontln tunnus {container_id} on virheellinen. Tunnuksen on oltava muotoa ("
-"[a-z0-9][a-z0-9+.-]+)."
+"Kontln tunnus {container_id} on virheellinen. Tunnuksen on oltava muotoa ([a-"
+"z0-9][a-z0-9+.-]+)."
 
 #: tools/libertine-container-manager.in:78
 #, python-brace-format
@@ -1066,7 +1067,8 @@ msgstr "Kontin muotoinen tunniste ([a-z0-9][a-z0-9+.-]+). Vaadittu."
 
 #: tools/libertine-container-manager.in:464
 msgid "Type of Libertine container to create. Either 'lxd', 'lxc' or 'chroot'."
-msgstr "Luotavan Libertine-kontin tyyppi. Joko \"lxd\", \"lxc\" tai \"chroot\"."
+msgstr ""
+"Luotavan Libertine-kontin tyyppi. Joko \"lxd\", \"lxc\" tai \"chroot\"."
 
 #: tools/libertine-container-manager.in:467
 msgid "Ubuntu distro series to create."
@@ -1440,6 +1442,12 @@ msgstr "libertined valmiina"
 #, python-brace-format
 msgid "Unexpected exception occurred: '{error}'"
 msgstr "Odottamaton poikkeus tapahtui: '{error}'"
+
+#~ msgid "Fixing chroot symlinks..."
+#~ msgstr "Korjataan chrootin symbolisia linkkejä..."
+
+#~ msgid "Updating chroot's sources.list entries..."
+#~ msgstr "Päivitetään chrootin sources.list-merkintöjä..."
 
 #~ msgid "failed"
 #~ msgstr "epäonnistui"
