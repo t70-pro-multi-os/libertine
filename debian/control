@@ -191,8 +191,6 @@ Section: python
 Multi-Arch: allowed
 Depends: bubblewrap,
          debootstrap,
-         fakechroot,
-         fakeroot,
          python3-libertine,
          ${misc:Depends},
          ${python3:Depends}
