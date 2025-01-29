@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2023-08-20 08:04+0000\n"
+"PO-Revision-Date: 2025-02-04 07:51+0000\n"
 "Last-Translator: Heimen Stoffels <vistausss@fastmail.com>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/lomiri/libertine/"
 "nl/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.0-dev\n"
+"X-Generator: Weblate 5.10-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -42,31 +42,31 @@ msgstr "De pakketverwijdering is mislukt"
 
 #: common/ContainerManager.cpp:29
 msgid "Searching for query %1 failed"
-msgstr "Het zoeken naar '%1' is mislukt"
+msgstr "Het zoeken naar ‘%1’ is mislukt"
 
 #: common/ContainerManager.cpp:30
 msgid "Updating container %1 failed"
-msgstr "Het bijwerken van de container '%1' is mislukt"
+msgstr "Het bijwerken van de ‘%1’ is mislukt"
 
 #: common/ContainerManager.cpp:31
 msgid "Creating container %1 failed"
-msgstr "Het creëren van de container '%1' is mislukt"
+msgstr "Het creëren van de ‘%1’ is mislukt"
 
 #: common/ContainerManager.cpp:32
 msgid "Destroying container %1 failed"
-msgstr "Het vernietigen van de container '%1' is mislukt"
+msgstr "Het vernietigen van ‘%1’ is mislukt"
 
 #: common/ContainerManager.cpp:33
 msgid "Running command %1 failed"
-msgstr "Het uitvoeren van de opdracht '%1' is mislukt"
+msgstr "Het uitvoeren van ‘%1’ is mislukt"
 
 #: common/ContainerManager.cpp:34
 msgid "Attempt to configure container %1 failed"
-msgstr "Het instellen van de container '%1' is mislukt"
+msgstr "Het instellen van ‘%1’ is mislukt"
 
 #: common/ContainerManager.cpp:35
 msgid "Attempt to set container as default failed"
-msgstr "Het instellen van de container als standaardcontainer is mislukt"
+msgstr "Het instellen als standaardcontainer is mislukt"
 
 #: common/ContainerManager.cpp:36
 msgid "An error occurred"
@@ -144,7 +144,7 @@ msgstr "onbekend"
 
 #: python/libertine/ChrootContainer.py:93
 msgid "Unable to find correct Ubuntu Base tarball"
-msgstr ""
+msgstr "De Ubuntu Base-tarball is niet aangetroffen"
 
 #: python/libertine/ChrootContainer.py:100
 msgid "executable bwrap not found"
@@ -153,7 +153,7 @@ msgstr "bwrap is niet aangetroffen"
 #: python/libertine/ChrootContainer.py:112
 #, python-brace-format
 msgid "Downloading {tarball_url}"
-msgstr ""
+msgstr "Bezig met ophalen van {tarball_url}…"
 
 #: python/libertine/ChrootContainer.py:146 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
@@ -162,7 +162,7 @@ msgstr "De container kan niet worden aangemaakt"
 
 #: python/libertine/ChrootContainer.py:157 python/libertine/LxcContainer.py:349
 msgid "Adding i386 multiarch support..."
-msgstr "Bezic met i386-multiarch-ondersteuning…"
+msgstr "Bezig met i386-multiarch-ondersteuning…"
 
 #: python/libertine/ChrootContainer.py:184 python/libertine/LxcContainer.py:352
 msgid "Updating the contents of the container after creation..."
@@ -260,7 +260,7 @@ msgstr "beëindigen"
 #: python/libertine/launcher/session.py:342
 #, python-brace-format
 msgid "unknown signal {signal} received"
-msgstr "onbekend signaal \"{signal}\" ontvangen"
+msgstr "onbekend signaal “{signal}” ontvangen"
 
 #: python/libertine/Libertine.py:243
 #, python-brace-format
@@ -326,7 +326,7 @@ msgstr "bezig met stopzetten van container…"
 msgid ""
 "Snapped libertine detected, you may need to run `sudo lxd init` manually."
 msgstr ""
-"Afgebroken Libertine ontdekt - wellicht moet je zélf `sudo lxd init` "
+"Afgebroken Libertine ontdekt - wellicht moet je zelf `sudo lxd init` "
 "uitvoeren."
 
 #: python/libertine/LxdContainer.py:95
@@ -500,7 +500,7 @@ msgstr "%1 - Alle apps"
 
 #: qml/common/ContainerEditView.qml:49 qml/common/ContainerEditView.qml:133
 msgid "Install new package"
-msgstr "Nieuw pakket installeren"
+msgstr "Pakket installeren"
 
 #: qml/common/ContainerEditView.qml:50
 msgid "Enter exact package name or full path to a Debian package file"
@@ -510,7 +510,7 @@ msgstr ""
 
 #: qml/common/ContainerEditView.qml:60
 msgid "Package name or Debian package path"
-msgstr "Pakketnaam of Debian-pakketpad"
+msgstr "Pakketnaam of Debian-pakketlocatie"
 
 #: qml/common/ContainerEditView.qml:70 qml/common/ContainerEditView.qml:122
 #: qml/common/ContainerEditView.qml:164
@@ -526,8 +526,7 @@ msgstr "Installeren"
 #: qml/common/ContainerEditView.qml:87
 msgid ""
 "The %1 package is already installed. Please try a different package name."
-msgstr ""
-"Het pakket '%1' is al geïnstalleerd. Probeer het met een andere pakketnaam."
+msgstr "‘%1’ is al geïnstalleerd. Probeer een andere pakketnaam."
 
 #: qml/common/ContainerEditView.qml:104
 msgid "Container Actions"
@@ -547,7 +546,7 @@ msgstr "Kies de pakketinstallatiemethode"
 
 #: qml/common/ContainerEditView.qml:138
 msgid "Enter package name or Debian file"
-msgstr "Voer de pakketnaam in of het Debian-bestand"
+msgstr "Voer de pakketnaam of het Debian-bestand in"
 
 #: qml/common/ContainerEditView.qml:147
 msgid "Choose Debian package to install"
@@ -555,7 +554,7 @@ msgstr "Kies het te installeren Debian-pakket"
 
 #: qml/common/ContainerEditView.qml:156
 msgid "Search archives for a package"
-msgstr "Zoeken naar een pakket in de pakketbronnen"
+msgstr "Pakketbronnen doorzoeken"
 
 #: qml/common/ContainerEditView.qml:254 qml/common/ContainersList.qml:81
 msgid "delete"
@@ -583,7 +582,7 @@ msgstr "Containerinformatie: %1"
 
 #: qml/common/ContainerInfoView.qml:58
 msgid "ID"
-msgstr "ID"
+msgstr "Id"
 
 #: qml/common/ContainerInfoView.qml:66
 msgid "Name"
@@ -674,11 +673,11 @@ msgstr "Bewerken"
 
 #: qml/common/ContainersList.qml:106
 msgid "Container Apps"
-msgstr "Container-apps"
+msgstr "Containerprogramma's"
 
 #: qml/common/ContainersList.qml:131
 msgid "Welcome to Libertine - the X11 Sandbox Application Manager."
-msgstr "Welkom bij Libertine, de X11 klassieke programmabeheerder."
+msgstr "Welkom in Libertine, de X11-programmabeheerder."
 
 #: qml/common/ContainersList.qml:139
 msgid ""
@@ -886,18 +885,18 @@ msgid ""
 "Backend for container '{id}' not installed. Install 'python3-libertine-"
 "{type}' and try again."
 msgstr ""
-"Het back-end van de container '{id}' is niet geïnstalleerd. Installeer "
-"'python3-libertine-{type}' en probeer het opnieuw."
+"Het back-end van de container “{id}” is niet geïnstalleerd. Installeer "
+"‘python3-libertine-{type}’ en probeer het opnieuw."
 
 #: tools/libertine-container-manager.in:62
 #, python-brace-format
 msgid "Invalid distro {distro}"
-msgstr "Ongeldige distro: {distro}"
+msgstr "Ongeldige distributie: {distro}"
 
 #: tools/libertine-container-manager.in:66
 #, python-brace-format
 msgid "Container id '{container_id}' is already used."
-msgstr "Er is al een container met de id '{container_id}'."
+msgstr "Er is al een container met de id “{container_id}”."
 
 #: tools/libertine-container-manager.in:69
 #, python-brace-format
@@ -905,8 +904,8 @@ msgid ""
 "Container id '{container_id}' invalid. ID must be of form ([a-z0-9][a-"
 "z0-9+.-]+)."
 msgstr ""
-"De id '{container_id}' is ongeldig. De id moet de opmaak ([a-z0-9][a-"
-"z0-9+.-]+) bevatten."
+"De id “{container_id}” is ongeldig. De id moet de opmaak ([a-z0-9][a-z0-9+.-]"
+"+) bevatten."
 
 #: tools/libertine-container-manager.in:78
 #, python-brace-format
@@ -914,8 +913,8 @@ msgid ""
 "System kernel does not support {container_type} type containers. Please "
 "either use chroot or omit the -t option."
 msgstr ""
-"De systeemkernel ondersteunt geen containers van het type "
-"'{container_type}'. Gebruik chroot of vermijdt optie -t."
+"De systeemkernel ondersteunt geen containers van het type ‘{container_type}’"
+". Gebruik chroot of vermijdt de optie -t."
 
 #: tools/libertine-container-manager.in:89
 #, python-brace-format
@@ -925,40 +924,40 @@ msgid ""
 "option."
 msgstr ""
 "De containerdistributie moet overeenkomen met de hostdistributie van op "
-"chroot gebaseerde containers. Gebruik '{host_distro}' of vermijdt de optie -"
-"d/--distro."
+"chroot gebaseerde containers. Gebruik ‘{host_distro}’ of vermijdt de optie "
+"-d/--distro."
 
 #: tools/libertine-container-manager.in:126
 #, python-brace-format
 msgid "Failed to create container: '{error}'"
-msgstr "De container kan niet worden aangemaakt: \"{error}\""
+msgstr "De container kan niet worden aangemaakt: “{error}”"
 
 #: tools/libertine-container-manager.in:168
 #, python-brace-format
 msgid "{package_name} does not exist."
-msgstr "'{package_name}' bestaat niet."
+msgstr "‘{package_name}’ bestaat niet."
 
 #: tools/libertine-container-manager.in:176
 #, python-brace-format
 msgid "Package '{package_name}' is already installed."
-msgstr "'{package_name}' is al geïnstalleerd."
+msgstr "‘{package_name}’ is al geïnstalleerd."
 
 #: tools/libertine-container-manager.in:184
 #, python-brace-format
 msgid ""
 "Package '{package_name}' failed to install in container '{container_id}'"
-msgstr "'{package_name}' kan niet worden geïnstalleerd in '{container_id}'"
+msgstr "‘{package_name}’ kan niet worden geïnstalleerd in ‘{container_id}’"
 
 #: tools/libertine-container-manager.in:219
 #, python-brace-format
 msgid "Package '{package_name}' is not installed."
-msgstr "'{package_name}' is niet geïnstalleerd."
+msgstr "‘{package_name}’ is niet geïnstalleerd."
 
 #: tools/libertine-container-manager.in:224
 #, python-brace-format
 msgid ""
 "Package '{package_name}' failed to be removed from container '{container_id}'"
-msgstr "'{package_name}' kan niet worden verwijderd uit '{container_id}'"
+msgstr "‘{package_name}’ kan niet worden verwijderd uit ‘{container_id}’"
 
 #: tools/libertine-container-manager.in:237
 #, python-brace-format
@@ -966,7 +965,7 @@ msgid ""
 "Search for '{query_string}' in container '{container_id}' exited with non-"
 "zero status"
 msgstr ""
-"De zoektocht naar \"{query_string}\" in '{container_id}' eindigde met een "
+"De zoektocht naar “{query_string}” in ‘{container_id}’ eindigde met een "
 "status zonder nul"
 
 #: tools/libertine-container-manager.in:296
@@ -1002,8 +1001,8 @@ msgid ""
 "Configure bind-mounts called without mount path. See configure --help for "
 "usage"
 msgstr ""
-"Configure bind-mounts is aangeroepen zonder aankoppelpad. Zie configure --"
-"help voor meer informatie"
+"Configure bind-mounts is aangeroepen zonder aankoppellocatie. Zie configure "
+"--help voor meer informatie"
 
 #: tools/libertine-container-manager.in:344
 #, python-brace-format
@@ -1011,8 +1010,8 @@ msgid ""
 "Cannot mount {mount_path}, mount path must be in {home_dir} or /media/"
 "{username}."
 msgstr ""
-"Kan {mount_path} niet aankoppelen. Het aankoppelpad moet in {home_dir} of /"
-"media/{username} zijn."
+"Kan {mount_path} niet aankoppelen. De aankoppellocatie moet in {home_dir} of "
+"/media/{username} zijn."
 
 #: tools/libertine-container-manager.in:350
 msgid "/media mounts not currently supported in lxc."
@@ -1022,18 +1021,18 @@ msgstr "lxc ondersteunt momenteel geen /media-aankoppelingen."
 #, python-brace-format
 msgid "Cannot mount '{mount_path}', mount path must be an existing directory."
 msgstr ""
-"Kan '{mount_path}' niet aankoppelen: het aankoppelpad moet een bestaande map "
-"zijn."
+"Kan ‘{mount_path}’ niet aankoppelen: de aankoppellocatie moet een bestaande "
+"map zijn."
 
 #: tools/libertine-container-manager.in:361
 #, python-brace-format
 msgid "Cannot add mount '{mount_path}', bind-mount already exists."
-msgstr "Kan '{mount_path}' niet aankoppelen: bind-mount bestaat al."
+msgstr "Kan ‘{mount_path}’ niet aankoppelen: bind-mount bestaat al."
 
 #: tools/libertine-container-manager.in:367
 #, python-brace-format
 msgid "Cannot remove mount '{mount_path}', bind-mount does not exist."
-msgstr "Kan '{mount_path}' niet verwijderen: bind-mount bestaat niet."
+msgstr "Kan ‘{mount_path}’ niet verwijderen: bind-mount bestaat niet."
 
 #: tools/libertine-container-manager.in:377
 msgid ""
@@ -1041,7 +1040,7 @@ msgid ""
 "container at a later time using the 'restart' subcommand."
 msgstr ""
 "De container kan momenteel niet worden herstart.  Herstart de container "
-"later of gebruik de subopdracht 'restart'."
+"later of gebruik de subopdracht ‘restart’."
 
 #: tools/libertine-container-manager.in:384
 msgid "Configuring freeze is only valid on LXC and LXD container types."
@@ -1056,12 +1055,12 @@ msgstr ""
 #: tools/libertine-container-manager.in:431
 msgid "The restart subcommand is only valid for LXC and LXD type containers."
 msgstr ""
-"De subopdracht 'restart' kan alleen worden gebruikt in lxc- en lxd-"
+"De subopdracht ‘restart’ kan alleen worden gebruikt in lxc- en lxd-"
 "containers."
 
 #: tools/libertine-container-manager.in:440
 msgid "Classic X application support for Lomiri"
-msgstr "Klassieke X-toepassingen in Lomiri"
+msgstr "Klassieke X-programma's in Lomiri"
 
 #: tools/libertine-container-manager.in:446 tools/libertined.in:39
 msgid "disables all non-vital output"
@@ -1082,23 +1081,23 @@ msgstr ""
 
 #: tools/libertine-container-manager.in:464
 msgid "Type of Libertine container to create. Either 'lxd', 'lxc' or 'chroot'."
-msgstr "Het soort Libertine-container: 'lxd', 'lxc' of 'chroot'."
+msgstr "Het soort Libertine-container: ‘lxd’, ‘lxc’ of ‘chroot’."
 
 #: tools/libertine-container-manager.in:467
 msgid "Ubuntu distro series to create."
-msgstr "De aan te maken Ubuntu-distroversie."
+msgstr "De aan te maken Ubuntu-distributieversie."
 
 #: tools/libertine-container-manager.in:470
 msgid "User friendly container name."
-msgstr "Gebruikersvriendelijke containernaam."
+msgstr "Een gebruikersvriendelijke containernaam."
 
 #: tools/libertine-container-manager.in:473
 msgid ""
 "Force the installation of the given valid Ubuntu distro even if it is no "
 "longer supported."
 msgstr ""
-"Dwing de installatie af van de opgegeven Ubuntu-distro, ook als deze niet "
-"meer wordt ondersteund."
+"Dwing de installatie af van de opgegeven Ubuntu-distributie, ook als deze "
+"niet meer wordt ondersteund."
 
 #: tools/libertine-container-manager.in:477
 msgid ""
@@ -1141,15 +1140,15 @@ msgstr "Dwing vernietigen af.  Draaiende containers worden gestopt."
 #: tools/libertine-container-manager.in:500
 msgid "Install a package or packages in the specified Libertine container."
 msgstr ""
-"Installeer een pakket of pakketten in de opgegeven Libertine-container."
+"Installeer een of meerdere pakketten in de opgegeven Libertine-container."
 
 #: tools/libertine-container-manager.in:505
 msgid ""
 "Name of package or full path to a Debian package. Multiple packages can be "
 "entered, separated by a space. Required."
 msgstr ""
-"De naam van een pakket of het volledige pad naar een Debian-pakket. Je kunt "
-"meerdere pakketten kommagescheiden opgeven. Verplicht."
+"De naam van een pakket of de volledige locatie van een Debian-pakket. Je "
+"kunt meerdere pakketten kommagescheiden opgeven. Verplicht."
 
 #: tools/libertine-container-manager.in:512
 #: tools/libertine-container-manager.in:530
@@ -1160,7 +1159,7 @@ msgstr ""
 
 #: tools/libertine-container-manager.in:518
 msgid "Remove a package in the specified Libertine container."
-msgstr "Verwijder een pakket in de opgegeven Libertine-container."
+msgstr "Verwijder een pakket uit de opgegeven Libertine-container."
 
 #: tools/libertine-container-manager.in:523
 msgid ""
@@ -1197,7 +1196,7 @@ msgstr "Toont een lijst met alle Libertine-containers."
 
 #: tools/libertine-container-manager.in:565
 msgid "List available app launchers in a container."
-msgstr "Toont alle beschikbare app-starters in een container."
+msgstr "Toont alle beschikbare programmastarters in een container."
 
 #: tools/libertine-container-manager.in:572
 msgid "use JSON output format."
@@ -1318,12 +1317,12 @@ msgstr ""
 #: tools/libertine-container-manager.in:683
 #, python-brace-format
 msgid "Please do not run '{program_name}' using sudo"
-msgstr "Voer '{program_name}' niet uit met sudo"
+msgstr "Voer ‘{program_name}’ niet uit met sudo"
 
 #: tools/libertine-launch.in:34
 #, python-brace-format
 msgid "No container with id '{container_id}'"
-msgstr "Er is geen container met id '{container_id}'"
+msgstr "Er is geen container met de id “{container_id}”"
 
 #: tools/libertine-shell.in:41
 msgid "Launch an SSH session within a lxc/lxd Libertine container"
@@ -1348,16 +1347,16 @@ msgstr "Ja op alles antwoorden"
 #: tools/libertine-shell.in:72
 msgid "Identity file not found at '{}'. Leave blank for default."
 msgstr ""
-"Geen id-bestand aangetroffen in '{}'. Laat leeg voor de standaardwaarde."
+"Er is geen id-bestand aangetroffen in ‘{}’. Laat leeg voor de "
+"standaardwaarde."
 
 #: tools/libertine-shell.in:78
 msgid "Corresponding public key not found for '{}'."
-msgstr "Geen overeenkomende publieke sleutel aangetroffen van '{}'."
+msgstr "Er is geen overeenkomende publieke sleutel van ‘{}’ aangetroffen."
 
 #: tools/libertine-shell.in:111
 msgid "Configured identity file or public key matching '{}' do not exist."
-msgstr ""
-"Het ingestelde id-bestand of de publieke sleutel van '{}' bestaat niet."
+msgstr "Het ingestelde id-bestand of de publieke sleutel van ‘{}’ bestaat niet."
 
 #: tools/libertine-shell.in:139
 msgid ""
@@ -1365,22 +1364,22 @@ msgid ""
 "You can use the following command to generate an appropriate key:\n"
 "\tssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
 msgstr ""
-"Het lijkt er op dat je geen ssh-sleutels hebt ingesteld. Genereer een "
-"sleutel en probeer het opnieuw - dit kan met de volgende opdracht:\n"
-"\tssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
+"Het lijkt erop dat je geen ssh-sleutels hebt ingesteld. Genereer een sleutel "
+"en probeer het opnieuw - dit kan met de volgende opdracht:\n"
+"\tssh-keygen -t rsa -b 4096 -C 'mijn_e-mailadres@voorbeeld.nl'"
 
 #: tools/libertine-shell.in:160
 msgid ""
 "Always use '{}' as identity file and username '{}' when connecting to '{}'? "
 "[Yn]"
 msgstr ""
-"Wil je altijd '{}' als id-bestand en '{}' als gebruikersnaam gebruiken bij "
-"het verbinden met '{}'? [Jn]"
+"Wil je altijd ‘{}’ gebruiken als id-bestand en ‘{}’ als gebruikersnaam bij "
+"het verbinden met ‘{}’? [Jn]"
 
 #: tools/libertine-shell.in:163
 msgid "Always use '{}' as identity file when connecting to '{}'? [Yn]"
 msgstr ""
-"Wil je altijd '{}' als id-bestand gebruiken bij het verbinden met '{}'? [Jn]"
+"Wil je altijd ‘{}’ als id-bestand gebruiken bij het verbinden met ‘{}’? [Jn]"
 
 #: tools/libertine-shell.in:165 tools/libertine-shell.in:209
 #: tools/libertine-shell.in:243
@@ -1397,7 +1396,7 @@ msgid ""
 "No sshd found. You can install openssh with the following command:\n"
 "\tapt install openssh-client"
 msgstr ""
-"sshd is niet aangetroffen. Je kunt openssh installeren met de volgene "
+"sshd is niet aangetroffen. Je kunt openssh installeren met de volgende "
 "opdracht:\n"
 "\tapt install openssh-client"
 
@@ -1406,13 +1405,13 @@ msgid ""
 "'{}' is a '{}' container. Only 'lxd' or 'lxc' containers are able to use "
 "this tool."
 msgstr ""
-"'{}' is een '{}'-container. Alleen 'lxd'- of 'lxc'-containers kunnen deze "
-"toepassing gebruiken."
+"‘{}’ is een ‘{}’-container. Alleen ‘lxd’- of ‘lxc’-containers kunnen dit "
+"programma gebruiken."
 
 #: tools/libertine-shell.in:208
 msgid "openssh-server not detected in container '{}'. Install now? [Yn]"
 msgstr ""
-"openssh-server is niet aangetroffen in de container '{}'. Wil je deze nu "
+"openssh-server is niet aangetroffen in ‘{}’. Wil je dit pakket nu "
 "installeren? [Jn]"
 
 #: tools/libertine-shell.in:214
@@ -1421,7 +1420,7 @@ msgstr "Kan openssh-server niet installeren"
 
 #: tools/libertine-shell.in:220 tools/libertine-shell.in:227
 msgid "Unable to get IP address for '{}'"
-msgstr "Kan geen ip-adres ophalen voor '{}'"
+msgstr "Kan geen ip-adres ophalen van ‘{}’"
 
 #: tools/libertine-shell.in:242
 msgid "OK to add public key '{}' to container '{}'? [Yn]"
@@ -1459,7 +1458,7 @@ msgstr "libertined is gereed"
 #: tools/libertined.in:92
 #, python-brace-format
 msgid "Unexpected exception occurred: '{error}'"
-msgstr "Onverwachte uitzondering: ‘{error}’"
+msgstr "Onverwachte uitzondering: “{error}”"
 
 #~ msgid "Fixing chroot symlinks..."
 #~ msgstr "Bezig met oplossen van chroot-koppelingen…"
