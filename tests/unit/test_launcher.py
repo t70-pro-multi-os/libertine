@@ -78,7 +78,7 @@ class TestLauncherConfig(TestLauncher):
     def test_mandatory_args(self):
         """Verify that the mandatory CLI args get put where they're supposed to get put."""
         config = launcher.Config(TestLauncherConfig.basic_args[:])
-        self.assertEquals(config.exec_line, TestLauncherConfig.exec_args)
+        self.assertEqual(config.exec_line, TestLauncherConfig.exec_args)
 
     @patch('sys.stderr', new_callable=StringIO)
     def test_missing_mandatory_args(self, stderr):
@@ -94,12 +94,12 @@ class TestLauncherConfig(TestLauncher):
     def test_optional_id_arg(self):
         """Make sure optional container id is handled."""
         config = launcher.Config(TestLauncherConfig.basic_args[:])
-        self.assertEquals(config.container_id, 'container-id')
+        self.assertEqual(config.container_id, 'container-id')
 
     def test_missing_optional_id_arg(self):
         """Ensure command parsing works fine when container id is left off"""
         config = launcher.Config(TestLauncherConfig.exec_args)
-        self.assertEquals(config.container_id, None)
+        self.assertEqual(config.container_id, None)
 
     def test_one_explicit_environment_arg(self):
         """Verify that one -E arg gets put into the environment."""
@@ -111,8 +111,8 @@ class TestLauncherConfig(TestLauncher):
         """Verify that multiple -E args gets put into the environment."""
         argv = ['-EMY_ENV=something', '-E', 'SOME_OTHER_ENV=somethingelse'] + TestLauncherConfig.basic_args[:]
         config = launcher.Config(argv)
-        self.assertEquals(config.session_environ.get('MY_ENV', 'nothing'), 'something')
-        self.assertEquals(config.session_environ.get('SOME_OTHER_ENV', 'nothing'), 'somethingelse')
+        self.assertEqual(config.session_environ.get('MY_ENV', 'nothing'), 'something')
+        self.assertEqual(config.session_environ.get('SOME_OTHER_ENV', 'nothing'), 'somethingelse')
 
     def test_usr_games_is_in_path(self):
         """Makes sure that /usr/games is in $PATH.
