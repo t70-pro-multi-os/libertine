@@ -13,6 +13,9 @@ Build-Depends: cmake,
                libglib2.0-dev,
                libgtest-dev,
                liblomirisystemsettings-dev,
+# `crypt` module is removed in Python 3.13. But python3-crypt-r provides
+# compatibility layer.
+               libpython3-stdlib (<< 3.13~) | python3-crypt-r,
                lsb-release,
                pkg-config,
                python3-apt,
@@ -157,7 +160,8 @@ Package: python3-libertine-lxc
 Architecture: any
 Section: python
 Multi-Arch: allowed
-Depends: lxc-templates,
+Depends: libpython3-stdlib (<< 3.13~) | python3-crypt-r,
+         lxc-templates,
          python3-libertine,
          python3-lxc,
          uidmap,
