@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2025-02-06 10:51+0000\n"
+"PO-Revision-Date: 2025-02-07 15:53+0000\n"
 "Last-Translator: Milo Ivir <mail@milotype.de>\n"
 "Language-Team: Croatian <https://hosted.weblate.org/projects/lomiri/"
 "libertine/hr/>\n"
@@ -485,22 +485,22 @@ msgstr "%1 – Sve aplikacije"
 
 #: qml/common/ContainerEditView.qml:49 qml/common/ContainerEditView.qml:133
 msgid "Install new package"
-msgstr ""
+msgstr "Instaliraj novi paket"
 
 #: qml/common/ContainerEditView.qml:50
 msgid "Enter exact package name or full path to a Debian package file"
-msgstr ""
+msgstr "Upiši točno ime paketa ili potpunu stazu do datoteke Debian paketa"
 
 #: qml/common/ContainerEditView.qml:60
 msgid "Package name or Debian package path"
-msgstr ""
+msgstr "Ime paketa ili staza do Debian paketa"
 
 #: qml/common/ContainerEditView.qml:70 qml/common/ContainerEditView.qml:122
 #: qml/common/ContainerEditView.qml:164
 #: qml/common/ContainerOptionsDialog.qml:80
 #: qml/common/SearchPackagesDialog.qml:45
 msgid "Cancel"
-msgstr ""
+msgstr "Odustani"
 
 #: qml/common/ContainerEditView.qml:77
 msgid "Install"
