@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2024-03-24 21:15+0000\n"
+"PO-Revision-Date: 2025-02-16 15:18+0000\n"
 "Last-Translator: Steve <steve.kueffer.ch@gmail.com>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/lomiri/libertine/"
 "fr/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.5-dev\n"
+"X-Generator: Weblate 5.10\n"
 "X-Launchpad-Export-Date: 2017-03-19 06:49+0000\n"
 
 #: data/libertine-manager-app.desktop.in:4
@@ -146,7 +146,7 @@ msgstr "inconnu"
 
 #: python/libertine/ChrootContainer.py:93
 msgid "Unable to find correct Ubuntu Base tarball"
-msgstr ""
+msgstr "Impossible de trouver l'archive Ubuntu Base correcte"
 
 #: python/libertine/ChrootContainer.py:100
 msgid "executable bwrap not found"
@@ -155,7 +155,7 @@ msgstr "bwrap exécutable introuvable"
 #: python/libertine/ChrootContainer.py:112
 #, python-brace-format
 msgid "Downloading {tarball_url}"
-msgstr ""
+msgstr "Téléchargement en cours {tarball_url}"
 
 #: python/libertine/ChrootContainer.py:146 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
