@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2024-01-04 16:35+0000\n"
+"PO-Revision-Date: 2025-03-15 12:43+0000\n"
 "Last-Translator: Eryk Michalak <gnu.ewm@protonmail.com>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/lomiri/libertine/"
 "pl/>\n"
@@ -16,9 +16,9 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
-"|| n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.4-dev\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
+"|| n%100>=20) ? 1 : 2);\n"
+"X-Generator: Weblate 5.11-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -145,7 +145,7 @@ msgstr "nieznane"
 
 #: python/libertine/ChrootContainer.py:93
 msgid "Unable to find correct Ubuntu Base tarball"
-msgstr ""
+msgstr "Nie udało się znaleźć prawidłowego archiwum tar Ubuntu Base"
 
 #: python/libertine/ChrootContainer.py:100
 msgid "executable bwrap not found"
@@ -154,7 +154,7 @@ msgstr "nie znaleziono pliku wykonywalnego bwrap"
 #: python/libertine/ChrootContainer.py:112
 #, python-brace-format
 msgid "Downloading {tarball_url}"
-msgstr ""
+msgstr "Pobieranie {tarball_url}"
 
 #: python/libertine/ChrootContainer.py:146 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
@@ -422,9 +422,7 @@ msgstr ""
 #: python/libertine/LxdContainer.py:413
 #, python-brace-format
 msgid "Creating container '{container_id}' failed with code '{error_code}'"
-msgstr ""
-"Tworzenie kontenera '{container_id}' nie powiodło się z kodem błędu "
-"'{error_code}'."
+msgstr "Tworzenie kontenera '{container_id}' zwróciło kod błędu '{error_code}'"
 
 #: python/libertine/LxdContainer.py:437
 #, python-brace-format
