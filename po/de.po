@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2025-03-09 22:02+0000\n"
+"PO-Revision-Date: 2025-04-17 11:19+0000\n"
 "Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/lomiri/libertine/"
 "de/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.10.3-dev\n"
+"X-Generator: Weblate 5.11.1-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -95,7 +95,7 @@ msgstr "entferne Pakete"
 
 #: common/ContainersConfig.cpp:30
 msgid "starting"
-msgstr "starte"
+msgstr "wird gestartet"
 
 #: common/ContainersConfig.cpp:31
 msgid "running"
@@ -103,7 +103,7 @@ msgstr "läuft"
 
 #: common/ContainersConfig.cpp:32
 msgid "stopping"
-msgstr "halte an"
+msgstr "wird angehalten"
 
 #: common/ContainersConfig.cpp:33
 msgid "stopped"
@@ -111,7 +111,7 @@ msgstr "angehalten"
 
 #: common/ContainersConfig.cpp:34
 msgid "freezing"
-msgstr "friere ein"
+msgstr "wird eingefroren"
 
 #: common/ContainersConfig.cpp:35
 msgid "frozen"
@@ -120,13 +120,13 @@ msgstr "eingefroren"
 #: common/ContainersConfig.cpp:36 qml/common/ContainersList.qml:107
 #: qml/common/ManageContainer.qml:193
 msgid "ready"
-msgstr "Fertig"
+msgstr "bereit"
 
 #: common/ContainersConfig.cpp:37 qml/common/ContainersList.qml:71
 #: qml/common/ContainersList.qml:108 qml/common/ManageContainer.qml:131
 #: qml/common/ManageContainer.qml:189
 msgid "updating"
-msgstr "Erneuere"
+msgstr "wird aktualisiert"
 
 #: common/ContainersConfig.cpp:38 qml/common/ContainerEditView.qml:242
 #: qml/common/ContainersList.qml:68 qml/common/ExtraArchivesView.qml:69
@@ -148,7 +148,7 @@ msgstr ""
 
 #: python/libertine/ChrootContainer.py:100
 msgid "executable bwrap not found"
-msgstr "das Kommando 'bwrap' wurde nicht gefunden"
+msgstr "ausführbare Datei bwrap nicht gefunden"
 
 #: python/libertine/ChrootContainer.py:112
 #, python-brace-format
@@ -179,13 +179,13 @@ msgstr ""
 #: python/libertine/ContainerControlClient.py:41
 msgid "Libraries required by the the \"libertine\" service are not installed."
 msgstr ""
-"Die Bibliotheken, die vom \"libertine\" Dienst benötigt werden, sind nicht "
+"Die Bibliotheken, die vom Dienst „libertine“ benötigt werden, sind nicht "
 "installiert."
 
 #: python/libertine/ContainerControlClient.py:43
 #, python-brace-format
 msgid "Exception raised while discovering D-Bus service: {error}"
-msgstr "Ausnahme ausgelöst bei Aufspüren des D-Bus Dienstes: {error}"
+msgstr "Ausnahme ausgelöst beim Aufspüren des D-Bus-Dienstes: {error}"
 
 #: python/libertine/ContainersConfig.py:252
 #, python-brace-format
