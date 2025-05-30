@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2024-03-28 21:21+0000\n"
-"Last-Translator: Allan Nordhøy <epost@anotheragency.no>\n"
+"PO-Revision-Date: 2025-05-31 03:15+0000\n"
+"Last-Translator: Ida Brenna <ida@larald.no>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/lomiri/"
 "libertine/nb_NO/>\n"
 "Language: nb_NO\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.5-dev\n"
+"X-Generator: Weblate 5.12-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 #, fuzzy
@@ -43,15 +43,12 @@ msgid "Installation of packages failed"
 msgstr "installasjon av pakker"
 
 #: common/ContainerManager.cpp:28
-#, fuzzy
-#| msgid "Package '{package_name}' is already installed."
 msgid "Removal of packages failed"
-msgstr "Pakken '{package_name}' er allerede installert."
+msgstr "Fjerning av pakker feilet"
 
 #: common/ContainerManager.cpp:29
-#, fuzzy
 msgid "Searching for query %1 failed"
-msgstr "Søk etter spørring «%1» mislyktes."
+msgstr "Søk etter spørring «%1» mislyktes"
 
 #: common/ContainerManager.cpp:30
 #, fuzzy
@@ -168,7 +165,7 @@ msgstr "Ukjent"
 
 #: python/libertine/ChrootContainer.py:93
 msgid "Unable to find correct Ubuntu Base tarball"
-msgstr ""
+msgstr "Det gikk ikke å finne riktig Ubuntu Base-tarball"
 
 #: python/libertine/ChrootContainer.py:100
 #, fuzzy
@@ -178,7 +175,7 @@ msgstr "kjørbart program «bwrap» ble ikke funnet"
 #: python/libertine/ChrootContainer.py:112
 #, python-brace-format
 msgid "Downloading {tarball_url}"
-msgstr ""
+msgstr "Laster ned {tarball_url}"
 
 #: python/libertine/ChrootContainer.py:146 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
@@ -186,10 +183,8 @@ msgid "Failed to create container"
 msgstr "Klarte ikke å lage beholderen"
 
 #: python/libertine/ChrootContainer.py:157 python/libertine/LxcContainer.py:349
-#, fuzzy
-#| msgid "i386 multiarch support"
 msgid "Adding i386 multiarch support..."
-msgstr "i386-multiarchstøtte"
+msgstr "Legger til i386-flerarkitekturstøtte..."
 
 #: python/libertine/ChrootContainer.py:184 python/libertine/LxcContainer.py:352
 #, fuzzy
@@ -221,10 +216,8 @@ msgid "Container id '{container_id}' does not exist."
 msgstr "Beholder ID '{container_id}' er allerede i bruk."
 
 #: python/libertine/ContainersConfig.py:257
-#, fuzzy
-#| msgid "Container Unavailable"
 msgid "No default container available."
-msgstr "Beholder utilgjengelig"
+msgstr "Ingen standardbeholder tilgjengelig."
 
 #: python/libertine/ContainersConfig.py:301
 #, fuzzy
@@ -233,9 +226,8 @@ msgid "Unable to delete container. No containers defined."
 msgstr "Offentlig nøkkel må legges til beholderen for å fortsette."
 
 #: python/libertine/HostInfo.py:76
-#, fuzzy
 msgid "Failed to determine the local architecture."
-msgstr "Klarte ikke å fastsette lokal arkitektur"
+msgstr "Klarte ikke å fastslå lokal arkitektur."
 
 #: python/libertine/launcher/config.py:128
 msgid "Launch an application natively or in a Libertine container"
@@ -303,10 +295,8 @@ msgid "File '{package_name}' does not exist."
 msgstr "{package_name} eksisterer ikke."
 
 #: python/libertine/Libertine.py:384 python/libertine/LxcContainer.py:95
-#, fuzzy
-#| msgid "Container id"
 msgid "Container failed to start."
-msgstr "Beholder ID"
+msgstr "Beholderen klarte ikke å starte."
 
 #: python/libertine/Libertine.py:419
 #, python-brace-format
@@ -384,22 +374,19 @@ msgid "Creating mount update shell script"
 msgstr "Oppretter skall-skript for oppdatering av monteringer"
 
 #: python/libertine/LxdContainer.py:140
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Container '{container_id}' failed to start"
-msgstr "Beholder ID '{container_id}' er allerede i bruk."
+msgstr "Beholder '{container_id}' kunne ikke starte"
 
 #: python/libertine/LxdContainer.py:159
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Container '{container_id}' failed to freeze"
-msgstr "Beholder ID '{container_id}' er allerede i bruk."
+msgstr "Beholder '{container_id}' kunne ikke fryses"
 
 #: python/libertine/LxdContainer.py:162
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Container '{container_id}' failed to stop"
-msgstr "Beholder ID '{container_id}' er allerede i bruk."
+msgstr "Beholder '{container_id}' kunne ikke stoppe"
 
 #: python/libertine/LxdContainer.py:181
 #, fuzzy, python-brace-format
