@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2025-06-04 19:41+0000\n"
+"PO-Revision-Date: 2025-06-15 10:01+0000\n"
 "Last-Translator: Ida Brenna <ida@larald.no>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/lomiri/"
 "libertine/nb_NO/>\n"
@@ -344,17 +344,16 @@ msgid "Container '{container_id}' failed to stop"
 msgstr "Beholder '{container_id}' kunne ikke stoppe"
 
 #: python/libertine/LxdContainer.py:181
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Syncing applications directory: {sync_path}"
-msgstr "Synkronisering av programmappe: {sync_path}"
+msgstr "Synkroniserer programmappe: {sync_path}"
 
 #: python/libertine/LxdContainer.py:197
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Syncing file: {container_path}:{host_path}"
-msgstr "Synkronisering av fil: {container_path}:{host_path}"
+msgstr "Synkroniserer fil: {container_path}:{host_path}"
 
 #: python/libertine/LxdContainer.py:233
-#, fuzzy
 msgid "Link mismatch while trying to fix symbolic links."
 msgstr "Lenke samsvarer ikke under forsøk på å fikse symbolske lenker."
 
@@ -364,24 +363,21 @@ msgid "Error during symlink copy of {container_path}: {error}"
 msgstr "Kunne ikke opprette symlenke-kopi av {container_path}: {error}"
 
 #: python/libertine/LxdContainer.py:262
-#, fuzzy
 msgid "Finding local files to remove failed."
 msgstr "Fant ikke lokale filer å fjerne."
 
 #: python/libertine/LxdContainer.py:275
-#, fuzzy
 msgid "Checking for missing files failed."
-msgstr "Kunne ikke se etter manglende filer."
+msgstr "Søk etter manglende filer mislyktes."
 
 #: python/libertine/LxdContainer.py:282
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Error while trying to remove local file {filepath}: {error}"
-msgstr "Kunne ikke fjerne lokal fil {filepath}: {error}"
+msgstr "Feil oppstod under forsøk på å fjerne lokal fil {filepath}: {error}"
 
 #: python/libertine/LxdContainer.py:288
-#, fuzzy
 msgid "Looking for local empty directories failed."
-msgstr "Kunne ikke se etter lokale tomme mapper."
+msgstr "Søk etter lokale tomme mapper mislyktes."
 
 #: python/libertine/LxdContainer.py:334
 #, python-brace-format
@@ -389,32 +385,25 @@ msgid "Bind-mount path '{mount_path}' does not exist."
 msgstr "Monteringspunktet '{mount_path}'. eksisterer ikke."
 
 #: python/libertine/LxdContainer.py:353
-#, fuzzy, python-brace-format
-#| msgid "Container id '{container_id}' is already used."
+#, python-brace-format
 msgid "Saving bind mounts for container '{container_id}' raised:"
-msgstr "Beholder ID '{container_id}' er allerede i bruk."
+msgstr "Lagring av bind-monteringer for beholderen '{container_id}' utløst:"
 
 #: python/libertine/LxdContainer.py:372
-#, fuzzy
 msgid "Updating existing lxd profile."
 msgstr "Oppdaterer eksisterende LXD-profil."
 
 #: python/libertine/LxdContainer.py:376
-#, fuzzy
 msgid "Saving libertine lxd profile raised:"
-msgstr "Lagring av Libertine-LXD-profil anmodet:"
+msgstr "Lagrer Libertine-LXD-profil høynet:"
 
 #: python/libertine/LxdContainer.py:378
-#, fuzzy
-#| msgid "Create a new Libertine container."
 msgid "Creating libertine lxd profile."
-msgstr "Lag ny Libertine-beholder."
+msgstr "Lager ny Libertine-LXD-profil."
 
 #: python/libertine/LxdContainer.py:402
-#, fuzzy
-#| msgid "Container Unavailable"
 msgid "Container already exists"
-msgstr "Beholder utilgjengelig"
+msgstr "Beholderen finnes allerde"
 
 #: python/libertine/LxdContainer.py:407
 #, python-brace-format
@@ -425,7 +414,7 @@ msgstr "Oppretter beholder «{container_id}» med distro «{container_distro}»"
 #, python-brace-format
 msgid "Creating container '{container_id}' failed with code '{error_code}'"
 msgstr ""
-"Opprettelse av beholderen «{container_id}» mislyktes med kode «{error_code}»."
+"Opprettelse av beholderen «{container_id}» mislyktes med kode «{error_code}»"
 
 #: python/libertine/LxdContainer.py:437
 #, python-brace-format
@@ -433,35 +422,28 @@ msgid "Adding i386 multiarch support to container '{container_id}'"
 msgstr "Legger til i386-multiarch-støtte for beholderen «{container_id}»"
 
 #: python/libertine/LxdContainer.py:443
-#, fuzzy, python-brace-format
-#| msgid ""
-#| "Package '{package_name}' failed to install in container '{container_id}'"
+#, python-brace-format
 msgid "Installing package '{package_name}' in container '{container_id}'"
-msgstr ""
-"Innstallasjon av pakken '{package_name}' i beholderen '{container_id}' "
-"mislyktes"
+msgstr "Innstallasjon av pakken '{package_name}' i beholderen '{container_id}'"
 
 #: python/libertine/LxdContainer.py:468
 msgid "Re-syncing timezones"
 msgstr "Re-synkroniserer tidssoner"
 
 #: python/libertine/LxdContainer.py:481
-#, fuzzy, python-brace-format
-#| msgid "No container with id '{container_id}'"
+#, python-brace-format
 msgid "No such container '{container_id}'"
-msgstr "Ingen beholder med ID '{container_id}'"
+msgstr "Beholderen '{container_id}' finnes ikke"
 
 #: python/libertine/LxdContainer.py:533
-#, fuzzy, python-brace-format
-#| msgid "No container with id '{container_id}'"
+#, python-brace-format
 msgid "Network unavailable in container '{container_id}'"
-msgstr "Ingen beholder med ID '{container_id}'"
+msgstr "Nettverk utilgjengelig i beholderen '{container_id}'"
 
 #: python/libertine/LxdContainer.py:572
-#, fuzzy, python-brace-format
-#| msgid "No container with id '{container_id}'"
+#, python-brace-format
 msgid "Could not get container '{container_id}'"
-msgstr "Ingen beholder med ID '{container_id}'"
+msgstr "Kunne ikke få tak i beholderen '{container_id}'"
 
 #: python/libertine/service/container_control_client.py:43
 #, python-brace-format
@@ -473,22 +455,19 @@ msgid "Using AptCache not currently supported in snap environment"
 msgstr "Bruk av AptCache støttes ikke i snap miljøet"
 
 #: python/libertine/utils.py.in:170
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Exception caught while setting session dbus address: {error}"
-msgstr "Unntak oppstod under setting av økt D-Bus-adresse: {error}"
+msgstr "Unntak oppstod under setting av øktens D-Bus-adresse: {error}"
 
 #: qml/common/AddExtraArchiveView.qml:27
-#, fuzzy
-#| msgid "Archive name"
 msgid "Add Archive"
-msgstr "Pakkekildenavn"
+msgstr "Legg til arkiv"
 
 #: qml/common/AddExtraArchiveView.qml:44
 msgid "New archive identifier, e.g."
 msgstr "Ny arkivindifikator, f.eks."
 
 #: qml/common/AddExtraArchiveView.qml:52
-#, fuzzy
 msgid ""
 "multiverse\n"
 "ppa:user/repository\n"
@@ -496,11 +475,9 @@ msgid ""
 msgstr ""
 "multiverse\n"
 "ppa:bruker/pakkebrønn\n"
-"deb https://mintjener/pakkebrønn stable pakkebrønn"
+"deb http(s)://mintjener/pakkebrønn stabil pakkebrønn"
 
 #: qml/common/AddExtraArchiveView.qml:75
-#, fuzzy
-#| msgid "(Optional) Public signing key for archive"
 msgid "(Optional) Public signing-key for archive"
 msgstr "(Valgfri) Offentlig signeringsnøkkel for arkiv"
 
@@ -585,10 +562,8 @@ msgid "Package Info"
 msgstr "Pakkeinfo"
 
 #: qml/common/ContainerEditView.qml:284
-#, fuzzy
-#| msgid "Package '{package_name}' is already installed."
 msgid "No packages are installed"
-msgstr "Pakken '{package_name}' er allerede installert."
+msgstr "Ingen pakker er installert"
 
 #: qml/common/ContainerInfoView.qml:30
 msgid "Container Info: %1"
@@ -688,10 +663,8 @@ msgid "Container Apps"
 msgstr "Beholder-programmer"
 
 #: qml/common/ContainersList.qml:131
-#, fuzzy
-#| msgid "Welcome to the Ubuntu Classic Application Manager."
 msgid "Welcome to Libertine - the X11 Sandbox Application Manager."
-msgstr "Velkommen til klassisk Ubuntu-programhåndterer."
+msgstr "Velkommen til Libertine - X11-sandkasseprogramhåndtereren."
 
 #: qml/common/ContainersList.qml:139
 msgid ""
@@ -707,16 +680,14 @@ msgid "Get started"
 msgstr "Begynn"
 
 #: qml/common/ContainersList.qml:171
-#, fuzzy
 msgid ""
 "This container has been destroyed and is no longer valid. You have been "
 "returned to the containers overview."
 msgstr ""
-"Beholderen har blitt ødelagt, og er ikke gyldig. Du har blitt sendt tilbake "
+"Beholderen har blitt ødelagt og er ikke gyldig. Du har blitt sendt tilbake "
 "til beholderoversikten."
 
 #: qml/common/DebianPackagePicker.qml:28
-#, fuzzy
 msgid "Available Debian Packages to Install"
 msgstr "Tilgjengelige Debian-pakker å installere"
 
@@ -749,36 +720,31 @@ msgid "Remove extra archive"
 msgstr "Fjern ekstra arkiv"
 
 #: qml/common/ExtraArchivesView.qml:94
-#, fuzzy
 msgid "No additional archives or PPAs have been added"
 msgstr "Ingen ytterligere arkiver eller PPA-er har blitt lagt til"
 
 #: qml/common/ExtraBindMountsView.qml:24
-#, fuzzy
 msgid "Mapped Directories"
 msgstr "Tilknyttede mapper"
 
 #: qml/common/ExtraBindMountsView.qml:29
-#, fuzzy
-#| msgid "Additional bind-mounts"
 msgid "Add a new bind-mount"
-msgstr "Ytterligere monteringspunkter"
+msgstr "Legg til ny bind-montering"
 
 #: qml/common/ExtraBindMountsView.qml:65
-#, fuzzy
 msgid "Remove mapped directory"
 msgstr "Fjern tilknyttet mappe"
 
 #: qml/common/ExtraBindMountsView.qml:82
-#, fuzzy
 msgid ""
 "No custom bind-mounts have been added to this container.\n"
 "Adding a directory here will allow you to modify its contents within this "
 "container."
 msgstr ""
-"Ingen egendefinerte bind-monteringer har blitt lagt til for denne "
-"beholderen.\n"
-"Å legge til en mappe her vil la deg endre dens innhold med denne beholderen."
+"Ingen egendefinerte bind-monteringer har blitt lagt til for denne beholderen."
+"\n"
+"Å legge til en mappe her vil la deg endre dens innhold fra innsiden av denne "
+"beholderen."
 
 #: qml/common/GenericErrorDialog.qml:39
 msgid "Dismiss"
@@ -793,16 +759,12 @@ msgid "Manage %1"
 msgstr "Håndter %1"
 
 #: qml/common/ManageContainer.qml:95
-#, fuzzy
-#| msgid "Freeze container support"
 msgid "Freeze on stop"
-msgstr "Støtte for 'frys beholder'"
+msgstr "Frys ved stans"
 
 #: qml/common/ManageContainer.qml:99
-#, fuzzy
-#| msgid "Additional archive support"
 msgid "Additional archives and PPAs"
-msgstr "Støtte for ekstra pakkekilde"
+msgstr "Flere arkiver og PPA-er"
 
 #: qml/common/ManageContainer.qml:108 tools/libertine-container-manager.in:620
 msgid "Additional bind-mounts"
@@ -813,10 +775,8 @@ msgid "Update…"
 msgstr "Oppdater …"
 
 #: qml/common/ManageContainer.qml:134
-#, fuzzy
-#| msgid "Failed to create container"
 msgid "Update container"
-msgstr "Klarte ikke å lage beholderen"
+msgstr "Oppdater beholder"
 
 #: qml/common/ManageContainer.qml:152
 msgid "Default container"
@@ -839,9 +799,8 @@ msgid "Return to search results"
 msgstr "Returner til søkeresultater"
 
 #: qml/common/PackageInfoView.qml:30
-#, fuzzy
 msgid "%1 - %2"
-msgstr "%1 — %2"
+msgstr "%1 - %2"
 
 #: qml/common/PackageInfoView.qml:35
 msgid "Obtaining package version…"
@@ -1032,7 +991,7 @@ msgid ""
 "usage"
 msgstr ""
 "Konfigurere faste monteringspunkt som kalles uten sti. Se configure --help "
-"for bruksmåte."
+"for bruksmåte"
 
 #: tools/libertine-container-manager.in:344
 #, python-brace-format
@@ -1088,10 +1047,8 @@ msgid "The restart subcommand is only valid for LXC and LXD type containers."
 msgstr "Kommandotillegget 'restart' er kun gyldig med LXC and LXD beholdere."
 
 #: tools/libertine-container-manager.in:440
-#, fuzzy
-#| msgid "Classic X application support for Unity 8"
 msgid "Classic X application support for Lomiri"
-msgstr "Klassisk X-applikasjonsstøtte for Unity 8"
+msgstr "Klassisk X-applikasjonsstøtte for Lomiri"
 
 #: tools/libertine-container-manager.in:446 tools/libertined.in:39
 msgid "disables all non-vital output"
@@ -1465,22 +1422,18 @@ msgstr ""
 "nøkler."
 
 #: tools/libertined.in:36
-#, fuzzy
 msgid "Libertine Store service"
-msgstr "Libertine-butikktjeneste"
+msgstr "\"Libertine Store\"-tjeneste"
 
 #: tools/libertined.in:60
-#, fuzzy
 msgid "shutting service down"
-msgstr "slår av tjeneste"
+msgstr "stenger tjeneste"
 
 #: tools/libertined.in:71
-#, fuzzy
 msgid "Initializing libertined..."
-msgstr "Igangsetter libertined …"
+msgstr "Igangsetter libertined…"
 
 #: tools/libertined.in:79
-#, fuzzy
 msgid "service is already running"
 msgstr "tjenesten kjører allerede"
 
@@ -1489,7 +1442,7 @@ msgid "libertined ready"
 msgstr "libertined er klar"
 
 #: tools/libertined.in:92
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Unexpected exception occurred: '{error}'"
 msgstr "Uventet unntak oppstod: «{error}»"
 
