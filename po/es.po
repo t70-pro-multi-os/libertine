@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2023-11-07 09:08+0000\n"
-"Last-Translator: gallegonovato <fran-carro@hotmail.es>\n"
+"PO-Revision-Date: 2025-07-17 00:37+0000\n"
+"Last-Translator: Adolfo Jayme Barrientos <fitojb@ubuntu.com>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/lomiri/libertine/"
 "es/>\n"
 "Language: es\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.2-dev\n"
+"X-Generator: Weblate 5.13-dev\n"
 "X-Launchpad-Export-Date: 2017-03-19 06:49+0000\n"
 
 #: data/libertine-manager-app.desktop.in:4
@@ -154,7 +154,7 @@ msgstr "no se encontró el ejecutable de bwrap"
 #: python/libertine/ChrootContainer.py:112
 #, python-brace-format
 msgid "Downloading {tarball_url}"
-msgstr ""
+msgstr "Descargando {tarball_url}"
 
 #: python/libertine/ChrootContainer.py:146 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
@@ -173,7 +173,7 @@ msgstr "Actualizando el contenido del contenedor después de ser creado..."
 #: python/libertine/LxdContainer.py:446
 #, python-brace-format
 msgid "Failure installing '{package_name}' during container creation"
-msgstr "Fallo al instalar '{package_name}' durante la creación del contenedor"
+msgstr "Fallo al instalar «{package_name}» durante la creación del contenedor"
 
 #: python/libertine/ContainerControlClient.py:41
 msgid "Libraries required by the the \"libertine\" service are not installed."
@@ -188,7 +188,7 @@ msgstr "Excepción planteada al descubrir el servicio D-Bus: {error}"
 #: python/libertine/ContainersConfig.py:252
 #, python-brace-format
 msgid "Container id '{container_id}' does not exist."
-msgstr "El identificador del contenedor '{container_id}' no existe."
+msgstr "El identificador del contenedor «{container_id}» no existe."
 
 #: python/libertine/ContainersConfig.py:257
 msgid "No default container available."
@@ -301,7 +301,7 @@ msgstr "No se pudo DETENER el contenedor."
 #, python-brace-format
 msgid "Container '{container_id}' is not frozen. Cannot restart."
 msgstr ""
-"El contenedor '{container_id}' no está congelado. Y no se puede reiniciar."
+"El contenedor «{container_id}» no está congelado. No se puede reiniciar."
 
 #: python/libertine/LxcContainer.py:269 python/libertine/LxdContainer.py:485
 msgid ""
@@ -343,7 +343,7 @@ msgstr "No se pudo iniciar el contenedor «{container_id}»"
 #: python/libertine/LxdContainer.py:159
 #, python-brace-format
 msgid "Container '{container_id}' failed to freeze"
-msgstr "El contenedor '{container_id}' no se ha congelado"
+msgstr "El contenedor «{container_id}» no se pudo congelar"
 
 #: python/libertine/LxdContainer.py:162
 #, python-brace-format
@@ -424,8 +424,8 @@ msgstr ""
 #, python-brace-format
 msgid "Creating container '{container_id}' failed with code '{error_code}'"
 msgstr ""
-"La creación del contenedor \"{container_id}\" ha fallado con el código "
-"\"{error_code}\""
+"La creación del contenedor «{container_id}» ha fallado con el código "
+"«{error_code}»"
 
 #: python/libertine/LxdContainer.py:437
 #, python-brace-format
@@ -436,7 +436,7 @@ msgstr "Añadir soporte i386 multiarch al contenedor '{container_id}'"
 #, python-brace-format
 msgid "Installing package '{package_name}' in container '{container_id}'"
 msgstr ""
-"Instalando el paquete '{package_name}' en el contenedor '{container_id}'"
+"Instalando el paquete «{package_name}» en el contenedor «{container_id}»"
 
 #: python/libertine/LxdContainer.py:468
 msgid "Re-syncing timezones"
@@ -445,17 +445,17 @@ msgstr "Resincronizando husos horarios"
 #: python/libertine/LxdContainer.py:481
 #, python-brace-format
 msgid "No such container '{container_id}'"
-msgstr "No existe el contenedor '{container_id}'"
+msgstr "No existe el contenedor «{container_id}»"
 
 #: python/libertine/LxdContainer.py:533
 #, python-brace-format
 msgid "Network unavailable in container '{container_id}'"
-msgstr "Red no disponible en el contenedor \"{container_id}\""
+msgstr "Red no disponible en el contenedor «{container_id}»"
 
 #: python/libertine/LxdContainer.py:572
 #, python-brace-format
 msgid "Could not get container '{container_id}'"
-msgstr "No se ha podido obtener el contenedor \"{container_id}\""
+msgstr "No se ha podido obtener el contenedor «{container_id}»"
 
 #: python/libertine/service/container_control_client.py:43
 #, python-brace-format
@@ -1099,7 +1099,7 @@ msgstr "Serie distro de Ubuntu a crear."
 
 #: tools/libertine-container-manager.in:470
 msgid "User friendly container name."
-msgstr "Nombre del contenedor amigable."
+msgstr "Nombre descriptivo del contenedor."
 
 #: tools/libertine-container-manager.in:473
 msgid ""
@@ -1475,7 +1475,7 @@ msgstr "libertined está preparado"
 #: tools/libertined.in:92
 #, python-brace-format
 msgid "Unexpected exception occurred: '{error}'"
-msgstr "Se ha producido una excepción inesperada: '{error}'"
+msgstr "Se ha producido una excepción inesperada: «{error}»"
 
 #~ msgid "Fixing chroot symlinks..."
 #~ msgstr "Reparando los enlaces simbólicos de chroot…"
