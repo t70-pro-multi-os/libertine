@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2023-01-05 10:29+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2025-08-01 05:18+0000\n"
+"Last-Translator: ButterflyOfFire <boffire@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Kabyle <https://hosted.weblate.org/projects/lomiri/libertine/"
 "kab/>\n"
 "Language: kab\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 4.15.1-dev\n"
+"X-Generator: Weblate 5.13-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -74,12 +74,12 @@ msgstr ""
 
 #: common/ContainersConfig.cpp:25
 msgid "new"
-msgstr ""
+msgstr "amaynut"
 
 #: common/ContainersConfig.cpp:26 qml/common/ContainerEditView.qml:241
 #: qml/common/ContainersList.qml:67 qml/common/ExtraArchivesView.qml:68
 msgid "installing"
-msgstr ""
+msgstr "asebded"
 
 #: common/ContainersConfig.cpp:27
 msgid "installed"
@@ -131,12 +131,12 @@ msgstr ""
 #: common/ContainersConfig.cpp:38 qml/common/ContainerEditView.qml:242
 #: qml/common/ContainersList.qml:68 qml/common/ExtraArchivesView.qml:69
 msgid "removing"
-msgstr ""
+msgstr "tukksa"
 
 #: common/ContainersConfig.cpp:39 qml/common/ContainerInfoView.qml:159
 #: qml/common/PackageInfoView.qml:102
 msgid "removed"
-msgstr ""
+msgstr "yettwakkes"
 
 #: common/ContainersConfig.cpp:40
 msgid "unknown"
@@ -476,7 +476,7 @@ msgstr ""
 
 #: qml/common/AddExtraArchiveView.qml:92
 msgid "Add"
-msgstr ""
+msgstr "Rnu"
 
 #: qml/common/ContainerEditView.qml:30
 msgid "%1 - All Apps"
@@ -498,13 +498,12 @@ msgstr ""
 #: qml/common/ContainerEditView.qml:164
 #: qml/common/ContainerOptionsDialog.qml:80
 #: qml/common/SearchPackagesDialog.qml:45
-#, fuzzy
 msgid "Cancel"
-msgstr "Cancel"
+msgstr "Semmet"
 
 #: qml/common/ContainerEditView.qml:77
 msgid "Install"
-msgstr ""
+msgstr "Sebded"
 
 #: qml/common/ContainerEditView.qml:87
 msgid ""
@@ -541,7 +540,7 @@ msgstr ""
 
 #: qml/common/ContainerEditView.qml:254 qml/common/ContainersList.qml:81
 msgid "delete"
-msgstr ""
+msgstr "kkes"
 
 #: qml/common/ContainerEditView.qml:255
 msgid "Remove Package"
@@ -569,7 +568,7 @@ msgstr ""
 
 #: qml/common/ContainerInfoView.qml:66
 msgid "Name"
-msgstr ""
+msgstr "Isem"
 
 #: qml/common/ContainerInfoView.qml:74
 msgid "Distribution"
@@ -581,15 +580,15 @@ msgstr ""
 
 #: qml/common/ContainerInfoView.qml:92
 msgid "Hide"
-msgstr ""
+msgstr "Seggelmes"
 
 #: qml/common/ContainerInfoView.qml:92
 msgid "Show"
-msgstr ""
+msgstr "Sken-d"
 
 #: qml/common/ContainerInfoView.qml:93 qml/common/PackageInfoView.qml:74
 msgid "None"
-msgstr ""
+msgstr "Ula yiwen"
 
 #: qml/common/ContainerInfoView.qml:99 qml/common/PackageInfoView.qml:80
 msgid "Operation details"
@@ -624,7 +623,7 @@ msgstr ""
 
 #: qml/common/ContainerOptionsDialog.qml:71
 msgid "password"
-msgstr ""
+msgstr "awal n uɛeddi"
 
 #: qml/common/ContainerOptionsDialog.qml:87
 msgid "OK"
@@ -648,7 +647,7 @@ msgstr ""
 
 #: qml/common/ContainersList.qml:105
 msgid "edit"
-msgstr ""
+msgstr "ẓreg"
 
 #: qml/common/ContainersList.qml:106
 msgid "Container Apps"
@@ -693,7 +692,7 @@ msgstr ""
 
 #: qml/common/ExtraArchivesView.qml:32 qml/common/ExtraBindMountsView.qml:28
 msgid "add"
-msgstr ""
+msgstr "rnu"
 
 #: qml/common/ExtraArchivesView.qml:33
 msgid "Add a new archive"
@@ -701,7 +700,7 @@ msgstr ""
 
 #: qml/common/ExtraArchivesView.qml:76 qml/common/ExtraBindMountsView.qml:64
 msgid "remove"
-msgstr ""
+msgstr "kkes"
 
 #: qml/common/ExtraArchivesView.qml:77
 msgid "Remove extra archive"
@@ -804,7 +803,7 @@ msgstr ""
 
 #: qml/common/PackageInfoView.qml:113
 msgid "Unknown"
-msgstr ""
+msgstr "Arussin"
 
 #: qml/common/SearchPackagesDialog.qml:26
 msgid "Search for a package"
@@ -817,7 +816,7 @@ msgstr ""
 #: qml/common/SearchPackagesDialog.qml:35
 #: qml/common/SearchPackagesDialog.qml:54 qml/common/SearchResultsView.qml:34
 msgid "Search"
-msgstr ""
+msgstr "Nadi"
 
 #: qml/common/SearchResultsView.qml:30
 msgid "Package Search Results"
