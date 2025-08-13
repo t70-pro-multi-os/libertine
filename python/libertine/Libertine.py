@@ -94,6 +94,10 @@ class BaseContainer(metaclass=abc.ABCMeta):
                                  'humanity-icon-theme',
                                  'maliit-inputcontext-gtk2',
                                  'maliit-inputcontext-gtk3',
+                                 # Otherwise maliit-framework won't install???
+                                 # XXX: choose OpenGL variant here, since we
+                                 # don't yet support HW acceleration.
+                                 'libqt5gui5t64',
                                  'maliit-framework']
         self.apt_command_prefix = _apt_command_prefix()
         self.dpkg_command_prefix = 'dpkg '
