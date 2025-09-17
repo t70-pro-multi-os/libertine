@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2025-09-17 20:01+0000\n"
+"PO-Revision-Date: 2025-09-18 10:19+0000\n"
 "Last-Translator: Milo Ivir <mail@milotype.de>\n"
 "Language-Team: Croatian <https://hosted.weblate.org/projects/lomiri/"
 "libertine/hr/>\n"
@@ -247,7 +247,7 @@ msgstr "SIGINT primljeno"
 
 #: python/libertine/launcher/session.py:337
 msgid "keyboard interrupt"
-msgstr ""
+msgstr "prekid tipovnice"
 
 #: python/libertine/launcher/session.py:339
 msgid "SIGTERM received"
@@ -255,7 +255,7 @@ msgstr "SIGTERM primljeno"
 
 #: python/libertine/launcher/session.py:340
 msgid "terminate"
-msgstr ""
+msgstr "prekini"
 
 #: python/libertine/launcher/session.py:342
 #, python-brace-format
