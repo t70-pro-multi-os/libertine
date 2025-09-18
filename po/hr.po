@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2025-09-18 10:19+0000\n"
+"PO-Revision-Date: 2025-09-18 12:23+0000\n"
 "Last-Translator: Milo Ivir <mail@milotype.de>\n"
 "Language-Team: Croatian <https://hosted.weblate.org/projects/lomiri/"
 "libertine/hr/>\n"
@@ -226,7 +226,7 @@ msgstr "Mora se navesti izvršni redak"
 #: python/libertine/launcher/session.py:103
 #, python-brace-format
 msgid "close detected on {socket}"
-msgstr ""
+msgstr "otkriveno jr zatvaranje na {socket}"
 
 #: python/libertine/launcher/session.py:172
 #, python-brace-format
@@ -326,6 +326,8 @@ msgstr "zaustavljanje kontejnera ..."
 msgid ""
 "Snapped libertine detected, you may need to run `sudo lxd init` manually."
 msgstr ""
+"Otkriven je Snapp paket za libertine, možda ćeš morati ručno pokrenuti `sudo "
+"lxd init`."
 
 #: python/libertine/LxdContainer.py:95
 msgid "Creating mount update shell script"
@@ -457,12 +459,12 @@ msgstr "Aplikacija kontejnera '{application_name}' nije valjana."
 
 #: python/libertine/service/container.py:35
 msgid "Using AptCache not currently supported in snap environment"
-msgstr ""
+msgstr "Korištenje AptCachea trenutačno nije podržano u Snap okruženju"
 
 #: python/libertine/utils.py.in:170
 #, python-brace-format
 msgid "Exception caught while setting session dbus address: {error}"
-msgstr ""
+msgstr "Uhvaćena je iznimka prilikom postavljanja dbus adrese sesije: {error}"
 
 #: qml/common/AddExtraArchiveView.qml:27
 msgid "Add Archive"
@@ -478,6 +480,9 @@ msgid ""
 "ppa:user/repository\n"
 "deb http(s)://myserver/repo stable repo"
 msgstr ""
+"multiverse\n"
+"ppa:user/repository\n"
+"deb http(s)://myserver/repo stable repo"
 
 #: qml/common/AddExtraArchiveView.qml:75
 msgid "(Optional) Public signing-key for archive"
@@ -675,6 +680,9 @@ msgid ""
 "Downloading and setting up the required environment may take some time and "
 "network bandwidth."
 msgstr ""
+"Trenutačno nemaš konfiguriranu podršku za klasične aplikacije. Preuzimanje i "
+"postavljanje potrebnog okruženja može potrajati i zahtijevati dodatnu "
+"propusnost mreže."
 
 #: qml/common/ContainersList.qml:146
 msgid "Get started"
@@ -726,7 +734,7 @@ msgstr "Nijedna dodatna arhiva ili PPA-ovi nisu dodani"
 
 #: qml/common/ExtraBindMountsView.qml:24
 msgid "Mapped Directories"
-msgstr ""
+msgstr "Povezani direktoriji"
 
 #: qml/common/ExtraBindMountsView.qml:29
 msgid "Add a new bind-mount"
@@ -734,7 +742,7 @@ msgstr ""
 
 #: qml/common/ExtraBindMountsView.qml:65
 msgid "Remove mapped directory"
-msgstr ""
+msgstr "Ukloni povezane direktorije"
 
 #: qml/common/ExtraBindMountsView.qml:82
 msgid ""
@@ -966,6 +974,8 @@ msgid ""
 "Configure archive called with no archive name. See configure --help for "
 "usage."
 msgstr ""
+"Konfiguriraj arhivu pozvanu bez imena arhive. Za korištenje pogledaj "
+"configure --help."
 
 #: tools/libertine-container-manager.in:314
 #, python-brace-format
@@ -1024,28 +1034,29 @@ msgstr ""
 
 #: tools/libertine-container-manager.in:384
 msgid "Configuring freeze is only valid on LXC and LXD container types."
-msgstr ""
-"Konfiguriranje zamrzavanja je valjano samo za LXC i LXD vrste kontejnera."
+msgstr "Konfiguriranje zamrzavanja vrijedi samo za LXC i LXD vrste kontejnera."
 
 #: tools/libertine-container-manager.in:390
 msgid "Configure called with no subcommand. See configure --help for usage."
 msgstr ""
+"Naredba configure je pozvana bez podnaredbe. Za korištenje pogledaj "
+"configure --help."
 
 #: tools/libertine-container-manager.in:431
 msgid "The restart subcommand is only valid for LXC and LXD type containers."
-msgstr ""
+msgstr "Podnaredba restart vrijedi samo za LXC i LXD vrste kontejnera."
 
 #: tools/libertine-container-manager.in:440
 msgid "Classic X application support for Lomiri"
-msgstr ""
+msgstr "Podrška za klasične X aplikacije za Lomiri"
 
 #: tools/libertine-container-manager.in:446 tools/libertined.in:39
 msgid "disables all non-vital output"
-msgstr ""
+msgstr "deaktivira sav nebitan ispis"
 
 #: tools/libertine-container-manager.in:449 tools/libertined.in:42
 msgid "enables debug output"
-msgstr ""
+msgstr "aktivira ispis za otklanjanje grešaka"
 
 #: tools/libertine-container-manager.in:457
 msgid "Create a new Libertine container."
@@ -1123,8 +1134,8 @@ msgid ""
 "Name of package or full path to a Debian package. Multiple packages can be "
 "entered, separated by a space. Required."
 msgstr ""
-"Ime paketa ili potpunE putanja do Debian paketa. Moguće je unijeti više "
-"paketa, odvojenih razmakom. Obavezno."
+"Ime paketa ili potpunE staza do Debian paketa. Moguće je unijeti više paketa "
+"koji su odvojeni razmakom. Obavezno."
 
 #: tools/libertine-container-manager.in:512
 #: tools/libertine-container-manager.in:530
@@ -1149,10 +1160,12 @@ msgid ""
 "Search for packages based on the search string in the specified Libertine "
 "container."
 msgstr ""
+"Traži pakete na temelju znakovnog niza pretrage u navedenom Libertine "
+"kontejneru."
 
 #: tools/libertine-container-manager.in:540
 msgid "String to search for in the package cache. Required."
-msgstr ""
+msgstr "Traženi znakovni niz u predmemoriji paketa. Obavezno."
 
 #: tools/libertine-container-manager.in:549
 msgid ""
@@ -1160,6 +1173,9 @@ msgid ""
 "container's locale and installs necessary language packs if the host's "
 "locale has changed."
 msgstr ""
+"Aktualiziraj pakete u Libertine kontejneru. Također aktualizira lokalizaciju "
+"kontejnera i instalira potrebne jezične pakete ako se lokalizacija host "
+"računala promijenila."
 
 #: tools/libertine-container-manager.in:559
 msgid "List all Libertine containers."
@@ -1175,11 +1191,11 @@ msgstr "koristi JSON izlazni format."
 
 #: tools/libertine-container-manager.in:585
 msgid "The command to run in the specified container."
-msgstr ""
+msgstr "Naredba koja se izvršava u navedenom kontejneru."
 
 #: tools/libertine-container-manager.in:591
 msgid "Configure various options in the specified Libertine container."
-msgstr ""
+msgstr "Konfiguriraj različite opcije u navedenom Libertine kontejneru."
 
 #: tools/libertine-container-manager.in:595
 msgid "Multiarch support"
@@ -1207,25 +1223,27 @@ msgstr "Dodajte ili izbrišite dodatnu arhivu (PPA)."
 
 #: tools/libertine-container-manager.in:609
 msgid "Adds or removes an archive (PPA) in the specified Libertine container."
-msgstr ""
+msgstr "Dodaje ili uklanja arhivu (PPA) u navedenom Libertine kontejneru."
 
 #: tools/libertine-container-manager.in:612
 msgid "Archive name"
-msgstr ""
+msgstr "Ime arhive"
 
 #: tools/libertine-container-manager.in:613
 msgid "Archive name to be added or removed."
-msgstr ""
+msgstr "Ime arhive koje se treba dodati ili ukloniti."
 
 #: tools/libertine-container-manager.in:616
 msgid "Public key file"
-msgstr ""
+msgstr "Datoteka javnog ključa"
 
 #: tools/libertine-container-manager.in:617
 msgid ""
 "File containing the key used to sign the given archive. Useful for third-"
 "party or private archives."
 msgstr ""
+"Datoteka koja sadrži ključ korišten za potpisivanje dane arhive. Korisno za "
+"arhive trećih strana ili privatne arhive."
 
 #: tools/libertine-container-manager.in:621
 msgid "Add or delete an additional bind-mount."
@@ -1245,77 +1263,84 @@ msgstr ""
 
 #: tools/libertine-container-manager.in:631
 msgid "Freeze container support"
-msgstr ""
+msgstr "Podrška za zamrzavanje kontejnera"
 
 #: tools/libertine-container-manager.in:632
 msgid "Enable or disable freezing LXC/LXD containers when not in use."
 msgstr ""
+"Aktiviraj ili deaktiviraj zamrzavanje LXC/LXD kontejnera kada se ne koriste."
 
 #: tools/libertine-container-manager.in:636
 msgid ""
 "Enables or disables freezing of LXC/LXD containers when not in use. When "
 "disabled, the container will stop."
 msgstr ""
+"Aktivira ili deaktivira zamrzavanje LXC/LXD kontejnera kada se ne koriste. "
+"Kada je aktivirano kontejner će se zaustaviti."
 
 #: tools/libertine-container-manager.in:659
 msgid "Set the default container."
-msgstr ""
+msgstr "Postavi zadani kontejner."
 
 #: tools/libertine-container-manager.in:662
 msgid "Container id"
-msgstr ""
+msgstr "Container ID"
 
 #: tools/libertine-container-manager.in:666
 msgid "Clear the default container."
-msgstr ""
+msgstr "Isprazni zadani kontejner."
 
 #: tools/libertine-container-manager.in:672
 msgid ""
 "Restart a frozen Libertine container.  This only works on LXC and LXD type "
 "containers."
 msgstr ""
+"Ponovo pokreni zamrznuti Libertine kontejner. Ovo radi samo za LXC i LXD "
+"vrste kontejnera."
 
 #: tools/libertine-container-manager.in:683
 #, python-brace-format
 msgid "Please do not run '{program_name}' using sudo"
-msgstr ""
+msgstr "Ne pokreći '{program_name}' pomoću sudo naredbe"
 
 #: tools/libertine-launch.in:34
 #, python-brace-format
 msgid "No container with id '{container_id}'"
-msgstr ""
+msgstr "Nema kontejnera s ID-jem '{container_id}'"
 
 #: tools/libertine-shell.in:41
 msgid "Launch an SSH session within a lxc/lxd Libertine container"
-msgstr ""
+msgstr "Pokreni SSH sesiju unutar lxc/lxd Libertine kontejnera"
 
 #: tools/libertine-shell.in:43
 msgid "Container identifier"
-msgstr ""
+msgstr "Identifikator kontejnera"
 
 #: tools/libertine-shell.in:45
 msgid "Container username"
-msgstr ""
+msgstr "Korisničko ime kontejnera"
 
 #: tools/libertine-shell.in:47
 msgid "SSH key to be used"
-msgstr ""
+msgstr "SSH ključ koji će se koristiti"
 
 #: tools/libertine-shell.in:50
 msgid "Assume yes to all prompts"
-msgstr ""
+msgstr "Pretpostavi „da” za sve upite"
 
 #: tools/libertine-shell.in:72
 msgid "Identity file not found at '{}'. Leave blank for default."
-msgstr ""
+msgstr "Datoteka identiteta nije pronađena na '{}'. Ostavi prazno za zadanu."
 
 #: tools/libertine-shell.in:78
 msgid "Corresponding public key not found for '{}'."
-msgstr ""
+msgstr "Odgovarajući javni ključ nije pronađen za '{}'."
 
 #: tools/libertine-shell.in:111
 msgid "Configured identity file or public key matching '{}' do not exist."
 msgstr ""
+"Konfigurirana datoteka identiteta ili podudaranje javnog ključa '{}' ne "
+"postoji."
 
 #: tools/libertine-shell.in:139
 msgid ""
@@ -1323,6 +1348,9 @@ msgid ""
 "You can use the following command to generate an appropriate key:\n"
 "\tssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
 msgstr ""
+"Čini se da SSH ključevi nisu postavljeni. Generiraj ključ i pokušaj ponovo. "
+"Možeš koristiti sljedeću naredbu za generiranje odgovarajućeg ključa:\n"
+"\tssh-keygen -t rsa -b 4096 -C 'tvoj_email@primjer.com'"
 
 #: tools/libertine-shell.in:160
 msgid ""
