@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2025-02-04 07:51+0000\n"
-"Last-Translator: Serhii Horichenko <serhii@horichenko.com>\n"
+"PO-Revision-Date: 2025-09-25 13:01+0000\n"
+"Last-Translator: Libre Fox <libre_fox@ilyamikcoder.com>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/lomiri/"
 "libertine/uk/>\n"
 "Language: uk\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.10-dev\n"
+"X-Generator: Weblate 5.14-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -27,7 +27,7 @@ msgstr "Менеджер Libertine"
 #: data/libertine-manager-app.desktop.in:5
 #: data/libertine-manager-app.desktop.in:11
 msgid "X11 Application Sandbox"
-msgstr "Пісочниця для програм X11"
+msgstr "Пісочниця для застосунків X11"
 
 #: common/ContainerManager.cpp:26
 msgid "%1 failed to start"
@@ -145,7 +145,7 @@ msgstr "невідомо"
 
 #: python/libertine/ChrootContainer.py:93
 msgid "Unable to find correct Ubuntu Base tarball"
-msgstr "Не вийшло знайти правильний tarball з основою Ubuntu"
+msgstr "Не вийшло знайти правильний архів з основою Ubuntu"
 
 #: python/libertine/ChrootContainer.py:100
 msgid "executable bwrap not found"
@@ -173,7 +173,7 @@ msgstr "Оновлення вмісту контейнера після ство
 #: python/libertine/LxdContainer.py:446
 #, python-brace-format
 msgid "Failure installing '{package_name}' during container creation"
-msgstr "Не вдалося встановити \"{package_name}\" під час створення контейнера"
+msgstr "Не вдалося встановити '{package_name}' під час створення контейнера"
 
 #: python/libertine/ContainerControlClient.py:41
 msgid "Libraries required by the the \"libertine\" service are not installed."
@@ -349,7 +349,7 @@ msgstr "Контейнер \"{container_id}\" не вдалося зупинит
 #: python/libertine/LxdContainer.py:181
 #, python-brace-format
 msgid "Syncing applications directory: {sync_path}"
-msgstr "Синхронізація каталогу програм: {sync_path}"
+msgstr "Синхронізація директорій застосунків: {sync_path}"
 
 #: python/libertine/LxdContainer.py:197
 #, python-brace-format
@@ -380,7 +380,7 @@ msgstr "Помилка при спробі вилучення локальног
 
 #: python/libertine/LxdContainer.py:288
 msgid "Looking for local empty directories failed."
-msgstr "Пошук локальних порожніх каталогів закінчився помилкою."
+msgstr "Пошук локальних порожніх директорій закінчився помилкою."
 
 #: python/libertine/LxdContainer.py:334
 #, python-brace-format
@@ -472,7 +472,7 @@ msgstr "Додати архів"
 
 #: qml/common/AddExtraArchiveView.qml:44
 msgid "New archive identifier, e.g."
-msgstr "Новий ідентифікатор архіву, наприклад"
+msgstr "Новий ідентифікатор архіву, напр."
 
 #: qml/common/AddExtraArchiveView.qml:52
 msgid ""
@@ -734,7 +734,7 @@ msgstr "Жодних додаткових архівів або PPA не дод�
 
 #: qml/common/ExtraBindMountsView.qml:24
 msgid "Mapped Directories"
-msgstr "Пов'язані каталоги"
+msgstr "Пов'язані директорії"
 
 #: qml/common/ExtraBindMountsView.qml:29
 msgid "Add a new bind-mount"
@@ -742,7 +742,7 @@ msgstr "Додайте нову точку монтування"
 
 #: qml/common/ExtraBindMountsView.qml:65
 msgid "Remove mapped directory"
-msgstr "Видалити пов'язаний каталог"
+msgstr "Видалити пов'язану директорію"
 
 #: qml/common/ExtraBindMountsView.qml:82
 msgid ""
@@ -751,7 +751,7 @@ msgid ""
 "container."
 msgstr ""
 "До цього контейнера не було додано жодного власної точки монтування.\n"
-"Додавання каталогу сюди дозволить Вам змінювати його вміст у межах цього "
+"Додавання директорії сюди дозволить вам змінювати його вміст у межах цього "
 "контейнера."
 
 #: qml/common/GenericErrorDialog.qml:39
@@ -1019,7 +1019,8 @@ msgstr "Монтування /media наразі не підтримується
 #, python-brace-format
 msgid "Cannot mount '{mount_path}', mount path must be an existing directory."
 msgstr ""
-"Не вдається змонтувати \"{mount_path}\", — шлях до каталогу повинен існувати."
+"Не вдається змонтувати \"{mount_path}\", — шлях до директорії повинен "
+"існувати."
 
 #: tools/libertine-container-manager.in:361
 #, python-brace-format
