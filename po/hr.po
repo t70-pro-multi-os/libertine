@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2025-09-18 12:23+0000\n"
+"PO-Revision-Date: 2025-09-25 13:02+0000\n"
 "Last-Translator: Milo Ivir <mail@milotype.de>\n"
 "Language-Team: Croatian <https://hosted.weblate.org/projects/lomiri/"
 "libertine/hr/>\n"
@@ -331,7 +331,7 @@ msgstr ""
 
 #: python/libertine/LxdContainer.py:95
 msgid "Creating mount update shell script"
-msgstr ""
+msgstr "Izrada skripta ljuske za aktualiziranje pristupa datotečnim sustavima"
 
 #: python/libertine/LxdContainer.py:140
 #, python-brace-format
@@ -361,11 +361,13 @@ msgstr "Sinkronizacija datoteke: {container_path}:{host_path}"
 #: python/libertine/LxdContainer.py:233
 msgid "Link mismatch while trying to fix symbolic links."
 msgstr ""
+"Nepodudaranje poveznica prilikom pokušaja ispravljanja simboličkih poveznica."
 
 #: python/libertine/LxdContainer.py:248
 #, python-brace-format
 msgid "Error during symlink copy of {container_path}: {error}"
 msgstr ""
+"Greška prilikom kopiranja simboličke poveznice od {container_path}: {error}"
 
 #: python/libertine/LxdContainer.py:262
 msgid "Finding local files to remove failed."
@@ -388,12 +390,13 @@ msgstr "Pretraživanje praznih lokalnih direktorija nije uspjelo."
 #: python/libertine/LxdContainer.py:334
 #, python-brace-format
 msgid "Bind-mount path '{mount_path}' does not exist."
-msgstr ""
+msgstr "Bind-mount staza '{mount_path}' ne postoji."
 
 #: python/libertine/LxdContainer.py:353
 #, python-brace-format
 msgid "Saving bind mounts for container '{container_id}' raised:"
 msgstr ""
+"Spremanje bind mountova za kontejner '{container_id}' je izazvalo grešku:"
 
 #: python/libertine/LxdContainer.py:372
 msgid "Updating existing lxd profile."
@@ -738,7 +741,7 @@ msgstr "Povezani direktoriji"
 
 #: qml/common/ExtraBindMountsView.qml:29
 msgid "Add a new bind-mount"
-msgstr ""
+msgstr "Dodaj novi bind-mount"
 
 #: qml/common/ExtraBindMountsView.qml:65
 msgid "Remove mapped directory"
@@ -750,6 +753,9 @@ msgid ""
 "Adding a directory here will allow you to modify its contents within this "
 "container."
 msgstr ""
+"U ovaj kontejner nisu dodani prilagođeni bind-mountovi.\n"
+"Dodavanje direktorija ovdje omogućit će mijenjanje njegovog sadržaja unutar "
+"ovog kontejnera."
 
 #: qml/common/GenericErrorDialog.qml:39
 msgid "Dismiss"
@@ -773,7 +779,7 @@ msgstr "Dodatne arhive i PPA-ovi"
 
 #: qml/common/ManageContainer.qml:108 tools/libertine-container-manager.in:620
 msgid "Additional bind-mounts"
-msgstr ""
+msgstr "Dodatni bind-mountovi"
 
 #: qml/common/ManageContainer.qml:119
 msgid "Update…"
@@ -997,6 +1003,8 @@ msgid ""
 "Configure bind-mounts called without mount path. See configure --help for "
 "usage"
 msgstr ""
+"KonfiguriraJ bind mountove pozvane bez navedene staze montiranja. Pogledaj "
+"configure --help za upute o korištenju"
 
 #: tools/libertine-container-manager.in:344
 #, python-brace-format
@@ -1004,32 +1012,36 @@ msgid ""
 "Cannot mount {mount_path}, mount path must be in {home_dir} or /media/"
 "{username}."
 msgstr ""
+"Nije moguće montirati {mount_path}, staza za montiranje se mora nalaziti "
+"unutar {home_dir} ili /media/{username}."
 
 #: tools/libertine-container-manager.in:350
 msgid "/media mounts not currently supported in lxc."
-msgstr ""
+msgstr "lx trenutačno ne podržava montiranja /media."
 
 #: tools/libertine-container-manager.in:353
 #, python-brace-format
 msgid "Cannot mount '{mount_path}', mount path must be an existing directory."
 msgstr ""
+"Nije moguće montirati '{mount_path}', staza montiranja mora biti postojeći "
+"direktorij."
 
 #: tools/libertine-container-manager.in:361
 #, python-brace-format
 msgid "Cannot add mount '{mount_path}', bind-mount already exists."
-msgstr ""
+msgstr "Nije moguće dodati montiranje '{mount_path}', bind-mount već postoji."
 
 #: tools/libertine-container-manager.in:367
 #, python-brace-format
 msgid "Cannot remove mount '{mount_path}', bind-mount does not exist."
-msgstr ""
+msgstr "Nije moguće ukloniti montiranje '{mount_path}', bind-mount ne postoji."
 
 #: tools/libertine-container-manager.in:377
 msgid ""
 "Container cannot be restarted at this time.  You will need to restart the "
 "container at a later time using the 'restart' subcommand."
 msgstr ""
-"Kontejner se trenutačno ne može ponovo pokrenuti. Pokreni g kasnije pomoću "
+"Kontejner se trenutačno ne može ponovo pokrenuti. Pokreni ga kasnije pomoću "
 "podnaredbe 'restart'."
 
 #: tools/libertine-container-manager.in:384
@@ -1247,19 +1259,19 @@ msgstr ""
 
 #: tools/libertine-container-manager.in:621
 msgid "Add or delete an additional bind-mount."
-msgstr ""
+msgstr "Dodaj ili izbriši dodatni bind-mount."
 
 #: tools/libertine-container-manager.in:625
 msgid "Adds or removes a bind-mount in the specified Libertine container."
-msgstr ""
+msgstr "Dodaje ili uklanja bind-mount u određenom Libertine kontejneru."
 
 #: tools/libertine-container-manager.in:628
 msgid "Mount path"
-msgstr ""
+msgstr "Staza montiranja"
 
 #: tools/libertine-container-manager.in:629
 msgid "The absolute host path to bind-mount."
-msgstr ""
+msgstr "Apsolutna staza host računala za bind-mount."
 
 #: tools/libertine-container-manager.in:631
 msgid "Freeze container support"
@@ -1357,36 +1369,45 @@ msgid ""
 "Always use '{}' as identity file and username '{}' when connecting to '{}'? "
 "[Yn]"
 msgstr ""
+"Uvijek koristiti '{}' kao datoteku identifikacije i korisničko ime '{}' "
+"prilikom povezivanja na '{}'? [Dn]"
 
 #: tools/libertine-shell.in:163
 msgid "Always use '{}' as identity file when connecting to '{}'? [Yn]"
 msgstr ""
+"Uvijek koristiti '{}' kao datoteku identifikacije prilikom povezivanja na '{}"
+"'? [Dn]"
 
 #: tools/libertine-shell.in:165 tools/libertine-shell.in:209
 #: tools/libertine-shell.in:243
 msgid "Y"
-msgstr ""
+msgstr "D"
 
 #: tools/libertine-shell.in:165 tools/libertine-shell.in:209
 #: tools/libertine-shell.in:243
 msgid "y"
-msgstr ""
+msgstr "d"
 
 #: tools/libertine-shell.in:190
 msgid ""
 "No sshd found. You can install openssh with the following command:\n"
 "\tapt install openssh-client"
 msgstr ""
+"Nijedan sshd nije pronađen. OpenSsh možeš instalirati sa sljedećom naredbom:"
+"\n"
+"\tapt install openssh-client"
 
 #: tools/libertine-shell.in:197
 msgid ""
 "'{}' is a '{}' container. Only 'lxd' or 'lxc' containers are able to use "
 "this tool."
 msgstr ""
+"'{}' je '{}' kontejner. Samo 'lxd' ili 'lxc' kontejneri mogu koristiti ovaj "
+"alat."
 
 #: tools/libertine-shell.in:208
 msgid "openssh-server not detected in container '{}'. Install now? [Yn]"
-msgstr ""
+msgstr "openssh-server nije otkriven u kontejneru '{}'. Sada instalirati? [Dn]"
 
 #: tools/libertine-shell.in:214
 msgid "Failed to install openssh-server"
@@ -1394,15 +1415,15 @@ msgstr "Neuspjelo instaliranje openssh-server"
 
 #: tools/libertine-shell.in:220 tools/libertine-shell.in:227
 msgid "Unable to get IP address for '{}'"
-msgstr ""
+msgstr "Nije moguće dobiti IP adresu za '{}'"
 
 #: tools/libertine-shell.in:242
 msgid "OK to add public key '{}' to container '{}'? [Yn]"
-msgstr ""
+msgstr "Je li u redu da se javni ključ '{}' doda kontejneru '{}'? [Dn]"
 
 #: tools/libertine-shell.in:244
 msgid "Public key must be added to container to continue."
-msgstr ""
+msgstr "Za nastavljanje se javni ključ mora dodati kontejneru."
 
 #: tools/libertine-shell.in:248
 msgid "Failed to add public key to container's authorized keys."
@@ -1410,15 +1431,15 @@ msgstr "Neuspjelo dodavanje javnog ključa autoriziranim ključevima kontejnera.
 
 #: tools/libertined.in:36
 msgid "Libertine Store service"
-msgstr ""
+msgstr "Libertine Store usluga"
 
 #: tools/libertined.in:60
 msgid "shutting service down"
-msgstr ""
+msgstr "isključivanje usluge"
 
 #: tools/libertined.in:71
 msgid "Initializing libertined..."
-msgstr ""
+msgstr "Inicijaliziranje libertineda …"
 
 #: tools/libertined.in:79
 msgid "service is already running"
@@ -1426,7 +1447,7 @@ msgstr "usluga se već pokreće"
 
 #: tools/libertined.in:87
 msgid "libertined ready"
-msgstr ""
+msgstr "libertined je spremno"
 
 #: tools/libertined.in:92
 #, python-brace-format
