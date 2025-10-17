@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2025-10-09 21:07+0000\n"
+"PO-Revision-Date: 2025-10-22 23:02+0000\n"
 "Last-Translator: Joana R <git@joana.click>\n"
 "Language-Team: Basque <https://hosted.weblate.org/projects/lomiri/libertine/"
 "eu/>\n"
@@ -38,35 +38,35 @@ msgstr "Paketeen instalazioek huts egin dute"
 
 #: common/ContainerManager.cpp:28
 msgid "Removal of packages failed"
-msgstr ""
+msgstr "Paketeen ezabaketa huts egin du"
 
 #: common/ContainerManager.cpp:29
 msgid "Searching for query %1 failed"
-msgstr ""
+msgstr "%1 query-a bilatzeak huts egin du"
 
 #: common/ContainerManager.cpp:30
 msgid "Updating container %1 failed"
-msgstr ""
+msgstr "%1 kontainerra eguneratzeak huts egin du"
 
 #: common/ContainerManager.cpp:31
 msgid "Creating container %1 failed"
-msgstr ""
+msgstr "%1 kontainerra sortzeak huts egin du"
 
 #: common/ContainerManager.cpp:32
 msgid "Destroying container %1 failed"
-msgstr ""
+msgstr "%1 kontainerra suntsitzeak huts egin du"
 
 #: common/ContainerManager.cpp:33
 msgid "Running command %1 failed"
-msgstr ""
+msgstr "%1 komandoak huts egin du"
 
 #: common/ContainerManager.cpp:34
 msgid "Attempt to configure container %1 failed"
-msgstr ""
+msgstr "%1 kontainerra konfigutatzeak huts egin du"
 
 #: common/ContainerManager.cpp:35
 msgid "Attempt to set container as default failed"
-msgstr ""
+msgstr "Kontainerra lehentsi bezala ezartzeak huts egin du"
 
 #: common/ContainerManager.cpp:36
 msgid "An error occurred"
