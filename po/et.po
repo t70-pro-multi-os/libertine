@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2025-05-10 18:00+0000\n"
-"Last-Translator: Priit Jõerüüt <hwlate@joeruut.com>\n"
+"PO-Revision-Date: 2025-11-01 16:05+0000\n"
+"Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
 "libertine/et/>\n"
 "Language: et\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.12-dev\n"
+"X-Generator: Weblate 5.14.1-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -74,73 +74,73 @@ msgstr ""
 
 #: common/ContainersConfig.cpp:25
 msgid "new"
-msgstr ""
+msgstr "uus"
 
 #: common/ContainersConfig.cpp:26 qml/common/ContainerEditView.qml:241
 #: qml/common/ContainersList.qml:67 qml/common/ExtraArchivesView.qml:68
 msgid "installing"
-msgstr ""
+msgstr "paigaldamisel"
 
 #: common/ContainersConfig.cpp:27
 msgid "installed"
-msgstr ""
+msgstr "paigaldatud"
 
 #: common/ContainersConfig.cpp:28 qml/common/ContainersList.qml:69
 msgid "installing packages"
-msgstr ""
+msgstr "paigaldan pakette"
 
 #: common/ContainersConfig.cpp:29 qml/common/ContainersList.qml:70
 msgid "removing packages"
-msgstr ""
+msgstr "eemaldan pakette"
 
 #: common/ContainersConfig.cpp:30
 msgid "starting"
-msgstr ""
+msgstr "käivitan"
 
 #: common/ContainersConfig.cpp:31
 msgid "running"
-msgstr ""
+msgstr "töös"
 
 #: common/ContainersConfig.cpp:32
 msgid "stopping"
-msgstr ""
+msgstr "peatan"
 
 #: common/ContainersConfig.cpp:33
 msgid "stopped"
-msgstr ""
+msgstr "peatatud"
 
 #: common/ContainersConfig.cpp:34
 msgid "freezing"
-msgstr ""
+msgstr "külmutan"
 
 #: common/ContainersConfig.cpp:35
 msgid "frozen"
-msgstr ""
+msgstr "külmutatud"
 
 #: common/ContainersConfig.cpp:36 qml/common/ContainersList.qml:107
 #: qml/common/ManageContainer.qml:193
 msgid "ready"
-msgstr ""
+msgstr "valmis"
 
 #: common/ContainersConfig.cpp:37 qml/common/ContainersList.qml:71
 #: qml/common/ContainersList.qml:108 qml/common/ManageContainer.qml:131
 #: qml/common/ManageContainer.qml:189
 msgid "updating"
-msgstr ""
+msgstr "uuendan"
 
 #: common/ContainersConfig.cpp:38 qml/common/ContainerEditView.qml:242
 #: qml/common/ContainersList.qml:68 qml/common/ExtraArchivesView.qml:69
 msgid "removing"
-msgstr ""
+msgstr "eemaldan"
 
 #: common/ContainersConfig.cpp:39 qml/common/ContainerInfoView.qml:159
 #: qml/common/PackageInfoView.qml:102
 msgid "removed"
-msgstr ""
+msgstr "eemaldatud"
 
 #: common/ContainersConfig.cpp:40
 msgid "unknown"
-msgstr ""
+msgstr "teadmata"
 
 #: python/libertine/ChrootContainer.py:93
 msgid "Unable to find correct Ubuntu Base tarball"
@@ -400,7 +400,7 @@ msgstr ""
 
 #: python/libertine/LxdContainer.py:402
 msgid "Container already exists"
-msgstr ""
+msgstr "Konteiner on juba olemas"
 
 #: python/libertine/LxdContainer.py:407
 #, python-brace-format
@@ -512,35 +512,35 @@ msgstr ""
 
 #: qml/common/ContainerEditView.qml:104
 msgid "Container Actions"
-msgstr ""
+msgstr "Tegevused konteineriga"
 
 #: qml/common/ContainerEditView.qml:107
 msgid "Manage Container"
-msgstr ""
+msgstr "Halda konteinerit"
 
 #: qml/common/ContainerEditView.qml:115
 msgid "Container Information"
-msgstr ""
+msgstr "Konteineri teave"
 
 #: qml/common/ContainerEditView.qml:134
 msgid "Choose a package installation method"
-msgstr ""
+msgstr "Vali paketi paigaldusmeetod"
 
 #: qml/common/ContainerEditView.qml:138
 msgid "Enter package name or Debian file"
-msgstr ""
+msgstr "Sisesta paketi nimi või Debiani fail"
 
 #: qml/common/ContainerEditView.qml:147
 msgid "Choose Debian package to install"
-msgstr ""
+msgstr "Vali paigaldatav Debiani pakett"
 
 #: qml/common/ContainerEditView.qml:156
 msgid "Search archives for a package"
-msgstr ""
+msgstr "Otsi paketti arhiivist"
 
 #: qml/common/ContainerEditView.qml:254 qml/common/ContainersList.qml:81
 msgid "delete"
-msgstr ""
+msgstr "kustuta"
 
 #: qml/common/ContainerEditView.qml:255
 msgid "Remove Package"
@@ -1257,11 +1257,11 @@ msgstr "Konteineri kasutajanimi"
 
 #: tools/libertine-shell.in:47
 msgid "SSH key to be used"
-msgstr ""
+msgstr "Kasutatav SSH-võti"
 
 #: tools/libertine-shell.in:50
 msgid "Assume yes to all prompts"
-msgstr ""
+msgstr "Vasta jaatavalt kõikidele küsimustele"
 
 #: tools/libertine-shell.in:72
 msgid "Identity file not found at '{}'. Leave blank for default."
