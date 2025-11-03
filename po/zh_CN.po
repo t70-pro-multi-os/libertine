@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2021-05-03 03:33+0000\n"
-"Last-Translator: Enceka <enceka@yeah.net>\n"
-"Language-Team: Chinese (Simplified) <https://translate.ubports.com/projects/"
-"ubports/libertine/zh_Hans/>\n"
-"Language: zh_Hans\n"
+"PO-Revision-Date: 2025-11-10 12:51+0000\n"
+"Last-Translator: Wenwen Luo <wenwenluo130@gmail.com>\n"
+"Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
+"projects/lomiri/libertine/zh_Hans/>\n"
+"Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 3.11.3\n"
+"X-Generator: Weblate 5.15-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 #, fuzzy
@@ -28,7 +28,7 @@ msgstr "管理容器"
 #: data/libertine-manager-app.desktop.in:5
 #: data/libertine-manager-app.desktop.in:11
 msgid "X11 Application Sandbox"
-msgstr ""
+msgstr "X11应用沙盒"
 
 #: common/ContainerManager.cpp:26
 msgid "%1 failed to start"
