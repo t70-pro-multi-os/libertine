@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2025-12-07 11:00+0000\n"
+"PO-Revision-Date: 2025-12-09 17:53+0000\n"
 "Last-Translator: phmqXPD <phmq.xpd@gmail.com>\n"
 "Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/"
 "libertine/vi/>\n"
@@ -320,12 +320,11 @@ msgid "stopping container ..."
 msgstr "đang dừng container ..."
 
 #: python/libertine/LxdContainer.py:65
-#, fuzzy
 msgid ""
 "Snapped libertine detected, you may need to run `sudo lxd init` manually."
 msgstr ""
 "Đã phát hiện libertine được cài đặt qua snap, bạn có thể cần phải chạy câu "
-"lệnh  `sudo lxd init`  thủ công."
+"lệnh `sudo lxd init` thủ công."
 
 #: python/libertine/LxdContainer.py:95
 msgid "Creating mount update shell script"
@@ -334,127 +333,134 @@ msgstr "Đang tạo kịch bản shell cập nhật mount"
 #: python/libertine/LxdContainer.py:140
 #, python-brace-format
 msgid "Container '{container_id}' failed to start"
-msgstr ""
+msgstr "Container '{container_id}' không thể khởi chạy"
 
 #: python/libertine/LxdContainer.py:159
 #, python-brace-format
 msgid "Container '{container_id}' failed to freeze"
-msgstr ""
+msgstr "Container '{container_id}' không thể đóng băng"
 
 #: python/libertine/LxdContainer.py:162
 #, python-brace-format
 msgid "Container '{container_id}' failed to stop"
-msgstr ""
+msgstr "Container '{container_id}' không thể dừng"
 
 #: python/libertine/LxdContainer.py:181
 #, python-brace-format
 msgid "Syncing applications directory: {sync_path}"
-msgstr ""
+msgstr "Đang đồng bộ thư mục ứng dụng: {sync_path}"
 
 #: python/libertine/LxdContainer.py:197
 #, python-brace-format
 msgid "Syncing file: {container_path}:{host_path}"
-msgstr ""
+msgstr "Đang đồng bộ tệp: {container_path}:{host_path}"
 
 #: python/libertine/LxdContainer.py:233
 msgid "Link mismatch while trying to fix symbolic links."
 msgstr ""
+"Sự không khớp của liên kết trong quá trình cố gắng sửa các liên kết biểu "
+"tượng."
 
 #: python/libertine/LxdContainer.py:248
 #, python-brace-format
 msgid "Error during symlink copy of {container_path}: {error}"
 msgstr ""
+"Lỗi trong quá trình sao chép liên kết biểu tượng của {container_path}: "
+"{error}"
 
 #: python/libertine/LxdContainer.py:262
+#, fuzzy
 msgid "Finding local files to remove failed."
-msgstr ""
+msgstr "Việc tìm kiếm các tệp cục bộ để xóa không thành công."
 
 #: python/libertine/LxdContainer.py:275
 msgid "Checking for missing files failed."
-msgstr ""
+msgstr "Kiểm tra các tệp bị thiếu không thành công."
 
 #: python/libertine/LxdContainer.py:282
 #, python-brace-format
 msgid "Error while trying to remove local file {filepath}: {error}"
-msgstr ""
+msgstr "Lỗi khi cố gắng gỡ bỏ tệp nội bộ {filepath}: {error}"
 
 #: python/libertine/LxdContainer.py:288
 msgid "Looking for local empty directories failed."
-msgstr ""
+msgstr "Tìm kiếm các thư mục rỗng nội bộ không thành công."
 
 #: python/libertine/LxdContainer.py:334
 #, python-brace-format
 msgid "Bind-mount path '{mount_path}' does not exist."
-msgstr ""
+msgstr "Đường đẫn Bind-mount '{mount_path}' không tồn tại."
 
 #: python/libertine/LxdContainer.py:353
 #, python-brace-format
 msgid "Saving bind mounts for container '{container_id}' raised:"
-msgstr ""
+msgstr "Lưu các bind mount cho container '{container_id}' đã gặp lỗi:"
 
 #: python/libertine/LxdContainer.py:372
 msgid "Updating existing lxd profile."
-msgstr ""
+msgstr "Đang cập nhật cấu hình LXD có sẵn."
 
 #: python/libertine/LxdContainer.py:376
 msgid "Saving libertine lxd profile raised:"
-msgstr ""
+msgstr "Lưu hồ sơ LXD Libertine đã gặp lỗi:"
 
 #: python/libertine/LxdContainer.py:378
 msgid "Creating libertine lxd profile."
-msgstr ""
+msgstr "Đang tạo cấu hình LXD Libertine."
 
 #: python/libertine/LxdContainer.py:402
 msgid "Container already exists"
-msgstr ""
+msgstr "Container đã tồn tại"
 
 #: python/libertine/LxdContainer.py:407
 #, python-brace-format
 msgid "Creating container '{container_id}' with distro '{container_distro}'"
-msgstr ""
+msgstr "Đang tạo container '{container_id}' với bản distro '{container_distro}'"
 
 #: python/libertine/LxdContainer.py:413
 #, python-brace-format
 msgid "Creating container '{container_id}' failed with code '{error_code}'"
-msgstr ""
+msgstr "Thất bại việc tạo container '{container_id}' với mã lỗi '{error_code}'"
 
 #: python/libertine/LxdContainer.py:437
 #, python-brace-format
 msgid "Adding i386 multiarch support to container '{container_id}'"
 msgstr ""
+"Thêm hỗ trợ đa cấu trúc i386 (i386 multiarch) cho container '{container_id}'"
 
 #: python/libertine/LxdContainer.py:443
 #, python-brace-format
 msgid "Installing package '{package_name}' in container '{container_id}'"
-msgstr ""
+msgstr "Đang cài đặt gói '{package_name}' vào trong container '{container_id}'"
 
 #: python/libertine/LxdContainer.py:468
 msgid "Re-syncing timezones"
-msgstr ""
+msgstr "Đang đồng bộ lại mũi giờ"
 
 #: python/libertine/LxdContainer.py:481
 #, python-brace-format
 msgid "No such container '{container_id}'"
-msgstr ""
+msgstr "Không có container '{container_id}'"
 
 #: python/libertine/LxdContainer.py:533
 #, python-brace-format
 msgid "Network unavailable in container '{container_id}'"
-msgstr ""
+msgstr "Mạng không khả dụng trong container '{container_id}'"
 
 #: python/libertine/LxdContainer.py:572
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Could not get container '{container_id}'"
-msgstr ""
+msgstr "Không thể nhận container '{container_id}'"
 
 #: python/libertine/service/container_control_client.py:43
 #, python-brace-format
 msgid "Container app '{application_name}' is not valid."
-msgstr ""
+msgstr "Ứng dụng container '{application_name}' không hợp lệ."
 
 #: python/libertine/service/container.py:35
+#, fuzzy
 msgid "Using AptCache not currently supported in snap environment"
-msgstr ""
+msgstr "Sử dụng AptCache hiện tại chưa được hỗ trợ trong môi trường snap"
 
 #: python/libertine/utils.py.in:170
 #, python-brace-format
