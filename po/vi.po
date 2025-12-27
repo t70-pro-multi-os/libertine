@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2025-12-09 17:53+0000\n"
+"PO-Revision-Date: 2025-12-27 15:19+0000\n"
 "Last-Translator: phmqXPD <phmq.xpd@gmail.com>\n"
 "Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/"
 "libertine/vi/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.15-dev\n"
+"X-Generator: Weblate 5.15.1\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -463,17 +463,19 @@ msgid "Using AptCache not currently supported in snap environment"
 msgstr "Sử dụng AptCache hiện tại chưa được hỗ trợ trong môi trường snap"
 
 #: python/libertine/utils.py.in:170
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Exception caught while setting session dbus address: {error}"
-msgstr ""
+msgstr "Ngoại lệ xảy ra khi thiết lập địa chỉ phiên dbus: {error}"
 
 #: qml/common/AddExtraArchiveView.qml:27
+#, fuzzy
 msgid "Add Archive"
-msgstr ""
+msgstr "Tạo thành tệp nén"
 
 #: qml/common/AddExtraArchiveView.qml:44
+#, fuzzy
 msgid "New archive identifier, e.g."
-msgstr ""
+msgstr "Định danh tệp nén mới, ví dụ:"
 
 #: qml/common/AddExtraArchiveView.qml:52
 msgid ""
@@ -481,58 +483,63 @@ msgid ""
 "ppa:user/repository\n"
 "deb http(s)://myserver/repo stable repo"
 msgstr ""
+"multiverse\n"
+"ppa:user/repository\n"
+"deb http(s)://myserver/repo stable repo"
 
 #: qml/common/AddExtraArchiveView.qml:75
+#, fuzzy
 msgid "(Optional) Public signing-key for archive"
-msgstr ""
+msgstr "(Tùy chọn) Khóa ký công khai cho tệp nén"
 
 #: qml/common/AddExtraArchiveView.qml:92
 msgid "Add"
-msgstr ""
+msgstr "Thêm"
 
 #: qml/common/ContainerEditView.qml:30
 msgid "%1 - All Apps"
-msgstr ""
+msgstr "%1 - Tất cả ứng dụng"
 
 #: qml/common/ContainerEditView.qml:49 qml/common/ContainerEditView.qml:133
 msgid "Install new package"
-msgstr ""
+msgstr "Cài đặt gói mới"
 
 #: qml/common/ContainerEditView.qml:50
 msgid "Enter exact package name or full path to a Debian package file"
-msgstr ""
+msgstr "Nhập chính xác tên gói hoặc đường dẫn đầy đủ đến tệp gói Debian"
 
 #: qml/common/ContainerEditView.qml:60
 msgid "Package name or Debian package path"
-msgstr ""
+msgstr "Tên gói hoặc đường dẫn đến tệp gói Debian"
 
 #: qml/common/ContainerEditView.qml:70 qml/common/ContainerEditView.qml:122
 #: qml/common/ContainerEditView.qml:164
 #: qml/common/ContainerOptionsDialog.qml:80
 #: qml/common/SearchPackagesDialog.qml:45
 msgid "Cancel"
-msgstr ""
+msgstr "Hủy bỏ"
 
 #: qml/common/ContainerEditView.qml:77
 msgid "Install"
-msgstr ""
+msgstr "Cài đặt"
 
 #: qml/common/ContainerEditView.qml:87
 msgid ""
 "The %1 package is already installed. Please try a different package name."
-msgstr ""
+msgstr "Gói %1 đã được cài đặt trước đó. Vui lòng thử với tên gói khác."
 
 #: qml/common/ContainerEditView.qml:104
+#, fuzzy
 msgid "Container Actions"
-msgstr ""
+msgstr "Hành động của container"
 
 #: qml/common/ContainerEditView.qml:107
 msgid "Manage Container"
-msgstr ""
+msgstr "Quản lý container"
 
 #: qml/common/ContainerEditView.qml:115
 msgid "Container Information"
-msgstr ""
+msgstr "Thông tin container"
 
 #: qml/common/ContainerEditView.qml:134
 msgid "Choose a package installation method"
