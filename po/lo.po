@@ -8,460 +8,462 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2023-01-05 10:29+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
-"Language-Team: Lao <https://hosted.weblate.org/projects/lomiri/libertine/lo/"
-">\n"
+"PO-Revision-Date: 2026-01-10 11:04+0000\n"
+"Last-Translator: BoneNI <bounkirdni@gmail.com>\n"
+"Language-Team: Lao <https://hosted.weblate.org/projects/lomiri/libertine/lo/>"
+"\n"
 "Language: lo\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.15.1-dev\n"
+"X-Generator: Weblate 5.15.1\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
-msgstr ""
+msgstr "ຕົວຈັດການ Libertine"
 
 #: data/libertine-manager-app.desktop.in:5
 #: data/libertine-manager-app.desktop.in:11
 msgid "X11 Application Sandbox"
-msgstr ""
+msgstr "Sandbox ແອັບພລິເຄຊັນ X11"
 
 #: common/ContainerManager.cpp:26
 msgid "%1 failed to start"
-msgstr ""
+msgstr "%1 ເລີ່ມຕົ້ນບໍ່ສຳເລັດ"
 
 #: common/ContainerManager.cpp:27
 msgid "Installation of packages failed"
-msgstr ""
+msgstr "ການຕິດຕັ້ງແພັກເກັດບໍ່ສຳເລັດ"
 
 #: common/ContainerManager.cpp:28
 msgid "Removal of packages failed"
-msgstr ""
+msgstr "ການລຶບແພັກເກັດບໍ່ສຳເລັດ"
 
 #: common/ContainerManager.cpp:29
 msgid "Searching for query %1 failed"
-msgstr ""
+msgstr "ການຄົ້ນຫາຄຳສັ່ງ %1 ບໍ່ສຳເລັດ"
 
 #: common/ContainerManager.cpp:30
 msgid "Updating container %1 failed"
-msgstr ""
+msgstr "ການອັບເດດຄອນເທນເນີ %1 ບໍ່ສຳເລັດ"
 
 #: common/ContainerManager.cpp:31
 msgid "Creating container %1 failed"
-msgstr ""
+msgstr "ການສ້າງຄອນເທນເນີ %1 ບໍ່ສຳເລັດ"
 
 #: common/ContainerManager.cpp:32
 msgid "Destroying container %1 failed"
-msgstr ""
+msgstr "ການທຳລາຍຄອນເທນເນີ %1 ບໍ່ສຳເລັດ"
 
 #: common/ContainerManager.cpp:33
 msgid "Running command %1 failed"
-msgstr ""
+msgstr "ການແລ່ນຄຳສັ່ງ %1 ບໍ່ສຳເລັດ"
 
 #: common/ContainerManager.cpp:34
 msgid "Attempt to configure container %1 failed"
-msgstr ""
+msgstr "ຄວາມພະຍາຍາມຕັ້ງຄ່າຄອນເທນເນີ %1 ບໍ່ສຳເລັດ"
 
 #: common/ContainerManager.cpp:35
 msgid "Attempt to set container as default failed"
-msgstr ""
+msgstr "ຄວາມພະຍາຍາມຕັ້ງຄອນເທນເນີເປັນຄ່າເລີ່ມຕົ້ນບໍ່ສຳເລັດ"
 
 #: common/ContainerManager.cpp:36
 msgid "An error occurred"
-msgstr ""
+msgstr "ເກີດຂໍ້ຜິດພາດຂຶ້ນ"
 
 #: common/ContainersConfig.cpp:25
 msgid "new"
-msgstr ""
+msgstr "ໃໝ່"
 
 #: common/ContainersConfig.cpp:26 qml/common/ContainerEditView.qml:241
 #: qml/common/ContainersList.qml:67 qml/common/ExtraArchivesView.qml:68
 msgid "installing"
-msgstr ""
+msgstr "ກຳລັງຕິດຕັ້ງ"
 
 #: common/ContainersConfig.cpp:27
 msgid "installed"
-msgstr ""
+msgstr "ຕິດຕັ້ງແລ້ວ"
 
 #: common/ContainersConfig.cpp:28 qml/common/ContainersList.qml:69
 msgid "installing packages"
-msgstr ""
+msgstr "ກຳລັງຕິດຕັ້ງແພັກເກັດ"
 
 #: common/ContainersConfig.cpp:29 qml/common/ContainersList.qml:70
 msgid "removing packages"
-msgstr ""
+msgstr "ກຳລັງລຶບແພັກເກັດ"
 
 #: common/ContainersConfig.cpp:30
 msgid "starting"
-msgstr ""
+msgstr "ກຳລັງເລີ່ມຕົ້ນ"
 
 #: common/ContainersConfig.cpp:31
 msgid "running"
-msgstr ""
+msgstr "ກຳລັງເຮັດວຽກ"
 
 #: common/ContainersConfig.cpp:32
 msgid "stopping"
-msgstr ""
+msgstr "ກຳລັງຢຸດ"
 
 #: common/ContainersConfig.cpp:33
 msgid "stopped"
-msgstr ""
+msgstr "ຢຸດແລ້ວ"
 
 #: common/ContainersConfig.cpp:34
 msgid "freezing"
-msgstr ""
+msgstr "ກຳລັງແຊ່ແຂງ"
 
 #: common/ContainersConfig.cpp:35
 msgid "frozen"
-msgstr ""
+msgstr "ຖືກແຊ່ແຂງ"
 
 #: common/ContainersConfig.cpp:36 qml/common/ContainersList.qml:107
 #: qml/common/ManageContainer.qml:193
 msgid "ready"
-msgstr ""
+msgstr "ພ້ອມແລ້ວ"
 
 #: common/ContainersConfig.cpp:37 qml/common/ContainersList.qml:71
 #: qml/common/ContainersList.qml:108 qml/common/ManageContainer.qml:131
 #: qml/common/ManageContainer.qml:189
 msgid "updating"
-msgstr ""
+msgstr "ກຳລັງອັບເດດ"
 
 #: common/ContainersConfig.cpp:38 qml/common/ContainerEditView.qml:242
 #: qml/common/ContainersList.qml:68 qml/common/ExtraArchivesView.qml:69
 msgid "removing"
-msgstr ""
+msgstr "ກຳລັງລຶບ"
 
 #: common/ContainersConfig.cpp:39 qml/common/ContainerInfoView.qml:159
 #: qml/common/PackageInfoView.qml:102
 msgid "removed"
-msgstr ""
+msgstr "ລຶບແລ້ວ"
 
 #: common/ContainersConfig.cpp:40
 msgid "unknown"
-msgstr ""
+msgstr "ບໍ່ຮູ້ຈັກ"
 
 #: python/libertine/ChrootContainer.py:93
 msgid "Unable to find correct Ubuntu Base tarball"
-msgstr ""
+msgstr "ບໍ່ສາມາດຊອກຫາ Ubuntu Base tarball ທີ່ຖືກຕ້ອງໄດ້"
 
 #: python/libertine/ChrootContainer.py:100
 msgid "executable bwrap not found"
-msgstr ""
+msgstr "ບໍ່ພົບ bwrap ທີ່ສາມາດປະຕິບັດງານໄດ້"
 
 #: python/libertine/ChrootContainer.py:112
 #, python-brace-format
 msgid "Downloading {tarball_url}"
-msgstr ""
+msgstr "ກຳລັງດາວໂຫຼດ {tarball_url}"
 
 #: python/libertine/ChrootContainer.py:146 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
 msgid "Failed to create container"
-msgstr ""
+msgstr "ສ້າງຄອນເທນເນີບໍ່ສຳເລັດ"
 
 #: python/libertine/ChrootContainer.py:157 python/libertine/LxcContainer.py:349
 msgid "Adding i386 multiarch support..."
-msgstr ""
+msgstr "ກຳລັງເພີ່ມການຮອງຮັບ i386 multiarch..."
 
 #: python/libertine/ChrootContainer.py:184 python/libertine/LxcContainer.py:352
 msgid "Updating the contents of the container after creation..."
-msgstr ""
+msgstr "ກຳລັງອັບເດດເນື້ອຫາຂອງຄອນເທນເນີຫຼັງຈາກການສ້າງ..."
 
 #: python/libertine/ChrootContainer.py:189 python/libertine/LxcContainer.py:357
 #: python/libertine/LxdContainer.py:446
 #, python-brace-format
 msgid "Failure installing '{package_name}' during container creation"
-msgstr ""
+msgstr "ການຕິດຕັ້ງ '{package_name}' ລົ້ມເຫຼວໃນລະຫວ່າງການສ້າງຄອນເທນເນີ"
 
 #: python/libertine/ContainerControlClient.py:41
 msgid "Libraries required by the the \"libertine\" service are not installed."
-msgstr ""
+msgstr "ໄລບຣາຣີທີ່ຈຳເປັນສຳລັບບໍລິການ \"libertine\" ຍັງບໍ່ໄດ້ຕິດຕັ້ງ."
 
 #: python/libertine/ContainerControlClient.py:43
 #, python-brace-format
 msgid "Exception raised while discovering D-Bus service: {error}"
-msgstr ""
+msgstr "ເກີດຂໍ້ຍົກເວັ້ນຂຶ້ນໃນຂະນະທີ່ຄົ້ນພົບບໍລິການ D-Bus: {error}"
 
 #: python/libertine/ContainersConfig.py:252
 #, python-brace-format
 msgid "Container id '{container_id}' does not exist."
-msgstr ""
+msgstr "ID ຄອນເທນເນີ '{container_id}' ບໍ່ມີຢູ່."
 
 #: python/libertine/ContainersConfig.py:257
 msgid "No default container available."
-msgstr ""
+msgstr "ບໍ່ມີຄອນເທນເນີເລີ່ມຕົ້ນ."
 
 #: python/libertine/ContainersConfig.py:301
 msgid "Unable to delete container. No containers defined."
-msgstr ""
+msgstr "ບໍ່ສາມາດລຶບຄອນເທນເນີໄດ້. ບໍ່ມີການກຳນົດຄອນເທນເນີໄວ້."
 
 #: python/libertine/HostInfo.py:76
 msgid "Failed to determine the local architecture."
-msgstr ""
+msgstr "ບໍ່ສາມາດລະບຸສະຖາປັດຕະຍະກຳທ້ອງຖິ່ນໄດ້."
 
 #: python/libertine/launcher/config.py:128
 msgid "Launch an application natively or in a Libertine container"
-msgstr ""
+msgstr "ເປີດແອັບພລິເຄຊັນແບບ Native ຫຼື ໃນຄອນເທນເນີ Libertine"
 
 #: python/libertine/launcher/config.py:130
 msgid "Container identifier when launching containerized apps"
-msgstr ""
+msgstr "ຕົວລະບຸຄອນເທນເນີເມື່ອເປີດແອັບຯທີ່ຢູ່ໃນຄອນເທນເນີ"
 
 #: python/libertine/launcher/config.py:135
 msgid "Set an environment variable"
-msgstr ""
+msgstr "ຕັ້ງຄ່າຕົວປ່ຽນສະພາບແວດລ້ອມ"
 
 #: python/libertine/launcher/config.py:138
 msgid "exec line"
-msgstr ""
+msgstr "exec line"
 
 #: python/libertine/launcher/config.py:142
 msgid "Must specify an exec line"
-msgstr ""
+msgstr "ຕ້ອງລະບຸ exec line"
 
 #: python/libertine/launcher/session.py:103
 #, python-brace-format
 msgid "close detected on {socket}"
-msgstr ""
+msgstr "ກວດພົບການປິດຢູ່ທີ່ {socket}"
 
 #: python/libertine/launcher/session.py:172
 #, python-brace-format
 msgid "launching {launch_task}"
-msgstr ""
+msgstr "ກຳລັງເປີດ {launch_task}"
 
 #: python/libertine/launcher/session.py:332
 msgid "SIGCHLD received"
-msgstr ""
+msgstr "ໄດ້ຮັບ SIGCHLD"
 
 #: python/libertine/launcher/session.py:334
 msgid "launched program exited"
-msgstr ""
+msgstr "ໂປຣແກຣມທີ່ເປີດໄດ້ອອກໄປແລ້ວ"
 
 #: python/libertine/launcher/session.py:336
 msgid "SIGINT received"
-msgstr ""
+msgstr "ໄດ້ຮັບ SIGINT"
 
 #: python/libertine/launcher/session.py:337
 msgid "keyboard interrupt"
-msgstr ""
+msgstr "ການຂັດຈັງຫວະຈາກແປ້ນພິມ"
 
 #: python/libertine/launcher/session.py:339
 msgid "SIGTERM received"
-msgstr ""
+msgstr "ໄດ້ຮັບ SIGTERM"
 
 #: python/libertine/launcher/session.py:340
 msgid "terminate"
-msgstr ""
+msgstr "ຍຸດຕິ"
 
 #: python/libertine/launcher/session.py:342
 #, python-brace-format
 msgid "unknown signal {signal} received"
-msgstr ""
+msgstr "ໄດ້ຮັບສັນຍານທີ່ບໍ່ຮູ້ຈັກ {signal}"
 
 #: python/libertine/Libertine.py:243
 #, python-brace-format
 msgid "File '{package_name}' does not exist."
-msgstr ""
+msgstr "ໄຟລ໌ '{package_name}' ບໍ່ມີຢູ່."
 
 #: python/libertine/Libertine.py:384 python/libertine/LxcContainer.py:95
 msgid "Container failed to start."
-msgstr ""
+msgstr "ຄອນເທນເນີເລີ່ມຕົ້ນບໍ່ສຳເລັດ."
 
 #: python/libertine/Libertine.py:419
 #, python-brace-format
 msgid "Unsupported container type '{container_type}'"
-msgstr ""
+msgstr "ປະເພດຄອນເທນເນີ '{container_type}' ບໍ່ຮອງຮັບ"
 
 #: python/libertine/LxcContainer.py:74
 #, python-brace-format
 msgid "Could not open LXC log file: {logfile}"
-msgstr ""
+msgstr "ບໍ່ສາມາດເປີດໄຟລ໌ບັນທຶກ LXC: {logfile}"
 
 #: python/libertine/LxcContainer.py:99
 msgid "Container failed to unfreeze."
-msgstr ""
+msgstr "ຄອນເທນເນີຍົກເລີກການແຊ່ແຂງບໍ່ສຳເລັດ."
 
 #: python/libertine/LxcContainer.py:103
 msgid "Container failed to enter the RUNNING state."
-msgstr ""
+msgstr "ຄອນເທນເນີເຂົ້າສູ່ສະຖານະ RUNNING ບໍ່ສຳເລັດ."
 
 #: python/libertine/LxcContainer.py:116
 msgid "Container failed to enter the FROZEN state."
-msgstr ""
+msgstr "ຄອນເທນເນີເຂົ້າສູ່ສະຖານະ FROZEN ບໍ່ສຳເລັດ."
 
 #: python/libertine/LxcContainer.py:121
 msgid "Container failed to enter the STOPPED state."
-msgstr ""
+msgstr "ຄອນເທນເນີເຂົ້າສູ່ສະຖານະ STOPPED ບໍ່ສຳເລັດ."
 
 #: python/libertine/LxcContainer.py:243 python/libertine/LxdContainer.py:562
 #, python-brace-format
 msgid "Container '{container_id}' is not frozen. Cannot restart."
-msgstr ""
+msgstr "ຄອນເທນເນີ '{container_id}' ບໍ່ໄດ້ຖືກແຊ່ແຂງ. ບໍ່ສາມາດຣີສະຕາດໄດ້."
 
 #: python/libertine/LxcContainer.py:269 python/libertine/LxdContainer.py:485
 msgid ""
 "Canceling destruction due to running container. Use --force to override."
 msgstr ""
+"ຍົກເລີກການທຳລາຍເນື່ອງຈາກຄອນເທນເນີກຳລັງເຮັດວຽກຢູ່. ໃຊ້ --force ເພື່ອບັງຄັບ."
 
 #: python/libertine/LxcContainer.py:273
 msgid "Failed to force container to stop. Canceling destruction."
-msgstr ""
+msgstr "ບັງຄັບໃຫ້ຄອນເທນເນີຢຸດບໍ່ສຳເລັດ. ກຳລັງຍົກເລີກການທຳລາຍ."
 
 #: python/libertine/LxcContainer.py:325
 msgid "starting container ..."
-msgstr ""
+msgstr "ກຳລັງເລີ່ມຕົ້ນຄອນເທນເນີ ..."
 
 #: python/libertine/LxcContainer.py:363
 msgid "stopping container ..."
-msgstr ""
+msgstr "ກຳລັງຢຸດຄອນເທນເນີ ..."
 
 #: python/libertine/LxdContainer.py:65
 msgid ""
 "Snapped libertine detected, you may need to run `sudo lxd init` manually."
 msgstr ""
+"ກວດພົບ libertine ແບບ Snap, ທ່ານອາດຈະຕ້ອງແລ່ນ `sudo lxd init` ດ້ວຍຕົນເອງ."
 
 #: python/libertine/LxdContainer.py:95
 msgid "Creating mount update shell script"
-msgstr ""
+msgstr "ກຳລັງສ້າງ shell script ສຳລັບອັບເດດການ mount"
 
 #: python/libertine/LxdContainer.py:140
 #, python-brace-format
 msgid "Container '{container_id}' failed to start"
-msgstr ""
+msgstr "ຄອນເທນເນີ '{container_id}' ເລີ່ມຕົ້ນບໍ່ສຳເລັດ"
 
 #: python/libertine/LxdContainer.py:159
 #, python-brace-format
 msgid "Container '{container_id}' failed to freeze"
-msgstr ""
+msgstr "ຄອນເທນເນີ '{container_id}' ແຊ່ແຂງບໍ່ສຳເລັດ"
 
 #: python/libertine/LxdContainer.py:162
 #, python-brace-format
 msgid "Container '{container_id}' failed to stop"
-msgstr ""
+msgstr "ຄອນເທນເນີ '{container_id}' ຢຸດບໍ່ສຳເລັດ"
 
 #: python/libertine/LxdContainer.py:181
 #, python-brace-format
 msgid "Syncing applications directory: {sync_path}"
-msgstr ""
+msgstr "ກຳລັງຊິງຄ໌ໄດເຣັກທໍຣີແອັບພລິເຄຊັນ: {sync_path}"
 
 #: python/libertine/LxdContainer.py:197
 #, python-brace-format
 msgid "Syncing file: {container_path}:{host_path}"
-msgstr ""
+msgstr "ກຳລັງຊິງຄ໌ໄຟລ໌: {container_path}:{host_path}"
 
 #: python/libertine/LxdContainer.py:233
 msgid "Link mismatch while trying to fix symbolic links."
-msgstr ""
+msgstr "ລິ້ງບໍ່ກົງກັນໃນຂະນະທີ່ພະຍາຍາມແກ້ໄຂ symbolic links."
 
 #: python/libertine/LxdContainer.py:248
 #, python-brace-format
 msgid "Error during symlink copy of {container_path}: {error}"
-msgstr ""
+msgstr "ເກີດຂໍ້ຜິດພາດລະຫວ່າງການກ່າຍ symlink ຂອງ {container_path}: {error}"
 
 #: python/libertine/LxdContainer.py:262
 msgid "Finding local files to remove failed."
-msgstr ""
+msgstr "ການຄົ້ນຫາໄຟລ໌ທ້ອງຖິ່ນເພື່ອລຶບລົ້ມເຫຼວ."
 
 #: python/libertine/LxdContainer.py:275
 msgid "Checking for missing files failed."
-msgstr ""
+msgstr "ການກວດສອບໄຟລ໌ທີ່ຂາດຫາຍໄປລົ້ມເຫຼວ."
 
 #: python/libertine/LxdContainer.py:282
 #, python-brace-format
 msgid "Error while trying to remove local file {filepath}: {error}"
-msgstr ""
+msgstr "ເກີດຂໍ້ຜິດພາດໃນຂະນະພະຍາຍາມລຶບໄຟລ໌ທ້ອງຖິ່ນ {filepath}: {error}"
 
 #: python/libertine/LxdContainer.py:288
 msgid "Looking for local empty directories failed."
-msgstr ""
+msgstr "ການຊອກຫາໄດເຣັກທໍຣີເປົ່າໃນທ້ອງຖິ່ນລົ້ມເຫຼວ."
 
 #: python/libertine/LxdContainer.py:334
 #, python-brace-format
 msgid "Bind-mount path '{mount_path}' does not exist."
-msgstr ""
+msgstr "ເສັ້ນທາງ Bind-mount '{mount_path}' ບໍ່ມີຢູ່."
 
 #: python/libertine/LxdContainer.py:353
 #, python-brace-format
 msgid "Saving bind mounts for container '{container_id}' raised:"
-msgstr ""
+msgstr "ການບັນທຶກ bind mounts ສຳລັບຄອນເທນເນີ '{container_id}' ເກີດຂໍ້ຜິດພາດ:"
 
 #: python/libertine/LxdContainer.py:372
 msgid "Updating existing lxd profile."
-msgstr ""
+msgstr "ກຳລັງອັບເດດໂປຣໄຟລ໌ lxd ທີ່ມີຢູ່."
 
 #: python/libertine/LxdContainer.py:376
 msgid "Saving libertine lxd profile raised:"
-msgstr ""
+msgstr "ການບັນທຶກໂປຣໄຟລ໌ libertine lxd ເກີດຂໍ້ຜິດພາດ:"
 
 #: python/libertine/LxdContainer.py:378
 msgid "Creating libertine lxd profile."
-msgstr ""
+msgstr "ກຳລັງສ້າງໂປຣໄຟລ໌ libertine lxd."
 
 #: python/libertine/LxdContainer.py:402
 msgid "Container already exists"
-msgstr ""
+msgstr "ມີຄອນເທນເນີຢູ່ແລ້ວ"
 
 #: python/libertine/LxdContainer.py:407
 #, python-brace-format
 msgid "Creating container '{container_id}' with distro '{container_distro}'"
-msgstr ""
+msgstr "ກຳລັງສ້າງຄອນເທນເນີ '{container_id}' ດ້ວຍ distro '{container_distro}'"
 
 #: python/libertine/LxdContainer.py:413
 #, python-brace-format
 msgid "Creating container '{container_id}' failed with code '{error_code}'"
-msgstr ""
+msgstr "ການສ້າງຄອນເທນເນີ '{container_id}' ລົ້ມເຫຼວດ້ວຍລະຫັດ '{error_code}'"
 
 #: python/libertine/LxdContainer.py:437
 #, python-brace-format
 msgid "Adding i386 multiarch support to container '{container_id}'"
-msgstr ""
+msgstr "ກຳລັງເພີ່ມການຮອງຮັບ i386 multiarch ໃຫ້ກັບຄອນເທນເນີ '{container_id}'"
 
 #: python/libertine/LxdContainer.py:443
 #, python-brace-format
 msgid "Installing package '{package_name}' in container '{container_id}'"
-msgstr ""
+msgstr "ກຳລັງຕິດຕັ້ງແພັກເກັດ '{package_name}' ໃນຄອນເທນເນີ '{container_id}'"
 
 #: python/libertine/LxdContainer.py:468
 msgid "Re-syncing timezones"
-msgstr ""
+msgstr "ກຳລັງຊິງຄ໌ເຂດເວລາຄືນໃໝ່"
 
 #: python/libertine/LxdContainer.py:481
 #, python-brace-format
 msgid "No such container '{container_id}'"
-msgstr ""
+msgstr "ບໍ່ມີຄອນເທນເນີ '{container_id}' ດັ່ງກ່າວ"
 
 #: python/libertine/LxdContainer.py:533
 #, python-brace-format
 msgid "Network unavailable in container '{container_id}'"
-msgstr ""
+msgstr "ເຄືອຂ່າຍບໍ່ສາມາດໃຊ້ງານໄດ້ໃນຄອນເທນເນີ '{container_id}'"
 
 #: python/libertine/LxdContainer.py:572
 #, python-brace-format
 msgid "Could not get container '{container_id}'"
-msgstr ""
+msgstr "ບໍ່ສາມາດເອົາຂໍ້ມູນຄອນເທນເນີ '{container_id}' ໄດ້"
 
 #: python/libertine/service/container_control_client.py:43
 #, python-brace-format
 msgid "Container app '{application_name}' is not valid."
-msgstr ""
+msgstr "ແອັບຯຄອນເທນເນີ '{application_name}' ບໍ່ຖືກຕ້ອງ."
 
 #: python/libertine/service/container.py:35
 msgid "Using AptCache not currently supported in snap environment"
-msgstr ""
+msgstr "ການໃຊ້ AptCache ຍັງບໍ່ຮອງຮັບໃນສະພາບແວດລ້ອມ snap ໃນຂະນະນີ້"
 
 #: python/libertine/utils.py.in:170
 #, python-brace-format
 msgid "Exception caught while setting session dbus address: {error}"
-msgstr ""
+msgstr "ຈັບຂໍ້ຍົກເວັ້ນໄດ້ໃນຂະນະຕັ້ງຄ່າທີ່ຢູ່ session dbus: {error}"
 
 #: qml/common/AddExtraArchiveView.qml:27
 msgid "Add Archive"
-msgstr ""
+msgstr "ເພີ່ມຄັງເກັບ"
 
 #: qml/common/AddExtraArchiveView.qml:44
 msgid "New archive identifier, e.g."
-msgstr ""
+msgstr "ຕົວລະບຸຄັງເກັບໃໝ່, ຕົວຢ່າງ:"
 
 #: qml/common/AddExtraArchiveView.qml:52
 msgid ""
@@ -469,151 +471,153 @@ msgid ""
 "ppa:user/repository\n"
 "deb http(s)://myserver/repo stable repo"
 msgstr ""
+"multiverse\n"
+"ppa:user/repository\n"
+"deb http(s)://myserver/repo stable repo"
 
 #: qml/common/AddExtraArchiveView.qml:75
 msgid "(Optional) Public signing-key for archive"
-msgstr ""
+msgstr "(ທາງເລືອກ) ລະຫັດລາຍເຊັນສາທາລະນະສຳລັບຄັງເກັບ"
 
 #: qml/common/AddExtraArchiveView.qml:92
 msgid "Add"
-msgstr ""
+msgstr "ເພີ່ມ"
 
 #: qml/common/ContainerEditView.qml:30
 msgid "%1 - All Apps"
-msgstr ""
+msgstr "%1 - ແອັບຯທັງໝົດ"
 
 #: qml/common/ContainerEditView.qml:49 qml/common/ContainerEditView.qml:133
 msgid "Install new package"
-msgstr ""
+msgstr "ຕິດຕັ້ງແພັກເກັດໃໝ່"
 
 #: qml/common/ContainerEditView.qml:50
 msgid "Enter exact package name or full path to a Debian package file"
-msgstr ""
+msgstr "ປ້ອນຊື່ແພັກເກັດທີ່ຖືກຕ້ອງ ຫຼື ເສັ້ນທາງເຕັມໄປຫາໄຟລ໌ແພັກເກັດ Debian"
 
 #: qml/common/ContainerEditView.qml:60
 msgid "Package name or Debian package path"
-msgstr ""
+msgstr "ຊື່ແພັກເກັດ ຫຼື ເສັ້ນທາງແພັກເກັດ Debian"
 
 #: qml/common/ContainerEditView.qml:70 qml/common/ContainerEditView.qml:122
 #: qml/common/ContainerEditView.qml:164
 #: qml/common/ContainerOptionsDialog.qml:80
 #: qml/common/SearchPackagesDialog.qml:45
-#, fuzzy
 msgid "Cancel"
-msgstr "Cancel"
+msgstr "ຍົກເລີກ"
 
 #: qml/common/ContainerEditView.qml:77
 msgid "Install"
-msgstr ""
+msgstr "ຕິດຕັ້ງ"
 
 #: qml/common/ContainerEditView.qml:87
 msgid ""
 "The %1 package is already installed. Please try a different package name."
-msgstr ""
+msgstr "ແພັກເກັດ %1 ຖືກຕິດຕັ້ງແລ້ວ. ກະລຸນາລອງຊື່ແພັກເກັດອື່ນ."
 
 #: qml/common/ContainerEditView.qml:104
 msgid "Container Actions"
-msgstr ""
+msgstr "ການກະທຳຂອງຄອນເທນເນີ"
 
 #: qml/common/ContainerEditView.qml:107
 msgid "Manage Container"
-msgstr ""
+msgstr "ຈັດການຄອນເທນເນີ"
 
 #: qml/common/ContainerEditView.qml:115
 msgid "Container Information"
-msgstr ""
+msgstr "ຂໍ້ມູນຄອນເທນເນີ"
 
 #: qml/common/ContainerEditView.qml:134
 msgid "Choose a package installation method"
-msgstr ""
+msgstr "ເລືອກວິທີການຕິດຕັ້ງແພັກເກັດ"
 
 #: qml/common/ContainerEditView.qml:138
 msgid "Enter package name or Debian file"
-msgstr ""
+msgstr "ປ້ອນຊື່ແພັກເກັດ ຫຼື ໄຟລ໌ Debian"
 
 #: qml/common/ContainerEditView.qml:147
 msgid "Choose Debian package to install"
-msgstr ""
+msgstr "ເລືອກແພັກເກັດ Debian ທີ່ຈະຕິດຕັ້ງ"
 
 #: qml/common/ContainerEditView.qml:156
 msgid "Search archives for a package"
-msgstr ""
+msgstr "ຄົ້ນຫາແພັກເກັດໃນຄັງເກັບ"
 
 #: qml/common/ContainerEditView.qml:254 qml/common/ContainersList.qml:81
 msgid "delete"
-msgstr ""
+msgstr "ລຶບ"
 
 #: qml/common/ContainerEditView.qml:255
 msgid "Remove Package"
-msgstr ""
+msgstr "ລຶບແພັກເກັດ"
 
 #: qml/common/ContainerEditView.qml:266 qml/common/ContainersList.qml:96
 msgid "info"
-msgstr ""
+msgstr "ຂໍ້ມູນ"
 
 #: qml/common/ContainerEditView.qml:267
 msgid "Package Info"
-msgstr ""
+msgstr "ຂໍ້ມູນແພັກເກັດ"
 
 #: qml/common/ContainerEditView.qml:284
 msgid "No packages are installed"
-msgstr ""
+msgstr "ບໍ່ມີແພັກເກັດຕິດຕັ້ງຢູ່"
 
 #: qml/common/ContainerInfoView.qml:30
 msgid "Container Info: %1"
-msgstr ""
+msgstr "ຂໍ້ມູນຄອນເທນເນີ: %1"
 
 #: qml/common/ContainerInfoView.qml:58
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #: qml/common/ContainerInfoView.qml:66
 msgid "Name"
-msgstr ""
+msgstr "ຊື່"
 
 #: qml/common/ContainerInfoView.qml:74
 msgid "Distribution"
-msgstr ""
+msgstr "Distribution"
 
 #: qml/common/ContainerInfoView.qml:82
 msgid "Status"
-msgstr ""
+msgstr "ສະຖານະ"
 
 #: qml/common/ContainerInfoView.qml:92
 msgid "Hide"
-msgstr ""
+msgstr "ເຊື່ອງ"
 
 #: qml/common/ContainerInfoView.qml:92
 msgid "Show"
-msgstr ""
+msgstr "ສະແດງ"
 
 #: qml/common/ContainerInfoView.qml:93 qml/common/PackageInfoView.qml:74
 msgid "None"
-msgstr ""
+msgstr "ບໍ່ມີ"
 
 #: qml/common/ContainerInfoView.qml:99 qml/common/PackageInfoView.qml:80
 msgid "Operation details"
-msgstr ""
+msgstr "ລາຍລະອຽດການດຳເນີນງານ"
 
 #: qml/common/ContainerOptionsDialog.qml:27
 msgid "Container Options"
-msgstr ""
+msgstr "ຕົວເລືອກຄອນເທນເນີ"
 
 #: qml/common/ContainerOptionsDialog.qml:28
 msgid "Configure options for container creation."
-msgstr ""
+msgstr "ຕັ້ງຄ່າຕົວເລືອກສຳລັບການສ້າງຄອນເທນເນີ."
 
 #: qml/common/ContainerOptionsDialog.qml:41 qml/common/ManageContainer.qml:71
 msgid "i386 multiarch support"
-msgstr ""
+msgstr "ການຮອງຮັບ i386 multiarch"
 
 #: qml/common/ContainerOptionsDialog.qml:51
 msgid "Enter a name for the container or leave blank for default name:"
-msgstr ""
+msgstr "ປ້ອນຊື່ສຳລັບຄອນເທນເນີ ຫຼື ປ່ອຍຫວ່າງໄວ້ສຳລັບຊື່ເລີ່ມຕົ້ນ:"
 
 #: qml/common/ContainerOptionsDialog.qml:57
 msgid "container name"
-msgstr ""
+msgstr "ຊື່ຄອນເທນເນີ"
 
 #: qml/common/ContainerOptionsDialog.qml:64
 #: tools/libertine-container-manager.in:101
@@ -621,42 +625,43 @@ msgid ""
 "Enter password for your user in the Libertine container or leave blank for "
 "no password:"
 msgstr ""
+"ປ້ອນລະຫັດຜ່ານສຳລັບຜູ້ໃຊ້ຂອງທ່ານໃນຄອນເທນເນີ Libertine ຫຼື ປ່ອຍຫວ່າງໄວ້ຫາກບໍ່ມີລະຫັດຜ່ານ:"
 
 #: qml/common/ContainerOptionsDialog.qml:71
 msgid "password"
-msgstr ""
+msgstr "ລະຫັດຜ່ານ"
 
 #: qml/common/ContainerOptionsDialog.qml:87
 msgid "OK"
-msgstr ""
+msgstr "ຕົກລົງ"
 
 #: qml/common/ContainersList.qml:43 qml/common/ContainersList.qml:170
 msgid "Container Unavailable"
-msgstr ""
+msgstr "ຄອນເທນເນີບໍ່ສາມາດໃຊ້ໄດ້"
 
 #: qml/common/ContainersList.qml:43
 msgid "Container is being destroyed and is no longer editable."
-msgstr ""
+msgstr "ຄອນເທນເນີກຳລັງຖືກທຳລາຍ ແລະ ບໍ່ສາມາດແກ້ໄຂໄດ້ອີກຕໍ່ໄປ."
 
 #: qml/common/ContainersList.qml:82
 msgid "Delete Container"
-msgstr ""
+msgstr "ລຶບຄອນເທນເນີ"
 
 #: qml/common/ContainersList.qml:97
 msgid "Container Info"
-msgstr ""
+msgstr "ຂໍ້ມູນຄອນເທນເນີ"
 
 #: qml/common/ContainersList.qml:105
 msgid "edit"
-msgstr ""
+msgstr "ແກ້ໄຂ"
 
 #: qml/common/ContainersList.qml:106
 msgid "Container Apps"
-msgstr ""
+msgstr "ແອັບຯຄອນເທນເນີ"
 
 #: qml/common/ContainersList.qml:131
 msgid "Welcome to Libertine - the X11 Sandbox Application Manager."
-msgstr ""
+msgstr "ຍິນດີຕ້ອນຮັບສູ່ Libertine - ຕົວຈັດການແອັບພລິເຄຊັນ X11 Sandbox."
 
 #: qml/common/ContainersList.qml:139
 msgid ""
@@ -664,64 +669,67 @@ msgid ""
 "Downloading and setting up the required environment may take some time and "
 "network bandwidth."
 msgstr ""
+"ທ່ານຍັງບໍ່ໄດ້ຕັ້ງຄ່າການຮອງຮັບແອັບພລິເຄຊັນແບບດັ້ງເດີມ (Classic) ໃນເວລານີ້. ການດາວໂຫຼດ ແລະ ຕັ້ງຄ່າສະ"
+"ພາບແວດລ້ອມທີ່ຈຳເປັນອາດຈະໃຊ້ເວລາ ແລະ ອິນເຕີເນັດ."
 
 #: qml/common/ContainersList.qml:146
 msgid "Get started"
-msgstr ""
+msgstr "ເລີ່ມຕົ້ນໃຊ້ງານ"
 
 #: qml/common/ContainersList.qml:171
 msgid ""
 "This container has been destroyed and is no longer valid. You have been "
 "returned to the containers overview."
 msgstr ""
+"ຄອນເທນເນີນີ້ຖືກທຳລາຍແລ້ວ ແລະ ບໍ່ສາມາດໃຊ້ໄດ້ອີກຕໍ່ໄປ. ທ່ານໄດ້ຖືກສົ່ງກັບຄືນໄປຍັງໜ້າລວມຄອນເທນເນີ."
 
 #: qml/common/DebianPackagePicker.qml:28
 msgid "Available Debian Packages to Install"
-msgstr ""
+msgstr "ແພັກເກັດ Debian ທີ່ມີໃຫ້ຕິດຕັ້ງ"
 
 #: qml/common/DebianPackagePicker.qml:71 qml/common/SearchResults.qml:63
 msgid "Install Package"
-msgstr ""
+msgstr "ຕິດຕັ້ງແພັກເກັດ"
 
 #: qml/common/DebianPackagePicker.qml:88
 msgid "No Debian packages available"
-msgstr ""
+msgstr "ບໍ່ມີແພັກເກັດ Debian"
 
 #: qml/common/ExtraArchivesView.qml:28
 msgid "Additional Archives"
-msgstr ""
+msgstr "ຄັງເກັບເພີ່ມເຕີມ"
 
 #: qml/common/ExtraArchivesView.qml:32 qml/common/ExtraBindMountsView.qml:28
 msgid "add"
-msgstr ""
+msgstr "ເພີ່ມ"
 
 #: qml/common/ExtraArchivesView.qml:33
 msgid "Add a new archive"
-msgstr ""
+msgstr "ເພີ່ມຄັງເກັບໃໝ່"
 
 #: qml/common/ExtraArchivesView.qml:76 qml/common/ExtraBindMountsView.qml:64
 msgid "remove"
-msgstr ""
+msgstr "ເອົາອອກ"
 
 #: qml/common/ExtraArchivesView.qml:77
 msgid "Remove extra archive"
-msgstr ""
+msgstr "ເອົາຄັງເກັບພິເສດອອກ"
 
 #: qml/common/ExtraArchivesView.qml:94
 msgid "No additional archives or PPAs have been added"
-msgstr ""
+msgstr "ບໍ່ມີຄັງເກັບເພີ່ມເຕີມ ຫຼື PPA ຖືກເພີ່ມເຂົ້າມາ"
 
 #: qml/common/ExtraBindMountsView.qml:24
 msgid "Mapped Directories"
-msgstr ""
+msgstr "ໄດເຣັກທໍຣີທີ່ເຊື່ອມຕໍ່ (Mapped)"
 
 #: qml/common/ExtraBindMountsView.qml:29
 msgid "Add a new bind-mount"
-msgstr ""
+msgstr "ເພີ່ມ bind-mount ໃໝ່"
 
 #: qml/common/ExtraBindMountsView.qml:65
 msgid "Remove mapped directory"
-msgstr ""
+msgstr "ເອົາໄດເຣັກທໍຣີທີ່ເຊື່ອມຕໍ່ອອກ"
 
 #: qml/common/ExtraBindMountsView.qml:82
 msgid ""
@@ -729,127 +737,129 @@ msgid ""
 "Adding a directory here will allow you to modify its contents within this "
 "container."
 msgstr ""
+"ບໍ່ມີ bind-mounts ແບບກຳນົດເອງຖືກເພີ່ມໃສ່ຄອນເທນເນີນີ້.\n"
+"ການເພີ່ມໄດເຣັກທໍຣີຢູ່ບ່ອນນີ້ຈະຊ່ວຍໃຫ້ທ່ານສາມາດດັດແກ້ເນື້ອຫາຂອງມັນພາຍໃນຄອນເທນເນີນີ້ໄດ້."
 
 #: qml/common/GenericErrorDialog.qml:39
 msgid "Dismiss"
-msgstr ""
+msgstr "ປິດອອກ"
 
 #: qml/common/GenericErrorDialog.qml:45
 msgid "Copy to Clipboard"
-msgstr ""
+msgstr "ກ່າຍໃສ່ Clipboard"
 
 #: qml/common/ManageContainer.qml:29
 msgid "Manage %1"
-msgstr ""
+msgstr "ຈັດການ %1"
 
 #: qml/common/ManageContainer.qml:95
 msgid "Freeze on stop"
-msgstr ""
+msgstr "ແຊ່ແຂງເມື່ອຢຸດ"
 
 #: qml/common/ManageContainer.qml:99
 msgid "Additional archives and PPAs"
-msgstr ""
+msgstr "ຄັງເກັບເພີ່ມເຕີມ ແລະ PPAs"
 
 #: qml/common/ManageContainer.qml:108 tools/libertine-container-manager.in:620
 msgid "Additional bind-mounts"
-msgstr ""
+msgstr "bind-mounts ເພີ່ມເຕີມ"
 
 #: qml/common/ManageContainer.qml:119
 msgid "Update…"
-msgstr ""
+msgstr "ອັບເດດ…"
 
 #: qml/common/ManageContainer.qml:134
 msgid "Update container"
-msgstr ""
+msgstr "ອັບເດດຄອນເທນເນີ"
 
 #: qml/common/ManageContainer.qml:152
 msgid "Default container"
-msgstr ""
+msgstr "ຄອນເທນເນີເລີ່ມຕົ້ນ"
 
 #: qml/common/PackageExistsDialog.qml:28
 msgid "The %1 package is already installed."
-msgstr ""
+msgstr "ແພັກເກັດ %1 ຖືກຕິດຕັ້ງແລ້ວ."
 
 #: qml/common/PackageExistsDialog.qml:29
 msgid "Search again or return to search results."
-msgstr ""
+msgstr "ຄົ້ນຫາອີກຄັ້ງ ຫຼື ກັບຄືນໄປຫາຜົນການຄົ້ນຫາ."
 
 #: qml/common/PackageExistsDialog.qml:33
 msgid "Search again"
-msgstr ""
+msgstr "ຄົ້ນຫາອີກຄັ້ງ"
 
 #: qml/common/PackageExistsDialog.qml:43
 msgid "Return to search results"
-msgstr ""
+msgstr "ກັບຄືນໄປຫາຜົນການຄົ້ນຫາ"
 
 #: qml/common/PackageInfoView.qml:30
 msgid "%1 - %2"
-msgstr ""
+msgstr "%1 - %2"
 
 #: qml/common/PackageInfoView.qml:35
 msgid "Obtaining package version…"
-msgstr ""
+msgstr "ກຳລັງດຶງຂໍ້ມູນລຸ້ນແພັກເກັດ…"
 
 #: qml/common/PackageInfoView.qml:55
 msgid "Package version"
-msgstr ""
+msgstr "ລຸ້ນແພັກເກັດ"
 
 #: qml/common/PackageInfoView.qml:63
 msgid "Install status"
-msgstr ""
+msgstr "ສະຖານະການຕິດຕັ້ງ"
 
 #: qml/common/PackageInfoView.qml:73
 msgid "View"
-msgstr ""
+msgstr "ເບິ່ງ"
 
 #: qml/common/PackageInfoView.qml:113
 msgid "Unknown"
-msgstr ""
+msgstr "ບໍ່ຮູ້ຈັກ"
 
 #: qml/common/SearchPackagesDialog.qml:26
 msgid "Search for a package"
-msgstr ""
+msgstr "ຄົ້ນຫາແພັກເກັດ"
 
 #: qml/common/SearchPackagesDialog.qml:27
 msgid "Search for a package in the archives by name"
-msgstr ""
+msgstr "ຄົ້ນຫາແພັກເກັດໃນຄັງເກັບຕາມຊື່"
 
 #: qml/common/SearchPackagesDialog.qml:35
 #: qml/common/SearchPackagesDialog.qml:54 qml/common/SearchResultsView.qml:34
 msgid "Search"
-msgstr ""
+msgstr "ຄົ້ນຫາ"
 
 #: qml/common/SearchResultsView.qml:30
 msgid "Package Search Results"
-msgstr ""
+msgstr "ຜົນການຄົ້ນຫາແພັກເກັດ"
 
 #: qml/common/SearchResultsView.qml:35
 msgid "Search for packages"
-msgstr ""
+msgstr "ຄົ້ນຫາແພັກເກັດ"
 
 #: qml/common/SearchResultsView.qml:54
 msgid "No Search Results Found"
-msgstr ""
+msgstr "ບໍ່ພົບຜົນການຄົ້ນຫາ"
 
 #: qml/common/SearchResultsView.qml:59
 msgid "Search Again"
-msgstr ""
+msgstr "ຄົ້ນຫາອີກຄັ້ງ"
 
 #: qml/common/SearchResultsView.qml:69
 msgid "Return to Apps Page"
-msgstr ""
+msgstr "ກັບຄືນໄປໜ້າແອັບຯ"
 
 #: qml/common/SearchResultsView.qml:98
 msgid "Searching for packages…"
-msgstr ""
+msgstr "ກຳລັງຄົ້ນຫາແພັກເກັດ…"
 
 #: qml/gui/ContainersView.qml:35
 msgid "My Containers"
-msgstr ""
+msgstr "ຄອນເທນເນີຂອງຂ້ອຍ"
 
 #: qml/plugin/MainSettingsPage.qml:30
 msgid "Manage Libertine Containers"
-msgstr ""
+msgstr "ຈັດການຄອນເທນເນີ Libertine"
 
 #: tools/libertine-container-manager.in:46 tools/libertine-launch.in:42
 #, python-brace-format
@@ -857,16 +867,18 @@ msgid ""
 "Backend for container '{id}' not installed. Install 'python3-libertine-"
 "{type}' and try again."
 msgstr ""
+"Backend ສຳລັບຄອນເທນເນີ '{id}' ຍັງບໍ່ໄດ້ຕິດຕັ້ງ. ໃຫ້ຕິດຕັ້ງ 'python3-libertine-{type}' ແລ້ວລ"
+"ອງໃໝ່ອີກຄັ້ງ."
 
 #: tools/libertine-container-manager.in:62
 #, python-brace-format
 msgid "Invalid distro {distro}"
-msgstr ""
+msgstr "distro {distro} ບໍ່ຖືກຕ້ອງ"
 
 #: tools/libertine-container-manager.in:66
 #, python-brace-format
 msgid "Container id '{container_id}' is already used."
-msgstr ""
+msgstr "ID ຄອນເທນເນີ '{container_id}' ຖືກໃຊ້ແລ້ວ."
 
 #: tools/libertine-container-manager.in:69
 #, python-brace-format
@@ -874,6 +886,7 @@ msgid ""
 "Container id '{container_id}' invalid. ID must be of form ([a-z0-9][a-"
 "z0-9+.-]+)."
 msgstr ""
+"ID ຄອນເທນເນີ '{container_id}' ບໍ່ຖືກຕ້ອງ. ID ຕ້ອງຢູ່ໃນຮູບແບບ ([a-z0-9][a-z0-9+.-]+)."
 
 #: tools/libertine-container-manager.in:78
 #, python-brace-format
@@ -881,6 +894,8 @@ msgid ""
 "System kernel does not support {container_type} type containers. Please "
 "either use chroot or omit the -t option."
 msgstr ""
+"Kernel ຂອງລະບົບບໍ່ຮອງຮັບຄອນເທນເນີປະເພດ {container_type}. ກະລຸນາໃຊ້ chroot ຫຼື ບໍ່ຕ້ອງໃສ່ຕົວ"
+"ເລືອກ -t."
 
 #: tools/libertine-container-manager.in:89
 #, python-brace-format
@@ -889,38 +904,40 @@ msgid ""
 "based containers. Please either use '{host_distro}' or omit the -d/--distro "
 "option."
 msgstr ""
+"Distribution ຂອງຄອນເທນເນີຕ້ອງກົງກັບ host distribution ສຳລັບຄອນເທນເນີແບບ chroot. ກະລຸ"
+"ນາໃຊ້ '{host_distro}' ຫຼື ບໍ່ຕ້ອງໃສ່ຕົວເລືອກ -d/--distro."
 
 #: tools/libertine-container-manager.in:126
 #, python-brace-format
 msgid "Failed to create container: '{error}'"
-msgstr ""
+msgstr "ສ້າງຄອນເທນເນີບໍ່ສຳເລັດ: '{error}'"
 
 #: tools/libertine-container-manager.in:168
 #, python-brace-format
 msgid "{package_name} does not exist."
-msgstr ""
+msgstr "{package_name} ບໍ່ມີຢູ່."
 
 #: tools/libertine-container-manager.in:176
 #, python-brace-format
 msgid "Package '{package_name}' is already installed."
-msgstr ""
+msgstr "ແພັກເກັດ '{package_name}' ຖືກຕິດຕັ້ງແລ້ວ."
 
 #: tools/libertine-container-manager.in:184
 #, python-brace-format
 msgid ""
 "Package '{package_name}' failed to install in container '{container_id}'"
-msgstr ""
+msgstr "ແພັກເກັດ '{package_name}' ຕິດຕັ້ງບໍ່ສຳເລັດໃນຄອນເທນເນີ '{container_id}'"
 
 #: tools/libertine-container-manager.in:219
 #, python-brace-format
 msgid "Package '{package_name}' is not installed."
-msgstr ""
+msgstr "ແພັກເກັດ '{package_name}' ຍັງບໍ່ໄດ້ຕິດຕັ້ງ."
 
 #: tools/libertine-container-manager.in:224
 #, python-brace-format
 msgid ""
 "Package '{package_name}' failed to be removed from container '{container_id}'"
-msgstr ""
+msgstr "ແພັກເກັດ '{package_name}' ລຶບອອກຈາກຄອນເທນເນີ '{container_id}' ບໍ່ສຳເລັດ"
 
 #: tools/libertine-container-manager.in:237
 #, python-brace-format
@@ -928,38 +945,42 @@ msgid ""
 "Search for '{query_string}' in container '{container_id}' exited with non-"
 "zero status"
 msgstr ""
+"ການຄົ້ນຫາ '{query_string}' ໃນຄອນເທນເນີ '{container_id}' ຈົບການເຮັດວຽກດ້ວຍສະຖານະ "
+"non-zero"
 
 #: tools/libertine-container-manager.in:296
 #, python-brace-format
 msgid "i386 multiarch support is already {enabled_or_disabled}"
-msgstr ""
+msgstr "ການຮອງຮັບ i386 multiarch ແມ່ນ {enabled_or_disabled} ຢູ່ແລ້ວ"
 
 #: tools/libertine-container-manager.in:306
 msgid ""
 "Configure archive called with no archive name. See configure --help for "
 "usage."
 msgstr ""
+"ການຕັ້ງຄ່າ archive ຖືກເອີ້ນໂດຍບໍ່ມີຊື່ archive. ເບິ່ງ configure --help ສຳລັບວິທີໃຊ້."
 
 #: tools/libertine-container-manager.in:314
 #, python-brace-format
 msgid "{archive_name} already added in container."
-msgstr ""
+msgstr "{archive_name} ຖືກເພີ່ມໃນຄອນເທນເນີແລ້ວ."
 
 #: tools/libertine-container-manager.in:327
 #, python-brace-format
 msgid "{archive_name} is not added in container."
-msgstr ""
+msgstr "{archive_name} ບໍ່ໄດ້ຖືກເພີ່ມໃນຄອນເທນເນີ."
 
 #: tools/libertine-container-manager.in:332
 #, python-brace-format
 msgid "{archive_name} was not properly deleted."
-msgstr ""
+msgstr "{archive_name} ບໍ່ໄດ້ຖືກລຶບຢ່າງຖືກຕ້ອງ."
 
 #: tools/libertine-container-manager.in:337
 msgid ""
 "Configure bind-mounts called without mount path. See configure --help for "
 "usage"
 msgstr ""
+"ການຕັ້ງຄ່າ bind-mounts ຖືກເອີ້ນໂດຍບໍ່ມີ mount path. ເບິ່ງ configure --help ສຳລັບວິທີໃຊ້"
 
 #: tools/libertine-container-manager.in:344
 #, python-brace-format
@@ -967,97 +988,107 @@ msgid ""
 "Cannot mount {mount_path}, mount path must be in {home_dir} or /media/"
 "{username}."
 msgstr ""
+"ບໍ່ສາມາດ mount {mount_path}, mount path ຕ້ອງຢູ່ໃນ {home_dir} ຫຼື /media/{username}."
 
 #: tools/libertine-container-manager.in:350
 msgid "/media mounts not currently supported in lxc."
-msgstr ""
+msgstr "ການ mount /media ຍັງບໍ່ຮອງຮັບໃນ lxc."
 
 #: tools/libertine-container-manager.in:353
 #, python-brace-format
 msgid "Cannot mount '{mount_path}', mount path must be an existing directory."
 msgstr ""
+"ບໍ່ສາມາດ mount '{mount_path}', mount path ຕ້ອງເປັນໄດເຣັກທໍຣີທີ່ມີຢູ່ແລ້ວ."
 
 #: tools/libertine-container-manager.in:361
 #, python-brace-format
 msgid "Cannot add mount '{mount_path}', bind-mount already exists."
-msgstr ""
+msgstr "ບໍ່ສາມາດເພີ່ມ mount '{mount_path}', bind-mount ມີຢູ່ແລ້ວ."
 
 #: tools/libertine-container-manager.in:367
 #, python-brace-format
 msgid "Cannot remove mount '{mount_path}', bind-mount does not exist."
-msgstr ""
+msgstr "ບໍ່ສາມາດລຶບ mount '{mount_path}', bind-mount ບໍ່ມີຢູ່."
 
 #: tools/libertine-container-manager.in:377
 msgid ""
 "Container cannot be restarted at this time.  You will need to restart the "
 "container at a later time using the 'restart' subcommand."
 msgstr ""
+"ບໍ່ສາມາດຣີສະຕາດຄອນເທນເນີໄດ້ໃນເວລານີ້. ທ່ານຈະຕ້ອງຣີສະຕາດຄອນເທນເນີໃນພາຍຫຼັງໂດຍໃຊ້ຄຳສັ່ງຍ່ອຍ "
+"'restart'."
 
 #: tools/libertine-container-manager.in:384
 msgid "Configuring freeze is only valid on LXC and LXD container types."
-msgstr ""
+msgstr "ການຕັ້ງຄ່າ freeze ໃຊ້ໄດ້ສະເພາະກັບຄອນເທນເນີປະເພດ LXC ແລະ LXD."
 
 #: tools/libertine-container-manager.in:390
 msgid "Configure called with no subcommand. See configure --help for usage."
 msgstr ""
+"Configure ຖືກເອີ້ນໂດຍບໍ່ມີຄຳສັ່ງຍ່ອຍ. ເບິ່ງ configure --help ສຳລັບວິທີໃຊ້."
 
 #: tools/libertine-container-manager.in:431
 msgid "The restart subcommand is only valid for LXC and LXD type containers."
-msgstr ""
+msgstr "ຄຳສັ່ງຍ່ອຍ restart ໃຊ້ໄດ້ສະເພາະກັບຄອນເທນເນີປະເພດ LXC ແລະ LXD."
 
 #: tools/libertine-container-manager.in:440
 msgid "Classic X application support for Lomiri"
-msgstr ""
+msgstr "ການຮອງຮັບແອັບພລິເຄຊັນ X ແບບດັ້ງເດີມສຳລັບ Lomiri"
 
 #: tools/libertine-container-manager.in:446 tools/libertined.in:39
 msgid "disables all non-vital output"
-msgstr ""
+msgstr "ປິດການສະແດງຜົນທີ່ບໍ່ສຳຄັນທັງໝົດ"
 
 #: tools/libertine-container-manager.in:449 tools/libertined.in:42
 msgid "enables debug output"
-msgstr ""
+msgstr "ເປີດໃຊ້ການສະແດງຜົນ debug"
 
 #: tools/libertine-container-manager.in:457
 msgid "Create a new Libertine container."
-msgstr ""
+msgstr "ສ້າງຄອນເທນເນີ Libertine ໃໝ່."
 
 #: tools/libertine-container-manager.in:461
 msgid "Container identifier of form ([a-z0-9][a-z0-9+.-]+). Required."
-msgstr ""
+msgstr "ຕົວລະບຸຄອນເທນເນີໃນຮູບແບບ ([a-z0-9][a-z0-9+.-]+). ຈຳເປັນຕ້ອງໃສ່."
 
 #: tools/libertine-container-manager.in:464
 msgid "Type of Libertine container to create. Either 'lxd', 'lxc' or 'chroot'."
-msgstr ""
+msgstr "ປະເພດຂອງຄອນເທນເນີ Libertine ທີ່ຈະສ້າງ. ເລືອກ 'lxd', 'lxc' ຫຼື 'chroot'."
 
 #: tools/libertine-container-manager.in:467
 msgid "Ubuntu distro series to create."
-msgstr ""
+msgstr "ຊຸດ Ubuntu distro ທີ່ຈະສ້າງ."
 
 #: tools/libertine-container-manager.in:470
 msgid "User friendly container name."
-msgstr ""
+msgstr "ຊື່ຄອນເທນເນີທີ່ຈື່ໄດ້ງ່າຍ."
 
 #: tools/libertine-container-manager.in:473
 msgid ""
 "Force the installation of the given valid Ubuntu distro even if it is no "
 "longer supported."
 msgstr ""
+"ບັງຄັບຕິດຕັ້ງ Ubuntu distro ທີ່ລະບຸ ເຖິງແມ່ນວ່າມັນຈະບໍ່ໄດ້ຮັບການສະໜັບສະໜູນແລ້ວກໍຕາມ."
 
 #: tools/libertine-container-manager.in:477
 msgid ""
 "Add i386 support to amd64 Libertine containers.  This option has no effect "
 "when the Libertine container is i386."
 msgstr ""
+"ເພີ່ມການຮອງຮັບ i386 ໃຫ້ກັບຄອນເທນເນີ Libertine ແບບ amd64. ຕົວເລືອກນີ້ບໍ່ມີຜົນຫຍັງ ເມື່ອຄອນເທນເ"
+"ນີ Libertine ເປັນ i386."
 
 #: tools/libertine-container-manager.in:481
 msgid ""
 "Pass in the user's password when creating an LXC container.  This is "
 "intended for testing only and is very insecure."
 msgstr ""
+"ສົ່ງລະຫັດຜ່ານຂອງຜູ້ໃຊ້ເມື່ອສ້າງຄອນເທນເນີ LXC. ສິ່ງນີ້ມີໄວ້ສຳລັບການທົດສອບເທົ່ານັ້ນ ແລະ ບໍ່ມີຄວາມປອດໄພຫຼາ"
+"ຍ."
 
 #: tools/libertine-container-manager.in:488
 msgid "Destroy any existing environment entirely."
-msgstr ""
+msgstr "ທຳລາຍສະພາບແວດລ້ອມທີ່ມີຢູ່ທັງໝົດ."
 
 #: tools/libertine-container-manager.in:491
 #: tools/libertine-container-manager.in:509
@@ -1070,46 +1101,49 @@ msgstr ""
 #: tools/libertine-container-manager.in:663
 #: tools/libertine-container-manager.in:676
 msgid "Container identifier.  Default container is used if omitted."
-msgstr ""
+msgstr "ຕົວລະບຸຄອນເທນເນີ. ຈະໃຊ້ຄອນເທນເນີເລີ່ມຕົ້ນຖ້າຫາກບໍ່ລະບຸ."
 
 #: tools/libertine-container-manager.in:494
 msgid "Force destroy.  Forces running containers to stop before destruction."
-msgstr ""
+msgstr "ບັງຄັບທຳລາຍ. ບັງຄັບໃຫ້ຄອນເທນເນີທີ່ກຳລັງເຮັດວຽກຢຸດກ່ອນທີ່ຈະທຳລາຍ."
 
 #: tools/libertine-container-manager.in:500
 msgid "Install a package or packages in the specified Libertine container."
-msgstr ""
+msgstr "ຕິດຕັ້ງແພັກເກັດໃນຄອນເທນເນີ Libertine ທີ່ລະບຸ."
 
 #: tools/libertine-container-manager.in:505
 msgid ""
 "Name of package or full path to a Debian package. Multiple packages can be "
 "entered, separated by a space. Required."
 msgstr ""
+"ຊື່ຂອງແພັກເກັດ ຫຼື ເສັ້ນທາງເຕັມໄປຫາແພັກເກັດ Debian. ສາມາດປ້ອນຫຼາຍແພັກເກັດໄດ້, ແຍກດ້ວຍຍະຫວ່າງ. ຈ"
+"ຳເປັນຕ້ອງໃສ່."
 
 #: tools/libertine-container-manager.in:512
 #: tools/libertine-container-manager.in:530
 msgid "No dialog mode. Use text-based frontend during debconf interactions."
-msgstr ""
+msgstr "ໂໝດບໍ່ມີ dialog. ໃຊ້ frontend ແບບຂໍ້ຄວາມໃນລະຫວ່າງການໂຕ້ຕອບ debconf."
 
 #: tools/libertine-container-manager.in:518
 msgid "Remove a package in the specified Libertine container."
-msgstr ""
+msgstr "ລຶບແພັກເກັດໃນຄອນເທນເນີ Libertine ທີ່ລະບຸ."
 
 #: tools/libertine-container-manager.in:523
 msgid ""
 "Name of package to remove. Multiple packages can be entered, separated by a "
 "space. Required."
 msgstr ""
+"ຊື່ຂອງແພັກເກັດທີ່ຈະລຶບ. ສາມາດປ້ອນຫຼາຍແພັກເກັດໄດ້, ແຍກດ້ວຍຍະຫວ່າງ. ຈຳເປັນຕ້ອງໃສ່."
 
 #: tools/libertine-container-manager.in:536
 msgid ""
 "Search for packages based on the search string in the specified Libertine "
 "container."
-msgstr ""
+msgstr "ຄົ້ນຫາແພັກເກັດໂດຍອີງໃສ່ຂໍ້ຄວາມຄົ້ນຫາໃນຄອນເທນເນີ Libertine ທີ່ລະບຸ."
 
 #: tools/libertine-container-manager.in:540
 msgid "String to search for in the package cache. Required."
-msgstr ""
+msgstr "ຂໍ້ຄວາມທີ່ຈະຄົ້ນຫາໃນ package cache. ຈຳເປັນຕ້ອງໃສ່."
 
 #: tools/libertine-container-manager.in:549
 msgid ""
@@ -1117,160 +1151,168 @@ msgid ""
 "container's locale and installs necessary language packs if the host's "
 "locale has changed."
 msgstr ""
+"ອັບເດດແພັກເກັດໃນຄອນເທນເນີ Libertine. ລວມທັງອັບເດດ locale ຂອງຄອນເທນເນີ ແລະ ຕິດຕັ້ງແພັກເກັດ"
+"ພາສາທີ່ຈຳເປັນ ຖ້າຫາກ locale ຂອງ host ມີການປ່ຽນແປງ."
 
 #: tools/libertine-container-manager.in:559
 msgid "List all Libertine containers."
-msgstr ""
+msgstr "ສະແດງລາຍຊື່ຄອນເທນເນີ Libertine ທັງໝົດ."
 
 #: tools/libertine-container-manager.in:565
 msgid "List available app launchers in a container."
-msgstr ""
+msgstr "ສະແດງລາຍຊື່ຕົວເປີດແອັບຯ (app launchers) ທີ່ມີຢູ່ໃນຄອນເທນເນີ."
 
 #: tools/libertine-container-manager.in:572
 msgid "use JSON output format."
-msgstr ""
+msgstr "ໃຊ້ຮູບແບບຜົນໄດ້ຮັບ JSON."
 
 #: tools/libertine-container-manager.in:585
 msgid "The command to run in the specified container."
-msgstr ""
+msgstr "ຄຳສັ່ງທີ່ຈະແລ່ນໃນຄອນເທນເນີທີ່ລະບຸ."
 
 #: tools/libertine-container-manager.in:591
 msgid "Configure various options in the specified Libertine container."
-msgstr ""
+msgstr "ຕັ້ງຄ່າຕົວເລືອກຕ່າງໆໃນຄອນເທນເນີ Libertine ທີ່ລະບຸ."
 
 #: tools/libertine-container-manager.in:595
 msgid "Multiarch support"
-msgstr ""
+msgstr "ການຮອງຮັບ Multiarch"
 
 #: tools/libertine-container-manager.in:596
 msgid "Enable or disable multiarch support for a container."
-msgstr ""
+msgstr "ເປີດ ຫຼື ປິດການຮອງຮັບ multiarch ສຳລັບຄອນເທນເນີ."
 
 #: tools/libertine-container-manager.in:600
 msgid ""
 "Enables or disables i386 multiarch support for amd64 Libertine containers. "
 "This option has no effect when the Libertine container is i386."
 msgstr ""
+"ເປີດ ຫຼື ປິດການຮອງຮັບ i386 multiarch ສຳລັບຄອນເທນເນີ Libertine ແບບ amd64. ຕົວເລືອກນີ້ບໍ່ມີຜົນ"
+"ຫຍັງເມື່ອຄອນເທນເນີ Libertine ເປັນ i386."
 
 #: tools/libertine-container-manager.in:604
 msgid "Additional archive support"
-msgstr ""
+msgstr "ການຮອງຮັບ archive ເພີ່ມເຕີມ"
 
 #: tools/libertine-container-manager.in:605
 msgid "Add or delete an additional archive (PPA)."
-msgstr ""
+msgstr "ເພີ່ມ ຫຼື ລຶບ archive ເພີ່ມເຕີມ (PPA)."
 
 #: tools/libertine-container-manager.in:609
 msgid "Adds or removes an archive (PPA) in the specified Libertine container."
-msgstr ""
+msgstr "ເພີ່ມ ຫຼື ລຶບ archive (PPA) ໃນຄອນເທນເນີ Libertine ທີ່ລະບຸ."
 
 #: tools/libertine-container-manager.in:612
 msgid "Archive name"
-msgstr ""
+msgstr "ຊື່ Archive"
 
 #: tools/libertine-container-manager.in:613
 msgid "Archive name to be added or removed."
-msgstr ""
+msgstr "ຊື່ Archive ທີ່ຈະເພີ່ມ ຫຼື ລຶບ."
 
 #: tools/libertine-container-manager.in:616
 msgid "Public key file"
-msgstr ""
+msgstr "ໄຟລ໌ Public key"
 
 #: tools/libertine-container-manager.in:617
 msgid ""
 "File containing the key used to sign the given archive. Useful for third-"
 "party or private archives."
 msgstr ""
+"ໄຟລ໌ທີ່ມີ key ທີ່ໃຊ້ໃນການເຊັນ archive ທີ່ໃຫ້ມາ. ເປັນປະໂຫຍດສຳລັບ archives ຂອງບຸກຄົນທີສາມ ຫຼື ສ່ວນ"
+"ຕົວ."
 
 #: tools/libertine-container-manager.in:621
 msgid "Add or delete an additional bind-mount."
-msgstr ""
+msgstr "ເພີ່ມ ຫຼື ລຶບ bind-mount ເພີ່ມເຕີມ."
 
 #: tools/libertine-container-manager.in:625
 msgid "Adds or removes a bind-mount in the specified Libertine container."
-msgstr ""
+msgstr "ເພີ່ມ ຫຼື ລຶບ bind-mount ໃນຄອນເທນເນີ Libertine ທີ່ລະບຸ."
 
 #: tools/libertine-container-manager.in:628
 msgid "Mount path"
-msgstr ""
+msgstr "Mount path"
 
 #: tools/libertine-container-manager.in:629
 msgid "The absolute host path to bind-mount."
-msgstr ""
+msgstr "ເສັ້ນທາງ host path ແບບສົມບູນທີ່ຈະ bind-mount."
 
 #: tools/libertine-container-manager.in:631
 msgid "Freeze container support"
-msgstr ""
+msgstr "ການຮອງຮັບການແຊ່ແຂງຄອນເທນເນີ"
 
 #: tools/libertine-container-manager.in:632
 msgid "Enable or disable freezing LXC/LXD containers when not in use."
-msgstr ""
+msgstr "ເປີດ ຫຼື ປິດການແຊ່ແຂງຄອນເທນເນີ LXC/LXD ເມື່ອບໍ່ໄດ້ໃຊ້ງານ."
 
 #: tools/libertine-container-manager.in:636
 msgid ""
 "Enables or disables freezing of LXC/LXD containers when not in use. When "
 "disabled, the container will stop."
 msgstr ""
+"ເປີດ ຫຼື ປິດການແຊ່ແຂງຄອນເທນເນີ LXC/LXD ເມື່ອບໍ່ໄດ້ໃຊ້ງານ. ເມື່ອປິດໃຊ້ງານ, ຄອນເທນເນີຈະຢຸດເຮັດວຽກ."
 
 #: tools/libertine-container-manager.in:659
 msgid "Set the default container."
-msgstr ""
+msgstr "ຕັ້ງຄ່າຄອນເທນເນີເລີ່ມຕົ້ນ."
 
 #: tools/libertine-container-manager.in:662
 msgid "Container id"
-msgstr ""
+msgstr "ID ຄອນເທນເນີ"
 
 #: tools/libertine-container-manager.in:666
 msgid "Clear the default container."
-msgstr ""
+msgstr "ລ້າງຄ່າຄອນເທນເນີເລີ່ມຕົ້ນ."
 
 #: tools/libertine-container-manager.in:672
 msgid ""
 "Restart a frozen Libertine container.  This only works on LXC and LXD type "
 "containers."
 msgstr ""
+"ຣີສະຕາດຄອນເທນເນີ Libertine ທີ່ຖືກແຊ່ແຂງ. ສິ່ງນີ້ໃຊ້ໄດ້ສະເພາະກັບຄອນເທນເນີປະເພດ LXC ແລະ LXD."
 
 #: tools/libertine-container-manager.in:683
 #, python-brace-format
 msgid "Please do not run '{program_name}' using sudo"
-msgstr ""
+msgstr "ກະລຸນາຢ່າແລ່ນ '{program_name}' ໂດຍໃຊ້ sudo"
 
 #: tools/libertine-launch.in:34
 #, python-brace-format
 msgid "No container with id '{container_id}'"
-msgstr ""
+msgstr "ບໍ່ມີຄອນເທນເນີທີ່ມີ id '{container_id}'"
 
 #: tools/libertine-shell.in:41
 msgid "Launch an SSH session within a lxc/lxd Libertine container"
-msgstr ""
+msgstr "ເປີດ SSH session ພາຍໃນຄອນເທນເນີ Libertine lxc/lxd"
 
 #: tools/libertine-shell.in:43
 msgid "Container identifier"
-msgstr ""
+msgstr "ຕົວລະບຸຄອນເທນເນີ"
 
 #: tools/libertine-shell.in:45
 msgid "Container username"
-msgstr ""
+msgstr "ຊື່ຜູ້ໃຊ້ຄອນເທນເນີ"
 
 #: tools/libertine-shell.in:47
 msgid "SSH key to be used"
-msgstr ""
+msgstr "SSH key ທີ່ຈະໃຊ້"
 
 #: tools/libertine-shell.in:50
 msgid "Assume yes to all prompts"
-msgstr ""
+msgstr "ສົມມຸດວ່າຕອບ yes ກັບທຸກຄຳຖາມ"
 
 #: tools/libertine-shell.in:72
 msgid "Identity file not found at '{}'. Leave blank for default."
-msgstr ""
+msgstr "ບໍ່ພົບໄຟລ໌ Identity ຢູ່ທີ່ '{}'. ປ່ອຍຫວ່າງໄວ້ສຳລັບຄ່າເລີ່ມຕົ້ນ."
 
 #: tools/libertine-shell.in:78
 msgid "Corresponding public key not found for '{}'."
-msgstr ""
+msgstr "ບໍ່ພົບ public key ທີ່ກົງກັນສຳລັບ '{}'."
 
 #: tools/libertine-shell.in:111
 msgid "Configured identity file or public key matching '{}' do not exist."
-msgstr ""
+msgstr "ໄຟລ໌ identity ທີ່ຕັ້ງຄ່າໄວ້ ຫຼື public key ທີ່ກົງກັບ '{}' ບໍ່ມີຢູ່."
 
 #: tools/libertine-shell.in:139
 msgid ""
@@ -1278,84 +1320,91 @@ msgid ""
 "You can use the following command to generate an appropriate key:\n"
 "\tssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
 msgstr ""
+"ເບິ່ງຄືວ່າບໍ່ມີການຕັ້ງຄ່າ SSH keys. ກະລຸນາສ້າງ key ແລະ ລອງໃໝ່ອີກຄັ້ງ. ທ່ານສາມາດໃຊ້ຄຳສັ່ງຕໍ່ໄປນີ້ເພື່ອສ້າ"
+"ງ key ທີ່ເໝາະສົມ:\n"
+"\tssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
 
 #: tools/libertine-shell.in:160
 msgid ""
 "Always use '{}' as identity file and username '{}' when connecting to '{}'? "
 "[Yn]"
 msgstr ""
+"ໃຊ້ '{}' ເປັນໄຟລ໌ identity ແລະ ຊື່ຜູ້ໃຊ້ '{}' ສະເໝີເມື່ອເຊື່ອມຕໍ່ກັບ '{}' ບໍ່? [Yn]"
 
 #: tools/libertine-shell.in:163
 msgid "Always use '{}' as identity file when connecting to '{}'? [Yn]"
-msgstr ""
+msgstr "ໃຊ້ '{}' ເປັນໄຟລ໌ identity ສະເໝີເມື່ອເຊື່ອມຕໍ່ກັບ '{}' ບໍ່? [Yn]"
 
 #: tools/libertine-shell.in:165 tools/libertine-shell.in:209
 #: tools/libertine-shell.in:243
 msgid "Y"
-msgstr ""
+msgstr "Y"
 
 #: tools/libertine-shell.in:165 tools/libertine-shell.in:209
 #: tools/libertine-shell.in:243
 msgid "y"
-msgstr ""
+msgstr "y"
 
 #: tools/libertine-shell.in:190
 msgid ""
 "No sshd found. You can install openssh with the following command:\n"
 "\tapt install openssh-client"
 msgstr ""
+"ບໍ່ພົບ sshd. ທ່ານສາມາດຕິດຕັ້ງ openssh ດ້ວຍຄຳສັ່ງຕໍ່ໄປນີ້:\n"
+"\tapt install openssh-client"
 
 #: tools/libertine-shell.in:197
 msgid ""
 "'{}' is a '{}' container. Only 'lxd' or 'lxc' containers are able to use "
 "this tool."
 msgstr ""
+"'{}' ແມ່ນຄອນເທນເນີ '{}'. ມີພຽງແຕ່ຄອນເທນເນີ 'lxd' ຫຼື 'lxc' ເທົ່ານັ້ນທີ່ສາມາດໃຊ້ເຄື່ອງມືນີ້ໄດ້."
 
 #: tools/libertine-shell.in:208
 msgid "openssh-server not detected in container '{}'. Install now? [Yn]"
-msgstr ""
+msgstr "ກວດບໍ່ພົບ openssh-server ໃນຄອນເທນເນີ '{}'. ຕິດຕັ້ງດຽວນີ້ເລີຍບໍ່? [Yn]"
 
 #: tools/libertine-shell.in:214
 msgid "Failed to install openssh-server"
-msgstr ""
+msgstr "ການຕິດຕັ້ງ openssh-server ບໍ່ສຳເລັດ"
 
 #: tools/libertine-shell.in:220 tools/libertine-shell.in:227
 msgid "Unable to get IP address for '{}'"
-msgstr ""
+msgstr "ບໍ່ສາມາດດຶງ IP address ສຳລັບ '{}' ໄດ້"
 
 #: tools/libertine-shell.in:242
 msgid "OK to add public key '{}' to container '{}'? [Yn]"
-msgstr ""
+msgstr "ຕົກລົງທີ່ຈະເພີ່ມ public key '{}' ໃສ່ຄອນເທນເນີ '{}' ບໍ່? [Yn]"
 
 #: tools/libertine-shell.in:244
 msgid "Public key must be added to container to continue."
-msgstr ""
+msgstr "ຕ້ອງເພີ່ມ Public key ໃສ່ຄອນເທນເນີເພື່ອດຳເນີນການຕໍ່."
 
 #: tools/libertine-shell.in:248
 msgid "Failed to add public key to container's authorized keys."
-msgstr ""
+msgstr "ການເພີ່ມ public key ໃສ່ authorized keys ຂອງຄອນເທນເນີບໍ່ສຳເລັດ."
 
 #: tools/libertined.in:36
 msgid "Libertine Store service"
-msgstr ""
+msgstr "ບໍລິການ Libertine Store"
 
 #: tools/libertined.in:60
 msgid "shutting service down"
-msgstr ""
+msgstr "ກຳລັງປິດບໍລິການ"
 
 #: tools/libertined.in:71
 msgid "Initializing libertined..."
-msgstr ""
+msgstr "ກຳລັງເລີ່ມຕົ້ນ libertined..."
 
 #: tools/libertined.in:79
 msgid "service is already running"
-msgstr ""
+msgstr "ບໍລິການກຳລັງເຮັດວຽກຢູ່ແລ້ວ"
 
 #: tools/libertined.in:87
 msgid "libertined ready"
-msgstr ""
+msgstr "libertined ພ້ອມແລ້ວ"
 
 #: tools/libertined.in:92
 #, python-brace-format
 msgid "Unexpected exception occurred: '{error}'"
-msgstr ""
+msgstr "ເກີດຂໍ້ຍົກເວັ້ນທີ່ບໍ່ຄາດຄິດ: '{error}'"
