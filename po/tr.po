@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2024-08-30 14:09+0000\n"
-"Last-Translator: Jack Torrent <mertgor@masscollabs.xyz>\n"
+"PO-Revision-Date: 2026-01-30 10:33+0000\n"
+"Last-Translator: mahmucan nahmudo <erenbalik76@protonmail.com>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/lomiri/libertine/"
 "tr/>\n"
 "Language: tr\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.7.1-dev\n"
+"X-Generator: Weblate 5.16-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -144,7 +144,7 @@ msgstr "bilinmiyor"
 
 #: python/libertine/ChrootContainer.py:93
 msgid "Unable to find correct Ubuntu Base tarball"
-msgstr ""
+msgstr "Doğru Ubuntu Tabanı tarball'ı bulunamıyor"
 
 #: python/libertine/ChrootContainer.py:100
 msgid "executable bwrap not found"
@@ -153,7 +153,7 @@ msgstr "çalıştırılabilir bwrap bulunamadı"
 #: python/libertine/ChrootContainer.py:112
 #, python-brace-format
 msgid "Downloading {tarball_url}"
-msgstr ""
+msgstr "{tarball_url} indiriliyor"
 
 #: python/libertine/ChrootContainer.py:146 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
@@ -181,7 +181,7 @@ msgstr "\"Libertine\" servisinin ihtiyaç duyduğu kütüphaneler kurulu değil.
 #: python/libertine/ContainerControlClient.py:43
 #, fuzzy, python-brace-format
 msgid "Exception raised while discovering D-Bus service: {error}"
-msgstr "D-Bus hizmeti keşfedilirken exception oluştu: {hata}"
+msgstr "D-Bus hizmeti keşfedilirken ortaya çıkan istisna: {error}"
 
 #: python/libertine/ContainersConfig.py:252
 #, python-brace-format
@@ -218,9 +218,8 @@ msgid "exec line"
 msgstr "ikili yolu"
 
 #: python/libertine/launcher/config.py:142
-#, fuzzy
 msgid "Must specify an exec line"
-msgstr "Bir ikili yolu belirtilmelidir"
+msgstr "Bir exec satırı belirtilmelidir"
 
 #: python/libertine/launcher/session.py:103
 #, fuzzy, python-brace-format
@@ -259,21 +258,21 @@ msgstr "sonlandırmak"
 #: python/libertine/launcher/session.py:342
 #, python-brace-format
 msgid "unknown signal {signal} received"
-msgstr ""
+msgstr "bilinmeyen sinyal {signal} alındı"
 
 #: python/libertine/Libertine.py:243
 #, python-brace-format
 msgid "File '{package_name}' does not exist."
-msgstr ""
+msgstr "'{package_name}' dosyası mevcut değil."
 
 #: python/libertine/Libertine.py:384 python/libertine/LxcContainer.py:95
 msgid "Container failed to start."
-msgstr ""
+msgstr "Konteyner başlatılamadı."
 
 #: python/libertine/Libertine.py:419
 #, python-brace-format
 msgid "Unsupported container type '{container_type}'"
-msgstr ""
+msgstr "Desteklenmeyen kapsayıcı türü '{container_type}'"
 
 #: python/libertine/LxcContainer.py:74
 #, python-brace-format
@@ -1086,31 +1085,39 @@ msgid ""
 "Name of package or full path to a Debian package. Multiple packages can be "
 "entered, separated by a space. Required."
 msgstr ""
+"'Paket adı' veya bir 'Debian paketinin tam yolu'. Boşlukla ayrılarak birden "
+"fazla 'paket' girilebilir. Gereklidir."
 
 #: tools/libertine-container-manager.in:512
 #: tools/libertine-container-manager.in:530
 msgid "No dialog mode. Use text-based frontend during debconf interactions."
 msgstr ""
+"'Diyalog modu yok'. 'debconf' etkileşimleri sırasında 'metin tabanlı ön uç' "
+"kullanın."
 
 #: tools/libertine-container-manager.in:518
 msgid "Remove a package in the specified Libertine container."
-msgstr ""
+msgstr "Belirtilen 'Libertine konteynerindeki' bir 'paketi' kaldırın."
 
 #: tools/libertine-container-manager.in:523
 msgid ""
 "Name of package to remove. Multiple packages can be entered, separated by a "
 "space. Required."
 msgstr ""
+"Kaldırılacak 'paketin adı'. Boşlukla ayrılarak birden fazla 'paket' "
+"girilebilir. Gereklidir."
 
 #: tools/libertine-container-manager.in:536
 msgid ""
 "Search for packages based on the search string in the specified Libertine "
 "container."
 msgstr ""
+"Belirtilen 'Libertine konteynerinde', 'arama dizgisine' dayalı 'paketleri' "
+"arayın."
 
 #: tools/libertine-container-manager.in:540
 msgid "String to search for in the package cache. Required."
-msgstr ""
+msgstr "'Paket önbelleğinde' aranacak 'dizgi (string)'. Gereklidir."
 
 #: tools/libertine-container-manager.in:549
 msgid ""
@@ -1118,160 +1125,186 @@ msgid ""
 "container's locale and installs necessary language packs if the host's "
 "locale has changed."
 msgstr ""
+"'Libertine konteynerindeki' paketleri güncelleyin. Ayrıca, ana makinenin "
+"'yerel ayarları (locale)' değişmişse, 'konteynerin yerel ayarlarını' "
+"günceller ve gerekli 'dil paketlerini' yükler."
 
 #: tools/libertine-container-manager.in:559
 msgid "List all Libertine containers."
-msgstr ""
+msgstr "Tüm 'Libertine konteynerlerini' listeleyin."
 
 #: tools/libertine-container-manager.in:565
 msgid "List available app launchers in a container."
 msgstr ""
+"Bir 'konteyner' içindeki kullanılabilir 'uygulama başlatıcılarını' "
+"listeleyin."
 
 #: tools/libertine-container-manager.in:572
 msgid "use JSON output format."
-msgstr ""
+msgstr "'JSON çıktı formatını' kullanın."
 
 #: tools/libertine-container-manager.in:585
 msgid "The command to run in the specified container."
-msgstr ""
+msgstr "Belirtilen 'konteyner' içinde çalıştırılacak 'komut'."
 
 #: tools/libertine-container-manager.in:591
 msgid "Configure various options in the specified Libertine container."
 msgstr ""
+"Belirtilen 'Libertine konteynerindeki' çeşitli seçenekleri yapılandırın."
 
 #: tools/libertine-container-manager.in:595
 msgid "Multiarch support"
-msgstr ""
+msgstr "'Çoklu mimari (multiarch) desteği'"
 
 #: tools/libertine-container-manager.in:596
 msgid "Enable or disable multiarch support for a container."
 msgstr ""
+"Bir 'konteyner' için 'çoklu mimari (multiarch) desteğini' etkinleştir veya "
+"devre dışı bırak."
 
 #: tools/libertine-container-manager.in:600
 msgid ""
 "Enables or disables i386 multiarch support for amd64 Libertine containers. "
 "This option has no effect when the Libertine container is i386."
 msgstr ""
+"'amd64 Libertine konteynerleri' için 'i386 çoklu mimari (multiarch) "
+"desteğini' etkinleştirir veya devre dışı bırakır. 'Libertine konteyneri' "
+"zaten 'i386' olduğunda bu seçeneğin bir etkisi yoktur."
 
 #: tools/libertine-container-manager.in:604
 msgid "Additional archive support"
-msgstr ""
+msgstr "Ek arşiv desteği"
 
 #: tools/libertine-container-manager.in:605
 msgid "Add or delete an additional archive (PPA)."
-msgstr ""
+msgstr "Ek bir 'arşiv' (PPA) ekle veya sil."
 
 #: tools/libertine-container-manager.in:609
 msgid "Adds or removes an archive (PPA) in the specified Libertine container."
 msgstr ""
+"Belirtilen 'Libertine konteynerine' bir 'arşiv' (PPA) ekler veya kaldırır."
 
 #: tools/libertine-container-manager.in:612
 msgid "Archive name"
-msgstr ""
+msgstr "Arşiv adı"
 
 #: tools/libertine-container-manager.in:613
 msgid "Archive name to be added or removed."
-msgstr ""
+msgstr "Eklenecek veya kaldırılacak 'arşiv adı'."
 
 #: tools/libertine-container-manager.in:616
 msgid "Public key file"
-msgstr ""
+msgstr "'Genel anahtar dosyası' (Public key file)"
 
 #: tools/libertine-container-manager.in:617
 msgid ""
 "File containing the key used to sign the given archive. Useful for third-"
 "party or private archives."
 msgstr ""
+"Verilen 'arşivi' imzalamak için kullanılan 'anahtarı' içeren dosya. Üçüncü "
+"taraf veya özel 'arşivler' için kullanışlıdır."
 
 #: tools/libertine-container-manager.in:621
 msgid "Add or delete an additional bind-mount."
-msgstr ""
+msgstr "Ek bir 'bağlama-bağlantısı' (bind-mount) ekle veya sil."
 
 #: tools/libertine-container-manager.in:625
 msgid "Adds or removes a bind-mount in the specified Libertine container."
 msgstr ""
+"Belirtilen 'Libertine konteynerinde' bir 'bağlama-bağlantısı' (bind-mount) "
+"ekler veya kaldırır."
 
 #: tools/libertine-container-manager.in:628
 msgid "Mount path"
-msgstr ""
+msgstr "'Bağlama yolu'"
 
 #: tools/libertine-container-manager.in:629
 msgid "The absolute host path to bind-mount."
-msgstr ""
+msgstr "'Bağlama-bağlantısı' (bind-mount) yapılacak mutlak 'ana makine yolu'."
 
 #: tools/libertine-container-manager.in:631
 msgid "Freeze container support"
-msgstr ""
+msgstr "'Konteyner' dondurma desteği"
 
 #: tools/libertine-container-manager.in:632
 msgid "Enable or disable freezing LXC/LXD containers when not in use."
 msgstr ""
+"Kullanılmadığında 'LXC/LXD' konteynerlerini 'dondurmayı' etkinleştir veya "
+"devre dışı bırak."
 
 #: tools/libertine-container-manager.in:636
 msgid ""
 "Enables or disables freezing of LXC/LXD containers when not in use. When "
 "disabled, the container will stop."
 msgstr ""
+"Kullanılmadığında 'LXC/LXD' konteynerlerinin 'dondurulmasını' etkinleştirir "
+"veya devre dışı bırakır. Devre dışı bırakıldığında, 'konteyner' durdurulur."
 
 #: tools/libertine-container-manager.in:659
 msgid "Set the default container."
-msgstr ""
+msgstr "Varsayılan konteyneri ayarla."
 
 #: tools/libertine-container-manager.in:662
 msgid "Container id"
-msgstr ""
+msgstr "Konteyner kimliği"
 
 #: tools/libertine-container-manager.in:666
 msgid "Clear the default container."
-msgstr ""
+msgstr "Varsayılan 'konteyner' içeriğini temizle."
 
 #: tools/libertine-container-manager.in:672
 msgid ""
 "Restart a frozen Libertine container.  This only works on LXC and LXD type "
 "containers."
 msgstr ""
+"Donmuş bir 'Libertine' konteynerini yeniden başlat. Bu işlem sadece 'LXC' ve "
+"'LXD' tipi konteynerlerde çalışır."
 
 #: tools/libertine-container-manager.in:683
 #, python-brace-format
 msgid "Please do not run '{program_name}' using sudo"
-msgstr ""
+msgstr "Lütfen '{program_name}' programını 'sudo' kullanarak çalıştırmayın"
 
 #: tools/libertine-launch.in:34
 #, python-brace-format
 msgid "No container with id '{container_id}'"
-msgstr ""
+msgstr "'{container_id}' kimliğine sahip bir 'konteyner' bulunamadı"
 
 #: tools/libertine-shell.in:41
 msgid "Launch an SSH session within a lxc/lxd Libertine container"
-msgstr ""
+msgstr "Bir 'lxc/lxd' 'Libertine' konteyneri içerisinde 'SSH' oturumu başlat"
 
 #: tools/libertine-shell.in:43
 msgid "Container identifier"
-msgstr ""
+msgstr "Konteyner tanımlayıcı"
 
 #: tools/libertine-shell.in:45
 msgid "Container username"
-msgstr ""
+msgstr "Konteyner kullanıcı adı"
 
 #: tools/libertine-shell.in:47
 msgid "SSH key to be used"
-msgstr ""
+msgstr "Kullanılacak SSH anahtarı"
 
 #: tools/libertine-shell.in:50
 msgid "Assume yes to all prompts"
-msgstr ""
+msgstr "Tüm sorulara 'evet' cevabı verildiği varsayılsın"
 
 #: tools/libertine-shell.in:72
 msgid "Identity file not found at '{}'. Leave blank for default."
 msgstr ""
+"'{}' konumunda 'kimlik dosyası' bulunamadı. Varsayılan değer için boş "
+"bırakın."
 
 #: tools/libertine-shell.in:78
 msgid "Corresponding public key not found for '{}'."
-msgstr ""
+msgstr "'{}' için karşılık gelen 'açık anahtar' bulunamadı."
 
 #: tools/libertine-shell.in:111
 msgid "Configured identity file or public key matching '{}' do not exist."
 msgstr ""
+"Yapılandırılmış 'kimlik dosyası' veya '{}' ile eşleşen 'açık anahtar' mevcut "
+"değil."
 
 #: tools/libertine-shell.in:139
 msgid ""
@@ -1279,87 +1312,101 @@ msgid ""
 "You can use the following command to generate an appropriate key:\n"
 "\tssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
 msgstr ""
+"Görünüşe göre hiç 'SSH' anahtarı ayarlanmamış. Lütfen bir anahtar oluşturun "
+"ve tekrar deneyin. Uygun bir anahtar oluşturmak için aşağıdaki komutu "
+"kullanabilirsiniz:\n"
+"        ssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
 
 #: tools/libertine-shell.in:160
 msgid ""
 "Always use '{}' as identity file and username '{}' when connecting to '{}'? "
 "[Yn]"
 msgstr ""
+"'{}' birimine bağlanırken her zaman '{}' kimlik dosyası ve '{}' kullanıcı "
+"adı kullanılsın mı? [y/n]"
 
 #: tools/libertine-shell.in:163
 msgid "Always use '{}' as identity file when connecting to '{}'? [Yn]"
 msgstr ""
+"'{}' birimine bağlanırken her zaman '{}' kimlik dosyası kullanılsın mı? [y/n]"
 
 #: tools/libertine-shell.in:165 tools/libertine-shell.in:209
 #: tools/libertine-shell.in:243
 msgid "Y"
-msgstr ""
+msgstr "e"
 
 #: tools/libertine-shell.in:165 tools/libertine-shell.in:209
 #: tools/libertine-shell.in:243
 msgid "y"
-msgstr ""
+msgstr "e"
 
 #: tools/libertine-shell.in:190
 msgid ""
 "No sshd found. You can install openssh with the following command:\n"
 "\tapt install openssh-client"
 msgstr ""
+"'sshd' bulunamadı. 'openssh' kurulumunu aşağıdaki komutla yapabilirsiniz:\n"
+"       apt install openssh-client"
 
 #: tools/libertine-shell.in:197
 msgid ""
 "'{}' is a '{}' container. Only 'lxd' or 'lxc' containers are able to use "
 "this tool."
 msgstr ""
+"'{}', bir '{}' konteyneridir. Bu aracı yalnızca 'lxd' veya 'lxc' "
+"konteynerleri kullanabilir."
 
 #: tools/libertine-shell.in:208
 msgid "openssh-server not detected in container '{}'. Install now? [Yn]"
 msgstr ""
+"'{}' konteynerinde openssh-server tespit edilemedi. Şimdi kurulsun mu? [E/h]"
 
 #: tools/libertine-shell.in:214
 msgid "Failed to install openssh-server"
-msgstr ""
+msgstr "openssh-server kurulumu başarısız oldu"
 
 #: tools/libertine-shell.in:220 tools/libertine-shell.in:227
 msgid "Unable to get IP address for '{}'"
-msgstr ""
+msgstr "'{}' için IP adresi alınamadı"
 
 #: tools/libertine-shell.in:242
 msgid "OK to add public key '{}' to container '{}'? [Yn]"
-msgstr ""
+msgstr "'{}' açık anahtarı '{}' konteynerine eklensin mi? [E/h]"
 
 #: tools/libertine-shell.in:244
 msgid "Public key must be added to container to continue."
-msgstr ""
+msgstr "Devam etmek için konteynere açık anahtar (public key) eklenmelidir."
 
 #: tools/libertine-shell.in:248
 msgid "Failed to add public key to container's authorized keys."
 msgstr ""
+"Konteynerin yetkilendirilmiş anahtarlarına (authorized keys) açık anahtar "
+"eklenemedi."
 
 #: tools/libertined.in:36
 msgid "Libertine Store service"
-msgstr ""
+msgstr "Libertine Mağazası hizmeti"
 
 #: tools/libertined.in:60
 msgid "shutting service down"
-msgstr ""
+msgstr "Servis kapatılıyor"
 
 #: tools/libertined.in:71
 msgid "Initializing libertined..."
-msgstr ""
+msgstr "libertined başlatılıyor..."
 
 #: tools/libertined.in:79
 msgid "service is already running"
-msgstr ""
+msgstr "servis zaten çalışıyor"
 
 #: tools/libertined.in:87
 msgid "libertined ready"
-msgstr ""
+msgstr "libertined hazır"
 
 #: tools/libertined.in:92
 #, python-brace-format
 msgid "Unexpected exception occurred: '{error}'"
-msgstr ""
+msgstr "Beklenmeyen bir hata oluştu: '{error}'"
 
 #~ msgid "Fixing chroot symlinks..."
 #~ msgstr "Chroot sembolik bağlantıları düzeltiliyor..."
