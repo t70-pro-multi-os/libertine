@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2026-01-30 10:33+0000\n"
+"PO-Revision-Date: 2026-01-31 18:04+0000\n"
 "Last-Translator: mahmucan nahmudo <erenbalik76@protonmail.com>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/lomiri/libertine/"
 "tr/>\n"
@@ -970,94 +970,118 @@ msgstr ""
 
 #: tools/libertine-container-manager.in:350
 msgid "/media mounts not currently supported in lxc."
-msgstr ""
+msgstr "/media bağlama noktaları şu anda lxc'de desteklenmiyor."
 
 #: tools/libertine-container-manager.in:353
 #, python-brace-format
 msgid "Cannot mount '{mount_path}', mount path must be an existing directory."
 msgstr ""
+"'{mount_path}' bağlama noktası oluşturulamıyor, bağlama yolu mevcut bir "
+"dizin olmalıdır."
 
 #: tools/libertine-container-manager.in:361
 #, python-brace-format
 msgid "Cannot add mount '{mount_path}', bind-mount already exists."
 msgstr ""
+"'{mount_path}' bağlama noktası eklenemiyor, bağlama-bağlantısı (bind-mount) "
+"zaten mevcut."
 
 #: tools/libertine-container-manager.in:367
 #, python-brace-format
 msgid "Cannot remove mount '{mount_path}', bind-mount does not exist."
 msgstr ""
+"'{mount_path}' bağlama noktası kaldırılamıyor, bağlama-bağlantısı (bind-"
+"mount) mevcut değil."
 
 #: tools/libertine-container-manager.in:377
 msgid ""
 "Container cannot be restarted at this time.  You will need to restart the "
 "container at a later time using the 'restart' subcommand."
 msgstr ""
+"Konteyner şu anda yeniden başlatılamıyor. Daha sonra 'restart' alt komutunu "
+"kullanarak konteyneri yeniden başlatmanız gerekecek."
 
 #: tools/libertine-container-manager.in:384
 msgid "Configuring freeze is only valid on LXC and LXD container types."
 msgstr ""
+"Dondurma (freeze) yapılandırması yalnızca LXC ve LXD konteyner türlerinde "
+"geçerlidir."
 
 #: tools/libertine-container-manager.in:390
 msgid "Configure called with no subcommand. See configure --help for usage."
 msgstr ""
+"Yapılandır (configure) komutu bir alt komut olmadan çağrıldı. Kullanım için "
+"configure --help komutuna bakın."
 
 #: tools/libertine-container-manager.in:431
 msgid "The restart subcommand is only valid for LXC and LXD type containers."
 msgstr ""
+"Yeniden başlat (restart) alt komutu yalnızca LXC ve LXD tipi konteynerler "
+"için geçerlidir."
 
 #: tools/libertine-container-manager.in:440
 msgid "Classic X application support for Lomiri"
-msgstr ""
+msgstr "Lomiri için klasik X uygulama desteği"
 
 #: tools/libertine-container-manager.in:446 tools/libertined.in:39
 msgid "disables all non-vital output"
-msgstr ""
+msgstr "tüm hayati olmayan çıktıları devre dışı bırakır"
 
 #: tools/libertine-container-manager.in:449 tools/libertined.in:42
 msgid "enables debug output"
-msgstr ""
+msgstr "hata ayıklama çıktısını etkinleştirir"
 
 #: tools/libertine-container-manager.in:457
 msgid "Create a new Libertine container."
-msgstr ""
+msgstr "Yeni bir Libertine konteyneri oluşturun."
 
 #: tools/libertine-container-manager.in:461
 msgid "Container identifier of form ([a-z0-9][a-z0-9+.-]+). Required."
-msgstr ""
+msgstr "([a-z0-9][a-z0-9+.-]+) biçimindeki konteyner tanımlayıcı. Zorunludur."
 
 #: tools/libertine-container-manager.in:464
 msgid "Type of Libertine container to create. Either 'lxd', 'lxc' or 'chroot'."
 msgstr ""
+"Oluşturulacak Libertine konteyneri türü. 'lxd', 'lxc' veya 'chroot' "
+"seçeneklerinden biri."
 
 #: tools/libertine-container-manager.in:467
 msgid "Ubuntu distro series to create."
-msgstr ""
+msgstr "Oluşturulacak Ubuntu dağıtım serisi."
 
 #: tools/libertine-container-manager.in:470
 msgid "User friendly container name."
-msgstr ""
+msgstr "Kullanıcı dostu konteyner adı."
 
 #: tools/libertine-container-manager.in:473
 msgid ""
 "Force the installation of the given valid Ubuntu distro even if it is no "
 "longer supported."
 msgstr ""
+"Desteği sona ermiş olsa bile, verilen geçerli Ubuntu dağıtımının kurulumunu "
+"zorla."
 
 #: tools/libertine-container-manager.in:477
+#, fuzzy
 msgid ""
 "Add i386 support to amd64 Libertine containers.  This option has no effect "
 "when the Libertine container is i386."
 msgstr ""
+"amd64 Libertine konteynerlerine i386 desteği ekle. Libertine konteyneri "
+"zaten i386 ise bu seçeneğin bir etkisi yoktur."
 
 #: tools/libertine-container-manager.in:481
+#, fuzzy
 msgid ""
 "Pass in the user's password when creating an LXC container.  This is "
 "intended for testing only and is very insecure."
 msgstr ""
+"Bir LXC konteyneri oluştururken kullanıcı parolasını iletin. ' ' Bu sadece "
+"test amaçlıdır ve çok güvensizdir."
 
 #: tools/libertine-container-manager.in:488
 msgid "Destroy any existing environment entirely."
-msgstr ""
+msgstr "Mevcut herhangi bir ortamı tamamen yok et."
 
 #: tools/libertine-container-manager.in:491
 #: tools/libertine-container-manager.in:509
@@ -1069,16 +1093,18 @@ msgstr ""
 #: tools/libertine-container-manager.in:594
 #: tools/libertine-container-manager.in:663
 #: tools/libertine-container-manager.in:676
+#, fuzzy
 msgid "Container identifier.  Default container is used if omitted."
-msgstr ""
+msgstr "Konteyner tanımlayıcı.   Belirtilmezse varsayılan konteyner kullanılır."
 
 #: tools/libertine-container-manager.in:494
+#, fuzzy
 msgid "Force destroy.  Forces running containers to stop before destruction."
-msgstr ""
+msgstr "Zorla yok et, Yok etmeden önce çalışan konteynerleri durmaya zorlar."
 
 #: tools/libertine-container-manager.in:500
 msgid "Install a package or packages in the specified Libertine container."
-msgstr ""
+msgstr "Belirtilen Libertine konteynerine paket veya paketleri kur."
 
 #: tools/libertine-container-manager.in:505
 msgid ""
