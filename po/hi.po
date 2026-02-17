@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2023-06-28 04:33+0000\n"
-"Last-Translator: \"Rudra Harsh V.Singh\" <rudraHarsh45@proton.me>\n"
+"PO-Revision-Date: 2026-02-20 05:09+0000\n"
+"Last-Translator: Satyaakam Goswami <satyaakam@gmail.com>\n"
 "Language-Team: Hindi <https://hosted.weblate.org/projects/lomiri/libertine/"
 "hi/>\n"
 "Language: hi\n"
@@ -17,482 +17,486 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 4.18.1\n"
+"X-Generator: Weblate 5.16.1-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
-msgstr ""
+msgstr "Libertine Manager"
 
 #: data/libertine-manager-app.desktop.in:5
 #: data/libertine-manager-app.desktop.in:11
 msgid "X11 Application Sandbox"
-msgstr ""
+msgstr "X11 एप्लीकेशन सैंडबॉक्स"
 
 #: common/ContainerManager.cpp:26
 msgid "%1 failed to start"
-msgstr ""
+msgstr "%1 शुरू नहीं हो पाया"
 
 #: common/ContainerManager.cpp:27
 msgid "Installation of packages failed"
-msgstr ""
+msgstr "पैकेज का इंस्टॉलेशन फेल हो गया"
 
 #: common/ContainerManager.cpp:28
 msgid "Removal of packages failed"
-msgstr ""
+msgstr "पैकेज हटाना फेल हो गया"
 
 #: common/ContainerManager.cpp:29
 msgid "Searching for query %1 failed"
-msgstr ""
+msgstr "क्वेरी %1 खोजना फेल हो गया"
 
 #: common/ContainerManager.cpp:30
 msgid "Updating container %1 failed"
-msgstr ""
+msgstr "कंटेनर %1 अपडेट करना फेल हो गया"
 
 #: common/ContainerManager.cpp:31
 msgid "Creating container %1 failed"
-msgstr ""
+msgstr "कंटेनर %1 बनाना फेल हो गया"
 
 #: common/ContainerManager.cpp:32
 msgid "Destroying container %1 failed"
-msgstr ""
+msgstr "कंटेनर %1 नष्ट करना फेल हो गया"
 
 #: common/ContainerManager.cpp:33
 msgid "Running command %1 failed"
-msgstr ""
+msgstr "कमांड %1 चलाना फेल हो गया"
 
 #: common/ContainerManager.cpp:34
 msgid "Attempt to configure container %1 failed"
-msgstr ""
+msgstr "कंटेनर %1 को कॉन्फ़िगर करने की कोशिश फेल हो गई"
 
 #: common/ContainerManager.cpp:35
 msgid "Attempt to set container as default failed"
-msgstr ""
+msgstr "कंटेनर को डिफ़ॉल्ट के तौर पर सेट करने की कोशिश फेल हो गई"
 
 #: common/ContainerManager.cpp:36
 msgid "An error occurred"
-msgstr ""
+msgstr "एक एरर आया"
 
 #: common/ContainersConfig.cpp:25
 msgid "new"
-msgstr ""
+msgstr "नया"
 
 #: common/ContainersConfig.cpp:26 qml/common/ContainerEditView.qml:241
 #: qml/common/ContainersList.qml:67 qml/common/ExtraArchivesView.qml:68
 msgid "installing"
-msgstr ""
+msgstr "इंस्टॉल हो रहा है"
 
 #: common/ContainersConfig.cpp:27
 msgid "installed"
-msgstr ""
+msgstr "इंस्टॉल हो गया"
 
 #: common/ContainersConfig.cpp:28 qml/common/ContainersList.qml:69
 msgid "installing packages"
-msgstr ""
+msgstr "पैकेज इंस्टॉल करना"
 
 #: common/ContainersConfig.cpp:29 qml/common/ContainersList.qml:70
 msgid "removing packages"
-msgstr ""
+msgstr "पैकेज हटाना"
 
 #: common/ContainersConfig.cpp:30
 msgid "starting"
-msgstr ""
+msgstr "शुरू करना"
 
 #: common/ContainersConfig.cpp:31
 msgid "running"
-msgstr ""
+msgstr "चलना"
 
 #: common/ContainersConfig.cpp:32
 msgid "stopping"
-msgstr ""
+msgstr "रोकना"
 
 #: common/ContainersConfig.cpp:33
 msgid "stopped"
-msgstr ""
+msgstr "रोकना"
 
 #: common/ContainersConfig.cpp:34
 msgid "freezing"
-msgstr ""
+msgstr "फ्रीज होना"
 
 #: common/ContainersConfig.cpp:35
 msgid "frozen"
-msgstr ""
+msgstr "जमा हुआ"
 
 #: common/ContainersConfig.cpp:36 qml/common/ContainersList.qml:107
 #: qml/common/ManageContainer.qml:193
 msgid "ready"
-msgstr ""
+msgstr "तैयार"
 
 #: common/ContainersConfig.cpp:37 qml/common/ContainersList.qml:71
 #: qml/common/ContainersList.qml:108 qml/common/ManageContainer.qml:131
 #: qml/common/ManageContainer.qml:189
 msgid "updating"
-msgstr ""
+msgstr "अपडेट करना"
 
 #: common/ContainersConfig.cpp:38 qml/common/ContainerEditView.qml:242
 #: qml/common/ContainersList.qml:68 qml/common/ExtraArchivesView.qml:69
 msgid "removing"
-msgstr ""
+msgstr "हटाना"
 
 #: common/ContainersConfig.cpp:39 qml/common/ContainerInfoView.qml:159
 #: qml/common/PackageInfoView.qml:102
 msgid "removed"
-msgstr ""
+msgstr "हटाया गया"
 
 #: common/ContainersConfig.cpp:40
 msgid "unknown"
-msgstr ""
+msgstr "अज्ञात"
 
 #: python/libertine/ChrootContainer.py:93
 msgid "Unable to find correct Ubuntu Base tarball"
-msgstr ""
+msgstr "सही Ubuntu बेस टारबॉल नहीं मिल पा रहा है"
 
 #: python/libertine/ChrootContainer.py:100
 msgid "executable bwrap not found"
-msgstr ""
+msgstr "एग्जीक्यूटेबल bwrap नहीं मिला"
 
 #: python/libertine/ChrootContainer.py:112
 #, python-brace-format
 msgid "Downloading {tarball_url}"
-msgstr ""
+msgstr "{tarball_url} डाउनलोड हो रहा है"
 
 #: python/libertine/ChrootContainer.py:146 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
 msgid "Failed to create container"
-msgstr ""
+msgstr "कंटेनर बनाने में फेल"
 
 #: python/libertine/ChrootContainer.py:157 python/libertine/LxcContainer.py:349
 msgid "Adding i386 multiarch support..."
-msgstr ""
+msgstr "i386 मल्टीआर्क सपोर्ट जोड़ रहा है..।"
 
 #: python/libertine/ChrootContainer.py:184 python/libertine/LxcContainer.py:352
 msgid "Updating the contents of the container after creation..."
-msgstr ""
+msgstr "बनाने के बाद कंटेनर का कंटेंट अपडेट कर रहा है..।"
 
 #: python/libertine/ChrootContainer.py:189 python/libertine/LxcContainer.py:357
 #: python/libertine/LxdContainer.py:446
 #, python-brace-format
 msgid "Failure installing '{package_name}' during container creation"
-msgstr ""
+msgstr "कंटेनर बनाते समय '{package_name}' इंस्टॉल करने में फेल"
 
 #: python/libertine/ContainerControlClient.py:41
 msgid "Libraries required by the the \"libertine\" service are not installed."
-msgstr ""
+msgstr "\"लिबर्टिन\" सर्विस के लिए ज़रूरी लाइब्रेरी इंस्टॉल नहीं हैं।"
 
 #: python/libertine/ContainerControlClient.py:43
 #, python-brace-format
 msgid "Exception raised while discovering D-Bus service: {error}"
-msgstr ""
+msgstr "D-Bus सर्विस खोजते समय एक्सेप्शन आया: {error}"
 
 #: python/libertine/ContainersConfig.py:252
 #, python-brace-format
 msgid "Container id '{container_id}' does not exist."
-msgstr ""
+msgstr "कंटेनर id '{container_id}' मौजूद नहीं है।"
 
 #: python/libertine/ContainersConfig.py:257
 msgid "No default container available."
-msgstr ""
+msgstr "कोई डिफ़ॉल्ट कंटेनर उपलब्ध नहीं है।"
 
 #: python/libertine/ContainersConfig.py:301
 msgid "Unable to delete container. No containers defined."
-msgstr ""
+msgstr "कंटेनर डिलीट नहीं कर पा रहा है। कोई कंटेनर डिफाइन नहीं है।"
 
 #: python/libertine/HostInfo.py:76
 msgid "Failed to determine the local architecture."
-msgstr ""
+msgstr "लोकल आर्किटेक्चर पता नहीं चल पा रहा है।"
 
 #: python/libertine/launcher/config.py:128
 msgid "Launch an application natively or in a Libertine container"
-msgstr ""
+msgstr "किसी एप्लिकेशन को नेटिवली या लिबर्टिन कंटेनर में लॉन्च करें"
 
 #: python/libertine/launcher/config.py:130
 msgid "Container identifier when launching containerized apps"
-msgstr ""
+msgstr "कंटेनर वाले ऐप्स लॉन्च करते समय कंटेनर आइडेंटिफ़ायर"
 
 #: python/libertine/launcher/config.py:135
 msgid "Set an environment variable"
-msgstr ""
+msgstr "एक एनवायरनमेंट वेरिएबल सेट करें"
 
 #: python/libertine/launcher/config.py:138
 msgid "exec line"
-msgstr ""
+msgstr "exec लाइन"
 
 #: python/libertine/launcher/config.py:142
 msgid "Must specify an exec line"
-msgstr ""
+msgstr "exec लाइन बताना ज़रूरी है"
 
 #: python/libertine/launcher/session.py:103
 #, python-brace-format
 msgid "close detected on {socket}"
-msgstr ""
+msgstr "{socket} पर क्लोज डिटेक्ट हुआ"
 
 #: python/libertine/launcher/session.py:172
 #, python-brace-format
 msgid "launching {launch_task}"
-msgstr ""
+msgstr "{launch_task} लॉन्च हो रहा है"
 
 #: python/libertine/launcher/session.py:332
 msgid "SIGCHLD received"
-msgstr ""
+msgstr "SIGCHLD मिला"
 
 #: python/libertine/launcher/session.py:334
 msgid "launched program exited"
-msgstr ""
+msgstr "लॉन्च किया गया प्रोग्राम एग्ज़िट हुआ"
 
 #: python/libertine/launcher/session.py:336
 msgid "SIGINT received"
-msgstr ""
+msgstr "SIGINT मिला"
 
 #: python/libertine/launcher/session.py:337
 msgid "keyboard interrupt"
-msgstr ""
+msgstr "कीबोर्ड इंटरप्ट"
 
 #: python/libertine/launcher/session.py:339
 msgid "SIGTERM received"
-msgstr ""
+msgstr "SIGTERM मिला"
 
 #: python/libertine/launcher/session.py:340
 msgid "terminate"
-msgstr ""
+msgstr "टर्मिनेट हुआ"
 
 #: python/libertine/launcher/session.py:342
 #, python-brace-format
 msgid "unknown signal {signal} received"
-msgstr ""
+msgstr "अननोन सिग्नल {signal} मिला"
 
 #: python/libertine/Libertine.py:243
 #, python-brace-format
 msgid "File '{package_name}' does not exist."
-msgstr ""
+msgstr "फ़ाइल '{package_name}' मौजूद नहीं है।"
 
 #: python/libertine/Libertine.py:384 python/libertine/LxcContainer.py:95
 msgid "Container failed to start."
-msgstr ""
+msgstr "कंटेनर स्टार्ट नहीं हो पाया।"
 
 #: python/libertine/Libertine.py:419
 #, python-brace-format
 msgid "Unsupported container type '{container_type}'"
-msgstr ""
+msgstr "अनसपोर्टेड कंटेनर टाइप '{container_type}'"
 
 #: python/libertine/LxcContainer.py:74
 #, python-brace-format
 msgid "Could not open LXC log file: {logfile}"
-msgstr ""
+msgstr "LXC लॉग फ़ाइल नहीं खोल सका: {logfile}"
 
 #: python/libertine/LxcContainer.py:99
 msgid "Container failed to unfreeze."
-msgstr ""
+msgstr "कंटेनर अनफ़्रीज़ नहीं हो पाया।"
 
 #: python/libertine/LxcContainer.py:103
 msgid "Container failed to enter the RUNNING state."
-msgstr ""
+msgstr "कंटेनर RUNNING स्टेट में नहीं जा पाया।"
 
 #: python/libertine/LxcContainer.py:116
 msgid "Container failed to enter the FROZEN state."
-msgstr ""
+msgstr "कंटेनर FROZEN स्टेट में नहीं जा पाया।"
 
 #: python/libertine/LxcContainer.py:121
 msgid "Container failed to enter the STOPPED state."
-msgstr ""
+msgstr "कंटेनर STOPPED स्टेट में नहीं जा पाया।"
 
 #: python/libertine/LxcContainer.py:243 python/libertine/LxdContainer.py:562
 #, python-brace-format
 msgid "Container '{container_id}' is not frozen. Cannot restart."
-msgstr ""
+msgstr "कंटेनर '{container_id}' फ़्रीज़ नहीं हुआ है। रीस्टार्ट नहीं हो सकता।"
 
 #: python/libertine/LxcContainer.py:269 python/libertine/LxdContainer.py:485
 msgid ""
 "Canceling destruction due to running container. Use --force to override."
 msgstr ""
+"कंटेनर चलने की वजह से खराब होने को कैंसिल किया जा रहा है। ओवरराइड करने के लिए --force "
+"का इस्तेमाल करें।"
 
 #: python/libertine/LxcContainer.py:273
 msgid "Failed to force container to stop. Canceling destruction."
-msgstr ""
+msgstr "कंटेनर को रोकने में नाकामयाब रहा। डिस्ट्रक्शन कैंसिल किया जा रहा है।"
 
 #: python/libertine/LxcContainer.py:325
 msgid "starting container ..."
-msgstr ""
+msgstr "कंटेनर शुरू हो रहा है ..।"
 
 #: python/libertine/LxcContainer.py:363
 msgid "stopping container ..."
-msgstr ""
+msgstr "कंटेनर रोक रहा है ..।"
 
 #: python/libertine/LxdContainer.py:65
 msgid ""
 "Snapped libertine detected, you may need to run `sudo lxd init` manually."
 msgstr ""
+"स्नैप्ड लिबर्टीन का पता चला है  आपको `sudo lxd init` को मैन्युअल रूप से चलाने की ज़रूरत "
+"हो सकती है।"
 
 #: python/libertine/LxdContainer.py:95
 msgid "Creating mount update shell script"
-msgstr ""
+msgstr "माउंट अपडेट शेल स्क्रिप्ट बना रहा है"
 
 #: python/libertine/LxdContainer.py:140
 #, python-brace-format
 msgid "Container '{container_id}' failed to start"
-msgstr ""
+msgstr "कंटेनर '{container_id}' शुरू नहीं हो पाया"
 
 #: python/libertine/LxdContainer.py:159
 #, python-brace-format
 msgid "Container '{container_id}' failed to freeze"
-msgstr ""
+msgstr "कंटेनर '{container_id}' फ़्रीज़ नहीं हो पाया"
 
 #: python/libertine/LxdContainer.py:162
 #, python-brace-format
 msgid "Container '{container_id}' failed to stop"
-msgstr ""
+msgstr "कंटेनर '{container_id}' बंद नहीं हो पाया"
 
 #: python/libertine/LxdContainer.py:181
 #, python-brace-format
 msgid "Syncing applications directory: {sync_path}"
-msgstr ""
+msgstr "एप्लिकेशन डायरेक्टरी सिंक हो रही है: {sync_path}"
 
 #: python/libertine/LxdContainer.py:197
 #, python-brace-format
 msgid "Syncing file: {container_path}:{host_path}"
-msgstr ""
+msgstr "फ़ाइल सिंक हो रही है: {container_path}:{host_path}"
 
 #: python/libertine/LxdContainer.py:233
 msgid "Link mismatch while trying to fix symbolic links."
-msgstr ""
+msgstr "सिंबॉलिक लिंक ठीक करने की कोशिश करते समय लिंक मिसमैच हुआ।"
 
 #: python/libertine/LxdContainer.py:248
 #, python-brace-format
 msgid "Error during symlink copy of {container_path}: {error}"
-msgstr ""
+msgstr "{container_path} की सिम्लिंक कॉपी के दौरान एरर: {error}"
 
 #: python/libertine/LxdContainer.py:262
 msgid "Finding local files to remove failed."
-msgstr ""
+msgstr "हटाने के लिए लोकल फ़ाइलें ढूँढ़ने में फ़ेल हो गया।"
 
 #: python/libertine/LxdContainer.py:275
 msgid "Checking for missing files failed."
-msgstr ""
+msgstr "गुम फ़ाइलों की जाँच करने में फ़ेल हो गया।"
 
 #: python/libertine/LxdContainer.py:282
 #, python-brace-format
 msgid "Error while trying to remove local file {filepath}: {error}"
-msgstr ""
+msgstr "लोकल फ़ाइल {filepath} को हटाने की कोशिश करते समय एरर आया: {error}"
 
 #: python/libertine/LxdContainer.py:288
 msgid "Looking for local empty directories failed."
-msgstr ""
+msgstr "लोकल खाली डायरेक्टरी ढूंढने में फेल हो गया।"
 
 #: python/libertine/LxdContainer.py:334
 #, python-brace-format
 msgid "Bind-mount path '{mount_path}' does not exist."
-msgstr ""
+msgstr "बाइंड-माउंट पाथ '{mount_path}' मौजूद नहीं है।"
 
 #: python/libertine/LxdContainer.py:353
 #, python-brace-format
 msgid "Saving bind mounts for container '{container_id}' raised:"
-msgstr ""
+msgstr "कंटेनर '{container_id}' के लिए बाइंड माउंट सेव करने में दिक्कत आई:"
 
 #: python/libertine/LxdContainer.py:372
 msgid "Updating existing lxd profile."
-msgstr ""
+msgstr "मौजूदा lxd प्रोफ़ाइल अपडेट हो रही है।"
 
 #: python/libertine/LxdContainer.py:376
 msgid "Saving libertine lxd profile raised:"
-msgstr ""
+msgstr "लिबर्टीन lxd प्रोफ़ाइल सेव करने में दिक्कत आई:"
 
 #: python/libertine/LxdContainer.py:378
 msgid "Creating libertine lxd profile."
-msgstr ""
+msgstr "लिबर्टिन lxd प्रोफ़ाइल बना रहा है।"
 
 #: python/libertine/LxdContainer.py:402
 msgid "Container already exists"
-msgstr ""
+msgstr "कंटेनर पहले से मौजूद है"
 
 #: python/libertine/LxdContainer.py:407
 #, python-brace-format
 msgid "Creating container '{container_id}' with distro '{container_distro}'"
-msgstr ""
+msgstr "डिस्ट्रो '{container_id}' के साथ कंटेनर '{container_id}' बनाना"
 
 #: python/libertine/LxdContainer.py:413
 #, python-brace-format
 msgid "Creating container '{container_id}' failed with code '{error_code}'"
-msgstr ""
+msgstr "कंटेनर '{container_id}' बनाना कोड '{error_code}' के साथ फेल हो गया"
 
 #: python/libertine/LxdContainer.py:437
 #, python-brace-format
 msgid "Adding i386 multiarch support to container '{container_id}'"
-msgstr ""
+msgstr "कंटेनर '{container_id}' में i386 मल्टीआर्क सपोर्ट जोड़ना"
 
 #: python/libertine/LxdContainer.py:443
 #, python-brace-format
 msgid "Installing package '{package_name}' in container '{container_id}'"
-msgstr ""
+msgstr "कंटेनर '{container_id}' में पैकेज '{package_name}' इंस्टॉल करना"
 
 #: python/libertine/LxdContainer.py:468
 msgid "Re-syncing timezones"
-msgstr ""
+msgstr "टाइमज़ोन को फिर से सिंक करना"
 
 #: python/libertine/LxdContainer.py:481
 #, python-brace-format
 msgid "No such container '{container_id}'"
-msgstr ""
+msgstr "ऐसा कोई कंटेनर '{container_id}' नहीं है"
 
 #: python/libertine/LxdContainer.py:533
 #, python-brace-format
 msgid "Network unavailable in container '{container_id}'"
-msgstr ""
+msgstr "कंटेनर '{container_id}' में नेटवर्क उपलब्ध नहीं है"
 
 #: python/libertine/LxdContainer.py:572
 #, python-brace-format
 msgid "Could not get container '{container_id}'"
-msgstr ""
+msgstr "कंटेनर '{container_id}' नहीं मिल सका"
 
 #: python/libertine/service/container_control_client.py:43
 #, python-brace-format
 msgid "Container app '{application_name}' is not valid."
-msgstr ""
+msgstr "कंटेनर ऐप '{application_name}' वैलिड नहीं है।"
 
 #: python/libertine/service/container.py:35
 msgid "Using AptCache not currently supported in snap environment"
-msgstr ""
+msgstr "AptCache का इस्तेमाल अभी स्नैप एनवायरनमेंट में सपोर्टेड नहीं है"
 
 #: python/libertine/utils.py.in:170
 #, python-brace-format
 msgid "Exception caught while setting session dbus address: {error}"
-msgstr ""
+msgstr "सेशन dbus एड्रेस सेट करते समय एक्सेप्शन पकड़ा गया: {error}"
 
 #: qml/common/AddExtraArchiveView.qml:27
 msgid "Add Archive"
-msgstr ""
+msgstr "आर्काइव जोड़ें"
 
 #: qml/common/AddExtraArchiveView.qml:44
 msgid "New archive identifier, e.g."
-msgstr ""
+msgstr "नया आर्काइव आइडेंटिफायर"
 
 #: qml/common/AddExtraArchiveView.qml:52
 msgid ""
 "multiverse\n"
 "ppa:user/repository\n"
 "deb http(s)://myserver/repo stable repo"
-msgstr ""
+msgstr "मल्टीवर्स ppa:user/repository deb http(s)://myserver/repo स्टेबल रेपो"
 
 #: qml/common/AddExtraArchiveView.qml:75
 msgid "(Optional) Public signing-key for archive"
-msgstr ""
+msgstr "(ऑप्शनल) आर्काइव के लिए पब्लिक साइनिंग-की"
 
 #: qml/common/AddExtraArchiveView.qml:92
 msgid "Add"
-msgstr ""
+msgstr "जोड़ें"
 
 #: qml/common/ContainerEditView.qml:30
 msgid "%1 - All Apps"
-msgstr ""
+msgstr "%1 - सभी ऐप्स"
 
 #: qml/common/ContainerEditView.qml:49 qml/common/ContainerEditView.qml:133
 msgid "Install new package"
-msgstr ""
+msgstr "नया पैकेज इंस्टॉल करें"
 
 #: qml/common/ContainerEditView.qml:50
 msgid "Enter exact package name or full path to a Debian package file"
-msgstr ""
+msgstr "डेबियन पैकेज फ़ाइल का सही पैकेज नाम या पूरा पाथ डालें"
 
 #: qml/common/ContainerEditView.qml:60
 msgid "Package name or Debian package path"
-msgstr ""
+msgstr "पैकेज का नाम या डेबियन पैकेज पाथ"
 
 #: qml/common/ContainerEditView.qml:70 qml/common/ContainerEditView.qml:122
 #: qml/common/ContainerEditView.qml:164
@@ -503,116 +507,116 @@ msgstr "रद्द करें"
 
 #: qml/common/ContainerEditView.qml:77
 msgid "Install"
-msgstr ""
+msgstr "इंस्टॉल करें"
 
 #: qml/common/ContainerEditView.qml:87
 msgid ""
 "The %1 package is already installed. Please try a different package name."
-msgstr ""
+msgstr "%1 पैकेज पहले से इंस्टॉल है। कृपया कोई दूसरा पैकेज नाम आज़माएँ।"
 
 #: qml/common/ContainerEditView.qml:104
 msgid "Container Actions"
-msgstr ""
+msgstr "कंटेनर एक्शन"
 
 #: qml/common/ContainerEditView.qml:107
 msgid "Manage Container"
-msgstr ""
+msgstr "कंटेनर मैनेज करें"
 
 #: qml/common/ContainerEditView.qml:115
 msgid "Container Information"
-msgstr ""
+msgstr "कंटेनर जानकारी"
 
 #: qml/common/ContainerEditView.qml:134
 msgid "Choose a package installation method"
-msgstr ""
+msgstr "पैकेज इंस्टॉलेशन का तरीका चुनें"
 
 #: qml/common/ContainerEditView.qml:138
 msgid "Enter package name or Debian file"
-msgstr ""
+msgstr "पैकेज का नाम या डेबियन फ़ाइल डालें"
 
 #: qml/common/ContainerEditView.qml:147
 msgid "Choose Debian package to install"
-msgstr ""
+msgstr "इंस्टॉल करने के लिए डेबियन पैकेज चुनें"
 
 #: qml/common/ContainerEditView.qml:156
 msgid "Search archives for a package"
-msgstr ""
+msgstr "पैकेज के लिए आर्काइव खोजें"
 
 #: qml/common/ContainerEditView.qml:254 qml/common/ContainersList.qml:81
 msgid "delete"
-msgstr ""
+msgstr "डिलीट करें"
 
 #: qml/common/ContainerEditView.qml:255
 msgid "Remove Package"
-msgstr ""
+msgstr "पैकेज हटाएँ"
 
 #: qml/common/ContainerEditView.qml:266 qml/common/ContainersList.qml:96
 msgid "info"
-msgstr ""
+msgstr "जानकारी"
 
 #: qml/common/ContainerEditView.qml:267
 msgid "Package Info"
-msgstr ""
+msgstr "पैकेज जानकारी"
 
 #: qml/common/ContainerEditView.qml:284
 msgid "No packages are installed"
-msgstr ""
+msgstr "कोई पैकेज इंस्टॉल नहीं है"
 
 #: qml/common/ContainerInfoView.qml:30
 msgid "Container Info: %1"
-msgstr ""
+msgstr "कंटेनर जानकारी: %1"
 
 #: qml/common/ContainerInfoView.qml:58
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #: qml/common/ContainerInfoView.qml:66
 msgid "Name"
-msgstr ""
+msgstr "नाम"
 
 #: qml/common/ContainerInfoView.qml:74
 msgid "Distribution"
-msgstr ""
+msgstr "डिस्ट्रीब्यूशन"
 
 #: qml/common/ContainerInfoView.qml:82
 msgid "Status"
-msgstr ""
+msgstr "स्टेटस"
 
 #: qml/common/ContainerInfoView.qml:92
 msgid "Hide"
-msgstr ""
+msgstr "छिपाएँ"
 
 #: qml/common/ContainerInfoView.qml:92
 msgid "Show"
-msgstr ""
+msgstr "दिखाएँ"
 
 #: qml/common/ContainerInfoView.qml:93 qml/common/PackageInfoView.qml:74
 msgid "None"
-msgstr ""
+msgstr "कोई नहीं"
 
 #: qml/common/ContainerInfoView.qml:99 qml/common/PackageInfoView.qml:80
 msgid "Operation details"
-msgstr ""
+msgstr "ऑपरेशन डिटेल्स"
 
 #: qml/common/ContainerOptionsDialog.qml:27
 msgid "Container Options"
-msgstr ""
+msgstr "कंटेनर ऑप्शन"
 
 #: qml/common/ContainerOptionsDialog.qml:28
 msgid "Configure options for container creation."
-msgstr ""
+msgstr "कंटेनर बनाने के लिए ऑप्शन कॉन्फ़िगर करें।"
 
 #: qml/common/ContainerOptionsDialog.qml:41 qml/common/ManageContainer.qml:71
 msgid "i386 multiarch support"
-msgstr ""
+msgstr "i386 मल्टीआर्क सपोर्ट"
 
 #: qml/common/ContainerOptionsDialog.qml:51
 msgid "Enter a name for the container or leave blank for default name:"
-msgstr ""
+msgstr "कंटेनर के लिए नाम डालें या डिफ़ॉल्ट नाम के लिए खाली छोड़ दें:"
 
 #: qml/common/ContainerOptionsDialog.qml:57
 msgid "container name"
-msgstr ""
+msgstr "कंटेनर का नाम"
 
 #: qml/common/ContainerOptionsDialog.qml:64
 #: tools/libertine-container-manager.in:101
@@ -620,10 +624,11 @@ msgid ""
 "Enter password for your user in the Libertine container or leave blank for "
 "no password:"
 msgstr ""
+"लिबर्टीन कंटेनर में अपने यूज़र के लिए पासवर्ड डालें या पासवर्ड न होने पर खाली छोड़ दें:"
 
 #: qml/common/ContainerOptionsDialog.qml:71
 msgid "password"
-msgstr ""
+msgstr "पासवर्ड"
 
 #: qml/common/ContainerOptionsDialog.qml:87
 msgid "OK"
@@ -631,31 +636,31 @@ msgstr "ठीक"
 
 #: qml/common/ContainersList.qml:43 qml/common/ContainersList.qml:170
 msgid "Container Unavailable"
-msgstr ""
+msgstr "कंटेनर उपलब्ध नहीं है"
 
 #: qml/common/ContainersList.qml:43
 msgid "Container is being destroyed and is no longer editable."
-msgstr ""
+msgstr "कंटेनर नष्ट किया जा रहा है और अब एडिट नहीं किया जा सकता।"
 
 #: qml/common/ContainersList.qml:82
 msgid "Delete Container"
-msgstr ""
+msgstr "कंटेनर डिलीट करें"
 
 #: qml/common/ContainersList.qml:97
 msgid "Container Info"
-msgstr ""
+msgstr "कंटेनर की जानकारी"
 
 #: qml/common/ContainersList.qml:105
 msgid "edit"
-msgstr ""
+msgstr "एडिट करें"
 
 #: qml/common/ContainersList.qml:106
 msgid "Container Apps"
-msgstr ""
+msgstr "कंटेनर ऐप्स"
 
 #: qml/common/ContainersList.qml:131
 msgid "Welcome to Libertine - the X11 Sandbox Application Manager."
-msgstr ""
+msgstr "लिबर्टीन में आपका स्वागत है - X11 सैंडबॉक्स एप्लीकेशन मैनेजर।"
 
 #: qml/common/ContainersList.qml:139
 msgid ""
@@ -663,64 +668,68 @@ msgid ""
 "Downloading and setting up the required environment may take some time and "
 "network bandwidth."
 msgstr ""
+"इस समय आपके पास क्लासिक एप्लीकेशन सपोर्ट कॉन्फ़िगर नहीं है। ज़रूरी एनवायरनमेंट को डाउनलोड "
+"करने और सेट अप करने में कुछ समय और नेटवर्क बैंडविड्थ लग सकता है।"
 
 #: qml/common/ContainersList.qml:146
 msgid "Get started"
-msgstr ""
+msgstr "शुरू करें"
 
 #: qml/common/ContainersList.qml:171
 msgid ""
 "This container has been destroyed and is no longer valid. You have been "
 "returned to the containers overview."
 msgstr ""
+"यह कंटेनर नष्ट कर दिया गया है और अब वैलिड नहीं है। आपको कंटेनर ओवरव्यू पर वापस भेज दिया "
+"गया है।"
 
 #: qml/common/DebianPackagePicker.qml:28
 msgid "Available Debian Packages to Install"
-msgstr ""
+msgstr "इंस्टॉल करने के लिए उपलब्ध डेबियन पैकेज"
 
 #: qml/common/DebianPackagePicker.qml:71 qml/common/SearchResults.qml:63
 msgid "Install Package"
-msgstr ""
+msgstr "पैकेज इंस्टॉल करें"
 
 #: qml/common/DebianPackagePicker.qml:88
 msgid "No Debian packages available"
-msgstr ""
+msgstr "कोई Debian पैकेज उपलब्ध नहीं है"
 
 #: qml/common/ExtraArchivesView.qml:28
 msgid "Additional Archives"
-msgstr ""
+msgstr "अतिरिक्त आर्काइव"
 
 #: qml/common/ExtraArchivesView.qml:32 qml/common/ExtraBindMountsView.qml:28
 msgid "add"
-msgstr ""
+msgstr "जोड़ें"
 
 #: qml/common/ExtraArchivesView.qml:33
 msgid "Add a new archive"
-msgstr ""
+msgstr "एक नया आर्काइव जोड़ें"
 
 #: qml/common/ExtraArchivesView.qml:76 qml/common/ExtraBindMountsView.qml:64
 msgid "remove"
-msgstr ""
+msgstr "हटाएँ"
 
 #: qml/common/ExtraArchivesView.qml:77
 msgid "Remove extra archive"
-msgstr ""
+msgstr "अतिरिक्त आर्काइव हटाएँ"
 
 #: qml/common/ExtraArchivesView.qml:94
 msgid "No additional archives or PPAs have been added"
-msgstr ""
+msgstr "कोई अतिरिक्त आर्काइव या PPA नहीं जोड़ा गया है"
 
 #: qml/common/ExtraBindMountsView.qml:24
 msgid "Mapped Directories"
-msgstr ""
+msgstr "मैप की गई डायरेक्टरी"
 
 #: qml/common/ExtraBindMountsView.qml:29
 msgid "Add a new bind-mount"
-msgstr ""
+msgstr "एक नया बाइंड-माउंट जोड़ें"
 
 #: qml/common/ExtraBindMountsView.qml:65
 msgid "Remove mapped directory"
-msgstr ""
+msgstr "मैप की गई डायरेक्टरी हटाएँ"
 
 #: qml/common/ExtraBindMountsView.qml:82
 msgid ""
@@ -728,127 +737,129 @@ msgid ""
 "Adding a directory here will allow you to modify its contents within this "
 "container."
 msgstr ""
+"इस कंटेनर में कोई कस्टम बाइंड-माउंट नहीं जोड़ा गया है। यहाँ एक डायरेक्टरी जोड़ने से आप इस "
+"कंटेनर के अंदर इसके कंटेंट को बदल पाएँगे।"
 
 #: qml/common/GenericErrorDialog.qml:39
 msgid "Dismiss"
-msgstr ""
+msgstr "खारिज करें"
 
 #: qml/common/GenericErrorDialog.qml:45
 msgid "Copy to Clipboard"
-msgstr ""
+msgstr "क्लिपबोर्ड पर कॉपी करें"
 
 #: qml/common/ManageContainer.qml:29
 msgid "Manage %1"
-msgstr ""
+msgstr "%1 मैनेज करें"
 
 #: qml/common/ManageContainer.qml:95
 msgid "Freeze on stop"
-msgstr ""
+msgstr "स्टॉप पर फ़्रीज़ करें"
 
 #: qml/common/ManageContainer.qml:99
 msgid "Additional archives and PPAs"
-msgstr ""
+msgstr "अतिरिक्त आर्काइव और PPA"
 
 #: qml/common/ManageContainer.qml:108 tools/libertine-container-manager.in:620
 msgid "Additional bind-mounts"
-msgstr ""
+msgstr "अतिरिक्त बाइंड-माउंट"
 
 #: qml/common/ManageContainer.qml:119
 msgid "Update…"
-msgstr ""
+msgstr "अपडेट…"
 
 #: qml/common/ManageContainer.qml:134
 msgid "Update container"
-msgstr ""
+msgstr "कंटेनर अपडेट करें"
 
 #: qml/common/ManageContainer.qml:152
 msgid "Default container"
-msgstr ""
+msgstr "डिफ़ॉल्ट कंटेनर"
 
 #: qml/common/PackageExistsDialog.qml:28
 msgid "The %1 package is already installed."
-msgstr ""
+msgstr "%1 पैकेज पहले से इंस्टॉल है।"
 
 #: qml/common/PackageExistsDialog.qml:29
 msgid "Search again or return to search results."
-msgstr ""
+msgstr "फिर से सर्च करें या सर्च रिज़ल्ट पर वापस जाएं।"
 
 #: qml/common/PackageExistsDialog.qml:33
 msgid "Search again"
-msgstr ""
+msgstr "फिर से सर्च करें"
 
 #: qml/common/PackageExistsDialog.qml:43
 msgid "Return to search results"
-msgstr ""
+msgstr "सर्च रिज़ल्ट पर वापस जाएं"
 
 #: qml/common/PackageInfoView.qml:30
 msgid "%1 - %2"
-msgstr ""
+msgstr "%1 - %2"
 
 #: qml/common/PackageInfoView.qml:35
 msgid "Obtaining package version…"
-msgstr ""
+msgstr "पैकेज वर्शन मिल रहा है…"
 
 #: qml/common/PackageInfoView.qml:55
 msgid "Package version"
-msgstr ""
+msgstr "पैकेज वर्शन"
 
 #: qml/common/PackageInfoView.qml:63
 msgid "Install status"
-msgstr ""
+msgstr "इंस्टॉल स्टेटस"
 
 #: qml/common/PackageInfoView.qml:73
 msgid "View"
-msgstr ""
+msgstr "देखें"
 
 #: qml/common/PackageInfoView.qml:113
 msgid "Unknown"
-msgstr ""
+msgstr "अननोन"
 
 #: qml/common/SearchPackagesDialog.qml:26
 msgid "Search for a package"
-msgstr ""
+msgstr "पैकेज सर्च करें"
 
 #: qml/common/SearchPackagesDialog.qml:27
 msgid "Search for a package in the archives by name"
-msgstr ""
+msgstr "आर्काइव में नाम से पैकेज सर्च करें"
 
 #: qml/common/SearchPackagesDialog.qml:35
 #: qml/common/SearchPackagesDialog.qml:54 qml/common/SearchResultsView.qml:34
 msgid "Search"
-msgstr ""
+msgstr "सर्च करें"
 
 #: qml/common/SearchResultsView.qml:30
 msgid "Package Search Results"
-msgstr ""
+msgstr "पैकेज सर्च रिजल्ट"
 
 #: qml/common/SearchResultsView.qml:35
 msgid "Search for packages"
-msgstr ""
+msgstr "पैकेज सर्च करें"
 
 #: qml/common/SearchResultsView.qml:54
 msgid "No Search Results Found"
-msgstr ""
+msgstr "कोई सर्च रिजल्ट नहीं मिला"
 
 #: qml/common/SearchResultsView.qml:59
 msgid "Search Again"
-msgstr ""
+msgstr "फिर से सर्च करें"
 
 #: qml/common/SearchResultsView.qml:69
 msgid "Return to Apps Page"
-msgstr ""
+msgstr "ऐप्स पेज पर वापस जाएं"
 
 #: qml/common/SearchResultsView.qml:98
 msgid "Searching for packages…"
-msgstr ""
+msgstr "पैकेज सर्च करें…"
 
 #: qml/gui/ContainersView.qml:35
 msgid "My Containers"
-msgstr ""
+msgstr "मेरे कंटेनर"
 
 #: qml/plugin/MainSettingsPage.qml:30
 msgid "Manage Libertine Containers"
-msgstr ""
+msgstr "लिबर्टीन कंटेनर मैनेज करें"
 
 #: tools/libertine-container-manager.in:46 tools/libertine-launch.in:42
 #, python-brace-format
@@ -856,16 +867,18 @@ msgid ""
 "Backend for container '{id}' not installed. Install 'python3-libertine-"
 "{type}' and try again."
 msgstr ""
+"कंटेनर '{id}' के लिए बैकएंड इंस्टॉल नहीं है। 'python3-libertine-{type}' इंस्टॉल करें और "
+"फिर से कोशिश करें।"
 
 #: tools/libertine-container-manager.in:62
 #, python-brace-format
 msgid "Invalid distro {distro}"
-msgstr ""
+msgstr "इनवैलिड डिस्ट्रो {distro}"
 
 #: tools/libertine-container-manager.in:66
 #, python-brace-format
 msgid "Container id '{container_id}' is already used."
-msgstr ""
+msgstr "कंटेनर आईडी '{container_id}' पहले से इस्तेमाल हो चुकी है।"
 
 #: tools/libertine-container-manager.in:69
 #, python-brace-format
@@ -873,6 +886,8 @@ msgid ""
 "Container id '{container_id}' invalid. ID must be of form ([a-z0-9][a-"
 "z0-9+.-]+)."
 msgstr ""
+"कंटेनर आईडी '{container_id}' इनवैलिड है। ID ([a-z0-9][a-z0-9+.-]+) के फॉर्म की "
+"होनी चाहिए।"
 
 #: tools/libertine-container-manager.in:78
 #, python-brace-format
@@ -880,6 +895,8 @@ msgid ""
 "System kernel does not support {container_type} type containers. Please "
 "either use chroot or omit the -t option."
 msgstr ""
+"सिस्टम कर्नेल {container_type} टाइप के कंटेनर को सपोर्ट नहीं करता है। कृपया या तो "
+"chroot इस्तेमाल करें या -t ऑप्शन को छोड़ दें।"
 
 #: tools/libertine-container-manager.in:89
 #, python-brace-format
@@ -888,38 +905,40 @@ msgid ""
 "based containers. Please either use '{host_distro}' or omit the -d/--distro "
 "option."
 msgstr ""
+"chroot बेस्ड कंटेनर के लिए कंटेनर डिस्ट्रीब्यूशन को होस्ट डिस्ट्रीब्यूशन से मैच करना होगा। "
+"कृपया या तो '{host_distro}' इस्तेमाल करें या -d/--distro ऑप्शन को छोड़ दें।"
 
 #: tools/libertine-container-manager.in:126
 #, python-brace-format
 msgid "Failed to create container: '{error}'"
-msgstr ""
+msgstr "कंटेनर बनाने में फेल: '{error}'"
 
 #: tools/libertine-container-manager.in:168
 #, python-brace-format
 msgid "{package_name} does not exist."
-msgstr ""
+msgstr "{package_name} मौजूद नहीं है।"
 
 #: tools/libertine-container-manager.in:176
 #, python-brace-format
 msgid "Package '{package_name}' is already installed."
-msgstr ""
+msgstr "पैकेज '{package_name}' पहले से इंस्टॉल है।"
 
 #: tools/libertine-container-manager.in:184
 #, python-brace-format
 msgid ""
 "Package '{package_name}' failed to install in container '{container_id}'"
-msgstr ""
+msgstr "पैकेज '{package_name}' कंटेनर '{container_id}' में इंस्टॉल नहीं हो पाया"
 
 #: tools/libertine-container-manager.in:219
 #, python-brace-format
 msgid "Package '{package_name}' is not installed."
-msgstr ""
+msgstr "पैकेज '{package_name}' इंस्टॉल नहीं है।"
 
 #: tools/libertine-container-manager.in:224
 #, python-brace-format
 msgid ""
 "Package '{package_name}' failed to be removed from container '{container_id}'"
-msgstr ""
+msgstr "पैकेज '{package_name}' कंटेनर '{container_id}' से हटाया नहीं जा सका"
 
 #: tools/libertine-container-manager.in:237
 #, python-brace-format
@@ -927,136 +946,150 @@ msgid ""
 "Search for '{query_string}' in container '{container_id}' exited with non-"
 "zero status"
 msgstr ""
+"कंटेनर '{container_id}' में '{query_string}' सर्च करने पर नॉन-ज़ीरो स्टेटस के साथ बाहर "
+"निकल गया"
 
 #: tools/libertine-container-manager.in:296
 #, python-brace-format
 msgid "i386 multiarch support is already {enabled_or_disabled}"
-msgstr ""
+msgstr "i386 मल्टीआर्क सपोर्ट पहले से ही {enabled_or_disabled} है"
 
 #: tools/libertine-container-manager.in:306
 msgid ""
 "Configure archive called with no archive name. See configure --help for "
 "usage."
 msgstr ""
+"कॉन्फ़िगर आर्काइव को बिना किसी आर्काइव नाम के कॉल किया गया। इस्तेमाल के लिए "
+"कॉन्फ़िगर --help देखें।"
 
 #: tools/libertine-container-manager.in:314
 #, python-brace-format
 msgid "{archive_name} already added in container."
-msgstr ""
+msgstr "{archive_name} पहले से ही कंटेनर में जोड़ा गया है।"
 
 #: tools/libertine-container-manager.in:327
 #, python-brace-format
 msgid "{archive_name} is not added in container."
-msgstr ""
+msgstr "{archive_name} कंटेनर में नहीं जोड़ा गया है।"
 
 #: tools/libertine-container-manager.in:332
 #, python-brace-format
 msgid "{archive_name} was not properly deleted."
-msgstr ""
+msgstr "{archive_name} ठीक से डिलीट नहीं किया गया था।"
 
 #: tools/libertine-container-manager.in:337
 msgid ""
 "Configure bind-mounts called without mount path. See configure --help for "
 "usage"
 msgstr ""
+"बिना माउंट पाथ के कॉल किए गए बाइंड-माउंट को कॉन्फ़िगर करें। इस्तेमाल के लिए configure --"
+"help देखें।"
 
 #: tools/libertine-container-manager.in:344
 #, python-brace-format
 msgid ""
 "Cannot mount {mount_path}, mount path must be in {home_dir} or /media/"
 "{username}."
-msgstr ""
+msgstr "{mount_path} को माउंट नहीं किया जा सकता"
 
 #: tools/libertine-container-manager.in:350
 msgid "/media mounts not currently supported in lxc."
-msgstr ""
+msgstr "/media माउंट अभी lxc में सपोर्टेड नहीं हैं।"
 
 #: tools/libertine-container-manager.in:353
 #, python-brace-format
 msgid "Cannot mount '{mount_path}', mount path must be an existing directory."
-msgstr ""
+msgstr "'{mount_path}' को माउंट नहीं किया जा सकता"
 
 #: tools/libertine-container-manager.in:361
 #, python-brace-format
 msgid "Cannot add mount '{mount_path}', bind-mount already exists."
-msgstr ""
+msgstr "'{mount_path}' माउंट नहीं जोड़ा जा सकता"
 
 #: tools/libertine-container-manager.in:367
 #, python-brace-format
 msgid "Cannot remove mount '{mount_path}', bind-mount does not exist."
-msgstr ""
+msgstr "'{mount_path}' माउंट को हटाया नहीं जा सकता"
 
 #: tools/libertine-container-manager.in:377
 msgid ""
 "Container cannot be restarted at this time.  You will need to restart the "
 "container at a later time using the 'restart' subcommand."
 msgstr ""
+"कंटेनर को इस समय रीस्टार्ट नहीं किया जा सकता। आपको बाद में 'रीस्टार्ट' सबकमांड का "
+"इस्तेमाल करके कंटेनर को रीस्टार्ट करना होगा।"
 
 #: tools/libertine-container-manager.in:384
 msgid "Configuring freeze is only valid on LXC and LXD container types."
-msgstr ""
+msgstr "फ्रीज को कॉन्फ़िगर करना सिर्फ़ LXC और LXD कंटेनर टाइप पर वैलिड है।"
 
 #: tools/libertine-container-manager.in:390
 msgid "Configure called with no subcommand. See configure --help for usage."
 msgstr ""
+"Configure को बिना किसी सब-कमांड के कॉल किया जाता है। इस्तेमाल के लिए configure --"
+"help देखें।"
 
 #: tools/libertine-container-manager.in:431
 msgid "The restart subcommand is only valid for LXC and LXD type containers."
-msgstr ""
+msgstr "रीस्टार्ट सब-कमांड सिर्फ़ LXC और LXD टाइप के कंटेनर के लिए वैलिड है।"
 
 #: tools/libertine-container-manager.in:440
 msgid "Classic X application support for Lomiri"
-msgstr ""
+msgstr "लोमिरी के लिए क्लासिक X एप्लीकेशन सपोर्ट"
 
 #: tools/libertine-container-manager.in:446 tools/libertined.in:39
 msgid "disables all non-vital output"
-msgstr ""
+msgstr "सभी नॉन-वाइटल आउटपुट को डिसेबल करता है"
 
 #: tools/libertine-container-manager.in:449 tools/libertined.in:42
 msgid "enables debug output"
-msgstr ""
+msgstr "डीबग आउटपुट को इनेबल करता है"
 
 #: tools/libertine-container-manager.in:457
 msgid "Create a new Libertine container."
-msgstr ""
+msgstr "एक नया लिबर्टीन कंटेनर बनाएं।"
 
 #: tools/libertine-container-manager.in:461
 msgid "Container identifier of form ([a-z0-9][a-z0-9+.-]+). Required."
-msgstr ""
+msgstr "कंटेनर आइडेंटिफ़ायर ([a-z0-9][a-z0-9+.-]+) के फ़ॉर्म का। ज़रूरी।"
 
 #: tools/libertine-container-manager.in:464
 msgid "Type of Libertine container to create. Either 'lxd', 'lxc' or 'chroot'."
-msgstr ""
+msgstr "लिबर्टीन कंटेनर का टाइप जो बनाना है। या तो 'lxd'  'lxc' या 'chroot'।"
 
 #: tools/libertine-container-manager.in:467
 msgid "Ubuntu distro series to create."
-msgstr ""
+msgstr "बनाने के लिए Ubuntu डिस्ट्रो सीरीज़।"
 
 #: tools/libertine-container-manager.in:470
 msgid "User friendly container name."
-msgstr ""
+msgstr "यूज़र फ़्रेंडली कंटेनर का नाम।"
 
 #: tools/libertine-container-manager.in:473
 msgid ""
 "Force the installation of the given valid Ubuntu distro even if it is no "
 "longer supported."
 msgstr ""
+"दिया गया वैलिड Ubuntu डिस्ट्रो ज़बरदस्ती इंस्टॉल करें  भले ही वह अब सपोर्टेड न हो।"
 
 #: tools/libertine-container-manager.in:477
 msgid ""
 "Add i386 support to amd64 Libertine containers.  This option has no effect "
 "when the Libertine container is i386."
 msgstr ""
+"amd64 लिबर्टीन कंटेनर में i386 सपोर्ट जोड़ें। जब लिबर्टीन कंटेनर i386 हो तो इस ऑप्शन का "
+"कोई असर नहीं होता।"
 
 #: tools/libertine-container-manager.in:481
 msgid ""
 "Pass in the user's password when creating an LXC container.  This is "
 "intended for testing only and is very insecure."
 msgstr ""
+"LXC कंटेनर बनाते समय यूज़र का पासवर्ड डालें। यह सिर्फ़ टेस्टिंग के लिए है और बहुत इनसिक्योर है।"
 
 #: tools/libertine-container-manager.in:488
 msgid "Destroy any existing environment entirely."
-msgstr ""
+msgstr "किसी भी मौजूदा एनवायरनमेंट को पूरी तरह से खत्म कर दें।"
 
 #: tools/libertine-container-manager.in:491
 #: tools/libertine-container-manager.in:509
@@ -1070,45 +1103,51 @@ msgstr ""
 #: tools/libertine-container-manager.in:676
 msgid "Container identifier.  Default container is used if omitted."
 msgstr ""
+"कंटेनर आइडेंटिफ़ायर। अगर हटा दिया जाए तो डिफ़ॉल्ट कंटेनर इस्तेमाल किया जाता है।"
 
 #: tools/libertine-container-manager.in:494
 msgid "Force destroy.  Forces running containers to stop before destruction."
 msgstr ""
+"ज़बरदस्ती नष्ट करें। चल रहे कंटेनर को नष्ट होने से पहले रोकने के लिए मजबूर करता है।"
 
 #: tools/libertine-container-manager.in:500
 msgid "Install a package or packages in the specified Libertine container."
-msgstr ""
+msgstr "बताए गए लिबर्टाइन कंटेनर में एक या ज़्यादा पैकेज इंस्टॉल करें।"
 
 #: tools/libertine-container-manager.in:505
 msgid ""
 "Name of package or full path to a Debian package. Multiple packages can be "
 "entered, separated by a space. Required."
 msgstr ""
+"पैकेज का नाम या डेबियन पैकेज का पूरा पाथ। कई पैकेज डाले जा सकते हैं  जिन्हें स्पेस से अलग किया "
+"जाता है। ज़रूरी।"
 
 #: tools/libertine-container-manager.in:512
 #: tools/libertine-container-manager.in:530
 msgid "No dialog mode. Use text-based frontend during debconf interactions."
 msgstr ""
+"कोई डायलॉग मोड नहीं। डेबकॉन्फ़ इंटरैक्शन के दौरान टेक्स्ट-बेस्ड फ्रंटएंड का इस्तेमाल करें।"
 
 #: tools/libertine-container-manager.in:518
 msgid "Remove a package in the specified Libertine container."
-msgstr ""
+msgstr "बताए गए लिबर्टाइन कंटेनर में एक पैकेज हटाएँ।"
 
 #: tools/libertine-container-manager.in:523
 msgid ""
 "Name of package to remove. Multiple packages can be entered, separated by a "
 "space. Required."
 msgstr ""
+"हटाने के लिए पैकेज का नाम। कई पैकेज डाले जा सकते हैं  जिन्हें स्पेस से अलग किया जाता है। ज़रूरी।"
 
 #: tools/libertine-container-manager.in:536
 msgid ""
 "Search for packages based on the search string in the specified Libertine "
 "container."
-msgstr ""
+msgstr "बताए गए लिबर्टाइन कंटेनर में सर्च स्ट्रिंग के आधार पर पैकेज खोजें।"
 
 #: tools/libertine-container-manager.in:540
 msgid "String to search for in the package cache. Required."
-msgstr ""
+msgstr "पैकेज कैश में खोजने के लिए स्ट्रिंग। ज़रूरी।"
 
 #: tools/libertine-container-manager.in:549
 msgid ""
@@ -1116,160 +1155,171 @@ msgid ""
 "container's locale and installs necessary language packs if the host's "
 "locale has changed."
 msgstr ""
+"लिबर्टाइन कंटेनर में पैकेज अपडेट करें। अगर होस्ट का लोकेल बदल गया है तो कंटेनर का लोकेल भी "
+"अपडेट करता है और ज़रूरी भाषा पैक इंस्टॉल करता है।"
 
 #: tools/libertine-container-manager.in:559
 msgid "List all Libertine containers."
-msgstr ""
+msgstr "सभी लिबर्टाइन कंटेनर की लिस्ट बनाएँ।"
 
 #: tools/libertine-container-manager.in:565
 msgid "List available app launchers in a container."
-msgstr ""
+msgstr "कंटेनर में उपलब्ध ऐप लॉन्चर की लिस्ट बनाएँ।"
 
 #: tools/libertine-container-manager.in:572
 msgid "use JSON output format."
-msgstr ""
+msgstr "JSON आउटपुट फ़ॉर्मेट का इस्तेमाल करें।"
 
 #: tools/libertine-container-manager.in:585
 msgid "The command to run in the specified container."
-msgstr ""
+msgstr "बताए गए कंटेनर में चलाने के लिए कमांड।"
 
 #: tools/libertine-container-manager.in:591
 msgid "Configure various options in the specified Libertine container."
-msgstr ""
+msgstr "बताए गए लिबर्टीन कंटेनर में अलग-अलग ऑप्शन कॉन्फ़िगर करें।"
 
 #: tools/libertine-container-manager.in:595
 msgid "Multiarch support"
-msgstr ""
+msgstr "मल्टीआर्क सपोर्ट"
 
 #: tools/libertine-container-manager.in:596
 msgid "Enable or disable multiarch support for a container."
-msgstr ""
+msgstr "किसी कंटेनर के लिए मल्टीआर्क सपोर्ट चालू या बंद करें।"
 
 #: tools/libertine-container-manager.in:600
 msgid ""
 "Enables or disables i386 multiarch support for amd64 Libertine containers. "
 "This option has no effect when the Libertine container is i386."
 msgstr ""
+"amd64 लिबर्टीन कंटेनर के लिए i386 मल्टीआर्क सपोर्ट चालू या बंद करता है। जब लिबर्टीन "
+"कंटेनर i386 हो  तो इस ऑप्शन का कोई असर नहीं होता।"
 
 #: tools/libertine-container-manager.in:604
 msgid "Additional archive support"
-msgstr ""
+msgstr "एडिशनल आर्काइव सपोर्ट"
 
 #: tools/libertine-container-manager.in:605
 msgid "Add or delete an additional archive (PPA)."
-msgstr ""
+msgstr "एक एडिशनल आर्काइव (PPA) जोड़ें या डिलीट करें।"
 
 #: tools/libertine-container-manager.in:609
 msgid "Adds or removes an archive (PPA) in the specified Libertine container."
-msgstr ""
+msgstr "बताए गए लिबर्टीन कंटेनर में एक आर्काइव (PPA) जोड़ें या हटाएँ।"
 
 #: tools/libertine-container-manager.in:612
 msgid "Archive name"
-msgstr ""
+msgstr "आर्काइव का नाम"
 
 #: tools/libertine-container-manager.in:613
 msgid "Archive name to be added or removed."
-msgstr ""
+msgstr "आर्काइव का नाम जो जोड़ा या हटाया जाना है।"
 
 #: tools/libertine-container-manager.in:616
 msgid "Public key file"
-msgstr ""
+msgstr "पब्लिक की फ़ाइल"
 
 #: tools/libertine-container-manager.in:617
 msgid ""
 "File containing the key used to sign the given archive. Useful for third-"
 "party or private archives."
 msgstr ""
+"दिए गए आर्काइव को साइन करने के लिए इस्तेमाल की गई की वाली फ़ाइल। थर्ड-पार्टी या "
+"प्राइवेट आर्काइव के लिए उपयोगी।"
 
 #: tools/libertine-container-manager.in:621
 msgid "Add or delete an additional bind-mount."
-msgstr ""
+msgstr "एक और बाइंड-माउंट जोड़ें या डिलीट करें।"
 
 #: tools/libertine-container-manager.in:625
 msgid "Adds or removes a bind-mount in the specified Libertine container."
-msgstr ""
+msgstr "बताए गए लिबर्टिन कंटेनर में बाइंड-माउंट जोड़ता या हटाता है।"
 
 #: tools/libertine-container-manager.in:628
 msgid "Mount path"
-msgstr ""
+msgstr "माउंट पाथ"
 
 #: tools/libertine-container-manager.in:629
 msgid "The absolute host path to bind-mount."
-msgstr ""
+msgstr "बाइंड-माउंट के लिए एब्सोल्यूट होस्ट पाथ।"
 
 #: tools/libertine-container-manager.in:631
 msgid "Freeze container support"
-msgstr ""
+msgstr "फ्रीज कंटेनर सपोर्ट"
 
 #: tools/libertine-container-manager.in:632
 msgid "Enable or disable freezing LXC/LXD containers when not in use."
-msgstr ""
+msgstr "जब इस्तेमाल में न हों तो LXC/LXD कंटेनर को फ्रीज करना चालू या बंद करें।"
 
 #: tools/libertine-container-manager.in:636
 msgid ""
 "Enables or disables freezing of LXC/LXD containers when not in use. When "
 "disabled, the container will stop."
 msgstr ""
+"जब इस्तेमाल में न हों तो LXC/LXD कंटेनर को फ्रीज करना चालू या बंद करता है। जब बंद किया "
+"जाता है  तो कंटेनर रुक जाएगा।"
 
 #: tools/libertine-container-manager.in:659
 msgid "Set the default container."
-msgstr ""
+msgstr "डिफ़ॉल्ट कंटेनर सेट करें।"
 
 #: tools/libertine-container-manager.in:662
 msgid "Container id"
-msgstr ""
+msgstr "कंटेनर आईडी"
 
 #: tools/libertine-container-manager.in:666
 msgid "Clear the default container."
-msgstr ""
+msgstr "डिफ़ॉल्ट कंटेनर क्लियर करें।"
 
 #: tools/libertine-container-manager.in:672
 msgid ""
 "Restart a frozen Libertine container.  This only works on LXC and LXD type "
 "containers."
 msgstr ""
+"फ़्रोज़न लिबर्टिन कंटेनर को रीस्टार्ट करें। यह सिर्फ़ LXC और LXD टाइप के कंटेनर पर काम करता "
+"है।"
 
 #: tools/libertine-container-manager.in:683
 #, python-brace-format
 msgid "Please do not run '{program_name}' using sudo"
-msgstr ""
+msgstr "कृपया sudo का इस्तेमाल करके '{program_name}' न चलाएं"
 
 #: tools/libertine-launch.in:34
 #, python-brace-format
 msgid "No container with id '{container_id}'"
-msgstr ""
+msgstr "'{container_id}' आईडी वाला कोई कंटेनर नहीं"
 
 #: tools/libertine-shell.in:41
 msgid "Launch an SSH session within a lxc/lxd Libertine container"
-msgstr ""
+msgstr "lxc/lxd लिबर्टिन कंटेनर में SSH सेशन लॉन्च करें"
 
 #: tools/libertine-shell.in:43
 msgid "Container identifier"
-msgstr ""
+msgstr "कंटेनर आइडेंटिफ़ायर"
 
 #: tools/libertine-shell.in:45
 msgid "Container username"
-msgstr ""
+msgstr "कंटेनर यूज़रनेम"
 
 #: tools/libertine-shell.in:47
 msgid "SSH key to be used"
-msgstr ""
+msgstr "इस्तेमाल की जाने वाली SSH की"
 
 #: tools/libertine-shell.in:50
 msgid "Assume yes to all prompts"
-msgstr ""
+msgstr "सभी प्रॉम्प्ट के लिए हाँ मान लें"
 
 #: tools/libertine-shell.in:72
 msgid "Identity file not found at '{}'. Leave blank for default."
-msgstr ""
+msgstr "'{}' पर आइडेंटिटी फ़ाइल नहीं मिली। डिफ़ॉल्ट के लिए खाली छोड़ दें।"
 
 #: tools/libertine-shell.in:78
 msgid "Corresponding public key not found for '{}'."
-msgstr ""
+msgstr "'{}' के लिए संबंधित पब्लिक की नहीं मिली।"
 
 #: tools/libertine-shell.in:111
 msgid "Configured identity file or public key matching '{}' do not exist."
 msgstr ""
+"कॉन्फ़िगर की गई आइडेंटिटी फ़ाइल या '{}' से मेल खाने वाली पब्लिक की मौजूद नहीं है।"
 
 #: tools/libertine-shell.in:139
 msgid ""
@@ -1277,84 +1327,93 @@ msgid ""
 "You can use the following command to generate an appropriate key:\n"
 "\tssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
 msgstr ""
+"ऐसा लगता है कि कोई SSH की सेट अप नहीं है। कृपया एक की जेनरेट करें और फिर से कोशिश करें। "
+"सही की जेनरेट करने के लिए आप यह कमांड इस्तेमाल कर सकते हैं: ssh-keygen -t rsa -b 4096 -"
+"C 'your_email@example.com'"
 
 #: tools/libertine-shell.in:160
 msgid ""
 "Always use '{}' as identity file and username '{}' when connecting to '{}'? "
 "[Yn]"
 msgstr ""
+"'{}' से कनेक्ट करते समय हमेशा '{}' को आइडेंटिटी फ़ाइल और यूज़रनेम '{}' को इस्तेमाल करें? "
+"[Yn]"
 
 #: tools/libertine-shell.in:163
 msgid "Always use '{}' as identity file when connecting to '{}'? [Yn]"
 msgstr ""
+"'{}' से कनेक्ट करते समय हमेशा '{}' को आइडेंटिटी फ़ाइल के तौर पर इस्तेमाल करें? [Yn]"
 
 #: tools/libertine-shell.in:165 tools/libertine-shell.in:209
 #: tools/libertine-shell.in:243
 msgid "Y"
-msgstr ""
+msgstr "Y"
 
 #: tools/libertine-shell.in:165 tools/libertine-shell.in:209
 #: tools/libertine-shell.in:243
 msgid "y"
-msgstr ""
+msgstr "y"
 
 #: tools/libertine-shell.in:190
 msgid ""
 "No sshd found. You can install openssh with the following command:\n"
 "\tapt install openssh-client"
 msgstr ""
+"कोई sshd नहीं मिला। आप इस कमांड से ओपनएसएच इंस्टॉल कर सकते हैं: apt install openssh-"
+"client"
 
 #: tools/libertine-shell.in:197
 msgid ""
 "'{}' is a '{}' container. Only 'lxd' or 'lxc' containers are able to use "
 "this tool."
 msgstr ""
+"'{}' एक '{}' कंटेनर है। सिर्फ़ 'lxd' या 'lxc' कंटेनर ही इस टूल का इस्तेमाल कर सकते हैं।"
 
 #: tools/libertine-shell.in:208
 msgid "openssh-server not detected in container '{}'. Install now? [Yn]"
-msgstr ""
+msgstr "कंटेनर '{}' में ओपनएसएच-सर्वर नहीं मिला। अभी इंस्टॉल करें? [Yn]"
 
 #: tools/libertine-shell.in:214
 msgid "Failed to install openssh-server"
-msgstr ""
+msgstr "ओपनएसएच-सर्वर इंस्टॉल नहीं हो पाया"
 
 #: tools/libertine-shell.in:220 tools/libertine-shell.in:227
 msgid "Unable to get IP address for '{}'"
-msgstr ""
+msgstr "'{}' के लिए IP एड्रेस नहीं मिल पा रहा है"
 
 #: tools/libertine-shell.in:242
 msgid "OK to add public key '{}' to container '{}'? [Yn]"
-msgstr ""
+msgstr "कंटेनर '{}' में पब्लिक की '{}' जोड़ना ठीक है? [Yn]"
 
 #: tools/libertine-shell.in:244
 msgid "Public key must be added to container to continue."
-msgstr ""
+msgstr "जारी रखने के लिए पब्लिक की को कंटेनर में जोड़ना ज़रूरी है।"
 
 #: tools/libertine-shell.in:248
 msgid "Failed to add public key to container's authorized keys."
-msgstr ""
+msgstr "कंटेनर की ऑथराइज़्ड की में पब्लिक की जोड़ने में नाकाम रहा।"
 
 #: tools/libertined.in:36
 msgid "Libertine Store service"
-msgstr ""
+msgstr "लिबर्टिन स्टोर सर्विस"
 
 #: tools/libertined.in:60
 msgid "shutting service down"
-msgstr ""
+msgstr "सर्विस बंद हो रही है"
 
 #: tools/libertined.in:71
 msgid "Initializing libertined..."
-msgstr ""
+msgstr "लिबर्टिनेड शुरू हो रहा है..।"
 
 #: tools/libertined.in:79
 msgid "service is already running"
-msgstr ""
+msgstr "सर्विस पहले से चल रही है"
 
 #: tools/libertined.in:87
 msgid "libertined ready"
-msgstr ""
+msgstr "लिबर्टिनेड तैयार है"
 
 #: tools/libertined.in:92
 #, python-brace-format
 msgid "Unexpected exception occurred: '{error}'"
-msgstr ""
+msgstr "अनचाहा एक्सेप्शन हुआ: '{error}'"
