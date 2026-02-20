@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2025-12-27 15:19+0000\n"
+"PO-Revision-Date: 2026-02-20 16:27+0000\n"
 "Last-Translator: phmqXPD <phmq.xpd@gmail.com>\n"
 "Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/"
 "libertine/vi/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 5.16.1-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -369,9 +369,8 @@ msgstr ""
 "{error}"
 
 #: python/libertine/LxdContainer.py:262
-#, fuzzy
 msgid "Finding local files to remove failed."
-msgstr "Việc tìm kiếm các tệp cục bộ để xóa không thành công."
+msgstr "Tìm kiếm các tệp cục bộ để xóa thất bại."
 
 #: python/libertine/LxdContainer.py:275
 msgid "Checking for missing files failed."
@@ -448,9 +447,9 @@ msgid "Network unavailable in container '{container_id}'"
 msgstr "Mạng không khả dụng trong container '{container_id}'"
 
 #: python/libertine/LxdContainer.py:572
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Could not get container '{container_id}'"
-msgstr "Không thể nhận container '{container_id}'"
+msgstr "Không thể lấy được container '{container_id}'"
 
 #: python/libertine/service/container_control_client.py:43
 #, python-brace-format
@@ -458,24 +457,21 @@ msgid "Container app '{application_name}' is not valid."
 msgstr "Ứng dụng container '{application_name}' không hợp lệ."
 
 #: python/libertine/service/container.py:35
-#, fuzzy
 msgid "Using AptCache not currently supported in snap environment"
-msgstr "Sử dụng AptCache hiện tại chưa được hỗ trợ trong môi trường snap"
+msgstr "Không hỗ trợ sử dụng AptCache trong môi trường snap"
 
 #: python/libertine/utils.py.in:170
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Exception caught while setting session dbus address: {error}"
-msgstr "Ngoại lệ xảy ra khi thiết lập địa chỉ phiên dbus: {error}"
+msgstr "Đã gặp ngoại lệ khi thiết lập địa chỉ dbus phiên làm việc: {error}"
 
 #: qml/common/AddExtraArchiveView.qml:27
-#, fuzzy
 msgid "Add Archive"
-msgstr "Tạo thành tệp nén"
+msgstr "Thêm vào kho lưu trữ"
 
 #: qml/common/AddExtraArchiveView.qml:44
-#, fuzzy
 msgid "New archive identifier, e.g."
-msgstr "Định danh tệp nén mới, ví dụ:"
+msgstr "Định danh kho lưu trữ mới, ví dụ:"
 
 #: qml/common/AddExtraArchiveView.qml:52
 msgid ""
@@ -488,9 +484,8 @@ msgstr ""
 "deb http(s)://myserver/repo stable repo"
 
 #: qml/common/AddExtraArchiveView.qml:75
-#, fuzzy
 msgid "(Optional) Public signing-key for archive"
-msgstr "(Tùy chọn) Khóa ký công khai cho tệp nén"
+msgstr "(Tùy chọn) Khóa ký công khai (public signing-key) cho kho lưu trữ"
 
 #: qml/common/AddExtraArchiveView.qml:92
 msgid "Add"
@@ -529,9 +524,8 @@ msgid ""
 msgstr "Gói %1 đã được cài đặt trước đó. Vui lòng thử với tên gói khác."
 
 #: qml/common/ContainerEditView.qml:104
-#, fuzzy
 msgid "Container Actions"
-msgstr "Hành động của container"
+msgstr "Thao tác trên Container"
 
 #: qml/common/ContainerEditView.qml:107
 msgid "Manage Container"
@@ -543,95 +537,95 @@ msgstr "Thông tin container"
 
 #: qml/common/ContainerEditView.qml:134
 msgid "Choose a package installation method"
-msgstr ""
+msgstr "Chọn phương thức cài đặt gói"
 
 #: qml/common/ContainerEditView.qml:138
 msgid "Enter package name or Debian file"
-msgstr ""
+msgstr "Nhập tên gói hoặc tệp Debian"
 
 #: qml/common/ContainerEditView.qml:147
 msgid "Choose Debian package to install"
-msgstr ""
+msgstr "Chọn gói Debian để cài đặt"
 
 #: qml/common/ContainerEditView.qml:156
 msgid "Search archives for a package"
-msgstr ""
+msgstr "Tìm kiếm gói trong các kho lưu trữ"
 
 #: qml/common/ContainerEditView.qml:254 qml/common/ContainersList.qml:81
 msgid "delete"
-msgstr ""
+msgstr "xóa"
 
 #: qml/common/ContainerEditView.qml:255
 msgid "Remove Package"
-msgstr ""
+msgstr "Gỡ bỏ gói"
 
 #: qml/common/ContainerEditView.qml:266 qml/common/ContainersList.qml:96
 msgid "info"
-msgstr ""
+msgstr "thông tin"
 
 #: qml/common/ContainerEditView.qml:267
 msgid "Package Info"
-msgstr ""
+msgstr "Thông tin gói"
 
 #: qml/common/ContainerEditView.qml:284
 msgid "No packages are installed"
-msgstr ""
+msgstr "Chưa có gói nào được cài đặt"
 
 #: qml/common/ContainerInfoView.qml:30
 msgid "Container Info: %1"
-msgstr ""
+msgstr "Thông tin Container: %1"
 
 #: qml/common/ContainerInfoView.qml:58
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #: qml/common/ContainerInfoView.qml:66
 msgid "Name"
-msgstr ""
+msgstr "Tên"
 
 #: qml/common/ContainerInfoView.qml:74
 msgid "Distribution"
-msgstr ""
+msgstr "Bản phân phối"
 
 #: qml/common/ContainerInfoView.qml:82
 msgid "Status"
-msgstr ""
+msgstr "Trạng thái"
 
 #: qml/common/ContainerInfoView.qml:92
 msgid "Hide"
-msgstr ""
+msgstr "Ẩn"
 
 #: qml/common/ContainerInfoView.qml:92
 msgid "Show"
-msgstr ""
+msgstr "Hiện"
 
 #: qml/common/ContainerInfoView.qml:93 qml/common/PackageInfoView.qml:74
 msgid "None"
-msgstr ""
+msgstr "Trống"
 
 #: qml/common/ContainerInfoView.qml:99 qml/common/PackageInfoView.qml:80
 msgid "Operation details"
-msgstr ""
+msgstr "Chi tiết hoạt động"
 
 #: qml/common/ContainerOptionsDialog.qml:27
 msgid "Container Options"
-msgstr ""
+msgstr "Tùy chọn Container"
 
 #: qml/common/ContainerOptionsDialog.qml:28
 msgid "Configure options for container creation."
-msgstr ""
+msgstr "Cấu hình các tùy chọn để tạo container."
 
 #: qml/common/ContainerOptionsDialog.qml:41 qml/common/ManageContainer.qml:71
 msgid "i386 multiarch support"
-msgstr ""
+msgstr "Hỗ trợ đa kiến trúc i386 (i386 multiarch)"
 
 #: qml/common/ContainerOptionsDialog.qml:51
 msgid "Enter a name for the container or leave blank for default name:"
-msgstr ""
+msgstr "Nhập tên cho container hoặc để trống để sử dụng tên mặc định:"
 
 #: qml/common/ContainerOptionsDialog.qml:57
 msgid "container name"
-msgstr ""
+msgstr "tên container"
 
 #: qml/common/ContainerOptionsDialog.qml:64
 #: tools/libertine-container-manager.in:101
@@ -639,42 +633,44 @@ msgid ""
 "Enter password for your user in the Libertine container or leave blank for "
 "no password:"
 msgstr ""
+"Nhập mật khẩu cho người dùng trong container Libertine hoặc để trống nếu "
+"không dùng mật khẩu:"
 
 #: qml/common/ContainerOptionsDialog.qml:71
 msgid "password"
-msgstr ""
+msgstr "mật khẩu"
 
 #: qml/common/ContainerOptionsDialog.qml:87
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #: qml/common/ContainersList.qml:43 qml/common/ContainersList.qml:170
 msgid "Container Unavailable"
-msgstr ""
+msgstr "Container không khả dụng"
 
 #: qml/common/ContainersList.qml:43
 msgid "Container is being destroyed and is no longer editable."
-msgstr ""
+msgstr "Container đang bị hủy và không còn có thể chỉnh sửa."
 
 #: qml/common/ContainersList.qml:82
 msgid "Delete Container"
-msgstr ""
+msgstr "Xóa Container"
 
 #: qml/common/ContainersList.qml:97
 msgid "Container Info"
-msgstr ""
+msgstr "Thông tin Container"
 
 #: qml/common/ContainersList.qml:105
 msgid "edit"
-msgstr ""
+msgstr "chỉnh sửa"
 
 #: qml/common/ContainersList.qml:106
 msgid "Container Apps"
-msgstr ""
+msgstr "Ứng dụng Container"
 
 #: qml/common/ContainersList.qml:131
 msgid "Welcome to Libertine - the X11 Sandbox Application Manager."
-msgstr ""
+msgstr "Chào mừng bạn đến với Libertine - Trình quản lý ứng dụng Sandbox X11."
 
 #: qml/common/ContainersList.qml:139
 msgid ""
@@ -682,48 +678,53 @@ msgid ""
 "Downloading and setting up the required environment may take some time and "
 "network bandwidth."
 msgstr ""
+"Hiện tại bạn chưa cấu hình Hỗ trợ Ứng dụng Cổ điển (Classic Application "
+"Support). Việc tải xuống và thiết lập môi trường yêu cầu có thể mất một chút "
+"thời gian và băng thông mạng."
 
 #: qml/common/ContainersList.qml:146
 msgid "Get started"
-msgstr ""
+msgstr "Bắt đầu"
 
 #: qml/common/ContainersList.qml:171
 msgid ""
 "This container has been destroyed and is no longer valid. You have been "
 "returned to the containers overview."
 msgstr ""
+"Container này đã bị hủy và không còn giá trị. Bạn đã được đưa quay trở lại "
+"trang tổng quan container."
 
 #: qml/common/DebianPackagePicker.qml:28
 msgid "Available Debian Packages to Install"
-msgstr ""
+msgstr "Các gói Debian hiện có để cài đặt"
 
 #: qml/common/DebianPackagePicker.qml:71 qml/common/SearchResults.qml:63
 msgid "Install Package"
-msgstr ""
+msgstr "Cài đặt gói"
 
 #: qml/common/DebianPackagePicker.qml:88
 msgid "No Debian packages available"
-msgstr ""
+msgstr "Không có sẵn gói Debian nào"
 
 #: qml/common/ExtraArchivesView.qml:28
 msgid "Additional Archives"
-msgstr ""
+msgstr "Kho lưu trữ bổ sung"
 
 #: qml/common/ExtraArchivesView.qml:32 qml/common/ExtraBindMountsView.qml:28
 msgid "add"
-msgstr ""
+msgstr "thêm"
 
 #: qml/common/ExtraArchivesView.qml:33
 msgid "Add a new archive"
-msgstr ""
+msgstr "Thêm kho lưu trữ mới"
 
 #: qml/common/ExtraArchivesView.qml:76 qml/common/ExtraBindMountsView.qml:64
 msgid "remove"
-msgstr ""
+msgstr "xóa"
 
 #: qml/common/ExtraArchivesView.qml:77
 msgid "Remove extra archive"
-msgstr ""
+msgstr "Xóa kho lưu trữ bổ sung"
 
 #: qml/common/ExtraArchivesView.qml:94
 msgid "No additional archives or PPAs have been added"
@@ -971,13 +972,15 @@ msgstr ""
 #: tools/libertine-container-manager.in:332
 #, python-brace-format
 msgid "{archive_name} was not properly deleted."
-msgstr ""
+msgstr "{archive_name} không được xóa đúng cách."
 
 #: tools/libertine-container-manager.in:337
 msgid ""
 "Configure bind-mounts called without mount path. See configure --help for "
 "usage"
 msgstr ""
+"Cấu hình bind-mounts được gọi mà không có đường dẫn mount. Hãy xem "
+"'configure --help' để biết cách sử dụng"
 
 #: tools/libertine-container-manager.in:344
 #, python-brace-format
@@ -985,97 +988,114 @@ msgid ""
 "Cannot mount {mount_path}, mount path must be in {home_dir} or /media/"
 "{username}."
 msgstr ""
+"Không thể gắn (mount) {mount_path}, đường dẫn gắn phải nằm trong {home_dir} "
+"hoặc /media/{username}."
 
 #: tools/libertine-container-manager.in:350
 msgid "/media mounts not currently supported in lxc."
-msgstr ""
+msgstr "Gắn (mount) /media hiện không được hỗ trợ trong lxc."
 
 #: tools/libertine-container-manager.in:353
 #, python-brace-format
 msgid "Cannot mount '{mount_path}', mount path must be an existing directory."
 msgstr ""
+"Không thể gắn (mount) '{mount_path}', đường dẫn gắn phải là một thư mục hiện "
+"có."
 
 #: tools/libertine-container-manager.in:361
 #, python-brace-format
 msgid "Cannot add mount '{mount_path}', bind-mount already exists."
-msgstr ""
+msgstr "Không thể thêm gắn kết (mount) '{mount_path}', bind-mount đã tồn tại."
 
 #: tools/libertine-container-manager.in:367
 #, python-brace-format
 msgid "Cannot remove mount '{mount_path}', bind-mount does not exist."
-msgstr ""
+msgstr "Không thể xóa gắn kết (mount) '{mount_path}', bind-mount không tồn tại."
 
 #: tools/libertine-container-manager.in:377
 msgid ""
 "Container cannot be restarted at this time.  You will need to restart the "
 "container at a later time using the 'restart' subcommand."
 msgstr ""
+"Container không thể khởi động lại vào lúc này.  Bạn sẽ cần phải khởi động "
+"lại container sau bằng cách sử dụng lệnh con 'restart'."
 
 #: tools/libertine-container-manager.in:384
 msgid "Configuring freeze is only valid on LXC and LXD container types."
 msgstr ""
+"Việc cấu hình đóng băng (freeze) chỉ có hiệu lực trên các loại container LXC "
+"và LXD."
 
 #: tools/libertine-container-manager.in:390
 msgid "Configure called with no subcommand. See configure --help for usage."
 msgstr ""
+"Lệnh 'configure' được gọi mà không có lệnh con. Hãy xem 'configure --help' "
+"để biết cách sử dụng."
 
 #: tools/libertine-container-manager.in:431
 msgid "The restart subcommand is only valid for LXC and LXD type containers."
 msgstr ""
+"Lệnh con 'restart' chỉ có hiệu lực đối với các loại container LXC và LXD."
 
 #: tools/libertine-container-manager.in:440
 msgid "Classic X application support for Lomiri"
-msgstr ""
+msgstr "Hỗ trợ ứng dụng X cổ điển cho Lomiri"
 
 #: tools/libertine-container-manager.in:446 tools/libertined.in:39
 msgid "disables all non-vital output"
-msgstr ""
+msgstr "vô hiệu hóa tất cả các đầu ra không quan trọng"
 
 #: tools/libertine-container-manager.in:449 tools/libertined.in:42
 msgid "enables debug output"
-msgstr ""
+msgstr "kích hoạt đầu ra gỡ lỗi (debug)"
 
 #: tools/libertine-container-manager.in:457
 msgid "Create a new Libertine container."
-msgstr ""
+msgstr "Tạo một container Libertine mới."
 
 #: tools/libertine-container-manager.in:461
 msgid "Container identifier of form ([a-z0-9][a-z0-9+.-]+). Required."
-msgstr ""
+msgstr "Định danh container có dạng ([a-z0-9][a-z0-9+.-]+). Bắt buộc."
 
 #: tools/libertine-container-manager.in:464
 msgid "Type of Libertine container to create. Either 'lxd', 'lxc' or 'chroot'."
-msgstr ""
+msgstr "Loại container Libertine cần tạo. Có thể là 'lxd', 'lxc' hoặc 'chroot'."
 
 #: tools/libertine-container-manager.in:467
 msgid "Ubuntu distro series to create."
-msgstr ""
+msgstr "Phiên bản Ubuntu (distro series) cần tạo."
 
 #: tools/libertine-container-manager.in:470
 msgid "User friendly container name."
-msgstr ""
+msgstr "Tên container thân thiện với người dùng."
 
 #: tools/libertine-container-manager.in:473
 msgid ""
 "Force the installation of the given valid Ubuntu distro even if it is no "
 "longer supported."
 msgstr ""
+"Bắt buộc cài đặt bản phân phối Ubuntu đã cho ngay cả khi nó không còn được "
+"hỗ trợ."
 
 #: tools/libertine-container-manager.in:477
 msgid ""
 "Add i386 support to amd64 Libertine containers.  This option has no effect "
 "when the Libertine container is i386."
 msgstr ""
+"Thêm hỗ trợ i386 cho các container Libertine kiến trúc amd64.  Tùy chọn này "
+"không có tác dụng khi container Libertine đã là i386."
 
 #: tools/libertine-container-manager.in:481
 msgid ""
 "Pass in the user's password when creating an LXC container.  This is "
 "intended for testing only and is very insecure."
 msgstr ""
+"Cung cấp mật khẩu của người dùng khi tạo container LXC.  Điều này chỉ nhằm "
+"mục đích thử nghiệm và rất không an toàn."
 
 #: tools/libertine-container-manager.in:488
 msgid "Destroy any existing environment entirely."
-msgstr ""
+msgstr "Hủy bỏ hoàn toàn bất kỳ môi trường hiện có nào."
 
 #: tools/libertine-container-manager.in:491
 #: tools/libertine-container-manager.in:509
@@ -1088,46 +1108,57 @@ msgstr ""
 #: tools/libertine-container-manager.in:663
 #: tools/libertine-container-manager.in:676
 msgid "Container identifier.  Default container is used if omitted."
-msgstr ""
+msgstr "Định danh container.  Container mặc định sẽ được sử dụng nếu bỏ trống."
 
 #: tools/libertine-container-manager.in:494
 msgid "Force destroy.  Forces running containers to stop before destruction."
 msgstr ""
+"Bắt buộc hủy bỏ.  Buộc các container đang chạy phải dừng lại trước khi hủy "
+"bỏ."
 
 #: tools/libertine-container-manager.in:500
 msgid "Install a package or packages in the specified Libertine container."
 msgstr ""
+"Cài đặt một hoặc nhiều gói phần mềm vào container Libertine được chỉ định."
 
 #: tools/libertine-container-manager.in:505
 msgid ""
 "Name of package or full path to a Debian package. Multiple packages can be "
 "entered, separated by a space. Required."
 msgstr ""
+"Tên của gói hoặc đường dẫn đầy đủ đến một gói Debian. Có thể nhập nhiều gói, "
+"cách nhau bởi dấu cách. Bắt buộc."
 
 #: tools/libertine-container-manager.in:512
 #: tools/libertine-container-manager.in:530
 msgid "No dialog mode. Use text-based frontend during debconf interactions."
 msgstr ""
+"Chế độ không hội thoại (No dialog mode). Sử dụng giao diện văn bản (text-"
+"based frontend) trong quá trình tương tác với debconf."
 
 #: tools/libertine-container-manager.in:518
 msgid "Remove a package in the specified Libertine container."
-msgstr ""
+msgstr "Gỡ bỏ một gói phần mềm trong container Libertine được chỉ định."
 
 #: tools/libertine-container-manager.in:523
 msgid ""
 "Name of package to remove. Multiple packages can be entered, separated by a "
 "space. Required."
 msgstr ""
+"Tên của gói phần mềm cần gỡ bỏ. Có thể nhập nhiều gói, cách nhau bởi dấu "
+"cách. Bắt buộc."
 
 #: tools/libertine-container-manager.in:536
 msgid ""
 "Search for packages based on the search string in the specified Libertine "
 "container."
 msgstr ""
+"Tìm kiếm các gói phần mềm dựa trên chuỗi tìm kiếm trong container Libertine "
+"được chỉ định."
 
 #: tools/libertine-container-manager.in:540
 msgid "String to search for in the package cache. Required."
-msgstr ""
+msgstr "Chuỗi cần tìm kiếm trong bộ nhớ đệm (cache) của gói phần mềm. Bắt buộc."
 
 #: tools/libertine-container-manager.in:549
 msgid ""
@@ -1135,108 +1166,127 @@ msgid ""
 "container's locale and installs necessary language packs if the host's "
 "locale has changed."
 msgstr ""
+"Cập nhật các gói phần mềm trong container Libertine.  Đồng thời cập nhật "
+"thiết lập ngôn ngữ (locale) của container và cài đặt các gói ngôn ngữ cần "
+"thiết nếu thiết lập ngôn ngữ của máy chủ đã thay đổi."
 
 #: tools/libertine-container-manager.in:559
 msgid "List all Libertine containers."
-msgstr ""
+msgstr "Liệt kê tất cả các container Libertine."
 
 #: tools/libertine-container-manager.in:565
 msgid "List available app launchers in a container."
 msgstr ""
+"Liệt kê các trình khởi chạy ứng dụng (app launchers) có sẵn trong một "
+"container."
 
 #: tools/libertine-container-manager.in:572
 msgid "use JSON output format."
-msgstr ""
+msgstr "sử dụng định dạng đầu ra JSON."
 
 #: tools/libertine-container-manager.in:585
 msgid "The command to run in the specified container."
-msgstr ""
+msgstr "Lệnh cần chạy trong container được chỉ định."
 
 #: tools/libertine-container-manager.in:591
 msgid "Configure various options in the specified Libertine container."
 msgstr ""
+"Cấu hình các tùy chọn khác nhau trong container Libertine được chỉ định."
 
 #: tools/libertine-container-manager.in:595
 msgid "Multiarch support"
-msgstr ""
+msgstr "Hỗ trợ đa kiến trúc (Multiarch support)"
 
 #: tools/libertine-container-manager.in:596
 msgid "Enable or disable multiarch support for a container."
-msgstr ""
+msgstr "Bật hoặc tắt hỗ trợ đa kiến trúc (multiarch) cho một container."
 
 #: tools/libertine-container-manager.in:600
 msgid ""
 "Enables or disables i386 multiarch support for amd64 Libertine containers. "
 "This option has no effect when the Libertine container is i386."
 msgstr ""
+"Bật hoặc tắt hỗ trợ đa kiến trúc i386 cho các container Libertine kiến trúc "
+"amd64. Tùy chọn này không có tác dụng khi container Libertine là kiến trúc "
+"i386."
 
 #: tools/libertine-container-manager.in:604
 msgid "Additional archive support"
-msgstr ""
+msgstr "Hỗ trợ kho lưu trữ bổ sung (Additional archive support)"
 
 #: tools/libertine-container-manager.in:605
 msgid "Add or delete an additional archive (PPA)."
-msgstr ""
+msgstr "Thêm hoặc xóa một kho lưu trữ bổ sung (PPA)."
 
 #: tools/libertine-container-manager.in:609
 msgid "Adds or removes an archive (PPA) in the specified Libertine container."
 msgstr ""
+"Thêm hoặc xóa một kho lưu trữ (PPA) trong container Libertine được chỉ định."
 
 #: tools/libertine-container-manager.in:612
 msgid "Archive name"
-msgstr ""
+msgstr "Tên kho lưu trữ"
 
 #: tools/libertine-container-manager.in:613
 msgid "Archive name to be added or removed."
-msgstr ""
+msgstr "Tên kho lưu trữ cần được thêm vào hoặc gỡ bỏ."
 
 #: tools/libertine-container-manager.in:616
 msgid "Public key file"
-msgstr ""
+msgstr "Tệp khóa công khai"
 
 #: tools/libertine-container-manager.in:617
 msgid ""
 "File containing the key used to sign the given archive. Useful for third-"
 "party or private archives."
 msgstr ""
+"Tệp chứa khóa được sử dụng để ký kho lưu trữ đã cho. Hữu ích cho các kho lưu "
+"trữ của bên thứ ba hoặc kho lưu trữ riêng tư."
 
 #: tools/libertine-container-manager.in:621
 msgid "Add or delete an additional bind-mount."
-msgstr ""
+msgstr "Thêm hoặc xóa một điểm gắn kết thư mục (bind-mount) bổ sung."
 
 #: tools/libertine-container-manager.in:625
 msgid "Adds or removes a bind-mount in the specified Libertine container."
 msgstr ""
+"Thêm hoặc xóa một điểm gắn kết thư mục (bind-mount) trong container "
+"Libertine được chỉ định."
 
 #: tools/libertine-container-manager.in:628
 msgid "Mount path"
-msgstr ""
+msgstr "Đường dẫn gắn kết (Mount path)"
 
 #: tools/libertine-container-manager.in:629
 msgid "The absolute host path to bind-mount."
 msgstr ""
+"Đường dẫn tuyệt đối trên máy chủ (host) để thực hiện gắn kết (bind-mount)."
 
 #: tools/libertine-container-manager.in:631
 msgid "Freeze container support"
-msgstr ""
+msgstr "Hỗ trợ đóng băng container (Freeze container support)"
 
 #: tools/libertine-container-manager.in:632
 msgid "Enable or disable freezing LXC/LXD containers when not in use."
 msgstr ""
+"Bật hoặc tắt tính năng đóng băng (freezing) các container LXC/LXD khi không "
+"sử dụng."
 
 #: tools/libertine-container-manager.in:636
 msgid ""
 "Enables or disables freezing of LXC/LXD containers when not in use. When "
 "disabled, the container will stop."
 msgstr ""
+"Bật hoặc tắt tính năng đóng băng các container LXC/LXD khi không sử dụng. "
+"Khi bị tắt, container sẽ dừng hoạt động (stop) hoàn toàn."
 
 #: tools/libertine-container-manager.in:659
 msgid "Set the default container."
-msgstr ""
+msgstr "Đặt container mặc định."
 
 #: tools/libertine-container-manager.in:662
 msgid "Container id"
-msgstr ""
+msgstr "ID Container"
 
 #: tools/libertine-container-manager.in:666
 msgid "Clear the default container."
