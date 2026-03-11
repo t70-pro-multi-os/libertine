@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2026-02-20 05:09+0000\n"
+"PO-Revision-Date: 2026-03-11 04:17+0000\n"
 "Last-Translator: Satyaakam Goswami <satyaakam@gmail.com>\n"
 "Language-Team: Hindi <https://hosted.weblate.org/projects/lomiri/libertine/"
 "hi/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.16.1-dev\n"
+"X-Generator: Weblate 5.17-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -322,8 +322,8 @@ msgstr "कंटेनर रोक रहा है ..।"
 msgid ""
 "Snapped libertine detected, you may need to run `sudo lxd init` manually."
 msgstr ""
-"स्नैप्ड लिबर्टीन का पता चला है  आपको `sudo lxd init` को मैन्युअल रूप से चलाने की ज़रूरत "
-"हो सकती है।"
+"स्नैप्ड लिबर्टीन का पता चला है आपको `sudo lxd init` को मैन्युअल रूप से चलाने की ज़रूरत हो "
+"सकती है।"
 
 #: python/libertine/LxdContainer.py:95
 msgid "Creating mount update shell script"
@@ -409,7 +409,7 @@ msgstr "कंटेनर पहले से मौजूद है"
 #: python/libertine/LxdContainer.py:407
 #, python-brace-format
 msgid "Creating container '{container_id}' with distro '{container_distro}'"
-msgstr "डिस्ट्रो '{container_id}' के साथ कंटेनर '{container_id}' बनाना"
+msgstr "डिस्ट्रो '{container_id}' के साथ कंटेनर '{container_distro}' बनाना"
 
 #: python/libertine/LxdContainer.py:413
 #, python-brace-format
@@ -990,7 +990,9 @@ msgstr ""
 msgid ""
 "Cannot mount {mount_path}, mount path must be in {home_dir} or /media/"
 "{username}."
-msgstr "{mount_path} को माउंट नहीं किया जा सकता"
+msgstr ""
+"Cannot माउंट {mount_path}, माउंट पथ {home_dir} या /मीडिया / {username} में होना "
+"चाहिए।।"
 
 #: tools/libertine-container-manager.in:350
 msgid "/media mounts not currently supported in lxc."
@@ -1055,7 +1057,7 @@ msgstr "कंटेनर आइडेंटिफ़ायर ([a-z0-9][a-z0-9
 
 #: tools/libertine-container-manager.in:464
 msgid "Type of Libertine container to create. Either 'lxd', 'lxc' or 'chroot'."
-msgstr "लिबर्टीन कंटेनर का टाइप जो बनाना है। या तो 'lxd'  'lxc' या 'chroot'।"
+msgstr "लिबर्टीन कंटेनर का टाइप जो बनाना है। या तो 'lxd' 'lxc' या 'chroot'।"
 
 #: tools/libertine-container-manager.in:467
 msgid "Ubuntu distro series to create."
@@ -1070,7 +1072,7 @@ msgid ""
 "Force the installation of the given valid Ubuntu distro even if it is no "
 "longer supported."
 msgstr ""
-"दिया गया वैलिड Ubuntu डिस्ट्रो ज़बरदस्ती इंस्टॉल करें  भले ही वह अब सपोर्टेड न हो।"
+"दिया गया वैलिड Ubuntu डिस्ट्रो ज़बरदस्ती इंस्टॉल करें भले ही वह अब सपोर्टेड न हो।"
 
 #: tools/libertine-container-manager.in:477
 msgid ""
@@ -1119,7 +1121,7 @@ msgid ""
 "Name of package or full path to a Debian package. Multiple packages can be "
 "entered, separated by a space. Required."
 msgstr ""
-"पैकेज का नाम या डेबियन पैकेज का पूरा पाथ। कई पैकेज डाले जा सकते हैं  जिन्हें स्पेस से अलग किया "
+"पैकेज का नाम या डेबियन पैकेज का पूरा पाथ। कई पैकेज डाले जा सकते हैं जिन्हें स्पेस से अलग किया "
 "जाता है। ज़रूरी।"
 
 #: tools/libertine-container-manager.in:512
@@ -1137,7 +1139,7 @@ msgid ""
 "Name of package to remove. Multiple packages can be entered, separated by a "
 "space. Required."
 msgstr ""
-"हटाने के लिए पैकेज का नाम। कई पैकेज डाले जा सकते हैं  जिन्हें स्पेस से अलग किया जाता है। ज़रूरी।"
+"हटाने के लिए पैकेज का नाम। कई पैकेज डाले जा सकते हैं जिन्हें स्पेस से अलग किया जाता है। ज़रूरी।"
 
 #: tools/libertine-container-manager.in:536
 msgid ""
@@ -1192,7 +1194,7 @@ msgid ""
 "This option has no effect when the Libertine container is i386."
 msgstr ""
 "amd64 लिबर्टीन कंटेनर के लिए i386 मल्टीआर्क सपोर्ट चालू या बंद करता है। जब लिबर्टीन "
-"कंटेनर i386 हो  तो इस ऑप्शन का कोई असर नहीं होता।"
+"कंटेनर i386 हो तो इस ऑप्शन का कोई असर नहीं होता।"
 
 #: tools/libertine-container-manager.in:604
 msgid "Additional archive support"
@@ -1256,7 +1258,7 @@ msgid ""
 "disabled, the container will stop."
 msgstr ""
 "जब इस्तेमाल में न हों तो LXC/LXD कंटेनर को फ्रीज करना चालू या बंद करता है। जब बंद किया "
-"जाता है  तो कंटेनर रुक जाएगा।"
+"जाता है तो कंटेनर रुक जाएगा।"
 
 #: tools/libertine-container-manager.in:659
 msgid "Set the default container."
