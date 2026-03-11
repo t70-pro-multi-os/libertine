@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2026-03-11 04:17+0000\n"
+"PO-Revision-Date: 2026-03-11 21:28+0000\n"
 "Last-Translator: Satyaakam Goswami <satyaakam@gmail.com>\n"
 "Language-Team: Hindi <https://hosted.weblate.org/projects/lomiri/libertine/"
 "hi/>\n"
@@ -465,7 +465,7 @@ msgstr "आर्काइव जोड़ें"
 
 #: qml/common/AddExtraArchiveView.qml:44
 msgid "New archive identifier, e.g."
-msgstr "नया आर्काइव आइडेंटिफायर"
+msgstr "नया संग्रह पहचानकर्ता, उदाहरण के लिए।।"
 
 #: qml/common/AddExtraArchiveView.qml:52
 msgid ""
@@ -737,8 +737,9 @@ msgid ""
 "Adding a directory here will allow you to modify its contents within this "
 "container."
 msgstr ""
-"इस कंटेनर में कोई कस्टम बाइंड-माउंट नहीं जोड़ा गया है। यहाँ एक डायरेक्टरी जोड़ने से आप इस "
-"कंटेनर के अंदर इसके कंटेंट को बदल पाएँगे।"
+"इस कंटेनर में कोई कस्टम बाइंडिंग-माउंट नहीं जोड़ा गया है।\n"
+"यहाँ एक निर्देशिका जोड़ना आपको इस कंटेनर के भीतर अपनी सामग्री को संशोधित करने की अनुमति "
+"देगा।।"
 
 #: qml/common/GenericErrorDialog.qml:39
 msgid "Dismiss"
@@ -1329,9 +1330,9 @@ msgid ""
 "You can use the following command to generate an appropriate key:\n"
 "\tssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
 msgstr ""
-"ऐसा लगता है कि कोई SSH की सेट अप नहीं है। कृपया एक की जेनरेट करें और फिर से कोशिश करें। "
-"सही की जेनरेट करने के लिए आप यह कमांड इस्तेमाल कर सकते हैं: ssh-keygen -t rsa -b 4096 -"
-"C 'your_email@example.com'"
+"ऐसा लगता है कि कोई एसएसएच कुंजी स्थापित नहीं है। कृपया एक कुंजी उत्पन्न करें और फिर से "
+"प्रयास करें। आप एक उचित कुंजी उत्पन्न करने के लिए निम्नलिखित कमांड का उपयोग कर सकते हैं:\n"
+"ssh-keygen -t rsa -b 4096 Email@example.com '"
 
 #: tools/libertine-shell.in:160
 msgid ""
@@ -1361,8 +1362,8 @@ msgid ""
 "No sshd found. You can install openssh with the following command:\n"
 "\tapt install openssh-client"
 msgstr ""
-"कोई sshd नहीं मिला। आप इस कमांड से ओपनएसएच इंस्टॉल कर सकते हैं: apt install openssh-"
-"client"
+"कोई sshd पाया। आप निम्नलिखित कमांड के साथ Openssh स्थापित कर सकते हैं:\n"
+"Apt install openssh-client"
 
 #: tools/libertine-shell.in:197
 msgid ""
