@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2026-03-11 21:28+0000\n"
+"PO-Revision-Date: 2026-03-22 12:09+0000\n"
 "Last-Translator: Satyaakam Goswami <satyaakam@gmail.com>\n"
 "Language-Team: Hindi <https://hosted.weblate.org/projects/lomiri/libertine/"
 "hi/>\n"
@@ -472,7 +472,10 @@ msgid ""
 "multiverse\n"
 "ppa:user/repository\n"
 "deb http(s)://myserver/repo stable repo"
-msgstr "मल्टीवर्स ppa:user/repository deb http(s)://myserver/repo स्टेबल रेपो"
+msgstr ""
+"मल्टीवर्स \n"
+"ppa:user/repository \n"
+"deb http(s)://myserver/repo stable repo"
 
 #: qml/common/AddExtraArchiveView.qml:75
 msgid "(Optional) Public signing-key for archive"
@@ -983,8 +986,7 @@ msgid ""
 "Configure bind-mounts called without mount path. See configure --help for "
 "usage"
 msgstr ""
-"बिना माउंट पाथ के कॉल किए गए बाइंड-माउंट को कॉन्फ़िगर करें। इस्तेमाल के लिए configure --"
-"help देखें।"
+"बिना माउंट पथ के बाध्य-माउंटों को कॉन्फ़िगर करें। विन्यास देखें - उपयोग के लिए मदद"
 
 #: tools/libertine-container-manager.in:344
 #, python-brace-format
@@ -1002,17 +1004,18 @@ msgstr "/media माउंट अभी lxc में सपोर्टेड 
 #: tools/libertine-container-manager.in:353
 #, python-brace-format
 msgid "Cannot mount '{mount_path}', mount path must be an existing directory."
-msgstr "'{mount_path}' को माउंट नहीं किया जा सकता"
+msgstr "Cannot माउंट '{mount_path}', माउंट पथ एक मौजूदा निर्देशिका होना चाहिए।।"
 
 #: tools/libertine-container-manager.in:361
 #, python-brace-format
 msgid "Cannot add mount '{mount_path}', bind-mount already exists."
-msgstr "'{mount_path}' माउंट नहीं जोड़ा जा सकता"
+msgstr ""
+"माउंट '{mount_path}' नहीं जोड़ सकते, पहले से ही बाध्यकारी राशि मौजूद है।।"
 
 #: tools/libertine-container-manager.in:367
 #, python-brace-format
 msgid "Cannot remove mount '{mount_path}', bind-mount does not exist."
-msgstr "'{mount_path}' माउंट को हटाया नहीं जा सकता"
+msgstr "माउंट '{mount_path}' को नहीं हटा सकते, बाइंडिंग-माउंट मौजूद नहीं है।।"
 
 #: tools/libertine-container-manager.in:377
 msgid ""
