@@ -8,21 +8,21 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2016-08-05 10:40+0000\n"
-"Last-Translator: Andi Chandler <Unknown>\n"
-"Language-Team: English (United Kingdom) <en_GB@li.org>\n"
-"Language: \n"
+"PO-Revision-Date: 2026-04-17 21:00+0000\n"
+"Last-Translator: Andi Chandler <andi@gowling.com>\n"
+"Language-Team: English (United Kingdom) <https://hosted.weblate.org/projects/"
+"lomiri/libertine/en_GB/>\n"
+"Language: en_GB\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.17.1-dev\n"
 "X-Launchpad-Export-Date: 2017-03-19 06:49+0000\n"
-"X-Generator: Launchpad (build 18332)\n"
 
 #: data/libertine-manager-app.desktop.in:4
-#, fuzzy
-#| msgid "Manage Container"
 msgid "Libertine Manager"
-msgstr "Manage Container"
+msgstr "Libertine Manager"
 
 #: data/libertine-manager-app.desktop.in:5
 #: data/libertine-manager-app.desktop.in:11
@@ -34,16 +34,12 @@ msgid "%1 failed to start"
 msgstr "%1 failed to start"
 
 #: common/ContainerManager.cpp:27
-#, fuzzy
-#| msgid "Installation of package %1 failed"
 msgid "Installation of packages failed"
-msgstr "Installation of package %1 failed"
+msgstr "Installation of packages failed"
 
 #: common/ContainerManager.cpp:28
-#, fuzzy
-#| msgid "Removal of package %1 failed"
 msgid "Removal of packages failed"
-msgstr "Removal of package %1 failed"
+msgstr "Removal of packages failed"
 
 #: common/ContainerManager.cpp:29
 msgid "Searching for query %1 failed"
@@ -91,22 +87,16 @@ msgid "installed"
 msgstr "installed"
 
 #: common/ContainersConfig.cpp:28 qml/common/ContainersList.qml:69
-#, fuzzy
-#| msgid "Install new package"
 msgid "installing packages"
-msgstr "Install new package"
+msgstr "installing packages"
 
 #: common/ContainersConfig.cpp:29 qml/common/ContainersList.qml:70
-#, fuzzy
-#| msgid "Remove Package"
 msgid "removing packages"
-msgstr "Remove Package"
+msgstr "removing packages"
 
 #: common/ContainersConfig.cpp:30
-#, fuzzy
-#| msgid "updating"
 msgid "starting"
-msgstr "updating"
+msgstr "starting"
 
 #: common/ContainersConfig.cpp:31
 msgid "running"
@@ -150,10 +140,8 @@ msgid "removed"
 msgstr "removed"
 
 #: common/ContainersConfig.cpp:40
-#, fuzzy
-#| msgid "Unknown"
 msgid "unknown"
-msgstr "Unknown"
+msgstr "unknown"
 
 #: python/libertine/ChrootContainer.py:93
 msgid "Unable to find correct Ubuntu Base tarball"
@@ -170,22 +158,16 @@ msgstr ""
 
 #: python/libertine/ChrootContainer.py:146 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
-#, fuzzy
-#| msgid "Update container"
 msgid "Failed to create container"
-msgstr "Update container"
+msgstr "Failed to create container"
 
 #: python/libertine/ChrootContainer.py:157 python/libertine/LxcContainer.py:349
-#, fuzzy
-#| msgid "i386 multiarch support"
 msgid "Adding i386 multiarch support..."
-msgstr "i386 multiarch support"
+msgstr "Adding i386 multiarch support..."
 
 #: python/libertine/ChrootContainer.py:184 python/libertine/LxcContainer.py:352
-#, fuzzy
-#| msgid "Configure options for container creation."
 msgid "Updating the contents of the container after creation..."
-msgstr "Configure options for container creation."
+msgstr "Updating the contents of the container after creation..."
 
 #: python/libertine/ChrootContainer.py:189 python/libertine/LxcContainer.py:357
 #: python/libertine/LxdContainer.py:446
@@ -208,10 +190,8 @@ msgid "Container id '{container_id}' does not exist."
 msgstr ""
 
 #: python/libertine/ContainersConfig.py:257
-#, fuzzy
-#| msgid "container name"
 msgid "No default container available."
-msgstr "container name"
+msgstr "No default container available."
 
 #: python/libertine/ContainersConfig.py:301
 msgid "Unable to delete container. No containers defined."
@@ -281,16 +261,13 @@ msgid "unknown signal {signal} received"
 msgstr ""
 
 #: python/libertine/Libertine.py:243
-#, fuzzy, python-brace-format
-#| msgid "The %1 package is already installed."
+#, python-brace-format
 msgid "File '{package_name}' does not exist."
-msgstr "The %1 package is already installed."
+msgstr "File '{package_name}' does not exist."
 
 #: python/libertine/Libertine.py:384 python/libertine/LxcContainer.py:95
-#, fuzzy
-#| msgid "%1 failed to start"
 msgid "Container failed to start."
-msgstr "%1 failed to start"
+msgstr "Container failed to start."
 
 #: python/libertine/Libertine.py:419
 #, python-brace-format
@@ -303,10 +280,8 @@ msgid "Could not open LXC log file: {logfile}"
 msgstr ""
 
 #: python/libertine/LxcContainer.py:99
-#, fuzzy
-#| msgid "Container Info"
 msgid "Container failed to unfreeze."
-msgstr "Container Info"
+msgstr "Container failed to unfreeze."
 
 #: python/libertine/LxcContainer.py:103
 msgid "Container failed to enter the RUNNING state."
@@ -335,16 +310,12 @@ msgid "Failed to force container to stop. Canceling destruction."
 msgstr ""
 
 #: python/libertine/LxcContainer.py:325
-#, fuzzy
-#| msgid "Destroying container %1 failed"
 msgid "starting container ..."
-msgstr "Destroying container %1 failed"
+msgstr "starting container ..."
 
 #: python/libertine/LxcContainer.py:363
-#, fuzzy
-#| msgid "Destroying container %1 failed"
 msgid "stopping container ..."
-msgstr "Destroying container %1 failed"
+msgstr "stopping container ..."
 
 #: python/libertine/LxdContainer.py:65
 msgid ""
@@ -356,10 +327,9 @@ msgid "Creating mount update shell script"
 msgstr ""
 
 #: python/libertine/LxdContainer.py:140
-#, fuzzy, python-brace-format
-#| msgid "Creating container %1 failed"
+#, python-brace-format
 msgid "Container '{container_id}' failed to start"
-msgstr "Creating container %1 failed"
+msgstr "Container '{container_id}' failed to start"
 
 #: python/libertine/LxdContainer.py:159
 #, python-brace-format
@@ -367,10 +337,9 @@ msgid "Container '{container_id}' failed to freeze"
 msgstr ""
 
 #: python/libertine/LxdContainer.py:162
-#, fuzzy, python-brace-format
-#| msgid "Creating container %1 failed"
+#, python-brace-format
 msgid "Container '{container_id}' failed to stop"
-msgstr "Creating container %1 failed"
+msgstr "Container '{container_id}' failed to stop"
 
 #: python/libertine/LxdContainer.py:181
 #, python-brace-format
@@ -419,26 +388,20 @@ msgid "Saving bind mounts for container '{container_id}' raised:"
 msgstr ""
 
 #: python/libertine/LxdContainer.py:372
-#, fuzzy
-#| msgid "Updating container %1 failed"
 msgid "Updating existing lxd profile."
-msgstr "Updating container %1 failed"
+msgstr "Updating existing lxd profile."
 
 #: python/libertine/LxdContainer.py:376
 msgid "Saving libertine lxd profile raised:"
 msgstr ""
 
 #: python/libertine/LxdContainer.py:378
-#, fuzzy
-#| msgid "Creating container %1 failed"
 msgid "Creating libertine lxd profile."
-msgstr "Creating container %1 failed"
+msgstr "Creating libertine lxd profile."
 
 #: python/libertine/LxdContainer.py:402
-#, fuzzy
-#| msgid "container name"
 msgid "Container already exists"
-msgstr "container name"
+msgstr "Container already exists"
 
 #: python/libertine/LxdContainer.py:407
 #, python-brace-format
@@ -456,10 +419,9 @@ msgid "Adding i386 multiarch support to container '{container_id}'"
 msgstr ""
 
 #: python/libertine/LxdContainer.py:443
-#, fuzzy, python-brace-format
-#| msgid "The %1 package is already installed."
+#, python-brace-format
 msgid "Installing package '{package_name}' in container '{container_id}'"
-msgstr "The %1 package is already installed."
+msgstr "Installing package '{package_name}' in container '{container_id}'"
 
 #: python/libertine/LxdContainer.py:468
 msgid "Re-syncing timezones"
@@ -503,11 +465,6 @@ msgid "New archive identifier, e.g."
 msgstr "New archive identifier, e.g."
 
 #: qml/common/AddExtraArchiveView.qml:52
-#, fuzzy
-#| msgid ""
-#| "multiverse\n"
-#| "ppa:user/repository\n"
-#| "deb http://myserver/repo stable repo"
 msgid ""
 "multiverse\n"
 "ppa:user/repository\n"
@@ -515,11 +472,9 @@ msgid ""
 msgstr ""
 "multiverse\n"
 "ppa:user/repository\n"
-"deb http://myserver/repo stable repo"
+"deb http(s)://myserver/repo stable repo"
 
 #: qml/common/AddExtraArchiveView.qml:75
-#, fuzzy
-#| msgid "(Optional) Public signing key for archive"
 msgid "(Optional) Public signing-key for archive"
 msgstr "(Optional) Public signing key for archive"
 
@@ -561,10 +516,8 @@ msgstr ""
 "The %1 package is already installed. Please try a different package name."
 
 #: qml/common/ContainerEditView.qml:104
-#, fuzzy
-#| msgid "Container Options"
 msgid "Container Actions"
-msgstr "Container Options"
+msgstr "Container Actions"
 
 #: qml/common/ContainerEditView.qml:107
 msgid "Manage Container"
@@ -575,10 +528,8 @@ msgid "Container Information"
 msgstr "Container Information"
 
 #: qml/common/ContainerEditView.qml:134
-#, fuzzy
-#| msgid "Choose Debian package to install"
 msgid "Choose a package installation method"
-msgstr "Choose Debian package to install"
+msgstr "Choose a package installation method"
 
 #: qml/common/ContainerEditView.qml:138
 msgid "Enter package name or Debian file"
@@ -613,10 +564,8 @@ msgid "No packages are installed"
 msgstr "No packages are installed"
 
 #: qml/common/ContainerInfoView.qml:30
-#, fuzzy
-#| msgid "Container Information"
 msgid "Container Info: %1"
-msgstr "Container Information"
+msgstr "Container Info: %1"
 
 #: qml/common/ContainerInfoView.qml:58
 msgid "ID"
@@ -659,8 +608,6 @@ msgid "Configure options for container creation."
 msgstr "Configure options for container creation."
 
 #: qml/common/ContainerOptionsDialog.qml:41 qml/common/ManageContainer.qml:71
-#, fuzzy
-#| msgid "i386 multiarch support"
 msgid "i386 multiarch support"
 msgstr "i386 multiarch support"
 
@@ -669,8 +616,6 @@ msgid "Enter a name for the container or leave blank for default name:"
 msgstr "Enter a name for the container or leave blank for default name:"
 
 #: qml/common/ContainerOptionsDialog.qml:57
-#, fuzzy
-#| msgid "container name"
 msgid "container name"
 msgstr "container name"
 
@@ -692,26 +637,20 @@ msgid "OK"
 msgstr "OK"
 
 #: qml/common/ContainersList.qml:43 qml/common/ContainersList.qml:170
-#, fuzzy
-#| msgid "container name"
 msgid "Container Unavailable"
-msgstr "container name"
+msgstr "Container Unavailable"
 
 #: qml/common/ContainersList.qml:43
 msgid "Container is being destroyed and is no longer editable."
 msgstr ""
 
 #: qml/common/ContainersList.qml:82
-#, fuzzy
-#| msgid "My Containers"
 msgid "Delete Container"
-msgstr "My Containers"
+msgstr "Delete Container"
 
 #: qml/common/ContainersList.qml:97
-#, fuzzy
-#| msgid "Container Information"
 msgid "Container Info"
-msgstr "Container Information"
+msgstr "Container Info"
 
 #: qml/common/ContainersList.qml:105
 msgid "edit"
@@ -722,24 +661,17 @@ msgid "Container Apps"
 msgstr "Container Apps"
 
 #: qml/common/ContainersList.qml:131
-#, fuzzy
-#| msgid "Welcome to the Ubuntu Legacy Application Support Manager."
 msgid "Welcome to Libertine - the X11 Sandbox Application Manager."
-msgstr "Welcome to the Ubuntu Legacy Application Support Manager."
+msgstr "Welcome to Libertine - the X11 Sandbox Application Manager."
 
 #: qml/common/ContainersList.qml:139
-#, fuzzy
-#| msgid ""
-#| "You do not have Legacy Application Support configured at this time.  "
-#| "Downloading and setting up the required environment takes some time and "
-#| "network bandwidth."
 msgid ""
 "You do not have Classic Application Support configured at this time. "
 "Downloading and setting up the required environment may take some time and "
 "network bandwidth."
 msgstr ""
-"You do not have Legacy Application Support configured at this time.  "
-"Downloading and setting up the required environment takes some time and "
+"You do not have Classic Application Support configured at this time. "
+"Downloading and setting up the required environment may take some time and "
 "network bandwidth."
 
 #: qml/common/ContainersList.qml:146
@@ -765,8 +697,6 @@ msgid "No Debian packages available"
 msgstr "No Debian packages available"
 
 #: qml/common/ExtraArchivesView.qml:28
-#, fuzzy
-#| msgid "Additional Archives"
 msgid "Additional Archives"
 msgstr "Additional Archives"
 
@@ -787,20 +717,16 @@ msgid "Remove extra archive"
 msgstr "Remove extra archive"
 
 #: qml/common/ExtraArchivesView.qml:94
-#, fuzzy
-#| msgid "No additional archives and PPA's have been added"
 msgid "No additional archives or PPAs have been added"
-msgstr "No additional archives and PPAs have been added"
+msgstr "No additional archives or PPAs have been added"
 
 #: qml/common/ExtraBindMountsView.qml:24
 msgid "Mapped Directories"
 msgstr ""
 
 #: qml/common/ExtraBindMountsView.qml:29
-#, fuzzy
-#| msgid "Additional Archives"
 msgid "Add a new bind-mount"
-msgstr "Additional Archives"
+msgstr "Add a new bind-mount"
 
 #: qml/common/ExtraBindMountsView.qml:65
 msgid "Remove mapped directory"
@@ -826,42 +752,30 @@ msgid "Manage %1"
 msgstr "Manage %1"
 
 #: qml/common/ManageContainer.qml:95
-#, fuzzy
-#| msgid "Delete Container"
 msgid "Freeze on stop"
-msgstr "Delete Container"
+msgstr "Freeze on stop"
 
 #: qml/common/ManageContainer.qml:99
-#, fuzzy
-#| msgid "Additional Archives"
 msgid "Additional archives and PPAs"
-msgstr "Additional Archives"
+msgstr "Additional archives and PPAs"
 
 #: qml/common/ManageContainer.qml:108 tools/libertine-container-manager.in:620
-#, fuzzy
-#| msgid "Additional Archives"
 msgid "Additional bind-mounts"
-msgstr "Additional Archives"
+msgstr "Additional bind-mounts"
 
 #: qml/common/ManageContainer.qml:119
 msgid "Update…"
 msgstr "Update…"
 
 #: qml/common/ManageContainer.qml:134
-#, fuzzy
-#| msgid "Manage Container"
 msgid "Update container"
-msgstr "Manage Container"
+msgstr "Update container"
 
 #: qml/common/ManageContainer.qml:152
-#, fuzzy
-#| msgid "Default container"
 msgid "Default container"
 msgstr "Default container"
 
 #: qml/common/PackageExistsDialog.qml:28
-#, fuzzy
-#| msgid "The %1 package is already installed."
 msgid "The %1 package is already installed."
 msgstr "The %1 package is already installed."
 
@@ -902,16 +816,12 @@ msgid "Unknown"
 msgstr "Unknown"
 
 #: qml/common/SearchPackagesDialog.qml:26
-#, fuzzy
-#| msgid "Search for packages"
 msgid "Search for a package"
-msgstr "Search for packages"
+msgstr "Search for a package"
 
 #: qml/common/SearchPackagesDialog.qml:27
-#, fuzzy
-#| msgid "Search for packages"
 msgid "Search for a package in the archives by name"
-msgstr "Search for packages"
+msgstr "Search for a package in the archives by name"
 
 #: qml/common/SearchPackagesDialog.qml:35
 #: qml/common/SearchPackagesDialog.qml:54 qml/common/SearchResultsView.qml:34
@@ -947,10 +857,8 @@ msgid "My Containers"
 msgstr "My Containers"
 
 #: qml/plugin/MainSettingsPage.qml:30
-#, fuzzy
-#| msgid "Manage Container"
 msgid "Manage Libertine Containers"
-msgstr "Manage Container"
+msgstr "Manage Libertine Containers"
 
 #: tools/libertine-container-manager.in:46 tools/libertine-launch.in:42
 #, python-brace-format
@@ -1002,10 +910,9 @@ msgid "{package_name} does not exist."
 msgstr ""
 
 #: tools/libertine-container-manager.in:176
-#, fuzzy, python-brace-format
-#| msgid "The %1 package is already installed."
+#, python-brace-format
 msgid "Package '{package_name}' is already installed."
-msgstr "The %1 package is already installed."
+msgstr "Package '{package_name}' is already installed."
 
 #: tools/libertine-container-manager.in:184
 #, python-brace-format
@@ -1014,10 +921,9 @@ msgid ""
 msgstr ""
 
 #: tools/libertine-container-manager.in:219
-#, fuzzy, python-brace-format
-#| msgid "The %1 package is already installed."
+#, python-brace-format
 msgid "Package '{package_name}' is not installed."
-msgstr "The %1 package is already installed."
+msgstr "Package '{package_name}' is not installed."
 
 #: tools/libertine-container-manager.in:224
 #, python-brace-format
@@ -1137,10 +1043,8 @@ msgid "Ubuntu distro series to create."
 msgstr ""
 
 #: tools/libertine-container-manager.in:470
-#, fuzzy
-#| msgid "container name"
 msgid "User friendly container name."
-msgstr "container name"
+msgstr "User-friendly container name."
 
 #: tools/libertine-container-manager.in:473
 msgid ""
@@ -1244,10 +1148,8 @@ msgid "Configure various options in the specified Libertine container."
 msgstr ""
 
 #: tools/libertine-container-manager.in:595
-#, fuzzy
-#| msgid "i386 multiarch support"
 msgid "Multiarch support"
-msgstr "i386 multiarch support"
+msgstr "Multiarch support"
 
 #: tools/libertine-container-manager.in:596
 msgid "Enable or disable multiarch support for a container."
@@ -1260,26 +1162,20 @@ msgid ""
 msgstr ""
 
 #: tools/libertine-container-manager.in:604
-#, fuzzy
-#| msgid "Additional Archives"
 msgid "Additional archive support"
-msgstr "Additional Archives"
+msgstr "Additional archive support"
 
 #: tools/libertine-container-manager.in:605
-#, fuzzy
-#| msgid "Additional archives and PPAs"
 msgid "Add or delete an additional archive (PPA)."
-msgstr "Additional archives and PPAs"
+msgstr "Add or delete an additional archive (PPA)."
 
 #: tools/libertine-container-manager.in:609
 msgid "Adds or removes an archive (PPA) in the specified Libertine container."
 msgstr ""
 
 #: tools/libertine-container-manager.in:612
-#, fuzzy
-#| msgid "container name"
 msgid "Archive name"
-msgstr "container name"
+msgstr "Archive name"
 
 #: tools/libertine-container-manager.in:613
 msgid "Archive name to be added or removed."
@@ -1312,10 +1208,8 @@ msgid "The absolute host path to bind-mount."
 msgstr ""
 
 #: tools/libertine-container-manager.in:631
-#, fuzzy
-#| msgid "Delete Container"
 msgid "Freeze container support"
-msgstr "Delete Container"
+msgstr "Freeze container support"
 
 #: tools/libertine-container-manager.in:632
 msgid "Enable or disable freezing LXC/LXD containers when not in use."
@@ -1328,22 +1222,16 @@ msgid ""
 msgstr ""
 
 #: tools/libertine-container-manager.in:659
-#, fuzzy
-#| msgid "Default container"
 msgid "Set the default container."
-msgstr "Default container"
+msgstr "Set the default container."
 
 #: tools/libertine-container-manager.in:662
-#, fuzzy
-#| msgid "Container Info"
 msgid "Container id"
-msgstr "Container Info"
+msgstr "Container id"
 
 #: tools/libertine-container-manager.in:666
-#, fuzzy
-#| msgid "Default container"
 msgid "Clear the default container."
-msgstr "Default container"
+msgstr "Clear the default container."
 
 #: tools/libertine-container-manager.in:672
 msgid ""
@@ -1366,16 +1254,12 @@ msgid "Launch an SSH session within a lxc/lxd Libertine container"
 msgstr ""
 
 #: tools/libertine-shell.in:43
-#, fuzzy
-#| msgid "Container Info"
 msgid "Container identifier"
-msgstr "Container Info"
+msgstr "Container identifier"
 
 #: tools/libertine-shell.in:45
-#, fuzzy
-#| msgid "container name"
 msgid "Container username"
-msgstr "container name"
+msgstr "Container username"
 
 #: tools/libertine-shell.in:47
 msgid "SSH key to be used"
