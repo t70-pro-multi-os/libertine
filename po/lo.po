@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2026-01-10 11:04+0000\n"
+"PO-Revision-Date: 2026-04-25 04:09+0000\n"
 "Last-Translator: BoneNI <bounkirdni@gmail.com>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/lomiri/libertine/lo/>"
 "\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 5.17.1-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -186,7 +186,7 @@ msgstr "ເກີດຂໍ້ຍົກເວັ້ນຂຶ້ນໃນຂະນ
 #: python/libertine/ContainersConfig.py:252
 #, python-brace-format
 msgid "Container id '{container_id}' does not exist."
-msgstr "ID ຄອນເທນເນີ '{container_id}' ບໍ່ມີຢູ່."
+msgstr "ໄອດີຄອນເທນເນີ '{container_id}' ບໍ່ມີຢູ່."
 
 #: python/libertine/ContainersConfig.py:257
 msgid "No default container available."
