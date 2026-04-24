@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2021-05-29 10:50+0000\n"
-"Last-Translator: Joan CiberSheep <cibersheep@gmail.com>\n"
-"Language-Team: Catalan <https://translate.ubports.com/projects/ubports/"
-"libertine/ca/>\n"
+"PO-Revision-Date: 2026-04-25 04:09+0000\n"
+"Last-Translator: blacx0 <josepd.capdevila@gmail.com>\n"
+"Language-Team: Catalan <https://hosted.weblate.org/projects/lomiri/libertine/"
+"ca/>\n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 3.11.3\n"
+"X-Generator: Weblate 5.17.1-dev\n"
 "X-Launchpad-Export-Date: 2017-03-19 06:49+0000\n"
 
 #: data/libertine-manager-app.desktop.in:4
@@ -248,7 +248,7 @@ msgstr "tanca el detectat a {socket}"
 #: python/libertine/launcher/session.py:172
 #, python-brace-format
 msgid "launching {launch_task}"
-msgstr "s'està llençant {launch_task}"
+msgstr "s'està llançant {launch_task}"
 
 #: python/libertine/launcher/session.py:332
 msgid "SIGCHLD received"
