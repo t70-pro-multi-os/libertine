@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2025-12-25 03:38+0000\n"
-"Last-Translator: Joana R <git@joana.click>\n"
+"PO-Revision-Date: 2026-04-25 04:09+0000\n"
+"Last-Translator: \"Хмеляускас Александр (JasonWalt Bab@)\" "
+"<mardimusa8@gmail.com>\n"
 "Language-Team: Basque <https://hosted.weblate.org/projects/lomiri/libertine/"
 "eu/>\n"
 "Language: eu\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 5.17.1-dev\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -86,12 +87,14 @@ msgid "installed"
 msgstr "instalatua"
 
 #: common/ContainersConfig.cpp:28 qml/common/ContainersList.qml:69
+#, fuzzy
 msgid "installing packages"
-msgstr ""
+msgstr "Paketeak instalatzea"
 
 #: common/ContainersConfig.cpp:29 qml/common/ContainersList.qml:70
+#, fuzzy
 msgid "removing packages"
-msgstr ""
+msgstr "Paketeak kentzea"
 
 #: common/ContainersConfig.cpp:30
 msgid "starting"
