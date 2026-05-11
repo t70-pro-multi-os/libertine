@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2025-11-28 10:02+0000\n"
+"PO-Revision-Date: 2026-05-18 22:11+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
 "libertine/et/>\n"
@@ -17,20 +17,20 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15-dev\n"
+"X-Generator: Weblate 2026.6.dev0\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
-msgstr ""
+msgstr "Libertine'i haldur"
 
 #: data/libertine-manager-app.desktop.in:5
 #: data/libertine-manager-app.desktop.in:11
 msgid "X11 Application Sandbox"
-msgstr ""
+msgstr "X11 rakenduse aedikkäitus"
 
 #: common/ContainerManager.cpp:26
 msgid "%1 failed to start"
-msgstr ""
+msgstr "käivitamine ei õnnestunud: %1"
 
 #: common/ContainerManager.cpp:27
 msgid "Installation of packages failed"
@@ -388,11 +388,11 @@ msgstr ""
 
 #: python/libertine/LxdContainer.py:372
 msgid "Updating existing lxd profile."
-msgstr ""
+msgstr "Uuendan olemasolevat lxd profiili."
 
 #: python/libertine/LxdContainer.py:376
 msgid "Saving libertine lxd profile raised:"
-msgstr ""
+msgstr "Libbertine'i lxd profiili salvestamisel tekkis:"
 
 #: python/libertine/LxdContainer.py:378
 msgid "Creating libertine lxd profile."
@@ -457,11 +457,11 @@ msgstr ""
 
 #: qml/common/AddExtraArchiveView.qml:27
 msgid "Add Archive"
-msgstr ""
+msgstr "Lisa arhiiv"
 
 #: qml/common/AddExtraArchiveView.qml:44
 msgid "New archive identifier, e.g."
-msgstr ""
+msgstr "Uue arhiivi tunnus, nt."
 
 #: qml/common/AddExtraArchiveView.qml:52
 msgid ""
@@ -469,6 +469,9 @@ msgid ""
 "ppa:user/repository\n"
 "deb http(s)://myserver/repo stable repo"
 msgstr ""
+"multiverse\n"
+"ppa:user/repository\n"
+"deb http(s)://minuserver/repo stable repo"
 
 #: qml/common/AddExtraArchiveView.qml:75
 msgid "(Optional) Public signing-key for archive"
@@ -588,15 +591,15 @@ msgstr "Näita"
 
 #: qml/common/ContainerInfoView.qml:93 qml/common/PackageInfoView.qml:74
 msgid "None"
-msgstr ""
+msgstr "Puudub"
 
 #: qml/common/ContainerInfoView.qml:99 qml/common/PackageInfoView.qml:80
 msgid "Operation details"
-msgstr ""
+msgstr "Toimingu üksikasjad"
 
 #: qml/common/ContainerOptionsDialog.qml:27
 msgid "Container Options"
-msgstr ""
+msgstr "Konteineri valikud"
 
 #: qml/common/ContainerOptionsDialog.qml:28
 msgid "Configure options for container creation."
@@ -612,7 +615,7 @@ msgstr ""
 
 #: qml/common/ContainerOptionsDialog.qml:57
 msgid "container name"
-msgstr ""
+msgstr "konteineri nimi"
 
 #: qml/common/ContainerOptionsDialog.qml:64
 #: tools/libertine-container-manager.in:101
@@ -694,27 +697,27 @@ msgstr ""
 
 #: qml/common/ExtraArchivesView.qml:32 qml/common/ExtraBindMountsView.qml:28
 msgid "add"
-msgstr ""
+msgstr "lisa"
 
 #: qml/common/ExtraArchivesView.qml:33
 msgid "Add a new archive"
-msgstr ""
+msgstr "Lisa uus arhiiv"
 
 #: qml/common/ExtraArchivesView.qml:76 qml/common/ExtraBindMountsView.qml:64
 msgid "remove"
-msgstr ""
+msgstr "eemalda"
 
 #: qml/common/ExtraArchivesView.qml:77
 msgid "Remove extra archive"
-msgstr ""
+msgstr "Eemalda täiendav arhiiv"
 
 #: qml/common/ExtraArchivesView.qml:94
 msgid "No additional archives or PPAs have been added"
-msgstr ""
+msgstr "Ühtegi täiendavat arhiivi ega PPA-d pole lisatud"
 
 #: qml/common/ExtraBindMountsView.qml:24
 msgid "Mapped Directories"
-msgstr ""
+msgstr "Vastendatud kaustad"
 
 #: qml/common/ExtraBindMountsView.qml:29
 msgid "Add a new bind-mount"
@@ -733,15 +736,15 @@ msgstr ""
 
 #: qml/common/GenericErrorDialog.qml:39
 msgid "Dismiss"
-msgstr ""
+msgstr "Loobu"
 
 #: qml/common/GenericErrorDialog.qml:45
 msgid "Copy to Clipboard"
-msgstr ""
+msgstr "Kopeeri lõikelauale"
 
 #: qml/common/ManageContainer.qml:29
 msgid "Manage %1"
-msgstr ""
+msgstr "Halda: %1"
 
 #: qml/common/ManageContainer.qml:95
 msgid "Freeze on stop"
@@ -773,84 +776,84 @@ msgstr ""
 
 #: qml/common/PackageExistsDialog.qml:29
 msgid "Search again or return to search results."
-msgstr ""
+msgstr "Otsi uuesti või pöördu tagasi otsingutulemuste juurde."
 
 #: qml/common/PackageExistsDialog.qml:33
 msgid "Search again"
-msgstr ""
+msgstr "Otsi uuesti"
 
 #: qml/common/PackageExistsDialog.qml:43
 msgid "Return to search results"
-msgstr ""
+msgstr "Pöördu tagasi otsingutulemuste juurde"
 
 #: qml/common/PackageInfoView.qml:30
 msgid "%1 - %2"
-msgstr ""
+msgstr "%1 - %2"
 
 #: qml/common/PackageInfoView.qml:35
 msgid "Obtaining package version…"
-msgstr ""
+msgstr "Tuvastan paketi versiooni…"
 
 #: qml/common/PackageInfoView.qml:55
 msgid "Package version"
-msgstr ""
+msgstr "Paketi versioon"
 
 #: qml/common/PackageInfoView.qml:63
 msgid "Install status"
-msgstr ""
+msgstr "Paigalduse olek"
 
 #: qml/common/PackageInfoView.qml:73
 msgid "View"
-msgstr ""
+msgstr "Näita"
 
 #: qml/common/PackageInfoView.qml:113
 msgid "Unknown"
-msgstr ""
+msgstr "Tundmatu"
 
 #: qml/common/SearchPackagesDialog.qml:26
 msgid "Search for a package"
-msgstr ""
+msgstr "Otsi paketti"
 
 #: qml/common/SearchPackagesDialog.qml:27
 msgid "Search for a package in the archives by name"
-msgstr ""
+msgstr "Otsi arhiividest paketti nime järgi"
 
 #: qml/common/SearchPackagesDialog.qml:35
 #: qml/common/SearchPackagesDialog.qml:54 qml/common/SearchResultsView.qml:34
 msgid "Search"
-msgstr ""
+msgstr "Otsi"
 
 #: qml/common/SearchResultsView.qml:30
 msgid "Package Search Results"
-msgstr ""
+msgstr "Paketiotsingu tulemused"
 
 #: qml/common/SearchResultsView.qml:35
 msgid "Search for packages"
-msgstr ""
+msgstr "Otsi pakette"
 
 #: qml/common/SearchResultsView.qml:54
 msgid "No Search Results Found"
-msgstr ""
+msgstr "Otsingul pole tulemusi"
 
 #: qml/common/SearchResultsView.qml:59
 msgid "Search Again"
-msgstr ""
+msgstr "Otsi uuesti"
 
 #: qml/common/SearchResultsView.qml:69
 msgid "Return to Apps Page"
-msgstr ""
+msgstr "Tagasi rakenduste lehele"
 
 #: qml/common/SearchResultsView.qml:98
 msgid "Searching for packages…"
-msgstr ""
+msgstr "Otsin pakette…"
 
 #: qml/gui/ContainersView.qml:35
 msgid "My Containers"
-msgstr ""
+msgstr "Minu konteinerid"
 
 #: qml/plugin/MainSettingsPage.qml:30
 msgid "Manage Libertine Containers"
-msgstr ""
+msgstr "Halda Libertine'i konteinereid"
 
 #: tools/libertine-container-manager.in:46 tools/libertine-launch.in:42
 #, python-brace-format
