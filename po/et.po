@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2026-05-18 22:11+0000\n"
+"PO-Revision-Date: 2026-05-28 09:51+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
 "libertine/et/>\n"
@@ -34,39 +34,39 @@ msgstr "käivitamine ei õnnestunud: %1"
 
 #: common/ContainerManager.cpp:27
 msgid "Installation of packages failed"
-msgstr ""
+msgstr "Pakettide paigaldamine ei õnnestunud"
 
 #: common/ContainerManager.cpp:28
 msgid "Removal of packages failed"
-msgstr ""
+msgstr "Pakettide eemaldamine ei õnnestunud"
 
 #: common/ContainerManager.cpp:29
 msgid "Searching for query %1 failed"
-msgstr ""
+msgstr "„%1“ märksõna otsimine ei õnnestunud"
 
 #: common/ContainerManager.cpp:30
 msgid "Updating container %1 failed"
-msgstr ""
+msgstr "„%1“ konteineri uuendamine ei õnnestunud"
 
 #: common/ContainerManager.cpp:31
 msgid "Creating container %1 failed"
-msgstr ""
+msgstr "„%1“ konteineri loomine ei õnnestunud"
 
 #: common/ContainerManager.cpp:32
 msgid "Destroying container %1 failed"
-msgstr ""
+msgstr "„%1“ konteineri hävitamine ei õnnestunud"
 
 #: common/ContainerManager.cpp:33
 msgid "Running command %1 failed"
-msgstr ""
+msgstr "„%1“ käsu käivitamine ei õnnestunud"
 
 #: common/ContainerManager.cpp:34
 msgid "Attempt to configure container %1 failed"
-msgstr ""
+msgstr "Katse seadistada „%1“ konteinerit ei õnnestunud"
 
 #: common/ContainerManager.cpp:35
 msgid "Attempt to set container as default failed"
-msgstr ""
+msgstr "Katse määrata konteinerit vaikimisi valikuks ei õnnestunud"
 
 #: common/ContainerManager.cpp:36
 msgid "An error occurred"
@@ -153,30 +153,31 @@ msgstr ""
 #: python/libertine/ChrootContainer.py:112
 #, python-brace-format
 msgid "Downloading {tarball_url}"
-msgstr ""
+msgstr "Laadin alla: {tarball_url}"
 
 #: python/libertine/ChrootContainer.py:146 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
 msgid "Failed to create container"
-msgstr ""
+msgstr "Konteineri loomine ei õnnestunud"
 
 #: python/libertine/ChrootContainer.py:157 python/libertine/LxcContainer.py:349
 msgid "Adding i386 multiarch support..."
-msgstr ""
+msgstr "Lisan täiendava i386 arhitektuuri tuge..."
 
 #: python/libertine/ChrootContainer.py:184 python/libertine/LxcContainer.py:352
 msgid "Updating the contents of the container after creation..."
-msgstr ""
+msgstr "Uuendan konteineri sisu peale loomist…"
 
 #: python/libertine/ChrootContainer.py:189 python/libertine/LxcContainer.py:357
 #: python/libertine/LxdContainer.py:446
 #, python-brace-format
 msgid "Failure installing '{package_name}' during container creation"
 msgstr ""
+"„{package_name}“ paketi paigaldamine konteineri loomise ajal ei õnnestunud"
 
 #: python/libertine/ContainerControlClient.py:41
 msgid "Libraries required by the the \"libertine\" service are not installed."
-msgstr ""
+msgstr "Libertine'i taustateenuse jaoks vajalikud teegid on paigaldamata."
 
 #: python/libertine/ContainerControlClient.py:43
 #, python-brace-format
@@ -186,11 +187,11 @@ msgstr ""
 #: python/libertine/ContainersConfig.py:252
 #, python-brace-format
 msgid "Container id '{container_id}' does not exist."
-msgstr ""
+msgstr "Konteinerit tunnusega „{container_id}“ pole olemas."
 
 #: python/libertine/ContainersConfig.py:257
 msgid "No default container available."
-msgstr ""
+msgstr "Ühtegi vaikimisi konteinerit pole olemas."
 
 #: python/libertine/ContainersConfig.py:301
 msgid "Unable to delete container. No containers defined."
@@ -198,7 +199,7 @@ msgstr ""
 
 #: python/libertine/HostInfo.py:76
 msgid "Failed to determine the local architecture."
-msgstr ""
+msgstr "Kohaliku arhitektuuri tuvastamine ei õnnestu."
 
 #: python/libertine/launcher/config.py:128
 msgid "Launch an application natively or in a Libertine container"
