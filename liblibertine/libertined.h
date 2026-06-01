@@ -15,11 +15,10 @@
 
 #pragma once
 
-#include <QDBusConnection>
-#include <QJsonArray>
+#include <glib.h>
 
-QJsonArray libertined_list();
-QString    libertined_container_path(char const* container_id);
-QString    libertined_container_home_path(char const* container_id);
-QString    libertined_container_name(char const* container_id);
-QJsonArray libertined_list_app_ids(char const* container_id);
+gchar** libertined_list();
+gchar*  libertined_container_path(char const* container_id);
+gchar*  libertined_container_home_path(char const* container_id);
+gchar*  libertined_container_name(char const* container_id);
+gchar** libertined_list_app_ids(char const* container_id);

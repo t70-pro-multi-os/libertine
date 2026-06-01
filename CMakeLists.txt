@@ -44,6 +44,9 @@ include_directories(${DBUSTEST_INCLUDE_DIRS})
 pkg_check_modules(GIO2 REQUIRED gio-2.0 gio-unix-2.0)
 include_directories(${GIO2_INCLUDE_DIRS})
 
+pkg_check_modules(JSON_GLIB REQUIRED json-glib-1.0)
+include_directories(${JSON_GLIB_INCLUDE_DIRS})
+
 set(CMAKE_AUTOMOC ON)
 
 set(LIBERTINE_COMMON libertine-common)

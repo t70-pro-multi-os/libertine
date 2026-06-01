@@ -26,27 +26,15 @@ gchar**
 libertine_list_apps_for_container(const gchar* container_id)
 {
   g_return_val_if_fail(container_id != nullptr, nullptr);
-  GArray* apps = g_array_new(TRUE, TRUE, sizeof(gchar*));
-  for (auto const& app: libertined_list_app_ids(container_id))
-  {
-    auto app_id = g_strdup((gchar *)app.toString().toStdString().c_str());
-    g_array_append_val(apps, app_id);
-  }
 
-  return (gchar**)g_array_free(apps, FALSE);
+  return libertined_list_app_ids(container_id);
 }
 
 
 gchar **
 libertine_list_containers(void)
 {
-  auto containers = g_array_new(TRUE, TRUE, sizeof(gchar *));
-  for (auto const& container: libertined_list())
-  {
-    auto container_id = g_strdup((gchar *)container.toString().toStdString().c_str());
-    g_array_append_val(containers, container_id);
-  }
-  return (gchar **)g_array_free(containers, FALSE);
+  return libertined_list();
 }
 
 
@@ -55,7 +43,7 @@ libertine_container_path(const gchar * container_id)
 {
   g_return_val_if_fail(container_id != nullptr, nullptr);
 
-  gchar* path = g_strdup((gchar *)libertined_container_path(container_id).toStdString().c_str());
+  gchar* path = libertined_container_path(container_id);
   if (g_file_test(path, G_FILE_TEST_EXISTS))
   {
     return path;
@@ -71,7 +59,7 @@ libertine_container_home_path(const gchar * container_id)
 {
   g_return_val_if_fail(container_id != nullptr, nullptr);
 
-  gchar* path = g_strdup((gchar *)libertined_container_home_path(container_id).toStdString().c_str());
+  gchar* path = libertined_container_home_path(container_id);
   if (g_file_test(path, G_FILE_TEST_EXISTS))
   {
     return path;
@@ -87,5 +75,5 @@ libertine_container_name(const gchar * container_id)
 {
   g_return_val_if_fail(container_id != nullptr, nullptr);
 
-  return g_strdup((gchar *)libertined_container_name(container_id).toStdString().c_str());
+  return libertined_container_name(container_id);
 }
