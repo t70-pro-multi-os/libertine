@@ -16,17 +16,11 @@
 
 #include "libertined.h"
 
-#include <QDBusMessage>
-#include <QDBusInterface>
-#include <QDebug>
+#include <gio/gio.h>
+#include <json-glib/json-glib.h>
+
 #include <thread>
 #include <chrono>
-#include <QJsonDocument>
-#include <QJsonArray>
-#include <QJsonObject>
-#include <QMutex>
-#include <QMutexLocker>
-
 
 namespace
 {
@@ -39,99 +33,147 @@ constexpr auto SESSION_DBUS_ENV_VAR         = "DBUS_SESSION_BUS_ADDRESS";
 constexpr auto SERVICE_NAME                 = "libertined";
 
 
-static QDBusConnection sessionBus()
+static GDBusConnection * sessionBus()
 {
-  /* NOTE: Must get the envvar each time or Qt caches that too */
-  static QString dbusAddress = QString(getenv(SESSION_DBUS_ENV_VAR));
-  static QDBusConnection connection = QDBusConnection::connectToBus(dbusAddress, SERVICE_NAME);
-  static QMutex mutex;
-  QMutexLocker locker(&mutex);
+  static gchar * dbusAddress = NULL;
+  static GDBusConnection * connection = NULL;
+  static GMutex mutex = { };
+
+  g_autoptr(GMutexLocker) locker = g_mutex_locker_new(&mutex);
 
   // check if D-Bus address has changed since static vars were initialized
-  QString currentDbusAddress = QString(getenv(SESSION_DBUS_ENV_VAR));
-  if (dbusAddress != currentDbusAddress) {
-    QDBusConnection::disconnectFromBus(SERVICE_NAME);
-    dbusAddress = currentDbusAddress;
-    connection = QDBusConnection::connectToBus(dbusAddress, SERVICE_NAME);
+  const gchar * currentDbusAddress = getenv(SESSION_DBUS_ENV_VAR);
+  if (g_strcmp0(currentDbusAddress, dbusAddress) != 0 || !connection)
+  {
+    if (dbusAddress)
+    {
+      g_free(dbusAddress);
+      dbusAddress = NULL;
+    }
+    if (connection)
+    {
+      g_object_unref(connection);
+      connection = NULL;
+    }
+
+    g_autoptr(GError) err = NULL;
+  
+    dbusAddress = g_strdup(currentDbusAddress);
+    if (!dbusAddress)
+    {
+      connection = g_bus_get_sync(
+        G_BUS_TYPE_SESSION, /* cancellable */ NULL, /* error */ &err);
+    } else {
+      connection = g_dbus_connection_new_for_address_sync(dbusAddress,
+        static_cast<GDBusConnectionFlags>(
+          G_DBUS_CONNECTION_FLAGS_AUTHENTICATION_CLIENT |
+          G_DBUS_CONNECTION_FLAGS_MESSAGE_BUS_CONNECTION),
+        /* observer */ NULL, /* cancellable */ NULL, /* error */ &err);
+    }
+
+    if (!connection)
+    {
+      g_error("Error connecting to %s: %s",
+        dbusAddress ? dbusAddress : "session bus",
+        err ? err->message : "(NULL error?)");
+    }
   }
 
-  return connection;
+  return g_object_ref(connection);
 };
 
 
-static QVariantList
-dbusCall(QDBusConnection const& bus, QString const& iface, QString const& path,
-         QString const& method, QVariantList const& args = QVariantList())
+static GVariant *
+dbusCall(GDBusConnection * bus, const gchar * iface, const gchar * path,
+         const gchar * method, GVariant * args, const GVariantType* reply_type)
 {
-  auto message = QDBusMessage::createMethodCall(SERVICE_INTERFACE, path, iface, method);
-  message.setArguments(args);
-  auto response = bus.call(message);
-  if (response.type() == QDBusMessage::ErrorMessage)
+  g_autoptr(GError) err = NULL;
+  auto response = g_dbus_connection_call_sync(bus, SERVICE_INTERFACE, path, iface, method,
+    args, reply_type, G_DBUS_CALL_FLAGS_NONE, /* timeout_msec - default */ -1,
+    /* cancellable */ NULL, &err);
+
+  if (!response)
   {
-    qWarning() << "error calling result" << response.errorMessage();
-    return QVariantList();
+    g_warning("error calling result: %s", err ? err->message : "(NULL err?)");
+    return NULL;
   }
 
-  return response.arguments();
+  return response;
 }
 
 static bool
-isRunning(QDBusConnection const& bus, QString const& path)
+isRunning(GDBusConnection * bus, const gchar * path)
 {
-  auto args = dbusCall(bus, OPERATIONS_MONITOR_INTERFACE, OPERATIONS_MONITOR_OBJECT, "running", QVariantList{path});
+  g_autoptr(GVariant) args = dbusCall(bus, OPERATIONS_MONITOR_INTERFACE, OPERATIONS_MONITOR_OBJECT,
+    "running", g_variant_new("(s)", path), G_VARIANT_TYPE("(b)"));
 
-  if (args.isEmpty())
+  if (!args)
   {
-    qWarning() << "lastError - no arguments?";
+    g_warning("lastError - no arguments?");
     return false;
   }
 
-  return args.first().toBool();
+  gboolean ret = false;
+  g_variant_get(args, "(b)", &ret);
+
+  return ret;
 }
 
-static QString
-result(QDBusConnection const& bus, QString const& path)
+static gchar*
+result(GDBusConnection * bus, const gchar * path)
 {
-  auto args = dbusCall(bus, OPERATIONS_MONITOR_INTERFACE, OPERATIONS_MONITOR_OBJECT, "result", QVariantList{path});
+  g_autoptr(GVariant) args = dbusCall(bus, OPERATIONS_MONITOR_INTERFACE, OPERATIONS_MONITOR_OBJECT,
+    "result", g_variant_new("(s)", path), G_VARIANT_TYPE("(s)"));
 
-  if (args.isEmpty())
+  if (!args)
   {
-    qWarning() << "lastError - no arguments?";
-    return QString();
+    g_warning("lastError - no arguments?");
+    return NULL;
   }
 
-  return args.first().toString();
+  gchar * ret = NULL;
+  g_variant_get(args, "(s)", &ret);
+
+  return ret;
 }
 
-static QString
-lastError(QDBusConnection const& bus, QString const& path)
+static gchar *
+lastError(GDBusConnection * bus, const gchar * path)
 {
-  auto args = dbusCall(bus, OPERATIONS_MONITOR_INTERFACE, OPERATIONS_MONITOR_OBJECT, "last_error", QVariantList{path});
+  g_autoptr(GVariant) args = dbusCall(bus, OPERATIONS_MONITOR_INTERFACE, OPERATIONS_MONITOR_OBJECT,
+    "last_error", g_variant_new("(s)", path), G_VARIANT_TYPE("(s)"));
 
-  if (args.isEmpty())
+  if (!args)
   {
-    qWarning() << "lastError - no arguments?";
-    return QString();
+    g_warning("lastError - no arguments?");
+    return NULL;
   }
 
-  return args.first().toString();
+  gchar * ret = NULL;
+  g_variant_get(args, "(s)", &ret);
+
+  return ret;
 }
 
-static QString
-call(QDBusConnection const& bus, QString const& method, QVariantList const& args)
+static gchar *
+call(GDBusConnection * bus, const gchar * method, GVariant * args)
 {
-  auto results = dbusCall(bus, OPERATIONS_INTERFACE, OPERATIONS_OBJECT, method, args);
+  g_autoptr(GVariant) results = dbusCall(bus, OPERATIONS_INTERFACE, OPERATIONS_OBJECT, method,
+    args, G_VARIANT_TYPE("(o)"));
 
-  if (results.isEmpty())
+  if (!results)
   {
-    return QString();
+    return NULL;
   }
 
-  return qvariant_cast<QDBusObjectPath>(results.first()).path();
+  gchar * ret = NULL;
+  g_variant_get(results, "(o)", &ret);
+
+  return ret;
 }
 
 static bool
-waitForFinish(QDBusConnection const& bus, QString const& path)
+waitForFinish(GDBusConnection * bus, const gchar * path)
 {
   std::chrono::microseconds wait(500);
   for (auto i = 0; i < 2000; ++i)
@@ -145,84 +187,211 @@ waitForFinish(QDBusConnection const& bus, QString const& path)
   return !isRunning(bus, path);
 }
 
-QString
-container_info(char const* container_id, QString const& key)
+gchar*
+container_info(char const* container_id, const gchar * key)
 {
-  auto bus = sessionBus();
-  auto path = call(bus, "container_info", QVariantList{QVariant(container_id)});
+  g_autoptr(GDBusConnection) bus = sessionBus();
+
+  g_autofree gchar * path = call(bus, "container_info", g_variant_new("(s)", container_id));
+
+  if (!path)
+  {
+    // XXX: downstream functions have never been documented to return NULL,
+    // and some users rely on that.
+    return g_strdup("");
+  }
 
   if (!waitForFinish(bus, path))
   {
-    return QString();
+    // XXX: downstream functions have never been documented to return NULL,
+    // and some users rely on that.
+    return g_strdup("");
   }
 
-  auto error = lastError(bus, path);
-  if (!error.isEmpty())
+  g_autofree gchar * error = lastError(bus, path);
+  if (error && strlen(error) > 0)
   {
-    qWarning() << "error:" << error;
-    return QString();
+    g_warning("error: %s", error);
+
+    // XXX: downstream functions have never been documented to return NULL,
+    // and some users rely on that.
+    return g_strdup("");
   }
 
-  return QJsonDocument::fromJson(result(bus, path).toLatin1()).object().value(key).toString();
+  g_autofree gchar * json = result(bus, path);
+
+  if (!json) {
+    g_warning("error: Libertine returns empty result");
+    return g_strdup("");
+  }
+
+  g_autoptr(JsonParser) parser = json_parser_new();
+  g_autoptr(GError) gerr = NULL;
+
+  json_parser_load_from_data(
+      parser, json, /* length - NULL-terminated */ -1, &gerr);
+  if (gerr != NULL)
+  {
+    g_warning("error: %s", gerr->message);
+    return g_strdup("");
+  }
+
+  JsonNode *root = json_parser_get_root(parser);
+  if (!JSON_NODE_HOLDS_OBJECT(root))
+  {
+    g_warning("error: Libertine returns incorrect JSON type");
+    return g_strdup("");
+  };
+
+  JsonObject *jsonObj = json_node_get_object(root);
+  const gchar * value = json_object_get_string_member_with_default(
+    jsonObj, key, /* default_value */ NULL);
+  if (!value)
+  {
+    g_warning("error: invalid key %s", key);
+    return g_strdup("");
+  } else {
+    return g_strdup(value);
+  }
 }
 }
 
 
-QJsonArray
+static void
+json_array_to_garray(const gchar * json, GArray * garr)
+{
+  if (!json) {
+    g_warning("error: Libertine returns empty result");
+    return;
+  }
+
+  g_autoptr(JsonParser) parser = json_parser_new();
+  g_autoptr(GError) gerr = NULL;
+
+  json_parser_load_from_data(
+      parser, json, /* length - NULL-terminated */ -1, &gerr);
+  if (gerr != NULL)
+  {
+    g_warning("error: %s", gerr->message);
+    return;
+  }
+
+  JsonNode *root = json_parser_get_root(parser);
+  if (!JSON_NODE_HOLDS_ARRAY(root))
+  {
+    g_warning("error: Libertine returns incorrect JSON type");
+    return;
+  };
+
+  JsonArray * jsonArr = json_node_get_array(root);
+  json_array_foreach_element(jsonArr,
+    [](JsonArray* array, guint index, JsonNode* element_node, gpointer user_data)
+    {
+      GArray * apps = static_cast<GArray *>(user_data);
+
+      if (JSON_NODE_HOLDS_VALUE(element_node) &&
+          json_node_get_value_type(element_node) == G_TYPE_STRING)
+      {
+        gchar * app_id = json_node_dup_string(element_node);
+        g_array_append_val(apps, app_id);
+      } else {
+        g_warning("error: element at index %u is of invalid type", index);
+      }
+    },
+  garr);
+}
+
+
+gchar**
 libertined_list()
 {
-  auto bus = sessionBus();
-  auto path = call(bus, "list", QVariantList());
+  g_autoptr(GDBusConnection) bus = sessionBus();
+  g_autofree gchar * path = call(bus, "list", /* args */ NULL);
+
+  GArray* containers = g_array_new(TRUE, TRUE, sizeof(gchar*));
+
+  if (!path)
+  {
+    // XXX: downstream functions have never been documented to return NULL,
+    // and some users rely on that.
+    return (gchar**)g_array_free(containers, FALSE);
+  }
 
   if (!waitForFinish(bus, path))
   {
-    return QJsonArray();
+    // XXX: downstream functions have never been documented to return NULL,
+    // and some users rely on that.
+    return (gchar**)g_array_free(containers, FALSE);
   }
 
-  auto error = lastError(bus, path);
-  if (!error.isEmpty())
+  g_autofree gchar * error = lastError(bus, path);
+  if (error && strlen(error) > 0)
   {
-    qWarning() << "error:" << error;
-    return QJsonArray();
+    g_warning("error: %s", error);
+
+    // XXX: downstream functions have never been documented to return NULL,
+    // and some users rely on that.
+    return (gchar**)g_array_free(containers, FALSE);
   }
 
-  return QJsonDocument::fromJson(result(bus, path).toLatin1()).array();
+  g_autofree gchar * json = result(bus, path);
+  json_array_to_garray(json, containers);
+
+  return (gchar**)g_array_free(containers, FALSE);
 }
 
-QJsonArray
+gchar**
 libertined_list_app_ids(char const* container_id)
 {
-  auto bus = sessionBus();
-  auto path = call(bus, "list_app_ids", QVariantList{QVariant(container_id)});
+  g_autoptr(GDBusConnection) bus = sessionBus();
+
+  g_autofree gchar * path = call(bus, "list_app_ids", g_variant_new("(s)", container_id));
+
+  GArray* apps = g_array_new(TRUE, TRUE, sizeof(gchar*));
+
+  if (!path)
+  {
+    // XXX: downstream functions have never been documented to return NULL,
+    // and some users rely on that.
+    return (gchar**)g_array_free(apps, FALSE);
+  }
 
   if (!waitForFinish(bus, path))
   {
-    return QJsonArray();
+    // XXX: downstream functions have never been documented to return NULL,
+    // and some users rely on that.
+    return (gchar**)g_array_free(apps, FALSE);
   }
 
-  auto error = lastError(bus, path);
-  if (!error.isEmpty())
+  g_autofree gchar * error = lastError(bus, path);
+  if (error && strlen(error) > 0)
   {
-    qWarning() << "error:" << error;
-    return QJsonArray();
+    g_warning("error: %s", error);
+
+    // XXX: downstream functions have never been documented to return NULL,
+    // and some users rely on that.
+    return (gchar**)g_array_free(apps, FALSE);
   }
 
-  return QJsonDocument::fromJson(result(bus, path).toLatin1()).array();
+  g_autofree gchar * json = result(bus, path);
+  json_array_to_garray(json, apps);
+
+  return (gchar**)g_array_free(apps, FALSE);
 }
 
-QString
+gchar*
 libertined_container_path(char const* container_id)
 {
   return container_info(container_id, "root");
 }
 
-QString
+gchar*
 libertined_container_home_path(char const* container_id)
 {
   return container_info(container_id, "home");
 }
 
-QString
+gchar*
 libertined_container_name(char const* container_id)
 {
   return container_info(container_id, "name");

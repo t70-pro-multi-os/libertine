@@ -12,6 +12,7 @@ Build-Depends: cmake,
                libgirepository1.0-dev,
                libglib2.0-dev,
                libgtest-dev,
+               libjson-glib-dev,
                liblomirisystemsettings-dev,
 # `crypt` module is removed in Python 3.13. But python3-crypt-r provides
 # compatibility layer.

@@ -17,9 +17,8 @@ set_target_properties(${LIBERTINE_CORE} PROPERTIES
 
 target_link_libraries(${LIBERTINE_CORE}
   ${GLIB2_LIBRARIES}
-  ${PYTHON3_LIBRARIES}
-  Qt5::Core
-  Qt5::DBus
+  ${GIO2_LIBRARIES}
+  ${JSON_GLIB_LIBRARIES}
 )
 
 # "liblibertine_headers_path" is used in libertine.pc.in
