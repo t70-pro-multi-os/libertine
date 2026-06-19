@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2026-05-28 09:51+0000\n"
+"PO-Revision-Date: 2026-06-26 10:01+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
 "libertine/et/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.6.dev0\n"
+"X-Generator: Weblate 2026.7.dev0\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -207,29 +207,29 @@ msgstr ""
 
 #: python/libertine/launcher/config.py:130
 msgid "Container identifier when launching containerized apps"
-msgstr ""
+msgstr "Konteineri tunnus konteineriseeritud rakenduste käivitamisel"
 
 #: python/libertine/launcher/config.py:135
 msgid "Set an environment variable"
-msgstr ""
+msgstr "Seadista keskkonnamuutija"
 
 #: python/libertine/launcher/config.py:138
 msgid "exec line"
-msgstr ""
+msgstr "käsurida"
 
 #: python/libertine/launcher/config.py:142
 msgid "Must specify an exec line"
-msgstr ""
+msgstr "Pead sisestama käsurea (exec-välja)"
 
 #: python/libertine/launcher/session.py:103
 #, python-brace-format
 msgid "close detected on {socket}"
-msgstr ""
+msgstr "tuvastasin sulgemise {socket} soklis"
 
 #: python/libertine/launcher/session.py:172
 #, python-brace-format
 msgid "launching {launch_task}"
-msgstr ""
+msgstr "käivitan: {launch_task}"
 
 #: python/libertine/launcher/session.py:332
 msgid "SIGCHLD received"
@@ -263,21 +263,21 @@ msgstr ""
 #: python/libertine/Libertine.py:243
 #, python-brace-format
 msgid "File '{package_name}' does not exist."
-msgstr ""
+msgstr "„{package_name}“ faili pole olemas."
 
 #: python/libertine/Libertine.py:384 python/libertine/LxcContainer.py:95
 msgid "Container failed to start."
-msgstr ""
+msgstr "Konteineri käivitamine ei õnnestunud."
 
 #: python/libertine/Libertine.py:419
 #, python-brace-format
 msgid "Unsupported container type '{container_type}'"
-msgstr ""
+msgstr "Konteineri tüüp „{container_type}“ pole toetatud"
 
 #: python/libertine/LxcContainer.py:74
 #, python-brace-format
 msgid "Could not open LXC log file: {logfile}"
-msgstr ""
+msgstr "LXC logifaili avamine ei õnnestunud: {logfile}"
 
 #: python/libertine/LxcContainer.py:99
 msgid "Container failed to unfreeze."
@@ -329,27 +329,27 @@ msgstr ""
 #: python/libertine/LxdContainer.py:140
 #, python-brace-format
 msgid "Container '{container_id}' failed to start"
-msgstr ""
+msgstr "„{container_id}“ konteineri käivitamine ei õnnestunud"
 
 #: python/libertine/LxdContainer.py:159
 #, python-brace-format
 msgid "Container '{container_id}' failed to freeze"
-msgstr ""
+msgstr "„{container_id}“ konteineri külmutamine ei õnnestunud"
 
 #: python/libertine/LxdContainer.py:162
 #, python-brace-format
 msgid "Container '{container_id}' failed to stop"
-msgstr ""
+msgstr "„{container_id}“ konteineri seiskamine ei õnnestunud"
 
 #: python/libertine/LxdContainer.py:181
 #, python-brace-format
 msgid "Syncing applications directory: {sync_path}"
-msgstr ""
+msgstr "Sünkroonin rakenduste kausta: {sync_path}"
 
 #: python/libertine/LxdContainer.py:197
 #, python-brace-format
 msgid "Syncing file: {container_path}:{host_path}"
-msgstr ""
+msgstr "Sünkroonin faili: {container_path}:{host_path}"
 
 #: python/libertine/LxdContainer.py:233
 msgid "Link mismatch while trying to fix symbolic links."
@@ -362,20 +362,20 @@ msgstr ""
 
 #: python/libertine/LxdContainer.py:262
 msgid "Finding local files to remove failed."
-msgstr ""
+msgstr "Kohalike eemaldatavate failide leidmine ei õnnestunud."
 
 #: python/libertine/LxdContainer.py:275
 msgid "Checking for missing files failed."
-msgstr ""
+msgstr "Puuduvate failide kontrollimine ei õnnestunud."
 
 #: python/libertine/LxdContainer.py:282
 #, python-brace-format
 msgid "Error while trying to remove local file {filepath}: {error}"
-msgstr ""
+msgstr "Kohaliku „{filepath}“ faili eemaldamisel tekkis viga: {error}"
 
 #: python/libertine/LxdContainer.py:288
 msgid "Looking for local empty directories failed."
-msgstr ""
+msgstr "Kohaline tühjade kaustade tuvastamine ei õnnestunud."
 
 #: python/libertine/LxdContainer.py:334
 #, python-brace-format
@@ -425,17 +425,17 @@ msgstr ""
 
 #: python/libertine/LxdContainer.py:468
 msgid "Re-syncing timezones"
-msgstr ""
+msgstr "Sünkroonin uuesti ajavööndeid"
 
 #: python/libertine/LxdContainer.py:481
 #, python-brace-format
 msgid "No such container '{container_id}'"
-msgstr ""
+msgstr "„{container_id}“ konteinerit ei leidu"
 
 #: python/libertine/LxdContainer.py:533
 #, python-brace-format
 msgid "Network unavailable in container '{container_id}'"
-msgstr ""
+msgstr "Võrguühendus ei toimi „{container_id}“ konteineris"
 
 #: python/libertine/LxdContainer.py:572
 #, python-brace-format
@@ -445,7 +445,7 @@ msgstr ""
 #: python/libertine/service/container_control_client.py:43
 #, python-brace-format
 msgid "Container app '{application_name}' is not valid."
-msgstr ""
+msgstr "„{application_name}“ pole korrektne konteirerirakendus."
 
 #: python/libertine/service/container.py:35
 msgid "Using AptCache not currently supported in snap environment"
@@ -604,7 +604,7 @@ msgstr "Konteineri valikud"
 
 #: qml/common/ContainerOptionsDialog.qml:28
 msgid "Configure options for container creation."
-msgstr ""
+msgstr "Seadista konteineri loomise valikuid."
 
 #: qml/common/ContainerOptionsDialog.qml:41 qml/common/ManageContainer.qml:71
 msgid "i386 multiarch support"
@@ -682,19 +682,19 @@ msgstr ""
 
 #: qml/common/DebianPackagePicker.qml:28
 msgid "Available Debian Packages to Install"
-msgstr ""
+msgstr "Paigaldamiseks saadaval Debiani paketid"
 
 #: qml/common/DebianPackagePicker.qml:71 qml/common/SearchResults.qml:63
 msgid "Install Package"
-msgstr ""
+msgstr "Paigalda pakett"
 
 #: qml/common/DebianPackagePicker.qml:88
 msgid "No Debian packages available"
-msgstr ""
+msgstr "Ühtegi Debiani paketti pole saadaval"
 
 #: qml/common/ExtraArchivesView.qml:28
 msgid "Additional Archives"
-msgstr ""
+msgstr "Täiendavad tarkvarahoidlad"
 
 #: qml/common/ExtraArchivesView.qml:32 qml/common/ExtraBindMountsView.qml:28
 msgid "add"
@@ -753,7 +753,7 @@ msgstr ""
 
 #: qml/common/ManageContainer.qml:99
 msgid "Additional archives and PPAs"
-msgstr ""
+msgstr "Täiendavad tarkvarahoidlad ja PPA-d"
 
 #: qml/common/ManageContainer.qml:108 tools/libertine-container-manager.in:620
 msgid "Additional bind-mounts"
@@ -761,19 +761,19 @@ msgstr ""
 
 #: qml/common/ManageContainer.qml:119
 msgid "Update…"
-msgstr ""
+msgstr "Uuenda…"
 
 #: qml/common/ManageContainer.qml:134
 msgid "Update container"
-msgstr ""
+msgstr "Uuenda konteinerit"
 
 #: qml/common/ManageContainer.qml:152
 msgid "Default container"
-msgstr ""
+msgstr "Vaikimisi konteiner"
 
 #: qml/common/PackageExistsDialog.qml:28
 msgid "The %1 package is already installed."
-msgstr ""
+msgstr "„%1“ pakett on juba paigaldatud."
 
 #: qml/common/PackageExistsDialog.qml:29
 msgid "Search again or return to search results."
@@ -866,7 +866,7 @@ msgstr ""
 #: tools/libertine-container-manager.in:62
 #, python-brace-format
 msgid "Invalid distro {distro}"
-msgstr ""
+msgstr "Vigane distributsioon: {distro}"
 
 #: tools/libertine-container-manager.in:66
 #, python-brace-format
