@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2026-02-20 16:27+0000\n"
+"PO-Revision-Date: 2026-06-26 10:01+0000\n"
 "Last-Translator: phmqXPD <phmq.xpd@gmail.com>\n"
 "Language-Team: Vietnamese <https://hosted.weblate.org/projects/lomiri/"
 "libertine/vi/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.16.1-dev\n"
+"X-Generator: Weblate 2026.7.dev0\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -728,19 +728,19 @@ msgstr "Xóa kho lưu trữ bổ sung"
 
 #: qml/common/ExtraArchivesView.qml:94
 msgid "No additional archives or PPAs have been added"
-msgstr ""
+msgstr "Không có kho bổ sung hoặc kho PPA nào được thêm vào"
 
 #: qml/common/ExtraBindMountsView.qml:24
 msgid "Mapped Directories"
-msgstr ""
+msgstr "Các thư mục liên kết"
 
 #: qml/common/ExtraBindMountsView.qml:29
 msgid "Add a new bind-mount"
-msgstr ""
+msgstr "Thêm một bind-mount mới"
 
 #: qml/common/ExtraBindMountsView.qml:65
 msgid "Remove mapped directory"
-msgstr ""
+msgstr "Xóa thư mục liên kết"
 
 #: qml/common/ExtraBindMountsView.qml:82
 msgid ""
@@ -748,70 +748,74 @@ msgid ""
 "Adding a directory here will allow you to modify its contents within this "
 "container."
 msgstr ""
+"Chưa có bind-mount tùy chỉnh nào được thêm vào container này.\n"
+"Việc thêm một thư mục tại đây sẽ cho phép bạn chỉnh sửa nội dung của thư mục "
+"đó ngay bên trong container."
 
 #: qml/common/GenericErrorDialog.qml:39
 msgid "Dismiss"
-msgstr ""
+msgstr "Bỏ qua"
 
 #: qml/common/GenericErrorDialog.qml:45
 msgid "Copy to Clipboard"
-msgstr ""
+msgstr "Sao chép vào Bảng nhớ tạm"
 
 #: qml/common/ManageContainer.qml:29
 msgid "Manage %1"
-msgstr ""
+msgstr "Quản lý %1"
 
 #: qml/common/ManageContainer.qml:95
 msgid "Freeze on stop"
-msgstr ""
+msgstr "Đóng băng khi dừng"
 
 #: qml/common/ManageContainer.qml:99
 msgid "Additional archives and PPAs"
-msgstr ""
+msgstr "Kho bổ sung hoặc kho PPA"
 
 #: qml/common/ManageContainer.qml:108 tools/libertine-container-manager.in:620
 msgid "Additional bind-mounts"
-msgstr ""
+msgstr "Bind-mount bổ sung"
 
 #: qml/common/ManageContainer.qml:119
 msgid "Update…"
-msgstr ""
+msgstr "Cập nhật…"
 
 #: qml/common/ManageContainer.qml:134
 msgid "Update container"
-msgstr ""
+msgstr "Cập nhật container"
 
 #: qml/common/ManageContainer.qml:152
 msgid "Default container"
-msgstr ""
+msgstr "Container mặc định"
 
 #: qml/common/PackageExistsDialog.qml:28
 msgid "The %1 package is already installed."
-msgstr ""
+msgstr "Gói %1 đã tồn tại trên máy."
 
 #: qml/common/PackageExistsDialog.qml:29
 msgid "Search again or return to search results."
-msgstr ""
+msgstr "Tìm kiếm lại hoặc quay lại kết quả tìm kiếm."
 
 #: qml/common/PackageExistsDialog.qml:33
 msgid "Search again"
-msgstr ""
+msgstr "Tìm kiếm lại"
 
 #: qml/common/PackageExistsDialog.qml:43
 msgid "Return to search results"
-msgstr ""
+msgstr "Quay lại kết quả tìm kiếm"
 
 #: qml/common/PackageInfoView.qml:30
+#, fuzzy
 msgid "%1 - %2"
-msgstr ""
+msgstr "%1 - %2"
 
 #: qml/common/PackageInfoView.qml:35
 msgid "Obtaining package version…"
-msgstr ""
+msgstr "Đang thu thập thông tin phiên bản gói…"
 
 #: qml/common/PackageInfoView.qml:55
 msgid "Package version"
-msgstr ""
+msgstr "Phiên bản gói"
 
 #: qml/common/PackageInfoView.qml:63
 msgid "Install status"
