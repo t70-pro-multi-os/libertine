@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2026-08-21 09:40+0000\n"
+"PO-Revision-Date: 2026-08-22 15:23+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
 "libertine/et/>\n"
@@ -612,7 +612,7 @@ msgstr ""
 
 #: qml/common/ContainerOptionsDialog.qml:51
 msgid "Enter a name for the container or leave blank for default name:"
-msgstr ""
+msgstr "Sisesta konteineri nimi või vaikimisi nime kasutamiseks jäta tühjaks:"
 
 #: qml/common/ContainerOptionsDialog.qml:57
 msgid "container name"
@@ -726,7 +726,7 @@ msgstr ""
 
 #: qml/common/ExtraBindMountsView.qml:65
 msgid "Remove mapped directory"
-msgstr ""
+msgstr "Eemalda vastendatud kaust"
 
 #: qml/common/ExtraBindMountsView.qml:82
 msgid ""
@@ -871,7 +871,7 @@ msgstr "Vigane distributsioon: {distro}"
 #: tools/libertine-container-manager.in:66
 #, python-brace-format
 msgid "Container id '{container_id}' is already used."
-msgstr ""
+msgstr "Konteineri tunnus „{container_id}“ on juba kasutusel."
 
 #: tools/libertine-container-manager.in:69
 #, python-brace-format
@@ -879,6 +879,8 @@ msgid ""
 "Container id '{container_id}' invalid. ID must be of form ([a-z0-9][a-"
 "z0-9+.-]+)."
 msgstr ""
+"Konteineri tunnus „{container_id}“ on vigane. Tunnus peab olema järgnevas "
+"vormis ([a-z0-9][a-z0-9+.-]+)."
 
 #: tools/libertine-container-manager.in:78
 #, python-brace-format
@@ -886,6 +888,8 @@ msgid ""
 "System kernel does not support {container_type} type containers. Please "
 "either use chroot or omit the -t option."
 msgstr ""
+"Süsteemi kernel ei toeta „{container_type}“ tüüpi konteinereid. Palun kasuta "
+"„chroot“ loogikat või jäta „-t“ argument ära."
 
 #: tools/libertine-container-manager.in:89
 #, python-brace-format
@@ -898,34 +902,38 @@ msgstr ""
 #: tools/libertine-container-manager.in:126
 #, python-brace-format
 msgid "Failed to create container: '{error}'"
-msgstr ""
+msgstr "Konteineri loomine ei õnnestunud: „{error}“"
 
 #: tools/libertine-container-manager.in:168
 #, python-brace-format
 msgid "{package_name} does not exist."
-msgstr ""
+msgstr "Paketti nimega „{package_name}“ pole olemas."
 
 #: tools/libertine-container-manager.in:176
 #, python-brace-format
 msgid "Package '{package_name}' is already installed."
-msgstr ""
+msgstr "„{package_name}“ pakett on juba paigaldatud."
 
 #: tools/libertine-container-manager.in:184
 #, python-brace-format
 msgid ""
 "Package '{package_name}' failed to install in container '{container_id}'"
 msgstr ""
+"„{package_name}“ paketi paigaldamine „{container_id}“ konteinerisse ei "
+"õnnestunud"
 
 #: tools/libertine-container-manager.in:219
 #, python-brace-format
 msgid "Package '{package_name}' is not installed."
-msgstr ""
+msgstr "„{package_name}“ pakett pole paigaldatud."
 
 #: tools/libertine-container-manager.in:224
 #, python-brace-format
 msgid ""
 "Package '{package_name}' failed to be removed from container '{container_id}'"
 msgstr ""
+"„{package_name}“ paketi eemaldamine „{container_id}“ konteinerist ei "
+"õnnestunud"
 
 #: tools/libertine-container-manager.in:237
 #, python-brace-format
