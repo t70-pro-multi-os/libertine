@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2026-07-30 20:44+0000\n"
-"Last-Translator: Diego Siqueira <diegopereirasiqueira@gmail.com>\n"
+"PO-Revision-Date: 2026-08-30 06:41+0000\n"
+"Last-Translator: vlerm <jpvalderramasantos@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
 "lomiri/libertine/pt_BR/>\n"
 "Language: pt_BR\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.8.dev0\n"
+"X-Generator: Weblate 2026.9.dev0\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -34,11 +34,11 @@ msgstr ""
 
 #: common/ContainerManager.cpp:27
 msgid "Installation of packages failed"
-msgstr ""
+msgstr "Falha na instalação de pacotes"
 
 #: common/ContainerManager.cpp:28
 msgid "Removal of packages failed"
-msgstr ""
+msgstr "Falha na exclusão de pacotes"
 
 #: common/ContainerManager.cpp:29
 msgid "Searching for query %1 failed"
@@ -70,7 +70,7 @@ msgstr ""
 
 #: common/ContainerManager.cpp:36
 msgid "An error occurred"
-msgstr ""
+msgstr "Ocorreu um erro"
 
 #: common/ContainersConfig.cpp:25
 msgid "new"
@@ -148,7 +148,7 @@ msgstr ""
 
 #: python/libertine/ChrootContainer.py:100
 msgid "executable bwrap not found"
-msgstr ""
+msgstr "Executável bwrap não encontrado"
 
 #: python/libertine/ChrootContainer.py:112
 #, python-brace-format
@@ -361,7 +361,7 @@ msgstr ""
 
 #: python/libertine/LxdContainer.py:262
 msgid "Finding local files to remove failed."
-msgstr ""
+msgstr "Falha ao procurar arquivos locais para exclusão."
 
 #: python/libertine/LxdContainer.py:275
 msgid "Checking for missing files failed."
@@ -370,11 +370,11 @@ msgstr ""
 #: python/libertine/LxdContainer.py:282
 #, python-brace-format
 msgid "Error while trying to remove local file {filepath}: {error}"
-msgstr ""
+msgstr "Erro na tentativa de excluir o arquivo local {filepath}:{error}"
 
 #: python/libertine/LxdContainer.py:288
 msgid "Looking for local empty directories failed."
-msgstr ""
+msgstr "Falha ao procurar por diretórios locais vazios."
 
 #: python/libertine/LxdContainer.py:334
 #, python-brace-format
@@ -388,7 +388,7 @@ msgstr ""
 
 #: python/libertine/LxdContainer.py:372
 msgid "Updating existing lxd profile."
-msgstr ""
+msgstr "Atualizando perfil lxd existente."
 
 #: python/libertine/LxdContainer.py:376
 msgid "Saving libertine lxd profile raised:"
@@ -396,21 +396,21 @@ msgstr ""
 
 #: python/libertine/LxdContainer.py:378
 msgid "Creating libertine lxd profile."
-msgstr ""
+msgstr "Criando perfil lxd libertine."
 
 #: python/libertine/LxdContainer.py:402
 msgid "Container already exists"
-msgstr ""
+msgstr "Contêiner já existe"
 
 #: python/libertine/LxdContainer.py:407
 #, python-brace-format
 msgid "Creating container '{container_id}' with distro '{container_distro}'"
-msgstr ""
+msgstr "Criando contêiner '{container_id}' com a distro '{container_distro}'"
 
 #: python/libertine/LxdContainer.py:413
 #, python-brace-format
 msgid "Creating container '{container_id}' failed with code '{error_code}'"
-msgstr ""
+msgstr "Falha '{error_code}' ao criar o contêiner '{container_id}'"
 
 #: python/libertine/LxdContainer.py:437
 #, python-brace-format
