@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2026-08-22 15:23+0000\n"
+"PO-Revision-Date: 2026-10-01 19:51+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
 "libertine/et/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.9.dev0\n"
+"X-Generator: Weblate 2026.10\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -241,15 +241,15 @@ msgstr ""
 
 #: python/libertine/launcher/session.py:336
 msgid "SIGINT received"
-msgstr ""
+msgstr "vastuvõetud SIGINT signaal"
 
 #: python/libertine/launcher/session.py:337
 msgid "keyboard interrupt"
-msgstr ""
+msgstr "katkestus klahvistikult"
 
 #: python/libertine/launcher/session.py:339
 msgid "SIGTERM received"
-msgstr ""
+msgstr "vastuvõetud SIGTERM signaal"
 
 #: python/libertine/launcher/session.py:340
 msgid "terminate"
@@ -258,7 +258,7 @@ msgstr ""
 #: python/libertine/launcher/session.py:342
 #, python-brace-format
 msgid "unknown signal {signal} received"
-msgstr ""
+msgstr "vastuvõetud tundmatu {signal} signaal"
 
 #: python/libertine/Libertine.py:243
 #, python-brace-format
@@ -407,21 +407,25 @@ msgstr "Konteiner on juba olemas"
 #, python-brace-format
 msgid "Creating container '{container_id}' with distro '{container_distro}'"
 msgstr ""
+"„{container_id}“ konteiner on loomisel „{container_distro}“ distributsiooniga"
 
 #: python/libertine/LxdContainer.py:413
 #, python-brace-format
 msgid "Creating container '{container_id}' failed with code '{error_code}'"
 msgstr ""
+"„{container_id}“ konteineri loomine ei õnenstunud - väljundiks oli veakood „"
+"{error_code}“"
 
 #: python/libertine/LxdContainer.py:437
 #, python-brace-format
 msgid "Adding i386 multiarch support to container '{container_id}'"
 msgstr ""
+"i386 mitmikarhitektuuri tugi on lisamisel „{container_id}“ konteinerisse"
 
 #: python/libertine/LxdContainer.py:443
 #, python-brace-format
 msgid "Installing package '{package_name}' in container '{container_id}'"
-msgstr ""
+msgstr "„{package_name}“ pakett on paigaldamisel „{container_id}“ konteinerisse"
 
 #: python/libertine/LxdContainer.py:468
 msgid "Re-syncing timezones"
@@ -440,7 +444,7 @@ msgstr "Võrguühendus ei toimi „{container_id}“ konteineris"
 #: python/libertine/LxdContainer.py:572
 #, python-brace-format
 msgid "Could not get container '{container_id}'"
-msgstr ""
+msgstr "„{container_id}“ konteineri tuvastamine ei õnnestunud"
 
 #: python/libertine/service/container_control_client.py:43
 #, python-brace-format
@@ -672,13 +676,15 @@ msgstr ""
 
 #: qml/common/ContainersList.qml:146
 msgid "Get started"
-msgstr ""
+msgstr "Alusta"
 
 #: qml/common/ContainersList.qml:171
 msgid ""
 "This container has been destroyed and is no longer valid. You have been "
 "returned to the containers overview."
 msgstr ""
+"See konteiner on hävitatud ja pole enam kehtiv. Kuvasime uuesti konteinerite "
+"ülevaate."
 
 #: qml/common/DebianPackagePicker.qml:28
 msgid "Available Debian Packages to Install"
@@ -956,17 +962,17 @@ msgstr ""
 #: tools/libertine-container-manager.in:314
 #, python-brace-format
 msgid "{archive_name} already added in container."
-msgstr ""
+msgstr "„{archive_name}“ juba on konteinerisse lisatud."
 
 #: tools/libertine-container-manager.in:327
 #, python-brace-format
 msgid "{archive_name} is not added in container."
-msgstr ""
+msgstr "„{archive_name}“ pole konteinerisse lisatud."
 
 #: tools/libertine-container-manager.in:332
 #, python-brace-format
 msgid "{archive_name} was not properly deleted."
-msgstr ""
+msgstr "„{archive_name}“ polnud korrektselt kustutatud."
 
 #: tools/libertine-container-manager.in:337
 msgid ""
