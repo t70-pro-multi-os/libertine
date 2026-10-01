@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2026-10-01 19:51+0000\n"
+"PO-Revision-Date: 2026-10-02 22:02+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/lomiri/"
 "libertine/et/>\n"
@@ -1038,15 +1038,18 @@ msgstr ""
 
 #: tools/libertine-container-manager.in:457
 msgid "Create a new Libertine container."
-msgstr ""
+msgstr "Loo uus Libertine'i konteiner."
 
 #: tools/libertine-container-manager.in:461
 msgid "Container identifier of form ([a-z0-9][a-z0-9+.-]+). Required."
 msgstr ""
+"Konteineri tunnus peab olema vormingus ([a-z0-9][a-z0-9+.-]+). Kohustuslik."
 
 #: tools/libertine-container-manager.in:464
 msgid "Type of Libertine container to create. Either 'lxd', 'lxc' or 'chroot'."
 msgstr ""
+"Loodava Libertine'i konteineri tüüp. Väärtus peab olema „lxd“, „lxc“ või „"
+"chroot“."
 
 #: tools/libertine-container-manager.in:467
 msgid "Ubuntu distro series to create."
@@ -1054,7 +1057,7 @@ msgstr ""
 
 #: tools/libertine-container-manager.in:470
 msgid "User friendly container name."
-msgstr ""
+msgstr "Kasutajasõbralik konteineri nimi."
 
 #: tools/libertine-container-manager.in:473
 msgid ""
@@ -1145,15 +1148,15 @@ msgstr ""
 
 #: tools/libertine-container-manager.in:565
 msgid "List available app launchers in a container."
-msgstr ""
+msgstr "Näita konteineris leiduvat rakenduste käivitajate loendit."
 
 #: tools/libertine-container-manager.in:572
 msgid "use JSON output format."
-msgstr ""
+msgstr "kasuta väljundvorminguks JSON-it."
 
 #: tools/libertine-container-manager.in:585
 msgid "The command to run in the specified container."
-msgstr ""
+msgstr "Konkreetses konteineris käivitatav käsk."
 
 #: tools/libertine-container-manager.in:591
 msgid "Configure various options in the specified Libertine container."
@@ -1161,11 +1164,11 @@ msgstr ""
 
 #: tools/libertine-container-manager.in:595
 msgid "Multiarch support"
-msgstr ""
+msgstr "Mitme arhitektuuri tugi"
 
 #: tools/libertine-container-manager.in:596
 msgid "Enable or disable multiarch support for a container."
-msgstr ""
+msgstr "Lülita konteineri jaoks mitme arhitektuuri tugi sisse/välja."
 
 #: tools/libertine-container-manager.in:600
 msgid ""
@@ -1195,7 +1198,7 @@ msgstr ""
 
 #: tools/libertine-container-manager.in:616
 msgid "Public key file"
-msgstr ""
+msgstr "Avaliku võtme fail"
 
 #: tools/libertine-container-manager.in:617
 msgid ""
@@ -1239,11 +1242,11 @@ msgstr ""
 
 #: tools/libertine-container-manager.in:662
 msgid "Container id"
-msgstr ""
+msgstr "Konteineri tunnus"
 
 #: tools/libertine-container-manager.in:666
 msgid "Clear the default container."
-msgstr ""
+msgstr "Tühjenda vaikimisi konteiner."
 
 #: tools/libertine-container-manager.in:672
 msgid ""
@@ -1254,20 +1257,20 @@ msgstr ""
 #: tools/libertine-container-manager.in:683
 #, python-brace-format
 msgid "Please do not run '{program_name}' using sudo"
-msgstr ""
+msgstr "Palun ära käivita „{program_name}“ programmi sudo abil"
 
 #: tools/libertine-launch.in:34
 #, python-brace-format
 msgid "No container with id '{container_id}'"
-msgstr ""
+msgstr "Pole konteinerit tunnusega „{container_id}“"
 
 #: tools/libertine-shell.in:41
 msgid "Launch an SSH session within a lxc/lxd Libertine container"
-msgstr ""
+msgstr "Käivita SSH sessioon lxc/lxd Libertine'i konteineri sees"
 
 #: tools/libertine-shell.in:43
 msgid "Container identifier"
-msgstr ""
+msgstr "Konteineri tunnus"
 
 #: tools/libertine-shell.in:45
 msgid "Container username"
@@ -1338,23 +1341,23 @@ msgstr ""
 
 #: tools/libertine-shell.in:214
 msgid "Failed to install openssh-server"
-msgstr ""
+msgstr "openssh-server paketi paigaldamine ei õnnestunud"
 
 #: tools/libertine-shell.in:220 tools/libertine-shell.in:227
 msgid "Unable to get IP address for '{}'"
-msgstr ""
+msgstr "„{}“ konteineri IP-aadressi tuvastamine ei õnnestunud"
 
 #: tools/libertine-shell.in:242
 msgid "OK to add public key '{}' to container '{}'? [Yn]"
-msgstr ""
+msgstr "Kas oled nõus, et lisad „{}“ avaliku võtme „{}“ konteinerisse? [Y/n]"
 
 #: tools/libertine-shell.in:244
 msgid "Public key must be added to container to continue."
-msgstr ""
+msgstr "Jätkamiseks pead lisama avaliku võtme konteinerisse."
 
 #: tools/libertine-shell.in:248
 msgid "Failed to add public key to container's authorized keys."
-msgstr ""
+msgstr "Avaliku võtme lisamine konteineris lubatud võtmete hulka."
 
 #: tools/libertined.in:36
 msgid "Libertine Store service"
@@ -1362,21 +1365,21 @@ msgstr ""
 
 #: tools/libertined.in:60
 msgid "shutting service down"
-msgstr ""
+msgstr "teenus on seiskamisel"
 
 #: tools/libertined.in:71
 msgid "Initializing libertined..."
-msgstr ""
+msgstr "libertined on käivitamisel..."
 
 #: tools/libertined.in:79
 msgid "service is already running"
-msgstr ""
+msgstr "teenus on juba töös"
 
 #: tools/libertined.in:87
 msgid "libertined ready"
-msgstr ""
+msgstr "libertined taustateenus on kasutusvalmis"
 
 #: tools/libertined.in:92
 #, python-brace-format
 msgid "Unexpected exception occurred: '{error}'"
-msgstr ""
+msgstr "Tekkis ootamatu viga: „{error}“"
