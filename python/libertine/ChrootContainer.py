@@ -116,7 +116,13 @@ class LibertineChroot(BaseContainer):
         tarball_tar = tarfile.open(fileobj=tarball_res.raw, mode='r|*')
 
         os.makedirs(self.root_path, exist_ok=True)
-        tarball_tar.extractall(path=self.root_path)
+        # Python 3.14 extracts with the 'data' filter by default, which refuses
+        # the absolute symlinks an Ubuntu base tarball has (etc/alternatives/*):
+        # extract it as earlier Pythons did.
+        extract_args = {}
+        if hasattr(tarfile, 'fully_trusted_filter'):
+            extract_args['filter'] = 'fully_trusted'
+        tarball_tar.extractall(path=self.root_path, **extract_args)
 
         # Install fakeroot inside the container.
         # This is the only time we use bwrap to fake root permission.

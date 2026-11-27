@@ -1,3 +1,11 @@
+libertine (1.7.2+ubports+t70pro1) unstable; urgency=medium
+
+  * Chroot containers: extract the Ubuntu base tarball without Python 3.14's
+    default 'data' filter, which refuses its absolute symlinks
+    ("'etc/alternatives/awk' is a link to an absolute path").
+
+ -- t70 build <build@localhost>  Fri, 27 Nov 2026 19:11:58 +0900
+
 libertine (1.7.2+ubports) xenial; urgency=medium
 
   * Rebuild for xenial
