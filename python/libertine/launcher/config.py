@@ -16,6 +16,7 @@
 
 import argparse
 import dbus
+import math
 import os
 import random
 import string
@@ -90,6 +91,34 @@ def _get_maliit_address_from_dbus():
     except Exception as ex:
         log.warning(ex)
         return None
+
+
+def _add_x11_scale(environ):
+    """Make X11 toolkits draw at the display's scale.
+
+    With Mir's x11-scale (MIR_SERVER_X11_SCALE, which Lomiri's Mir reads),
+    Xwayland runs at that scale's DPI and its windows are shown at 1/scale,
+    so an X11 app drawn at scale 1 looks small, and one stretched by the
+    shell looks blurred. Container apps are X11 apps: tell GTK and Qt to
+    draw at the scale (GTK in whole steps, with its font DPI brought back),
+    unless the user set these already.
+    """
+    try:
+        scale = float(environ.get('MIR_SERVER_X11_SCALE', '1'))
+    except ValueError:
+        return
+    if scale <= 1.0:
+        return
+    if 'GDK_SCALE' not in environ:
+        whole = math.ceil(scale)
+        environ['GDK_SCALE'] = str(whole)
+        environ['GDK_DPI_SCALE'] = '{:.4g}'.format(scale / whole)
+    if 'QT_SCALE_FACTOR' not in environ:
+        environ['QT_AUTO_SCREEN_SCALE_FACTOR'] = '0'
+        environ['QT_SCALE_FACTOR'] = '{:.4g}'.format(scale)
+        # Xwayland's DPI already grows Qt's fonts with the scale.
+        environ['QT_FONT_DPI'] = '96'
+    environ.setdefault('XCURSOR_SIZE', str(round(24 * scale)))
 
 
 class Config(object):
@@ -203,6 +232,8 @@ class Config(object):
         # Add the remapped socket bridge variables.
         for bridge in self.socket_bridges:
             environ[bridge.env_var] = 'unix:path=' + bridge.session_address
+
+        _add_x11_scale(environ)
 
         return environ
 
