@@ -339,13 +339,19 @@ class LibertineContainerManager(object):
 
             mount_path = args.mount_path.rstrip('/').strip('"')
 
-            # validate bind-mount
-            if not mount_path.startswith(os.environ['HOME']) and not mount_path.startswith('/media/%s' % os.environ['USER']):
-                utils.get_logger().error(utils._("Cannot mount {mount_path}, mount path must be in {home_dir} or "
-                                                     "/media/{username}.").format(mount_path=mount_path, \
+            # validate bind-mount: the user's home, or removable media, which
+            # udisks2 mounts in /media/<user> or, since Ubuntu 26.04,
+            # /run/media/<user>
+            def within(path, directory):
+                return path == directory or path.startswith(directory + '/')
+            media_dirs = ['/media/%s' % os.environ['USER'], '/run/media/%s' % os.environ['USER']]
+            on_media = any(within(mount_path, d) for d in media_dirs)
+            if not within(mount_path, os.environ['HOME']) and not on_media:
+                utils.get_logger().error(utils._("Cannot mount {mount_path}, mount path must be in {home_dir}, "
+                                                     "/media/{username} or /run/media/{username}.").format(mount_path=mount_path, \
                                                      home_dir=os.environ['HOME'], username=os.environ['USER']))
                 sys.exit(1)
-            if mount_path.startswith('/media/%s' % os.environ['USER']) and \
+            if on_media and \
                    self.containers_config.get_container_type(container_id) == 'lxc':
                 utils.get_logger().error(utils._("/media mounts not currently supported in lxc."))
                 sys.exit(1)

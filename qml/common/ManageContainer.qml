@@ -28,10 +28,10 @@ Page {
         id: pageHeader
         title: i18n.tr("Manage %1").arg(containerConfigList.getContainerName(currentContainer))
     }
-    property bool isDefaultContainer: null
-    property bool isMultiarchEnabled: null
+    property bool isDefaultContainer: false
+    property bool isMultiarchEnabled: false
     property bool showFreezeOption: false
-    property bool freezeOnStop: null
+    property bool freezeOnStop: false
     property string currentContainer: ""
 
     Flickable {

@@ -25,7 +25,7 @@ Dialog {
     id: searchPackageDialog
     title: i18n.tr("Search for a package")
     text: i18n.tr("Search for a package in the archives by name")
-    property bool calledFromSearch: null
+    property bool calledFromSearch: false
     property string currentContainer: ""
 
     signal initializeSearch(string query, string container)

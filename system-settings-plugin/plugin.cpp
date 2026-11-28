@@ -20,6 +20,7 @@
 #include "common/ContainerManager.h"
 #include "common/ContainerAppsList.h"
 #include "common/ContainerArchivesList.h"
+#include "common/ContainerBindMountsList.h"
 #include "common/ContainerConfigList.h"
 #include "common/ContainerOperationDetails.h"
 #include "common/LibertineConfig.h"
@@ -47,6 +48,7 @@ private:
     ContainerConfigList*            containers_;
     ContainerAppsList*              container_apps_;
     ContainerArchivesList*          container_archives_;
+    ContainerBindMountsList*        container_bind_mounts_;
     ContainerOperationDetails*      container_operation_details_;
     QFileSystemWatcher              watcher_;
 
@@ -61,6 +63,7 @@ LibertineItem(const QVariantMap &staticData, QObject *parent)
   , containers_(new ContainerConfigList(config_.get(), this))
   , container_apps_(new ContainerAppsList(containers_, this))
   , container_archives_(new ContainerArchivesList(containers_, this))
+  , container_bind_mounts_(new ContainerBindMountsList(containers_, this))
   , container_operation_details_(new ContainerOperationDetails(this))
   , watcher_({config_->containers_config_file_name()})
 {
@@ -77,6 +80,7 @@ pageComponent(QQmlEngine *engine, QObject *parent)
   ctxt->setContextProperty("containerConfigList", containers_);
   ctxt->setContextProperty("containerAppsList", container_apps_);
   ctxt->setContextProperty("containerArchivesList", container_archives_);
+  ctxt->setContextProperty("containerBindMountsList", container_bind_mounts_);
   ctxt->setContextProperty("containerOperationDetails", container_operation_details_);
 
   auto component = new QQmlComponent(engine,
