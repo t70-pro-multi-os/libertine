@@ -29,7 +29,7 @@ Page {
         id: pageHeader
         title: i18n.tr("%1 - %2").arg(currentContainer).arg(currentPackage)
     }
-    property string currentContainer: null
+    property string currentContainer: ""
     property var currentPackage: null
     property var statusText: containerConfigList.getAppStatus(currentContainer, currentPackage)
     property var packageVersionText: i18n.tr("Obtaining package version…")

@@ -32,7 +32,7 @@ Page {
     property bool isMultiarchEnabled: null
     property bool showFreezeOption: false
     property bool freezeOnStop: null
-    property string currentContainer: null
+    property string currentContainer: ""
 
     Flickable {
         anchors {

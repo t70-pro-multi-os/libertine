@@ -30,7 +30,7 @@ Page {
         title: i18n.tr("Container Info: %1").arg(containerConfigList.getContainerName(currentContainer))
     }
 
-    property string currentContainer: null
+    property string currentContainer: ""
     property string containerDistroText: containerConfigList.getContainerDistro(currentContainer)
     property string containerNameText: containerConfigList.getContainerName(currentContainer)
     property string containerIdText: currentContainer

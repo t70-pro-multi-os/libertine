@@ -40,7 +40,7 @@ Page {
             }
         ]
     }
-    property string currentContainer: null
+    property string currentContainer: ""
 
     Component {
         id: enterPackagePopup
