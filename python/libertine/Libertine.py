@@ -250,7 +250,19 @@ class BaseContainer(metaclass=abc.ABCMeta):
             file_created = self.copy_file_to_container(package_name, dest)
 
             self.run_in_container(self.dpkg_command_prefix + ' -i {}'.format(dest))
+            # dpkg -i leaves missing dependencies to apt install -f, so its
+            # status alone is not the answer; but apt install -f also
+            # succeeds when dpkg refused the package outright (another
+            # architecture, a broken file), which recorded a package that
+            # was never installed. The answer is whether dpkg has it now.
             ret = self.run_in_container(self.apt_command_prefix + " install -f") == 0
+            name = utils.get_deb_package_name(package_name)
+            if ret and name:
+                ret = self.run_in_container(
+                    "sh -c \"dpkg -s '" + name + "' 2>/dev/null | grep -q '^Status: install ok installed'\"") == 0
+                if not ret:
+                    utils.get_logger().error(utils._("Package '{package_name}' is not installed: dpkg did not accept {deb}.")
+                                             .format(package_name=name, deb=package_name.split('/')[-1]))
 
             if file_created:
                 self.delete_file_in_container(dest)

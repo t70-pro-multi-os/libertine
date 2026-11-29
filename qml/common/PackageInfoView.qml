@@ -31,7 +31,7 @@ Page {
     }
     property string currentContainer: ""
     property var currentPackage: null
-    property var statusText: containerConfigList.getAppStatus(currentContainer, currentPackage)
+    property var statusText: containerConfigList.getAppStatus(currentContainer, currentPackage) || ""
     property var packageVersionText: i18n.tr("Obtaining package version…")
     property var worker: null
 

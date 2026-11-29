@@ -1,3 +1,12 @@
+libertine (1.7.2+ubports+t70pro2) unstable; urgency=medium
+
+  * A .deb install counts only when dpkg has the package installed after
+    it: dpkg -i refusing the file (another architecture) was followed by a
+    successful apt install -f, and the package was recorded as installed
+    though nothing was.
+
+ -- lexia lim <limlexia@gmail.com>  Sun, 29 Nov 2026 16:40:00 +0900
+
 libertine (1.7.2+ubports+t70pro1) unstable; urgency=medium
 
   * Chroot containers: extract the Ubuntu base tarball without Python 3.14's
