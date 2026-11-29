@@ -36,13 +36,13 @@ Dialog {
     }
 
     Button {
-        text: i18n.tr("Dismiss")
+        text: i18n.dtr("libertine", "Dismiss")
         color: theme.palette.normal.focus
         onClicked: PopupUtils.close(genericErrorDialog)
     }
 
     Button {
-        text: i18n.tr("Copy to Clipboard")
+        text: i18n.dtr("libertine", "Copy to Clipboard")
         onClicked: {
             Clipboard.push(details)
         }

@@ -21,12 +21,12 @@ Page {
     clip: true
     header: PageHeader {
         id: pageHeader
-        title: i18n.tr("Mapped Directories")
+        title: i18n.dtr("libertine", "Mapped Directories")
         trailingActionBar.actions: [
             Action {
                 iconName: "add"
-                text: i18n.tr("add")
-                description: i18n.tr("Add a new bind-mount")
+                text: i18n.dtr("libertine", "add")
+                description: i18n.dtr("libertine", "Add a new bind-mount")
                 onTriggered: {
                     var fileDialog = Qt.createComponent("AddBindMountDialog.qml").createObject(extraBindMountsView)
                     fileDialog.open()
@@ -61,8 +61,8 @@ Page {
                 actions: [
                     Action {
                         iconName: "delete"
-                        text: i18n.tr("remove")
-                        description: i18n.tr("Remove mapped directory")
+                        text: i18n.dtr("libertine", "remove")
+                        description: i18n.dtr("libertine", "Remove mapped directory")
                         onTriggered: {
                             deleteBindMount(path)
                         }
@@ -79,8 +79,8 @@ Page {
         wrapMode: Text.Wrap
         width: parent.width
         horizontalAlignment: Text.AlignHCenter
-        text: i18n.tr("No custom bind-mounts have been added to this container.\n" +
-                      "Adding a directory here will allow you to modify its contents within this container.")
+        // One literal: xgettext does not join "a" + "b".
+        text: i18n.dtr("libertine", "No custom bind-mounts have been added to this container.\nAdding a directory here will allow you to modify its contents within this container.")
     }
 
     function deleteBindMount(mount) {

@@ -32,7 +32,7 @@ Page {
     clip: true
     header: PageHeader {
         id: pageHeader
-        title: i18n.tr("My Containers")
+        title: i18n.dtr("libertine", "My Containers")
         trailingActionBar.actions: [
             Action {
                 iconName: "add"

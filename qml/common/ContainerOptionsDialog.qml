@@ -24,8 +24,8 @@ import Lomiri.Components.ListItems 1.3 as ListItem
 
 Dialog {
     id: containerOptionsDialog
-    title: i18n.tr("Container Options")
-    text: i18n.tr("Configure options for container creation.")
+    title: i18n.dtr("libertine", "Container Options")
+    text: i18n.dtr("libertine", "Configure options for container creation.")
 
     signal onCreateInitialized()
 
@@ -38,7 +38,7 @@ Dialog {
 
         Label {
             id: enableMultiarchText
-            text: i18n.tr("i386 multiarch support")
+            text: i18n.dtr("libertine", "i386 multiarch support")
             anchors {
                 leftMargin: units.gu(2)
                 verticalCenter: enableMultiarchCheckbox.verticalCenter
@@ -48,27 +48,27 @@ Dialog {
 
     Label {
         id: containerNameText
-        text: i18n.tr("Enter a name for the container or leave blank for default name:")
+        text: i18n.dtr("libertine", "Enter a name for the container or leave blank for default name:")
         wrapMode: Text.Wrap
     }
 
     TextField {
         id: containerNameInput
-        placeholderText: i18n.tr("container name")
+        placeholderText: i18n.dtr("libertine", "container name")
         onAccepted: okButton.clicked()
     }
 
     Label {
         id: containerPasswordText
         visible: true
-        text: i18n.tr("Enter password for your user in the Libertine container or leave blank for no password:")
+        text: i18n.dtr("libertine", "Enter password for your user in the Libertine container or leave blank for no password:")
         wrapMode: Text.Wrap
     }
 
     TextField {
         id: containerPasswordInput
         visible: containerPasswordText.visible
-        placeholderText: i18n.tr("password")
+        placeholderText: i18n.dtr("libertine", "password")
         echoMode: TextInput.Password
     }
 
@@ -77,14 +77,14 @@ Dialog {
 
         Button {
             id: cancelButton
-            text: i18n.tr("Cancel")
+            text: i18n.dtr("libertine", "Cancel")
             width: (parent.width - parent.spacing) / 2
             onClicked: PopupUtils.close(containerOptionsDialog)
         }
 
         Button {
             id: okButton
-            text: i18n.tr("OK")
+            text: i18n.dtr("libertine", "OK")
             color: theme.palette.normal.positive
             width: (parent.width - parent.spacing) / 2
             onClicked: {

@@ -27,7 +27,7 @@ Page {
     id: containerInfoView
     header: PageHeader {
         id: pageHeader
-        title: i18n.tr("Container Info: %1").arg(containerConfigList.getContainerName(currentContainer))
+        title: i18n.dtr("libertine", "Container Info: %1").arg(containerConfigList.getContainerName(currentContainer))
     }
 
     property string currentContainer: ""
@@ -55,7 +55,7 @@ Page {
 
             ListItem.Standard {
                 id: idView
-                text: i18n.tr("ID")
+                text: i18n.dtr("libertine", "ID")
                 control: Label {
                     text: containerIdText
                 }
@@ -63,7 +63,7 @@ Page {
 
             ListItem.Standard {
                 id: nameView
-                text: i18n.tr("Name")
+                text: i18n.dtr("libertine", "Name")
                 control: Label {
                     text: containerNameText
                 }
@@ -71,7 +71,7 @@ Page {
 
             ListItem.Standard {
                 id: distroView
-                text: i18n.tr("Distribution")
+                text: i18n.dtr("libertine", "Distribution")
                 control: Label {
                     text: containerDistroText
                 }
@@ -79,9 +79,9 @@ Page {
 
             ListItem.Standard {
                 id: statusView
-                text: i18n.tr("Status")
+                text: i18n.dtr("libertine", "Status")
                 control: Label {
-                    text: statusText
+                    text: statusText ? i18n.dtr("libertine", statusText) : ""
                 }
             }
 
@@ -89,14 +89,14 @@ Page {
                 id: showDetailsView
                 control: Button {
                     text: enabled ?
-                              showDetails ? i18n.tr('Hide') : i18n.tr('Show')
-                            : i18n.tr('None')
+                              showDetails ? i18n.dtr("libertine", 'Hide') : i18n.dtr("libertine", 'Show')
+                            : i18n.dtr("libertine", 'None')
                     enabled: operationDetails != ""
                     onClicked: {
                         showDetails = !showDetails
                     }
                 }
-                text: i18n.tr("Operation details")
+                text: i18n.dtr("libertine", "Operation details")
             }
 
             TextArea {
@@ -156,7 +156,7 @@ Page {
     function reloadStatus() {
         statusText = containerConfigList.getContainerStatus(currentContainer)
         if (!statusText) {
-            statusText = i18n.tr("removed")
+            statusText = "removed"
         }
     }
 }

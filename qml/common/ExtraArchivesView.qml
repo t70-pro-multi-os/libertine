@@ -25,12 +25,12 @@ Page {
     clip: true
     header: PageHeader {
         id: pageHeader
-        title: i18n.tr("Additional Archives")
+        title: i18n.dtr("libertine", "Additional Archives")
         trailingActionBar.actions: [
             Action {
                 iconName: "add"
-                text: i18n.tr("add")
-                description: i18n.tr("Add a new archive")
+                text: i18n.dtr("libertine", "add")
+                description: i18n.dtr("libertine", "Add a new archive")
                 onTriggered: pageStack.addPageToNextColumn(extraArchiveView, Qt.resolvedUrl("AddExtraArchiveView.qml"), {currentContainer: currentContainer})
             }
         ]
@@ -65,16 +65,16 @@ Page {
                     right: parent.right
                     rightMargin: units.gu(2)
                 }
-                visible: (archiveStatus === i18n.tr("installing") ||
-                          archiveStatus === i18n.tr("removing")) ? true : false
+                visible: (archiveStatus === "installing" ||
+                          archiveStatus === "removing") ? true : false
                 running: extraArchiveActivity.visible
             }
             leadingActions: ListItemActions {
                 actions: [
                     Action {
                         iconName: "delete"
-                        text: i18n.tr("remove")
-                        description: i18n.tr("Remove extra archive")
+                        text: i18n.dtr("libertine", "remove")
+                        description: i18n.dtr("libertine", "Remove extra archive")
                         onTriggered: {
                             deleteArchive(archiveName)
                         }
@@ -91,7 +91,7 @@ Page {
         wrapMode: Text.Wrap
         width: parent.width
         horizontalAlignment: Text.AlignHCenter
-        text: i18n.tr("No additional archives or PPAs have been added")
+        text: i18n.dtr("libertine", "No additional archives or PPAs have been added")
     }
 
     function deleteArchive(archive) {

@@ -27,12 +27,12 @@ Page {
     header: PageHeader {
         id: pageHeader
         z: 1000
-        title: i18n.tr("Package Search Results")
+        title: i18n.dtr("libertine", "Package Search Results")
         trailingActionBar.actions: [
             Action {
                 iconName: "search"
-                text: i18n.tr("Search")
-                description: i18n.tr("Search for packages")
+                text: i18n.dtr("libertine", "Search")
+                description: i18n.dtr("libertine", "Search for packages")
 
                 onTriggered: newSearch(currentContainer)
             }
@@ -51,12 +51,12 @@ Page {
         id: noResultsPopup
         Dialog {
             id: noResultsDialog
-            title: i18n.tr("No Search Results Found")
+            title: i18n.dtr("libertine", "No Search Results Found")
             property bool returnHome: false
 
             Button {
                 id: searchAgain
-                text: i18n.tr("Search Again")
+                text: i18n.dtr("libertine", "Search Again")
                 color: theme.palette.normal.positive
                 onClicked: {
                     PopupUtils.close(noResultsDialog)
@@ -66,7 +66,7 @@ Page {
 
             Button {
                 id: returnToHomeView
-                text: i18n.tr("Return to Apps Page")
+                text: i18n.dtr("libertine", "Return to Apps Page")
                 onClicked: {
                     noResultsDialog.returnHome = true
                     PopupUtils.close(noResultsDialog)
@@ -95,7 +95,7 @@ Page {
 
     Label {
         id: searchLabel
-        text: i18n.tr("Searching for packages…")
+        text: i18n.dtr("libertine", "Searching for packages…")
         visible: searchActivity.running
         anchors {
             left: searchActivity.right

@@ -26,7 +26,7 @@ Page {
     id: manageView
     header: PageHeader {
         id: pageHeader
-        title: i18n.tr("Manage %1").arg(containerConfigList.getContainerName(currentContainer))
+        title: i18n.dtr("libertine", "Manage %1").arg(containerConfigList.getContainerName(currentContainer))
     }
     property bool isDefaultContainer: false
     property bool isMultiarchEnabled: false
@@ -68,7 +68,7 @@ Page {
                         }
                     }
                 }
-                text: i18n.tr("i386 multiarch support")
+                text: i18n.dtr("libertine", "i386 multiarch support")
             }
 
             ListItem.Standard {
@@ -92,11 +92,11 @@ Page {
                         }
                     }
                 }
-                text: i18n.tr("Freeze on stop")
+                text: i18n.dtr("libertine", "Freeze on stop")
             }
 
             ListItem.SingleValue {
-                text: i18n.tr("Additional archives and PPAs")
+                text: i18n.dtr("libertine", "Additional archives and PPAs")
                 progression: true
                 onClicked: {
                     containerArchivesList.setContainerArchives(currentContainer)
@@ -105,7 +105,7 @@ Page {
             }
 
             ListItem.SingleValue {
-                text: i18n.tr("Additional bind-mounts")
+                text: i18n.dtr("libertine", "Additional bind-mounts")
                 progression: true
                 onClicked: {
                     containerBindMountsList.setContainerBindMounts(currentContainer)
@@ -116,7 +116,7 @@ Page {
             ListItem.Standard {
                 control: Button {
                     id: updateButton
-                    text: i18n.tr("Update…")
+                    text: i18n.dtr("libertine", "Update…")
                     onClicked: {
                         updateContainer()
                     }
@@ -128,10 +128,10 @@ Page {
                         right: parent.right
                         rightMargin: units.gu(2)
                     }
-                    visible: (containerConfigList.getContainerStatus(currentContainer) === i18n.tr("updating")) ? true : false
+                    visible: (containerConfigList.getContainerStatus(currentContainer) === "updating") ? true : false
                     running: updateActivity.visible
                 }
-                text: i18n.tr("Update container")
+                text: i18n.dtr("libertine", "Update container")
             }
 
             ListItem.Standard {
@@ -149,7 +149,7 @@ Page {
                         worker.setDefaultContainer(currentContainer, !checked)
                     }
                 }
-                text: i18n.tr("Default container")
+                text: i18n.dtr("libertine", "Default container")
             }
         }
     }
@@ -186,11 +186,11 @@ Page {
     }
 
     function updateStatus() {
-        if (containerConfigList.getContainerStatus(currentContainer) === i18n.tr("updating")) {
+        if (containerConfigList.getContainerStatus(currentContainer) === "updating") {
             updateButton.visible = false
             updateActivity.visible = true
         }
-        else if (containerConfigList.getContainerStatus(currentContainer) === i18n.tr("ready")) {
+        else if (containerConfigList.getContainerStatus(currentContainer) === "ready") {
             updateButton.visible = true
             updateActivity.visible = false
         }

@@ -23,8 +23,8 @@ import Lomiri.Components.Popups 1.3
 
 Dialog {
     id: searchPackageDialog
-    title: i18n.tr("Search for a package")
-    text: i18n.tr("Search for a package in the archives by name")
+    title: i18n.dtr("libertine", "Search for a package")
+    text: i18n.dtr("libertine", "Search for a package in the archives by name")
     property bool calledFromSearch: false
     property string currentContainer: ""
 
@@ -32,7 +32,7 @@ Dialog {
 
     TextField {
         id: searchPackageInput
-        placeholderText: i18n.tr("Search")
+        placeholderText: i18n.dtr("libertine", "Search")
         inputMethodHints: Qt.ImhNoPredictiveText
         onAccepted: okButton.clicked()
     }
@@ -42,7 +42,7 @@ Dialog {
 
         Button {
             id: cancelButton
-            text: i18n.tr("Cancel")
+            text: i18n.dtr("libertine", "Cancel")
             width: (parent.width - parent.spacing) / 2
             onClicked: {
                 PopupUtils.close(searchPackageDialog)
@@ -51,7 +51,7 @@ Dialog {
 
         Button {
             id: okButton
-            text: i18n.tr("Search")
+            text: i18n.dtr("libertine", "Search")
             color: theme.palette.normal.positive
             width: (parent.width - parent.spacing) / 2
             onClicked: {

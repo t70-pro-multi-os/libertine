@@ -34,6 +34,7 @@ add_custom_target(${POT_FILE} ALL
                           --language=Python
                           --add-comments=TRANSLATORS
                           --keyword=_ --keyword=tr --keyword=tr:1,2
+                          --keyword=dtr:2 --keyword=dtr:2,3
                           --package-name='${PROJECT_NAME}'
                           --copyright-holder='Canonical Ltd.'
                           --join-existing --files-from=${CMAKE_CURRENT_BINARY_DIR}/POTFILES)

@@ -27,7 +27,7 @@ Page {
     clip: true
     header: PageHeader {
         id: pageHeader
-        title: i18n.tr("%1 - All Apps").arg(containerConfigList.getContainerName(currentContainer))
+        title: i18n.dtr("libertine", "%1 - All Apps").arg(containerConfigList.getContainerName(currentContainer))
         trailingActionBar.actions: [
             Action {
                 id: settingsButton
@@ -46,8 +46,8 @@ Page {
         id: enterPackagePopup
         Dialog {
             id: enterPackageDialog
-            title: i18n.tr("Install new package")
-            text: i18n.tr("Enter exact package name or full path to a Debian package file")
+            title: i18n.dtr("libertine", "Install new package")
+            text: i18n.dtr("libertine", "Enter exact package name or full path to a Debian package file")
 
             Label {
                 id: appExistsWarning
@@ -57,7 +57,7 @@ Page {
 
             TextField {
                 id: enterPackageInput
-                placeholderText: i18n.tr("Package name or Debian package path")
+                placeholderText: i18n.dtr("libertine", "Package name or Debian package path")
                 inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhPreferLowercase | Qt.ImhNoPredictiveText
                 onAccepted: okButton.clicked()
             }
@@ -67,14 +67,14 @@ Page {
 
                 Button {
                     id: cancelButton
-                    text: i18n.tr("Cancel")
+                    text: i18n.dtr("libertine", "Cancel")
                     width: (parent.width - parent.spacing) / 2
                     onClicked: PopupUtils.close(enterPackageDialog)
                 }
 
                 Button {
                     id: okButton
-                    text: i18n.tr("Install")
+                    text: i18n.dtr("libertine", "Install")
                     color: theme.palette.normal.positive
                     width: (parent.width - parent.spacing) / 2
                     onClicked: {
@@ -84,7 +84,7 @@ Page {
                                 PopupUtils.close(enterPackageDialog)
                             }
                             else {
-                                appExistsWarning.text = i18n.tr("The %1 package is already installed. Please try a different package name.").arg(enterPackageInput.text)
+                                appExistsWarning.text = i18n.dtr("libertine", "The %1 package is already installed. Please try a different package name.").arg(enterPackageInput.text)
                                 appExistsWarning.visible = true
                                 enterPackageInput.text = ""
                             }
@@ -101,10 +101,10 @@ Page {
         id: settingsMenu
         Dialog {
             id: settingsDialog
-            title: i18n.tr("Container Actions")
+            title: i18n.dtr("libertine", "Container Actions")
             __closeOnDismissAreaPress: true
             Button {
-                text: i18n.tr("Manage Container")
+                text: i18n.dtr("libertine", "Manage Container")
                 color: theme.palette.normal.focus
                 onTriggered: {
                     PopupUtils.close(settingsDialog)
@@ -112,14 +112,14 @@ Page {
                 }
             }
             Button {
-                text: i18n.tr("Container Information")
+                text: i18n.dtr("libertine", "Container Information")
                 onTriggered: {
                     PopupUtils.close(settingsDialog)
                     pageStack.addPageToNextColumn(homeView, Qt.resolvedUrl("ContainerInfoView.qml"), {currentContainer: currentContainer})
                 }
             }
             Button {
-                text: i18n.tr("Cancel")
+                text: i18n.dtr("libertine", "Cancel")
                 width: parent.width
                 onClicked: PopupUtils.close(settingsDialog)
             }
@@ -130,12 +130,12 @@ Page {
         id: addAppsMenu
         Dialog {
             id: addAppsDialog
-            title: i18n.tr("Install new package")
-            text: i18n.tr("Choose a package installation method")
+            title: i18n.dtr("libertine", "Install new package")
+            text: i18n.dtr("libertine", "Choose a package installation method")
             __closeOnDismissAreaPress: true
 
             Button {
-                text: i18n.tr("Enter package name or Debian file")
+                text: i18n.dtr("libertine", "Enter package name or Debian file")
                 width: parent.width
                 color: theme.palette.normal.focus
                 onClicked: {
@@ -144,7 +144,7 @@ Page {
                 }
             }
             Button {
-                text: i18n.tr("Choose Debian package to install")
+                text: i18n.dtr("libertine", "Choose Debian package to install")
                 width: parent.width
                 onClicked: {
                     PopupUtils.close(addAppsDialog)
@@ -153,7 +153,7 @@ Page {
                 }
             }
             Button {
-                text: i18n.tr("Search archives for a package")
+                text: i18n.dtr("libertine", "Search archives for a package")
                 width: parent.width
                 onClicked: {
                     PopupUtils.close(addAppsDialog)
@@ -161,7 +161,7 @@ Page {
                 }
             }
             Button {
-                text: i18n.tr("Cancel")
+                text: i18n.dtr("libertine", "Cancel")
                 width: parent.width
                 onClicked: PopupUtils.close(addAppsDialog)
             }
@@ -238,8 +238,8 @@ Page {
                     right: parent.right
                     rightMargin: units.gu(2)
                 }
-                visible: (appStatus === i18n.tr("installing") ||
-                          appStatus === i18n.tr("removing")) ? true : false
+                visible: (appStatus === "installing" ||
+                          appStatus === "removing") ? true : false
                 running: appActivity.visible
             }
 
@@ -251,8 +251,8 @@ Page {
                 actions: [
                     Action {
                         iconName: "delete"
-                        text: i18n.tr("delete")
-                        description: i18n.tr("Remove Package")
+                        text: i18n.dtr("libertine", "delete")
+                        description: i18n.dtr("libertine", "Remove Package")
                         onTriggered: {
                             removePackage(packageName)
                         }
@@ -263,8 +263,8 @@ Page {
                 actions: [
                     Action {
                         iconName: "info"
-                        text: i18n.tr("info")
-                        description: i18n.tr("Package Info")
+                        text: i18n.dtr("libertine", "info")
+                        description: i18n.dtr("libertine", "Package Info")
                         onTriggered: {
                             appsList.info(packageName)
                         }
@@ -281,7 +281,7 @@ Page {
         wrapMode: Text.Wrap
         width: parent.width
         horizontalAlignment: Text.AlignHCenter
-        text: i18n.tr("No packages are installed")
+        text: i18n.dtr("libertine", "No packages are installed")
     }
 
     function operationSetup() {

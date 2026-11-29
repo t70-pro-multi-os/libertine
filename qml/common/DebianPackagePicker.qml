@@ -25,7 +25,7 @@ Page {
     id: debianPackagePicker
     header: PageHeader {
         id: pageHeader
-        title: i18n.tr("Available Debian Packages to Install")
+        title: i18n.dtr("libertine", "Available Debian Packages to Install")
     }
 
     signal packageSelected(string packageName)
@@ -68,7 +68,7 @@ Page {
                 actions: [
                     Action {
                         iconName: "select"
-                        description: i18n.tr("Install Package")
+                        description: i18n.dtr("libertine", "Install Package")
                         onTriggered: {
                             listView.install(model.file_name)
                         }
@@ -85,7 +85,7 @@ Page {
         wrapMode: Text.Wrap
         width: parent.width
         horizontalAlignment: Text.AlignHCenter
-        text: i18n.tr("No Debian packages available")
+        text: i18n.dtr("libertine", "No Debian packages available")
     }
 
     Component.onCompleted: {

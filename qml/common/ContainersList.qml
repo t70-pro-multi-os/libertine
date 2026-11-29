@@ -40,7 +40,7 @@ Item {
 
         function edit(id, status) {
             if (status === "removing") {
-                containerOperationDetails.error(i18n.tr("Container Unavailable"), i18n.tr("Container is being destroyed and is no longer editable."))
+                containerOperationDetails.error(i18n.dtr("libertine", "Container Unavailable"), i18n.dtr("libertine", "Container is being destroyed and is no longer editable."))
                 return
             }
             currentContainer = id
@@ -64,11 +64,11 @@ Item {
                     right: parent.right
                     rightMargin: units.gu(2)
                 }
-                visible: installStatus === i18n.tr("installing") ||
-                         installStatus === i18n.tr("removing") ||
-                         installStatus === i18n.tr("installing packages") ||
-                         installStatus === i18n.tr("removing packages") ||
-                         installStatus === i18n.tr("updating")
+                visible: installStatus === "installing" ||
+                         installStatus === "removing" ||
+                         installStatus === "installing packages" ||
+                         installStatus === "removing packages" ||
+                         installStatus === "updating"
                 running: containerActivity.visible
             }
 
@@ -78,8 +78,8 @@ Item {
                 actions: [
                     Action {
                         iconName: "delete"
-                        text: i18n.tr("delete")
-                        description: i18n.tr("Delete Container")
+                        text: i18n.dtr("libertine", "delete")
+                        description: i18n.dtr("libertine", "Delete Container")
                         onTriggered: {
                             var worker = Qt.createComponent("../common/ContainerManager.qml").createObject(parent)
                             worker.error.connect(containerOperationDetails.error)
@@ -93,8 +93,8 @@ Item {
                 actions: [
                     Action {
                         iconName: "info"
-                        text: i18n.tr("info")
-                        description: i18n.tr("Container Info")
+                        text: i18n.dtr("libertine", "info")
+                        description: i18n.dtr("libertine", "Container Info")
                         onTriggered: {
                             currentContainer = containerId
                             pageStack.addPageToNextColumn(containersView, Qt.resolvedUrl("../common/ContainerInfoView.qml"), {currentContainer: containerId})
@@ -102,10 +102,10 @@ Item {
                     },
                     Action {
                         iconName: "edit"
-                        text: i18n.tr("edit")
-                        description: i18n.tr("Container Apps")
-                        visible: installStatus === i18n.tr("ready") ||
-                                  installStatus === i18n.tr("updating")
+                        text: i18n.dtr("libertine", "edit")
+                        description: i18n.dtr("libertine", "Container Apps")
+                        visible: installStatus === "ready" ||
+                                  installStatus === "updating"
                         onTriggered: {
                             containersList.edit(containerId, installStatus)
                         }
@@ -128,7 +128,7 @@ Item {
             wrapMode: Text.Wrap
             horizontalAlignment: Text.AlignHCenter
 
-            text: i18n.tr("Welcome to Libertine - the X11 Sandbox Application Manager.")
+            text: i18n.dtr("libertine", "Welcome to Libertine - the X11 Sandbox Application Manager.")
         }
 
         Label {
@@ -136,14 +136,14 @@ Item {
             wrapMode: Text.Wrap
             horizontalAlignment: Text.AlignHCenter
 
-            text: i18n.tr("You do not have Classic Application Support configured at this time. Downloading and setting up the required environment may take some time and network bandwidth.")
+            text: i18n.dtr("libertine", "You do not have Classic Application Support configured at this time. Downloading and setting up the required environment may take some time and network bandwidth.")
         }
 
         Button {
             Layout.alignment: Qt.AlignCenter
             Layout.maximumWidth: units.gu(12)
 
-            text: i18n.tr("Get started")
+            text: i18n.dtr("libertine", "Get started")
             color: theme.palette.normal.positive
 
             onClicked: {
@@ -167,8 +167,8 @@ Item {
 
         if (currentContainer && !containerConfigList.getContainerStatus(currentContainer)) {
             currentContainer = ""
-            containerOperationDetails.error(i18n.tr("Container Unavailable"),
-                                            i18n.tr("This container has been destroyed and is no longer valid. You have been returned to the containers overview."))
+            containerOperationDetails.error(i18n.dtr("libertine", "Container Unavailable"),
+                                            i18n.dtr("libertine", "This container has been destroyed and is no longer valid. You have been returned to the containers overview."))
         }
     }
 }

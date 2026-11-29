@@ -25,12 +25,12 @@ Dialog {
     id: packageExistsDialog
     property var package_name: null
     property var search_again: false
-    title: i18n.tr("The %1 package is already installed.").arg(package_name)
-    text: i18n.tr("Search again or return to search results.")
+    title: i18n.dtr("libertine", "The %1 package is already installed.").arg(package_name)
+    text: i18n.dtr("libertine", "Search again or return to search results.")
 
     Button {
         id: searchAgain
-        text: i18n.tr("Search again")
+        text: i18n.dtr("libertine", "Search again")
         color: theme.palette.normal.positive
         onClicked: {
             search_again = true
@@ -40,7 +40,7 @@ Dialog {
 
     Button {
         id: returnToResults
-        text: i18n.tr("Return to search results")
+        text: i18n.dtr("libertine", "Return to search results")
         onClicked: {
             PopupUtils.close(packageExistsDialog)
         }

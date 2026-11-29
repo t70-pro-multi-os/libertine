@@ -27,7 +27,7 @@ ItemPage {
 
     header: PageHeader {
         id: pageHeader
-        title: i18n.tr("Manage Libertine Containers")
+        title: i18n.dtr("libertine", "Manage Libertine Containers")
         trailingActionBar.actions: [
             Action {
                 iconName: "add"

@@ -5,878 +5,878 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
+"Project-Id-Version: libertine\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"POT-Creation-Date: 2026-11-29 23:46+0900\n"
+"PO-Revision-Date: 2026-11-30 00:30+0900\n"
+"Last-Translator: lexia lim\n"
+"Language-Team: Korean\n"
 "Language: ko\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
-#: data/libertine-manager-app.desktop.in:4
+#: data/libertine-manager-app.desktop.in.in:3
 msgid "Libertine Manager"
-msgstr ""
+msgstr "Libertine 관리자"
 
-#: data/libertine-manager-app.desktop.in:5
-#: data/libertine-manager-app.desktop.in:11
+#: data/libertine-manager-app.desktop.in.in:4
+#: data/libertine-manager-app.desktop.in.in:10
 msgid "X11 Application Sandbox"
-msgstr ""
+msgstr "X11 앱 샌드박스"
 
 #: common/ContainerManager.cpp:26
 msgid "%1 failed to start"
-msgstr ""
+msgstr "%1을(를) 시작하지 못했습니다"
 
 #: common/ContainerManager.cpp:27
 msgid "Installation of packages failed"
-msgstr ""
+msgstr "패키지를 설치하지 못했습니다"
 
 #: common/ContainerManager.cpp:28
 msgid "Removal of packages failed"
-msgstr ""
+msgstr "패키지를 제거하지 못했습니다"
 
 #: common/ContainerManager.cpp:29
 msgid "Searching for query %1 failed"
-msgstr ""
+msgstr "'%1' 검색에 실패했습니다"
 
 #: common/ContainerManager.cpp:30
 msgid "Updating container %1 failed"
-msgstr ""
+msgstr "컨테이너 %1을(를) 업데이트하지 못했습니다"
 
 #: common/ContainerManager.cpp:31
 msgid "Creating container %1 failed"
-msgstr ""
+msgstr "컨테이너 %1을(를) 만들지 못했습니다"
 
 #: common/ContainerManager.cpp:32
 msgid "Destroying container %1 failed"
-msgstr ""
+msgstr "컨테이너 %1을(를) 삭제하지 못했습니다"
 
 #: common/ContainerManager.cpp:33
 msgid "Running command %1 failed"
-msgstr ""
+msgstr "명령 %1을(를) 실행하지 못했습니다"
 
 #: common/ContainerManager.cpp:34
 msgid "Attempt to configure container %1 failed"
-msgstr ""
+msgstr "컨테이너 %1을(를) 설정하지 못했습니다"
 
 #: common/ContainerManager.cpp:35
 msgid "Attempt to set container as default failed"
-msgstr ""
+msgstr "컨테이너를 기본으로 설정하지 못했습니다"
 
 #: common/ContainerManager.cpp:36
 msgid "An error occurred"
-msgstr ""
+msgstr "오류가 발생했습니다"
 
 #: common/ContainersConfig.cpp:25
 msgid "new"
-msgstr ""
+msgstr "새로 만듦"
 
-#: common/ContainersConfig.cpp:26 qml/common/ContainerEditView.qml:241
-#: qml/common/ContainersList.qml:67 qml/common/ExtraArchivesView.qml:68
+#: common/ContainersConfig.cpp:26
 msgid "installing"
-msgstr ""
+msgstr "설치 중"
 
 #: common/ContainersConfig.cpp:27
 msgid "installed"
-msgstr ""
+msgstr "설치됨"
 
-#: common/ContainersConfig.cpp:28 qml/common/ContainersList.qml:69
+#: common/ContainersConfig.cpp:28
 msgid "installing packages"
-msgstr ""
+msgstr "패키지 설치 중"
 
-#: common/ContainersConfig.cpp:29 qml/common/ContainersList.qml:70
+#: common/ContainersConfig.cpp:29
 msgid "removing packages"
-msgstr ""
+msgstr "패키지 제거 중"
 
 #: common/ContainersConfig.cpp:30
 msgid "starting"
-msgstr ""
+msgstr "시작 중"
 
 #: common/ContainersConfig.cpp:31
 msgid "running"
-msgstr ""
+msgstr "실행 중"
 
 #: common/ContainersConfig.cpp:32
 msgid "stopping"
-msgstr ""
+msgstr "중지 중"
 
 #: common/ContainersConfig.cpp:33
 msgid "stopped"
-msgstr ""
+msgstr "중지됨"
 
 #: common/ContainersConfig.cpp:34
 msgid "freezing"
-msgstr ""
+msgstr "일시 정지 중"
 
 #: common/ContainersConfig.cpp:35
 msgid "frozen"
-msgstr ""
+msgstr "일시 정지됨"
 
-#: common/ContainersConfig.cpp:36 qml/common/ContainersList.qml:107
-#: qml/common/ManageContainer.qml:193
+#: common/ContainersConfig.cpp:36
 msgid "ready"
-msgstr ""
+msgstr "준비됨"
 
-#: common/ContainersConfig.cpp:37 qml/common/ContainersList.qml:71
-#: qml/common/ContainersList.qml:108 qml/common/ManageContainer.qml:131
-#: qml/common/ManageContainer.qml:189
+#: common/ContainersConfig.cpp:37
 msgid "updating"
-msgstr ""
+msgstr "업데이트 중"
 
-#: common/ContainersConfig.cpp:38 qml/common/ContainerEditView.qml:242
-#: qml/common/ContainersList.qml:68 qml/common/ExtraArchivesView.qml:69
+#: common/ContainersConfig.cpp:38
 msgid "removing"
-msgstr ""
+msgstr "제거 중"
 
-#: common/ContainersConfig.cpp:39 qml/common/ContainerInfoView.qml:159
-#: qml/common/PackageInfoView.qml:102
+#: common/ContainersConfig.cpp:39
 msgid "removed"
-msgstr ""
+msgstr "제거됨"
 
 #: common/ContainersConfig.cpp:40
 msgid "unknown"
-msgstr ""
+msgstr "알 수 없음"
 
 #: python/libertine/ChrootContainer.py:93
 msgid "Unable to find correct Ubuntu Base tarball"
-msgstr ""
+msgstr "알맞은 Ubuntu Base tarball을 찾을 수 없습니다"
 
 #: python/libertine/ChrootContainer.py:100
 msgid "executable bwrap not found"
-msgstr ""
+msgstr "실행 파일 bwrap을 찾을 수 없습니다"
 
 #: python/libertine/ChrootContainer.py:112
 #, python-brace-format
 msgid "Downloading {tarball_url}"
-msgstr ""
+msgstr "{tarball_url} 다운로드 중"
 
-#: python/libertine/ChrootContainer.py:146 python/libertine/LxcContainer.py:319
+#: python/libertine/ChrootContainer.py:152 python/libertine/LxcContainer.py:319
 #: tools/libertine-container-manager.in:119
 msgid "Failed to create container"
-msgstr ""
+msgstr "컨테이너를 만들지 못했습니다"
 
-#: python/libertine/ChrootContainer.py:157 python/libertine/LxcContainer.py:349
+#: python/libertine/ChrootContainer.py:163 python/libertine/LxcContainer.py:349
 msgid "Adding i386 multiarch support..."
-msgstr ""
+msgstr "i386 멀티아키텍처 지원을 추가하는 중..."
 
-#: python/libertine/ChrootContainer.py:184 python/libertine/LxcContainer.py:352
+#: python/libertine/ChrootContainer.py:190 python/libertine/LxcContainer.py:352
 msgid "Updating the contents of the container after creation..."
-msgstr ""
+msgstr "만든 뒤 컨테이너 내용을 업데이트하는 중..."
 
-#: python/libertine/ChrootContainer.py:189 python/libertine/LxcContainer.py:357
+#: python/libertine/ChrootContainer.py:195 python/libertine/LxcContainer.py:357
 #: python/libertine/LxdContainer.py:446
 #, python-brace-format
 msgid "Failure installing '{package_name}' during container creation"
-msgstr ""
+msgstr "컨테이너를 만드는 중 '{package_name}' 설치에 실패했습니다"
 
 #: python/libertine/ContainerControlClient.py:41
 msgid "Libraries required by the the \"libertine\" service are not installed."
-msgstr ""
+msgstr "\"libertine\" 서비스에 필요한 라이브러리가 설치되어 있지 않습니다."
 
 #: python/libertine/ContainerControlClient.py:43
 #, python-brace-format
 msgid "Exception raised while discovering D-Bus service: {error}"
-msgstr ""
+msgstr "D-Bus 서비스를 찾는 중 예외가 발생했습니다: {error}"
 
 #: python/libertine/ContainersConfig.py:252
 #, python-brace-format
 msgid "Container id '{container_id}' does not exist."
-msgstr ""
+msgstr "컨테이너 ID '{container_id}'이(가) 없습니다."
 
 #: python/libertine/ContainersConfig.py:257
 msgid "No default container available."
-msgstr ""
+msgstr "기본 컨테이너가 없습니다."
 
 #: python/libertine/ContainersConfig.py:301
 msgid "Unable to delete container. No containers defined."
-msgstr ""
+msgstr "컨테이너를 삭제할 수 없습니다. 정의된 컨테이너가 없습니다."
 
 #: python/libertine/HostInfo.py:76
 msgid "Failed to determine the local architecture."
-msgstr ""
+msgstr "이 기기의 아키텍처를 알아내지 못했습니다."
 
-#: python/libertine/launcher/config.py:128
+#: python/libertine/launcher/config.py:157
 msgid "Launch an application natively or in a Libertine container"
-msgstr ""
+msgstr "앱을 직접 또는 Libertine 컨테이너 안에서 실행합니다"
 
-#: python/libertine/launcher/config.py:130
+#: python/libertine/launcher/config.py:159
 msgid "Container identifier when launching containerized apps"
-msgstr ""
+msgstr "컨테이너 앱을 실행할 때의 컨테이너 ID"
 
-#: python/libertine/launcher/config.py:135
+#: python/libertine/launcher/config.py:164
 msgid "Set an environment variable"
-msgstr ""
+msgstr "환경 변수를 설정합니다"
 
-#: python/libertine/launcher/config.py:138
+#: python/libertine/launcher/config.py:167
 msgid "exec line"
-msgstr ""
+msgstr "실행 줄"
 
-#: python/libertine/launcher/config.py:142
+#: python/libertine/launcher/config.py:171
 msgid "Must specify an exec line"
-msgstr ""
+msgstr "실행 줄을 지정해야 합니다"
 
 #: python/libertine/launcher/session.py:103
 #, python-brace-format
 msgid "close detected on {socket}"
-msgstr ""
+msgstr "{socket}에서 닫힘 감지"
 
 #: python/libertine/launcher/session.py:172
 #, python-brace-format
 msgid "launching {launch_task}"
-msgstr ""
+msgstr "{launch_task} 실행 중"
 
 #: python/libertine/launcher/session.py:332
 msgid "SIGCHLD received"
-msgstr ""
+msgstr "SIGCHLD 받음"
 
 #: python/libertine/launcher/session.py:334
 msgid "launched program exited"
-msgstr ""
+msgstr "실행한 프로그램이 끝났습니다"
 
 #: python/libertine/launcher/session.py:336
 msgid "SIGINT received"
-msgstr ""
+msgstr "SIGINT 받음"
 
 #: python/libertine/launcher/session.py:337
 msgid "keyboard interrupt"
-msgstr ""
+msgstr "키보드 인터럽트"
 
 #: python/libertine/launcher/session.py:339
 msgid "SIGTERM received"
-msgstr ""
+msgstr "SIGTERM 받음"
 
 #: python/libertine/launcher/session.py:340
 msgid "terminate"
-msgstr ""
+msgstr "종료"
 
 #: python/libertine/launcher/session.py:342
 #, python-brace-format
 msgid "unknown signal {signal} received"
-msgstr ""
+msgstr "알 수 없는 시그널 {signal} 받음"
 
-#: python/libertine/Libertine.py:243
+#: python/libertine/Libertine.py:246
 #, python-brace-format
 msgid "File '{package_name}' does not exist."
-msgstr ""
+msgstr "파일 '{package_name}'이(가) 없습니다."
 
-#: python/libertine/Libertine.py:384 python/libertine/LxcContainer.py:95
+#: python/libertine/Libertine.py:264
+#, python-brace-format
+msgid "Package '{package_name}' is not installed: dpkg did not accept {deb}."
+msgstr "패키지 '{package_name}'이(가) 설치되지 않았습니다: dpkg가 {deb}을(를) 받아들이지 않았습니다."
+
+#: python/libertine/Libertine.py:399 python/libertine/LxcContainer.py:95
 msgid "Container failed to start."
-msgstr ""
+msgstr "컨테이너를 시작하지 못했습니다."
 
-#: python/libertine/Libertine.py:419
+#: python/libertine/Libertine.py:434
 #, python-brace-format
 msgid "Unsupported container type '{container_type}'"
-msgstr ""
+msgstr "지원하지 않는 컨테이너 유형 '{container_type}'"
 
 #: python/libertine/LxcContainer.py:74
 #, python-brace-format
 msgid "Could not open LXC log file: {logfile}"
-msgstr ""
+msgstr "LXC 로그 파일을 열 수 없습니다: {logfile}"
 
 #: python/libertine/LxcContainer.py:99
 msgid "Container failed to unfreeze."
-msgstr ""
+msgstr "컨테이너의 일시 정지를 풀지 못했습니다."
 
 #: python/libertine/LxcContainer.py:103
 msgid "Container failed to enter the RUNNING state."
-msgstr ""
+msgstr "컨테이너가 RUNNING 상태가 되지 못했습니다."
 
 #: python/libertine/LxcContainer.py:116
 msgid "Container failed to enter the FROZEN state."
-msgstr ""
+msgstr "컨테이너가 FROZEN 상태가 되지 못했습니다."
 
 #: python/libertine/LxcContainer.py:121
 msgid "Container failed to enter the STOPPED state."
-msgstr ""
+msgstr "컨테이너가 STOPPED 상태가 되지 못했습니다."
 
 #: python/libertine/LxcContainer.py:243 python/libertine/LxdContainer.py:562
 #, python-brace-format
 msgid "Container '{container_id}' is not frozen. Cannot restart."
-msgstr ""
+msgstr "컨테이너 '{container_id}'이(가) 일시 정지 상태가 아닙니다. 다시 시작할 수 없습니다."
 
 #: python/libertine/LxcContainer.py:269 python/libertine/LxdContainer.py:485
 msgid ""
 "Canceling destruction due to running container. Use --force to override."
-msgstr ""
+msgstr "컨테이너가 실행 중이라 삭제를 취소합니다. 무시하려면 --force를 쓰세요."
 
 #: python/libertine/LxcContainer.py:273
 msgid "Failed to force container to stop. Canceling destruction."
-msgstr ""
+msgstr "컨테이너를 강제로 중지하지 못했습니다. 삭제를 취소합니다."
 
 #: python/libertine/LxcContainer.py:325
 msgid "starting container ..."
-msgstr ""
+msgstr "컨테이너 시작 중 ..."
 
 #: python/libertine/LxcContainer.py:363
 msgid "stopping container ..."
-msgstr ""
+msgstr "컨테이너 중지 중 ..."
 
 #: python/libertine/LxdContainer.py:65
 msgid ""
 "Snapped libertine detected, you may need to run `sudo lxd init` manually."
-msgstr ""
+msgstr "snap으로 설치된 libertine이 감지되었습니다. `sudo lxd init`을 직접 실행해야 할 수 있습니다."
 
 #: python/libertine/LxdContainer.py:95
 msgid "Creating mount update shell script"
-msgstr ""
+msgstr "마운트 업데이트 셸 스크립트를 만드는 중"
 
 #: python/libertine/LxdContainer.py:140
 #, python-brace-format
 msgid "Container '{container_id}' failed to start"
-msgstr ""
+msgstr "컨테이너 '{container_id}'을(를) 시작하지 못했습니다"
 
 #: python/libertine/LxdContainer.py:159
 #, python-brace-format
 msgid "Container '{container_id}' failed to freeze"
-msgstr ""
+msgstr "컨테이너 '{container_id}'을(를) 일시 정지하지 못했습니다"
 
 #: python/libertine/LxdContainer.py:162
 #, python-brace-format
 msgid "Container '{container_id}' failed to stop"
-msgstr ""
+msgstr "컨테이너 '{container_id}'을(를) 중지하지 못했습니다"
 
 #: python/libertine/LxdContainer.py:181
 #, python-brace-format
 msgid "Syncing applications directory: {sync_path}"
-msgstr ""
+msgstr "앱 디렉터리 동기화 중: {sync_path}"
 
 #: python/libertine/LxdContainer.py:197
 #, python-brace-format
 msgid "Syncing file: {container_path}:{host_path}"
-msgstr ""
+msgstr "파일 동기화 중: {container_path}:{host_path}"
 
 #: python/libertine/LxdContainer.py:233
 msgid "Link mismatch while trying to fix symbolic links."
-msgstr ""
+msgstr "심볼릭 링크를 고치는 중 링크가 일치하지 않습니다."
 
 #: python/libertine/LxdContainer.py:248
 #, python-brace-format
 msgid "Error during symlink copy of {container_path}: {error}"
-msgstr ""
+msgstr "{container_path}의 심볼릭 링크 복사 중 오류: {error}"
 
 #: python/libertine/LxdContainer.py:262
 msgid "Finding local files to remove failed."
-msgstr ""
+msgstr "지울 로컬 파일을 찾지 못했습니다."
 
 #: python/libertine/LxdContainer.py:275
 msgid "Checking for missing files failed."
-msgstr ""
+msgstr "없는 파일을 확인하지 못했습니다."
 
 #: python/libertine/LxdContainer.py:282
 #, python-brace-format
 msgid "Error while trying to remove local file {filepath}: {error}"
-msgstr ""
+msgstr "로컬 파일 {filepath}을(를) 지우는 중 오류: {error}"
 
 #: python/libertine/LxdContainer.py:288
 msgid "Looking for local empty directories failed."
-msgstr ""
+msgstr "비어 있는 로컬 디렉터리를 찾지 못했습니다."
 
 #: python/libertine/LxdContainer.py:334
 #, python-brace-format
 msgid "Bind-mount path '{mount_path}' does not exist."
-msgstr ""
+msgstr "바인드 마운트 경로 '{mount_path}'이(가) 없습니다."
 
 #: python/libertine/LxdContainer.py:353
 #, python-brace-format
 msgid "Saving bind mounts for container '{container_id}' raised:"
-msgstr ""
+msgstr "컨테이너 '{container_id}'의 바인드 마운트를 저장하는 중 오류 발생:"
 
 #: python/libertine/LxdContainer.py:372
 msgid "Updating existing lxd profile."
-msgstr ""
+msgstr "기존 lxd 프로필을 업데이트합니다."
 
 #: python/libertine/LxdContainer.py:376
 msgid "Saving libertine lxd profile raised:"
-msgstr ""
+msgstr "libertine lxd 프로필을 저장하는 중 오류 발생:"
 
 #: python/libertine/LxdContainer.py:378
 msgid "Creating libertine lxd profile."
-msgstr ""
+msgstr "libertine lxd 프로필을 만듭니다."
 
 #: python/libertine/LxdContainer.py:402
 msgid "Container already exists"
-msgstr ""
+msgstr "컨테이너가 이미 있습니다"
 
 #: python/libertine/LxdContainer.py:407
 #, python-brace-format
 msgid "Creating container '{container_id}' with distro '{container_distro}'"
-msgstr ""
+msgstr "배포판 '{container_distro}'(으)로 컨테이너 '{container_id}'을(를) 만드는 중"
 
 #: python/libertine/LxdContainer.py:413
 #, python-brace-format
 msgid "Creating container '{container_id}' failed with code '{error_code}'"
-msgstr ""
+msgstr "컨테이너 '{container_id}'을(를) 만들지 못했습니다(코드 '{error_code}')"
 
 #: python/libertine/LxdContainer.py:437
 #, python-brace-format
 msgid "Adding i386 multiarch support to container '{container_id}'"
-msgstr ""
+msgstr "컨테이너 '{container_id}'에 i386 멀티아키텍처 지원을 추가하는 중"
 
 #: python/libertine/LxdContainer.py:443
 #, python-brace-format
 msgid "Installing package '{package_name}' in container '{container_id}'"
-msgstr ""
+msgstr "컨테이너 '{container_id}'에 패키지 '{package_name}'을(를) 설치하는 중"
 
 #: python/libertine/LxdContainer.py:468
 msgid "Re-syncing timezones"
-msgstr ""
+msgstr "시간대를 다시 동기화하는 중"
 
 #: python/libertine/LxdContainer.py:481
 #, python-brace-format
 msgid "No such container '{container_id}'"
-msgstr ""
+msgstr "컨테이너 '{container_id}'이(가) 없습니다"
 
 #: python/libertine/LxdContainer.py:533
 #, python-brace-format
 msgid "Network unavailable in container '{container_id}'"
-msgstr ""
+msgstr "컨테이너 '{container_id}'에서 네트워크를 쓸 수 없습니다"
 
 #: python/libertine/LxdContainer.py:572
 #, python-brace-format
 msgid "Could not get container '{container_id}'"
-msgstr ""
+msgstr "컨테이너 '{container_id}'을(를) 가져올 수 없습니다"
 
 #: python/libertine/service/container_control_client.py:43
 #, python-brace-format
 msgid "Container app '{application_name}' is not valid."
-msgstr ""
+msgstr "컨테이너 앱 '{application_name}'이(가) 올바르지 않습니다."
 
 #: python/libertine/service/container.py:35
 msgid "Using AptCache not currently supported in snap environment"
-msgstr ""
+msgstr "snap 환경에서는 아직 AptCache를 쓸 수 없습니다"
 
 #: python/libertine/utils.py.in:170
 #, python-brace-format
 msgid "Exception caught while setting session dbus address: {error}"
-msgstr ""
+msgstr "세션 D-Bus 주소를 설정하는 중 예외 발생: {error}"
 
 #: qml/common/AddExtraArchiveView.qml:27
 msgid "Add Archive"
-msgstr ""
+msgstr "저장소 추가"
 
 #: qml/common/AddExtraArchiveView.qml:44
 msgid "New archive identifier, e.g."
-msgstr ""
+msgstr "새 저장소 식별자, 예:"
 
 #: qml/common/AddExtraArchiveView.qml:52
 msgid ""
 "multiverse\n"
 "ppa:user/repository\n"
 "deb http(s)://myserver/repo stable repo"
-msgstr ""
+msgstr "multiverse\nppa:user/repository\ndeb http(s)://myserver/repo stable repo"
 
 #: qml/common/AddExtraArchiveView.qml:75
 msgid "(Optional) Public signing-key for archive"
-msgstr ""
+msgstr "(선택) 저장소의 공개 서명 키"
 
 #: qml/common/AddExtraArchiveView.qml:92
 msgid "Add"
-msgstr ""
+msgstr "추가"
 
 #: qml/common/ContainerEditView.qml:30
 msgid "%1 - All Apps"
-msgstr ""
+msgstr "%1 - 모든 앱"
 
 #: qml/common/ContainerEditView.qml:49 qml/common/ContainerEditView.qml:133
 msgid "Install new package"
-msgstr ""
+msgstr "새 패키지 설치"
 
 #: qml/common/ContainerEditView.qml:50
 msgid "Enter exact package name or full path to a Debian package file"
-msgstr ""
+msgstr "정확한 패키지 이름이나 Debian 패키지 파일의 전체 경로를 입력하세요"
 
 #: qml/common/ContainerEditView.qml:60
 msgid "Package name or Debian package path"
-msgstr ""
+msgstr "패키지 이름 또는 Debian 패키지 경로"
 
 #: qml/common/ContainerEditView.qml:70 qml/common/ContainerEditView.qml:122
 #: qml/common/ContainerEditView.qml:164
 #: qml/common/ContainerOptionsDialog.qml:80
 #: qml/common/SearchPackagesDialog.qml:45
 msgid "Cancel"
-msgstr ""
+msgstr "취소"
 
 #: qml/common/ContainerEditView.qml:77
 msgid "Install"
-msgstr ""
+msgstr "설치"
 
 #: qml/common/ContainerEditView.qml:87
 msgid ""
 "The %1 package is already installed. Please try a different package name."
-msgstr ""
+msgstr "%1 패키지는 이미 설치되어 있습니다. 다른 패키지 이름을 입력하세요."
 
 #: qml/common/ContainerEditView.qml:104
 msgid "Container Actions"
-msgstr ""
+msgstr "컨테이너 작업"
 
 #: qml/common/ContainerEditView.qml:107
 msgid "Manage Container"
-msgstr ""
+msgstr "컨테이너 관리"
 
 #: qml/common/ContainerEditView.qml:115
 msgid "Container Information"
-msgstr ""
+msgstr "컨테이너 정보"
 
 #: qml/common/ContainerEditView.qml:134
 msgid "Choose a package installation method"
-msgstr ""
+msgstr "패키지 설치 방법 선택"
 
 #: qml/common/ContainerEditView.qml:138
 msgid "Enter package name or Debian file"
-msgstr ""
+msgstr "패키지 이름 또는 Debian 파일 입력"
 
 #: qml/common/ContainerEditView.qml:147
 msgid "Choose Debian package to install"
-msgstr ""
+msgstr "설치할 Debian 패키지 선택"
 
 #: qml/common/ContainerEditView.qml:156
 msgid "Search archives for a package"
-msgstr ""
+msgstr "저장소에서 패키지 검색"
 
 #: qml/common/ContainerEditView.qml:254 qml/common/ContainersList.qml:81
 msgid "delete"
-msgstr ""
+msgstr "삭제"
 
 #: qml/common/ContainerEditView.qml:255
 msgid "Remove Package"
-msgstr ""
+msgstr "패키지 제거"
 
 #: qml/common/ContainerEditView.qml:266 qml/common/ContainersList.qml:96
 msgid "info"
-msgstr ""
+msgstr "정보"
 
 #: qml/common/ContainerEditView.qml:267
 msgid "Package Info"
-msgstr ""
+msgstr "패키지 정보"
 
 #: qml/common/ContainerEditView.qml:284
 msgid "No packages are installed"
-msgstr ""
+msgstr "설치된 패키지가 없습니다"
 
 #: qml/common/ContainerInfoView.qml:30
 msgid "Container Info: %1"
-msgstr ""
+msgstr "컨테이너 정보: %1"
 
 #: qml/common/ContainerInfoView.qml:58
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #: qml/common/ContainerInfoView.qml:66
 msgid "Name"
-msgstr ""
+msgstr "이름"
 
 #: qml/common/ContainerInfoView.qml:74
 msgid "Distribution"
-msgstr ""
+msgstr "배포판"
 
 #: qml/common/ContainerInfoView.qml:82
 msgid "Status"
-msgstr ""
+msgstr "상태"
 
 #: qml/common/ContainerInfoView.qml:92
 msgid "Hide"
-msgstr ""
+msgstr "숨기기"
 
 #: qml/common/ContainerInfoView.qml:92
 msgid "Show"
-msgstr ""
+msgstr "보기"
 
 #: qml/common/ContainerInfoView.qml:93 qml/common/PackageInfoView.qml:74
 msgid "None"
-msgstr ""
+msgstr "없음"
 
 #: qml/common/ContainerInfoView.qml:99 qml/common/PackageInfoView.qml:80
 msgid "Operation details"
-msgstr ""
+msgstr "작업 세부 정보"
 
 #: qml/common/ContainerOptionsDialog.qml:27
 msgid "Container Options"
-msgstr ""
+msgstr "컨테이너 옵션"
 
 #: qml/common/ContainerOptionsDialog.qml:28
 msgid "Configure options for container creation."
-msgstr ""
+msgstr "컨테이너를 만들 때의 옵션을 설정합니다."
 
 #: qml/common/ContainerOptionsDialog.qml:41 qml/common/ManageContainer.qml:71
 msgid "i386 multiarch support"
-msgstr ""
+msgstr "i386 멀티아키텍처 지원"
 
 #: qml/common/ContainerOptionsDialog.qml:51
 msgid "Enter a name for the container or leave blank for default name:"
-msgstr ""
+msgstr "컨테이너 이름을 입력하거나, 기본 이름을 쓰려면 비워 두세요:"
 
 #: qml/common/ContainerOptionsDialog.qml:57
 msgid "container name"
-msgstr ""
+msgstr "컨테이너 이름"
 
 #: qml/common/ContainerOptionsDialog.qml:64
 #: tools/libertine-container-manager.in:101
 msgid ""
 "Enter password for your user in the Libertine container or leave blank for "
 "no password:"
-msgstr ""
+msgstr "Libertine 컨테이너 안의 사용자 비밀번호를 입력하거나, 비밀번호 없이 쓰려면 비워 두세요:"
 
 #: qml/common/ContainerOptionsDialog.qml:71
 msgid "password"
-msgstr ""
+msgstr "비밀번호"
 
 #: qml/common/ContainerOptionsDialog.qml:87
 msgid "OK"
-msgstr ""
+msgstr "확인"
 
 #: qml/common/ContainersList.qml:43 qml/common/ContainersList.qml:170
 msgid "Container Unavailable"
-msgstr ""
+msgstr "컨테이너를 쓸 수 없음"
 
 #: qml/common/ContainersList.qml:43
 msgid "Container is being destroyed and is no longer editable."
-msgstr ""
+msgstr "컨테이너를 삭제하는 중이라 더 이상 편집할 수 없습니다."
 
 #: qml/common/ContainersList.qml:82
 msgid "Delete Container"
-msgstr ""
+msgstr "컨테이너 삭제"
 
 #: qml/common/ContainersList.qml:97
 msgid "Container Info"
-msgstr ""
+msgstr "컨테이너 정보"
 
 #: qml/common/ContainersList.qml:105
 msgid "edit"
-msgstr ""
+msgstr "편집"
 
 #: qml/common/ContainersList.qml:106
 msgid "Container Apps"
-msgstr ""
+msgstr "컨테이너 앱"
 
 #: qml/common/ContainersList.qml:131
 msgid "Welcome to Libertine - the X11 Sandbox Application Manager."
-msgstr ""
+msgstr "Libertine에 오신 것을 환영합니다. X11 샌드박스 앱 관리자입니다."
 
 #: qml/common/ContainersList.qml:139
 msgid ""
 "You do not have Classic Application Support configured at this time. "
 "Downloading and setting up the required environment may take some time and "
 "network bandwidth."
-msgstr ""
+msgstr "아직 기존 앱 지원이 설정되어 있지 않습니다. 필요한 환경을 내려받아 설정하는 데 시간과 네트워크 데이터가 꽤 들 수 있습니다."
 
 #: qml/common/ContainersList.qml:146
 msgid "Get started"
-msgstr ""
+msgstr "시작하기"
 
 #: qml/common/ContainersList.qml:171
 msgid ""
 "This container has been destroyed and is no longer valid. You have been "
 "returned to the containers overview."
-msgstr ""
+msgstr "이 컨테이너는 삭제되어 더 이상 쓸 수 없습니다. 컨테이너 목록으로 돌아왔습니다."
 
 #: qml/common/DebianPackagePicker.qml:28
 msgid "Available Debian Packages to Install"
-msgstr ""
+msgstr "설치할 수 있는 Debian 패키지"
 
 #: qml/common/DebianPackagePicker.qml:71 qml/common/SearchResults.qml:63
 msgid "Install Package"
-msgstr ""
+msgstr "패키지 설치"
 
 #: qml/common/DebianPackagePicker.qml:88
 msgid "No Debian packages available"
-msgstr ""
+msgstr "설치할 수 있는 Debian 패키지가 없습니다"
 
 #: qml/common/ExtraArchivesView.qml:28
 msgid "Additional Archives"
-msgstr ""
+msgstr "추가 저장소"
 
 #: qml/common/ExtraArchivesView.qml:32 qml/common/ExtraBindMountsView.qml:28
 msgid "add"
-msgstr ""
+msgstr "추가"
 
 #: qml/common/ExtraArchivesView.qml:33
 msgid "Add a new archive"
-msgstr ""
+msgstr "새 저장소 추가"
 
 #: qml/common/ExtraArchivesView.qml:76 qml/common/ExtraBindMountsView.qml:64
 msgid "remove"
-msgstr ""
+msgstr "제거"
 
 #: qml/common/ExtraArchivesView.qml:77
 msgid "Remove extra archive"
-msgstr ""
+msgstr "추가 저장소 제거"
 
 #: qml/common/ExtraArchivesView.qml:94
 msgid "No additional archives or PPAs have been added"
-msgstr ""
+msgstr "추가한 저장소나 PPA가 없습니다"
 
 #: qml/common/ExtraBindMountsView.qml:24
 msgid "Mapped Directories"
-msgstr ""
+msgstr "연결된 디렉터리"
 
 #: qml/common/ExtraBindMountsView.qml:29
 msgid "Add a new bind-mount"
-msgstr ""
+msgstr "새 바인드 마운트 추가"
 
 #: qml/common/ExtraBindMountsView.qml:65
 msgid "Remove mapped directory"
-msgstr ""
+msgstr "연결된 디렉터리 제거"
 
-#: qml/common/ExtraBindMountsView.qml:82
+#: qml/common/ExtraBindMountsView.qml:83
 msgid ""
 "No custom bind-mounts have been added to this container.\n"
 "Adding a directory here will allow you to modify its contents within this "
 "container."
-msgstr ""
+msgstr "이 컨테이너에 추가한 바인드 마운트가 없습니다.\n여기에 디렉터리를 추가하면 이 컨테이너 안에서 그 내용을 고칠 수 있습니다."
 
 #: qml/common/GenericErrorDialog.qml:39
 msgid "Dismiss"
-msgstr ""
+msgstr "닫기"
 
 #: qml/common/GenericErrorDialog.qml:45
 msgid "Copy to Clipboard"
-msgstr ""
+msgstr "클립보드에 복사"
 
 #: qml/common/ManageContainer.qml:29
 msgid "Manage %1"
-msgstr ""
+msgstr "%1 관리"
 
 #: qml/common/ManageContainer.qml:95
 msgid "Freeze on stop"
-msgstr ""
+msgstr "멈출 때 일시 정지"
 
 #: qml/common/ManageContainer.qml:99
 msgid "Additional archives and PPAs"
-msgstr ""
+msgstr "추가 저장소 및 PPA"
 
-#: qml/common/ManageContainer.qml:108 tools/libertine-container-manager.in:620
+#: qml/common/ManageContainer.qml:108 tools/libertine-container-manager.in:626
 msgid "Additional bind-mounts"
-msgstr ""
+msgstr "추가 바인드 마운트"
 
 #: qml/common/ManageContainer.qml:119
 msgid "Update…"
-msgstr ""
+msgstr "업데이트…"
 
 #: qml/common/ManageContainer.qml:134
 msgid "Update container"
-msgstr ""
+msgstr "컨테이너 업데이트"
 
 #: qml/common/ManageContainer.qml:152
 msgid "Default container"
-msgstr ""
+msgstr "기본 컨테이너"
 
 #: qml/common/PackageExistsDialog.qml:28
 msgid "The %1 package is already installed."
-msgstr ""
+msgstr "%1 패키지는 이미 설치되어 있습니다."
 
 #: qml/common/PackageExistsDialog.qml:29
 msgid "Search again or return to search results."
-msgstr ""
+msgstr "다시 검색하거나 검색 결과로 돌아가세요."
 
 #: qml/common/PackageExistsDialog.qml:33
 msgid "Search again"
-msgstr ""
+msgstr "다시 검색"
 
 #: qml/common/PackageExistsDialog.qml:43
 msgid "Return to search results"
-msgstr ""
+msgstr "검색 결과로 돌아가기"
 
 #: qml/common/PackageInfoView.qml:30
 msgid "%1 - %2"
-msgstr ""
+msgstr "%1 - %2"
 
 #: qml/common/PackageInfoView.qml:35
 msgid "Obtaining package version…"
-msgstr ""
+msgstr "패키지 버전을 가져오는 중…"
 
 #: qml/common/PackageInfoView.qml:55
 msgid "Package version"
-msgstr ""
+msgstr "패키지 버전"
 
 #: qml/common/PackageInfoView.qml:63
 msgid "Install status"
-msgstr ""
+msgstr "설치 상태"
 
 #: qml/common/PackageInfoView.qml:73
 msgid "View"
-msgstr ""
+msgstr "보기"
 
 #: qml/common/PackageInfoView.qml:113
 msgid "Unknown"
-msgstr ""
+msgstr "알 수 없음"
 
 #: qml/common/SearchPackagesDialog.qml:26
 msgid "Search for a package"
-msgstr ""
+msgstr "패키지 검색"
 
 #: qml/common/SearchPackagesDialog.qml:27
 msgid "Search for a package in the archives by name"
-msgstr ""
+msgstr "저장소에서 이름으로 패키지를 검색합니다"
 
 #: qml/common/SearchPackagesDialog.qml:35
 #: qml/common/SearchPackagesDialog.qml:54 qml/common/SearchResultsView.qml:34
 msgid "Search"
-msgstr ""
+msgstr "검색"
 
 #: qml/common/SearchResultsView.qml:30
 msgid "Package Search Results"
-msgstr ""
+msgstr "패키지 검색 결과"
 
 #: qml/common/SearchResultsView.qml:35
 msgid "Search for packages"
-msgstr ""
+msgstr "패키지 검색"
 
 #: qml/common/SearchResultsView.qml:54
 msgid "No Search Results Found"
-msgstr ""
+msgstr "검색 결과가 없습니다"
 
 #: qml/common/SearchResultsView.qml:59
 msgid "Search Again"
-msgstr ""
+msgstr "다시 검색"
 
 #: qml/common/SearchResultsView.qml:69
 msgid "Return to Apps Page"
-msgstr ""
+msgstr "앱 페이지로 돌아가기"
 
 #: qml/common/SearchResultsView.qml:98
 msgid "Searching for packages…"
-msgstr ""
+msgstr "패키지를 검색하는 중…"
 
 #: qml/gui/ContainersView.qml:35
 msgid "My Containers"
-msgstr ""
+msgstr "내 컨테이너"
 
 #: qml/plugin/MainSettingsPage.qml:30
 msgid "Manage Libertine Containers"
-msgstr ""
+msgstr "Libertine 컨테이너 관리"
 
 #: tools/libertine-container-manager.in:46 tools/libertine-launch.in:42
 #, python-brace-format
 msgid ""
 "Backend for container '{id}' not installed. Install 'python3-libertine-"
 "{type}' and try again."
-msgstr ""
+msgstr "컨테이너 '{id}'의 백엔드가 설치되어 있지 않습니다. 'python3-libertine-{type}'을(를) 설치하고 다시 시도하세요."
 
 #: tools/libertine-container-manager.in:62
 #, python-brace-format
 msgid "Invalid distro {distro}"
-msgstr ""
+msgstr "잘못된 배포판 {distro}"
 
 #: tools/libertine-container-manager.in:66
 #, python-brace-format
 msgid "Container id '{container_id}' is already used."
-msgstr ""
+msgstr "컨테이너 ID '{container_id}'은(는) 이미 쓰이고 있습니다."
 
 #: tools/libertine-container-manager.in:69
 #, python-brace-format
 msgid ""
 "Container id '{container_id}' invalid. ID must be of form ([a-z0-9][a-"
 "z0-9+.-]+)."
-msgstr ""
+msgstr "컨테이너 ID '{container_id}'이(가) 올바르지 않습니다. ID는 ([a-z0-9][a-z0-9+.-]+) 형식이어야 합니다."
 
 #: tools/libertine-container-manager.in:78
 #, python-brace-format
 msgid ""
 "System kernel does not support {container_type} type containers. Please "
 "either use chroot or omit the -t option."
-msgstr ""
+msgstr "시스템 커널이 {container_type} 유형 컨테이너를 지원하지 않습니다. chroot를 쓰거나 -t 옵션을 빼세요."
 
 #: tools/libertine-container-manager.in:89
 #, python-brace-format
@@ -884,474 +884,474 @@ msgid ""
 "The container distribution needs to match the host distribution for chroot "
 "based containers. Please either use '{host_distro}' or omit the -d/--distro "
 "option."
-msgstr ""
+msgstr "chroot 기반 컨테이너는 컨테이너 배포판이 호스트 배포판과 같아야 합니다. '{host_distro}'을(를) 쓰거나 -d/--distro 옵션을 빼세요."
 
 #: tools/libertine-container-manager.in:126
 #, python-brace-format
 msgid "Failed to create container: '{error}'"
-msgstr ""
+msgstr "컨테이너를 만들지 못했습니다: '{error}'"
 
 #: tools/libertine-container-manager.in:168
 #, python-brace-format
 msgid "{package_name} does not exist."
-msgstr ""
+msgstr "{package_name}이(가) 없습니다."
 
 #: tools/libertine-container-manager.in:176
 #, python-brace-format
 msgid "Package '{package_name}' is already installed."
-msgstr ""
+msgstr "패키지 '{package_name}'은(는) 이미 설치되어 있습니다."
 
 #: tools/libertine-container-manager.in:184
 #, python-brace-format
 msgid ""
 "Package '{package_name}' failed to install in container '{container_id}'"
-msgstr ""
+msgstr "패키지 '{package_name}'을(를) 컨테이너 '{container_id}'에 설치하지 못했습니다"
 
 #: tools/libertine-container-manager.in:219
 #, python-brace-format
 msgid "Package '{package_name}' is not installed."
-msgstr ""
+msgstr "패키지 '{package_name}'은(는) 설치되어 있지 않습니다."
 
 #: tools/libertine-container-manager.in:224
 #, python-brace-format
 msgid ""
 "Package '{package_name}' failed to be removed from container '{container_id}'"
-msgstr ""
+msgstr "패키지 '{package_name}'을(를) 컨테이너 '{container_id}'에서 제거하지 못했습니다"
 
 #: tools/libertine-container-manager.in:237
 #, python-brace-format
 msgid ""
 "Search for '{query_string}' in container '{container_id}' exited with non-"
 "zero status"
-msgstr ""
+msgstr "컨테이너 '{container_id}'에서 '{query_string}' 검색이 0이 아닌 상태로 끝났습니다"
 
 #: tools/libertine-container-manager.in:296
 #, python-brace-format
 msgid "i386 multiarch support is already {enabled_or_disabled}"
-msgstr ""
+msgstr "i386 멀티아키텍처 지원은 이미 {enabled_or_disabled} 상태입니다"
 
 #: tools/libertine-container-manager.in:306
 msgid ""
 "Configure archive called with no archive name. See configure --help for "
 "usage."
-msgstr ""
+msgstr "저장소 이름 없이 configure archive를 호출했습니다. 사용법은 configure --help를 보세요."
 
 #: tools/libertine-container-manager.in:314
 #, python-brace-format
 msgid "{archive_name} already added in container."
-msgstr ""
+msgstr "{archive_name}은(는) 이미 컨테이너에 추가되어 있습니다."
 
 #: tools/libertine-container-manager.in:327
 #, python-brace-format
 msgid "{archive_name} is not added in container."
-msgstr ""
+msgstr "{archive_name}은(는) 컨테이너에 추가되어 있지 않습니다."
 
 #: tools/libertine-container-manager.in:332
 #, python-brace-format
 msgid "{archive_name} was not properly deleted."
-msgstr ""
+msgstr "{archive_name}이(가) 제대로 삭제되지 않았습니다."
 
 #: tools/libertine-container-manager.in:337
 msgid ""
 "Configure bind-mounts called without mount path. See configure --help for "
 "usage"
-msgstr ""
-
-#: tools/libertine-container-manager.in:344
-#, python-brace-format
-msgid ""
-"Cannot mount {mount_path}, mount path must be in {home_dir} or /media/"
-"{username}."
-msgstr ""
+msgstr "마운트 경로 없이 configure bind-mount를 호출했습니다. 사용법은 configure --help를 보세요"
 
 #: tools/libertine-container-manager.in:350
-msgid "/media mounts not currently supported in lxc."
-msgstr ""
+#, python-brace-format
+msgid ""
+"Cannot mount {mount_path}, mount path must be in {home_dir}, /media/"
+"{username} or /run/media/{username}."
+msgstr "{mount_path}을(를) 마운트할 수 없습니다. 마운트 경로는 {home_dir}, /media/{username}, /run/media/{username} 안에 있어야 합니다."
 
-#: tools/libertine-container-manager.in:353
+#: tools/libertine-container-manager.in:356
+msgid "/media mounts not currently supported in lxc."
+msgstr "lxc에서는 아직 /media 마운트를 지원하지 않습니다."
+
+#: tools/libertine-container-manager.in:359
 #, python-brace-format
 msgid "Cannot mount '{mount_path}', mount path must be an existing directory."
-msgstr ""
-
-#: tools/libertine-container-manager.in:361
-#, python-brace-format
-msgid "Cannot add mount '{mount_path}', bind-mount already exists."
-msgstr ""
+msgstr "'{mount_path}'을(를) 마운트할 수 없습니다. 마운트 경로는 있는 디렉터리여야 합니다."
 
 #: tools/libertine-container-manager.in:367
 #, python-brace-format
-msgid "Cannot remove mount '{mount_path}', bind-mount does not exist."
-msgstr ""
+msgid "Cannot add mount '{mount_path}', bind-mount already exists."
+msgstr "'{mount_path}' 마운트를 추가할 수 없습니다. 바인드 마운트가 이미 있습니다."
 
-#: tools/libertine-container-manager.in:377
+#: tools/libertine-container-manager.in:373
+#, python-brace-format
+msgid "Cannot remove mount '{mount_path}', bind-mount does not exist."
+msgstr "'{mount_path}' 마운트를 제거할 수 없습니다. 바인드 마운트가 없습니다."
+
+#: tools/libertine-container-manager.in:383
 msgid ""
 "Container cannot be restarted at this time.  You will need to restart the "
 "container at a later time using the 'restart' subcommand."
-msgstr ""
-
-#: tools/libertine-container-manager.in:384
-msgid "Configuring freeze is only valid on LXC and LXD container types."
-msgstr ""
+msgstr "지금은 컨테이너를 다시 시작할 수 없습니다. 나중에 'restart' 하위 명령으로 컨테이너를 다시 시작해야 합니다."
 
 #: tools/libertine-container-manager.in:390
+msgid "Configuring freeze is only valid on LXC and LXD container types."
+msgstr "일시 정지 설정은 LXC와 LXD 유형 컨테이너에서만 쓸 수 있습니다."
+
+#: tools/libertine-container-manager.in:396
 msgid "Configure called with no subcommand. See configure --help for usage."
-msgstr ""
+msgstr "하위 명령 없이 configure를 호출했습니다. 사용법은 configure --help를 보세요."
 
-#: tools/libertine-container-manager.in:431
+#: tools/libertine-container-manager.in:437
 msgid "The restart subcommand is only valid for LXC and LXD type containers."
-msgstr ""
+msgstr "restart 하위 명령은 LXC와 LXD 유형 컨테이너에서만 쓸 수 있습니다."
 
-#: tools/libertine-container-manager.in:440
+#: tools/libertine-container-manager.in:446
 msgid "Classic X application support for Lomiri"
-msgstr ""
+msgstr "Lomiri용 기존 X 앱 지원"
 
-#: tools/libertine-container-manager.in:446 tools/libertined.in:39
+#: tools/libertine-container-manager.in:452 tools/libertined.in:39
 msgid "disables all non-vital output"
-msgstr ""
+msgstr "꼭 필요하지 않은 출력을 모두 끕니다"
 
-#: tools/libertine-container-manager.in:449 tools/libertined.in:42
+#: tools/libertine-container-manager.in:455 tools/libertined.in:42
 msgid "enables debug output"
-msgstr ""
+msgstr "디버그 출력을 켭니다"
 
-#: tools/libertine-container-manager.in:457
+#: tools/libertine-container-manager.in:463
 msgid "Create a new Libertine container."
-msgstr ""
-
-#: tools/libertine-container-manager.in:461
-msgid "Container identifier of form ([a-z0-9][a-z0-9+.-]+). Required."
-msgstr ""
-
-#: tools/libertine-container-manager.in:464
-msgid "Type of Libertine container to create. Either 'lxd', 'lxc' or 'chroot'."
-msgstr ""
+msgstr "새 Libertine 컨테이너를 만듭니다."
 
 #: tools/libertine-container-manager.in:467
-msgid "Ubuntu distro series to create."
-msgstr ""
+msgid "Container identifier of form ([a-z0-9][a-z0-9+.-]+). Required."
+msgstr "([a-z0-9][a-z0-9+.-]+) 형식의 컨테이너 ID. 필수."
 
 #: tools/libertine-container-manager.in:470
-msgid "User friendly container name."
-msgstr ""
+msgid "Type of Libertine container to create. Either 'lxd', 'lxc' or 'chroot'."
+msgstr "만들 Libertine 컨테이너 유형. 'lxd', 'lxc', 'chroot' 중 하나."
 
 #: tools/libertine-container-manager.in:473
+msgid "Ubuntu distro series to create."
+msgstr "만들 Ubuntu 배포판 시리즈."
+
+#: tools/libertine-container-manager.in:476
+msgid "User friendly container name."
+msgstr "알아보기 쉬운 컨테이너 이름."
+
+#: tools/libertine-container-manager.in:479
 msgid ""
 "Force the installation of the given valid Ubuntu distro even if it is no "
 "longer supported."
-msgstr ""
+msgstr "지정한 Ubuntu 배포판이 더 이상 지원되지 않더라도 강제로 설치합니다."
 
-#: tools/libertine-container-manager.in:477
+#: tools/libertine-container-manager.in:483
 msgid ""
 "Add i386 support to amd64 Libertine containers.  This option has no effect "
 "when the Libertine container is i386."
-msgstr ""
+msgstr "amd64 Libertine 컨테이너에 i386 지원을 추가합니다. i386 컨테이너에서는 효과가 없습니다."
 
-#: tools/libertine-container-manager.in:481
+#: tools/libertine-container-manager.in:487
 msgid ""
 "Pass in the user's password when creating an LXC container.  This is "
 "intended for testing only and is very insecure."
-msgstr ""
-
-#: tools/libertine-container-manager.in:488
-msgid "Destroy any existing environment entirely."
-msgstr ""
-
-#: tools/libertine-container-manager.in:491
-#: tools/libertine-container-manager.in:509
-#: tools/libertine-container-manager.in:527
-#: tools/libertine-container-manager.in:543
-#: tools/libertine-container-manager.in:553
-#: tools/libertine-container-manager.in:568
-#: tools/libertine-container-manager.in:582
-#: tools/libertine-container-manager.in:594
-#: tools/libertine-container-manager.in:663
-#: tools/libertine-container-manager.in:676
-msgid "Container identifier.  Default container is used if omitted."
-msgstr ""
+msgstr "LXC 컨테이너를 만들 때 사용자 비밀번호를 넘깁니다. 시험용이며 매우 안전하지 않습니다."
 
 #: tools/libertine-container-manager.in:494
-msgid "Force destroy.  Forces running containers to stop before destruction."
-msgstr ""
+msgid "Destroy any existing environment entirely."
+msgstr "기존 환경을 완전히 삭제합니다."
+
+#: tools/libertine-container-manager.in:497
+#: tools/libertine-container-manager.in:515
+#: tools/libertine-container-manager.in:533
+#: tools/libertine-container-manager.in:549
+#: tools/libertine-container-manager.in:559
+#: tools/libertine-container-manager.in:574
+#: tools/libertine-container-manager.in:588
+#: tools/libertine-container-manager.in:600
+#: tools/libertine-container-manager.in:669
+#: tools/libertine-container-manager.in:682
+msgid "Container identifier.  Default container is used if omitted."
+msgstr "컨테이너 ID. 생략하면 기본 컨테이너를 씁니다."
 
 #: tools/libertine-container-manager.in:500
-msgid "Install a package or packages in the specified Libertine container."
-msgstr ""
+msgid "Force destroy.  Forces running containers to stop before destruction."
+msgstr "강제 삭제. 실행 중인 컨테이너를 강제로 중지한 뒤 삭제합니다."
 
-#: tools/libertine-container-manager.in:505
+#: tools/libertine-container-manager.in:506
+msgid "Install a package or packages in the specified Libertine container."
+msgstr "지정한 Libertine 컨테이너에 패키지를 설치합니다."
+
+#: tools/libertine-container-manager.in:511
 msgid ""
 "Name of package or full path to a Debian package. Multiple packages can be "
 "entered, separated by a space. Required."
-msgstr ""
-
-#: tools/libertine-container-manager.in:512
-#: tools/libertine-container-manager.in:530
-msgid "No dialog mode. Use text-based frontend during debconf interactions."
-msgstr ""
+msgstr "패키지 이름 또는 Debian 패키지의 전체 경로. 공백으로 나눠 여러 개를 입력할 수 있습니다. 필수."
 
 #: tools/libertine-container-manager.in:518
-msgid "Remove a package in the specified Libertine container."
-msgstr ""
+#: tools/libertine-container-manager.in:536
+msgid "No dialog mode. Use text-based frontend during debconf interactions."
+msgstr "대화 상자 없음 모드. debconf 질문에 텍스트 기반 프런트엔드를 씁니다."
 
-#: tools/libertine-container-manager.in:523
+#: tools/libertine-container-manager.in:524
+msgid "Remove a package in the specified Libertine container."
+msgstr "지정한 Libertine 컨테이너에서 패키지를 제거합니다."
+
+#: tools/libertine-container-manager.in:529
 msgid ""
 "Name of package to remove. Multiple packages can be entered, separated by a "
 "space. Required."
-msgstr ""
+msgstr "제거할 패키지 이름. 공백으로 나눠 여러 개를 입력할 수 있습니다. 필수."
 
-#: tools/libertine-container-manager.in:536
+#: tools/libertine-container-manager.in:542
 msgid ""
 "Search for packages based on the search string in the specified Libertine "
 "container."
-msgstr ""
+msgstr "지정한 Libertine 컨테이너에서 검색어로 패키지를 찾습니다."
 
-#: tools/libertine-container-manager.in:540
+#: tools/libertine-container-manager.in:546
 msgid "String to search for in the package cache. Required."
-msgstr ""
+msgstr "패키지 캐시에서 찾을 문자열. 필수."
 
-#: tools/libertine-container-manager.in:549
+#: tools/libertine-container-manager.in:555
 msgid ""
 "Update the packages in the Libertine container.  Also updates the "
 "container's locale and installs necessary language packs if the host's "
 "locale has changed."
-msgstr ""
-
-#: tools/libertine-container-manager.in:559
-msgid "List all Libertine containers."
-msgstr ""
+msgstr "Libertine 컨테이너의 패키지를 업데이트합니다. 호스트의 로캘이 바뀌었으면 컨테이너의 로캘도 바꾸고 필요한 언어 팩을 설치합니다."
 
 #: tools/libertine-container-manager.in:565
+msgid "List all Libertine containers."
+msgstr "모든 Libertine 컨테이너를 나열합니다."
+
+#: tools/libertine-container-manager.in:571
 msgid "List available app launchers in a container."
-msgstr ""
+msgstr "컨테이너에서 실행할 수 있는 앱 목록을 보여 줍니다."
 
-#: tools/libertine-container-manager.in:572
+#: tools/libertine-container-manager.in:578
 msgid "use JSON output format."
-msgstr ""
-
-#: tools/libertine-container-manager.in:585
-msgid "The command to run in the specified container."
-msgstr ""
+msgstr "JSON 출력 형식을 씁니다."
 
 #: tools/libertine-container-manager.in:591
+msgid "The command to run in the specified container."
+msgstr "지정한 컨테이너에서 실행할 명령."
+
+#: tools/libertine-container-manager.in:597
 msgid "Configure various options in the specified Libertine container."
-msgstr ""
+msgstr "지정한 Libertine 컨테이너의 여러 옵션을 설정합니다."
 
-#: tools/libertine-container-manager.in:595
+#: tools/libertine-container-manager.in:601
 msgid "Multiarch support"
-msgstr ""
+msgstr "멀티아키텍처 지원"
 
-#: tools/libertine-container-manager.in:596
+#: tools/libertine-container-manager.in:602
 msgid "Enable or disable multiarch support for a container."
-msgstr ""
+msgstr "컨테이너의 멀티아키텍처 지원을 켜거나 끕니다."
 
-#: tools/libertine-container-manager.in:600
+#: tools/libertine-container-manager.in:606
 msgid ""
 "Enables or disables i386 multiarch support for amd64 Libertine containers. "
 "This option has no effect when the Libertine container is i386."
-msgstr ""
+msgstr "amd64 Libertine 컨테이너의 i386 멀티아키텍처 지원을 켜거나 끕니다. i386 컨테이너에서는 효과가 없습니다."
 
-#: tools/libertine-container-manager.in:604
+#: tools/libertine-container-manager.in:610
 msgid "Additional archive support"
-msgstr ""
+msgstr "추가 저장소 지원"
 
-#: tools/libertine-container-manager.in:605
+#: tools/libertine-container-manager.in:611
 msgid "Add or delete an additional archive (PPA)."
-msgstr ""
+msgstr "추가 저장소(PPA)를 추가하거나 삭제합니다."
 
-#: tools/libertine-container-manager.in:609
+#: tools/libertine-container-manager.in:615
 msgid "Adds or removes an archive (PPA) in the specified Libertine container."
-msgstr ""
+msgstr "지정한 Libertine 컨테이너에 저장소(PPA)를 추가하거나 제거합니다."
 
-#: tools/libertine-container-manager.in:612
+#: tools/libertine-container-manager.in:618
 msgid "Archive name"
-msgstr ""
+msgstr "저장소 이름"
 
-#: tools/libertine-container-manager.in:613
+#: tools/libertine-container-manager.in:619
 msgid "Archive name to be added or removed."
-msgstr ""
+msgstr "추가하거나 제거할 저장소 이름."
 
-#: tools/libertine-container-manager.in:616
+#: tools/libertine-container-manager.in:622
 msgid "Public key file"
-msgstr ""
+msgstr "공개 키 파일"
 
-#: tools/libertine-container-manager.in:617
+#: tools/libertine-container-manager.in:623
 msgid ""
 "File containing the key used to sign the given archive. Useful for third-"
 "party or private archives."
-msgstr ""
+msgstr "지정한 저장소의 서명 키가 든 파일. 서드파티나 비공개 저장소에 유용합니다."
 
-#: tools/libertine-container-manager.in:621
+#: tools/libertine-container-manager.in:627
 msgid "Add or delete an additional bind-mount."
-msgstr ""
-
-#: tools/libertine-container-manager.in:625
-msgid "Adds or removes a bind-mount in the specified Libertine container."
-msgstr ""
-
-#: tools/libertine-container-manager.in:628
-msgid "Mount path"
-msgstr ""
-
-#: tools/libertine-container-manager.in:629
-msgid "The absolute host path to bind-mount."
-msgstr ""
+msgstr "추가 바인드 마운트를 추가하거나 삭제합니다."
 
 #: tools/libertine-container-manager.in:631
+msgid "Adds or removes a bind-mount in the specified Libertine container."
+msgstr "지정한 Libertine 컨테이너에 바인드 마운트를 추가하거나 제거합니다."
+
+#: tools/libertine-container-manager.in:634
+msgid "Mount path"
+msgstr "마운트 경로"
+
+#: tools/libertine-container-manager.in:635
+msgid "The absolute host path to bind-mount."
+msgstr "바인드 마운트할 호스트의 절대 경로."
+
+#: tools/libertine-container-manager.in:637
 msgid "Freeze container support"
-msgstr ""
+msgstr "컨테이너 일시 정지 지원"
 
-#: tools/libertine-container-manager.in:632
+#: tools/libertine-container-manager.in:638
 msgid "Enable or disable freezing LXC/LXD containers when not in use."
-msgstr ""
+msgstr "쓰지 않을 때 LXC/LXD 컨테이너 일시 정지를 켜거나 끕니다."
 
-#: tools/libertine-container-manager.in:636
+#: tools/libertine-container-manager.in:642
 msgid ""
 "Enables or disables freezing of LXC/LXD containers when not in use. When "
 "disabled, the container will stop."
-msgstr ""
+msgstr "쓰지 않을 때 LXC/LXD 컨테이너를 일시 정지할지 정합니다. 끄면 컨테이너가 중지됩니다."
 
-#: tools/libertine-container-manager.in:659
+#: tools/libertine-container-manager.in:665
 msgid "Set the default container."
-msgstr ""
+msgstr "기본 컨테이너를 설정합니다."
 
-#: tools/libertine-container-manager.in:662
+#: tools/libertine-container-manager.in:668
 msgid "Container id"
-msgstr ""
-
-#: tools/libertine-container-manager.in:666
-msgid "Clear the default container."
-msgstr ""
+msgstr "컨테이너 ID"
 
 #: tools/libertine-container-manager.in:672
+msgid "Clear the default container."
+msgstr "기본 컨테이너 설정을 지웁니다."
+
+#: tools/libertine-container-manager.in:678
 msgid ""
 "Restart a frozen Libertine container.  This only works on LXC and LXD type "
 "containers."
-msgstr ""
+msgstr "일시 정지된 Libertine 컨테이너를 다시 시작합니다. LXC와 LXD 유형 컨테이너에서만 됩니다."
 
-#: tools/libertine-container-manager.in:683
+#: tools/libertine-container-manager.in:689
 #, python-brace-format
 msgid "Please do not run '{program_name}' using sudo"
-msgstr ""
+msgstr "'{program_name}'을(를) sudo로 실행하지 마세요"
 
 #: tools/libertine-launch.in:34
 #, python-brace-format
 msgid "No container with id '{container_id}'"
-msgstr ""
+msgstr "ID가 '{container_id}'인 컨테이너가 없습니다"
 
 #: tools/libertine-shell.in:41
 msgid "Launch an SSH session within a lxc/lxd Libertine container"
-msgstr ""
+msgstr "lxc/lxd Libertine 컨테이너 안에서 SSH 세션을 엽니다"
 
 #: tools/libertine-shell.in:43
 msgid "Container identifier"
-msgstr ""
+msgstr "컨테이너 ID"
 
 #: tools/libertine-shell.in:45
 msgid "Container username"
-msgstr ""
+msgstr "컨테이너 사용자 이름"
 
 #: tools/libertine-shell.in:47
 msgid "SSH key to be used"
-msgstr ""
+msgstr "사용할 SSH 키"
 
 #: tools/libertine-shell.in:50
 msgid "Assume yes to all prompts"
-msgstr ""
+msgstr "모든 질문에 예로 답합니다"
 
 #: tools/libertine-shell.in:72
 msgid "Identity file not found at '{}'. Leave blank for default."
-msgstr ""
+msgstr "'{}'에 ID 파일이 없습니다. 기본값을 쓰려면 비워 두세요."
 
 #: tools/libertine-shell.in:78
 msgid "Corresponding public key not found for '{}'."
-msgstr ""
+msgstr "'{}'에 맞는 공개 키가 없습니다."
 
 #: tools/libertine-shell.in:111
 msgid "Configured identity file or public key matching '{}' do not exist."
-msgstr ""
+msgstr "설정된 ID 파일이나 '{}'에 맞는 공개 키가 없습니다."
 
 #: tools/libertine-shell.in:139
 msgid ""
 "It looks like no SSH keys are set up. Please generate a key and try again. "
 "You can use the following command to generate an appropriate key:\n"
 "\tssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
-msgstr ""
+msgstr "설정된 SSH 키가 없는 것 같습니다. 키를 만든 뒤 다시 시도하세요. 다음 명령으로 알맞은 키를 만들 수 있습니다:\n\tssh-keygen -t rsa -b 4096 -C 'your_email@example.com'"
 
 #: tools/libertine-shell.in:160
 msgid ""
 "Always use '{}' as identity file and username '{}' when connecting to '{}'? "
 "[Yn]"
-msgstr ""
+msgstr "ID 파일 '{}'과(와) 사용자 이름 '{}'을(를) '{}'에 연결할 때 항상 쓸까요? [Yn]"
 
 #: tools/libertine-shell.in:163
 msgid "Always use '{}' as identity file when connecting to '{}'? [Yn]"
-msgstr ""
+msgstr "ID 파일 '{}'을(를) '{}'에 연결할 때 항상 쓸까요? [Yn]"
 
 #: tools/libertine-shell.in:165 tools/libertine-shell.in:209
 #: tools/libertine-shell.in:243
 msgid "Y"
-msgstr ""
+msgstr "Y"
 
 #: tools/libertine-shell.in:165 tools/libertine-shell.in:209
 #: tools/libertine-shell.in:243
 msgid "y"
-msgstr ""
+msgstr "y"
 
 #: tools/libertine-shell.in:190
 msgid ""
 "No sshd found. You can install openssh with the following command:\n"
 "\tapt install openssh-client"
-msgstr ""
+msgstr "sshd가 없습니다. 다음 명령으로 openssh를 설치할 수 있습니다:\n\tapt install openssh-client"
 
 #: tools/libertine-shell.in:197
 msgid ""
 "'{}' is a '{}' container. Only 'lxd' or 'lxc' containers are able to use "
 "this tool."
-msgstr ""
+msgstr "'{}'은(는) '{}' 컨테이너입니다. 이 도구는 'lxd'나 'lxc' 컨테이너에서만 쓸 수 있습니다."
 
 #: tools/libertine-shell.in:208
 msgid "openssh-server not detected in container '{}'. Install now? [Yn]"
-msgstr ""
+msgstr "컨테이너 '{}'에 openssh-server가 없습니다. 지금 설치할까요? [Yn]"
 
 #: tools/libertine-shell.in:214
 msgid "Failed to install openssh-server"
-msgstr ""
+msgstr "openssh-server를 설치하지 못했습니다"
 
 #: tools/libertine-shell.in:220 tools/libertine-shell.in:227
 msgid "Unable to get IP address for '{}'"
-msgstr ""
+msgstr "'{}'의 IP 주소를 가져올 수 없습니다"
 
 #: tools/libertine-shell.in:242
 msgid "OK to add public key '{}' to container '{}'? [Yn]"
-msgstr ""
+msgstr "공개 키 '{}'을(를) 컨테이너 '{}'에 추가할까요? [Yn]"
 
 #: tools/libertine-shell.in:244
 msgid "Public key must be added to container to continue."
-msgstr ""
+msgstr "계속하려면 공개 키를 컨테이너에 추가해야 합니다."
 
 #: tools/libertine-shell.in:248
 msgid "Failed to add public key to container's authorized keys."
-msgstr ""
+msgstr "컨테이너의 authorized_keys에 공개 키를 추가하지 못했습니다."
 
 #: tools/libertined.in:36
 msgid "Libertine Store service"
-msgstr ""
+msgstr "Libertine 스토어 서비스"
 
 #: tools/libertined.in:60
 msgid "shutting service down"
-msgstr ""
+msgstr "서비스를 종료하는 중"
 
 #: tools/libertined.in:71
 msgid "Initializing libertined..."
-msgstr ""
+msgstr "libertined 초기화 중..."
 
 #: tools/libertined.in:79
 msgid "service is already running"
-msgstr ""
+msgstr "서비스가 이미 실행 중입니다"
 
 #: tools/libertined.in:87
 msgid "libertined ready"
-msgstr ""
+msgstr "libertined 준비됨"
 
 #: tools/libertined.in:92
 #, python-brace-format
 msgid "Unexpected exception occurred: '{error}'"
-msgstr ""
+msgstr "예상하지 못한 예외가 발생했습니다: '{error}'"

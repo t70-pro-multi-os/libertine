@@ -60,7 +60,7 @@ LomiriListView {
             actions: [
                 Action {
                     iconName: "select"
-                    description: i18n.tr("Install Package")
+                    description: i18n.dtr("libertine", "Install Package")
                     onTriggered: {
                         searchResultsListView.install(model.package_name)
                     }

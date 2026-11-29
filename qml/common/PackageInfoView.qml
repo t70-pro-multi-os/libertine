@@ -27,12 +27,12 @@ Page {
     id: packageInfoView
     header: PageHeader {
         id: pageHeader
-        title: i18n.tr("%1 - %2").arg(currentContainer).arg(currentPackage)
+        title: i18n.dtr("libertine", "%1 - %2").arg(currentContainer).arg(currentPackage)
     }
     property string currentContainer: ""
     property var currentPackage: null
     property var statusText: containerConfigList.getAppStatus(currentContainer, currentPackage) || ""
-    property var packageVersionText: i18n.tr("Obtaining package version…")
+    property var packageVersionText: i18n.dtr("libertine", "Obtaining package version…")
     property var worker: null
 
     Flickable {
@@ -52,7 +52,7 @@ Page {
 
             ListItem.Standard {
                 id: packageListItem
-                text: i18n.tr("Package version")
+                text: i18n.dtr("libertine", "Package version")
                 control: Label {
                     text: packageVersionText
                 }
@@ -60,9 +60,9 @@ Page {
 
             ListItem.Standard {
                 id: statusListItem
-                text: i18n.tr("Install status")
+                text: i18n.dtr("libertine", "Install status")
                 control: Label {
-                    text: statusText
+                    text: statusText ? i18n.dtr("libertine", statusText) : ""
                 }
             }
 
@@ -70,14 +70,14 @@ Page {
                 id: showDetailsView
                 control: Button {
                     text: enabled ?
-                              i18n.tr('View')
-                            : i18n.tr('None')
+                              i18n.dtr("libertine", 'View')
+                            : i18n.dtr("libertine", 'None')
                     enabled: statusText === 'installing' || statusText === 'removing'
                     onClicked: {
                         pageStack.addPageToNextColumn(packageInfoView, Qt.resolvedUrl("ContainerInfoView.qml"), {currentContainer: currentContainer})
                     }
                 }
-                text: i18n.tr("Operation details")
+                text: i18n.dtr("libertine", "Operation details")
             }
         }
     }
@@ -99,7 +99,7 @@ Page {
         statusText = containerConfigList.getAppStatus(currentContainer, currentPackage)
 
         if (!statusText) {
-            statusText = i18n.tr("removed")
+            statusText = "removed"
         }
     }
 
@@ -110,6 +110,6 @@ Page {
     }
 
     function onError() {
-        packageVersionText = i18n.tr("Unknown")
+        packageVersionText = i18n.dtr("libertine", "Unknown")
     }
 }

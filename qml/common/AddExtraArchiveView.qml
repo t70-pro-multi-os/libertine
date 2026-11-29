@@ -24,7 +24,7 @@ Page {
     id: addExtraArchiveView
     header: PageHeader {
         id: pageHeader
-        title: i18n.tr("Add Archive")
+        title: i18n.dtr("libertine", "Add Archive")
     }
     property string currentContainer: ""
 
@@ -41,7 +41,7 @@ Page {
         }
 
         Label {
-            text: i18n.tr("New archive identifier, e.g.")
+            text: i18n.dtr("libertine", "New archive identifier, e.g.")
             anchors {
                 left: parent.left
                 right: parent.right
@@ -49,7 +49,7 @@ Page {
         }
 
         TextEdit {
-            text: i18n.tr("multiverse\nppa:user/repository\ndeb http(s)://myserver/repo stable repo")
+            text: i18n.dtr("libertine", "multiverse\nppa:user/repository\ndeb http(s)://myserver/repo stable repo")
             anchors {
                 left: parent.left
                 right: parent.right
@@ -72,7 +72,7 @@ Page {
         }
 
         Label {
-            text: i18n.tr("(Optional) Public signing-key for archive")
+            text: i18n.dtr("libertine", "(Optional) Public signing-key for archive")
             anchors {
                 left: parent.left
                 right: parent.right
@@ -89,7 +89,7 @@ Page {
         }
 
         Button {
-            text: i18n.tr("Add")
+            text: i18n.dtr("libertine", "Add")
             color: theme.palette.normal.positive
             onClicked: {
                 addArchive()

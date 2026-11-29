@@ -1,3 +1,13 @@
+libertine (1.7.2+ubports+t70pro3) unstable; urgency=medium
+
+  * Korean translation of the app, the System Settings page, the tools and
+    the service. The QML pages use the libertine text domain (i18n.dtr), so
+    they are translated inside System Settings too, and compare container
+    states untranslated, as the C++ side gives them, so a translation no
+    longer hides actions.
+
+ -- lexia lim <limlexia@gmail.com>  Mon, 30 Nov 2026 00:30:00 +0900
+
 libertine (1.7.2+ubports+t70pro2) unstable; urgency=medium
 
   * A .deb install counts only when dpkg has the package installed after
