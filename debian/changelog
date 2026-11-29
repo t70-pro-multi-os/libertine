@@ -1,3 +1,14 @@
+libertine (1.7.2+ubports+t70pro4) unstable; urgency=medium
+
+  * Chroot containers: programs in a container get LD_PRELOAD with only the
+    libraries the container has. Ubuntu Touch preloads the host's
+    libtls-padding.so, which a container made while libertined had no
+    LD_PRELOAD never got, and the dynamic loader printed an error for it in
+    every process. Creating or updating a container installs
+    libtls-padding0 whenever the host uses it.
+
+ -- lexia lim <limlexia@gmail.com>  Mon, 30 Nov 2026 07:32:07 +0900
+
 libertine (1.7.2+ubports+t70pro3) unstable; urgency=medium
 
   * Korean translation of the app, the System Settings page, the tools and

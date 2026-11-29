@@ -46,6 +46,38 @@ def chown_recursive_dirs(path):
         os.chown(path, uid, gid)
 
 
+# Ubuntu Touch preloads libtls-padding.so in the session (tls-padding's
+# /etc/profile.d/ld_preload_tls_padding.sh) so that libhybris' Android
+# drivers find their TLS slots free.
+HOST_TLS_PADDING = '/etc/profile.d/ld_preload_tls_padding.sh'
+
+
+def host_uses_tls_padding():
+    return os.path.exists(HOST_TLS_PADDING) or \
+        'libtls-padding.so' in os.environ.get('LD_PRELOAD', '')
+
+
+def container_environ(root_path, environ):
+    """
+    A copy of environ for a process in the container rooted at root_path,
+    with LD_PRELOAD keeping only the libraries the container has: the dynamic
+    loader prints an error for every missing one, in every process.
+    """
+    environ = dict(environ)
+    preload = environ.get('LD_PRELOAD')
+    if preload is None:
+        return environ
+
+    kept = [lib for lib in re.split(r'[:\s]+', preload) if lib and
+            (not lib.startswith('/') or '$' in lib or
+             os.path.exists(os.path.join(root_path, lib.lstrip('/'))))]
+    if kept:
+        environ['LD_PRELOAD'] = ':'.join(kept)
+    else:
+        del environ['LD_PRELOAD']
+    return environ
+
+
 class LibertineChroot(BaseContainer):
     """
     A concrete container type implemented using bubblewrap sandboxing
@@ -67,8 +99,30 @@ class LibertineChroot(BaseContainer):
         command_prefix = self._build_bwrap_command()
 
         args = shlex.split(command_prefix + ' ' + command_string)
-        cmd = subprocess.Popen(args)
+        cmd = subprocess.Popen(args, env=container_environ(self.root_path, os.environ))
         return cmd.wait()
+
+    def _ensure_tls_padding(self):
+        """
+        Install libtls-padding0 in the container when the host preloads it,
+        so programs in the container that load libhybris get the same TLS
+        layout. Containers made while libertined had no LD_PRELOAD (it is set
+        by a login-shell profile) never got it.
+        """
+        if not host_uses_tls_padding():
+            return True
+        lib_dirs = [os.path.join(self.root_path, d) for d in ('usr/lib', 'lib')]
+        for lib_dir in lib_dirs:
+            for _root, _dirs, files in os.walk(lib_dir):
+                if 'libtls-padding.so' in files:
+                    return True
+        return self.run_in_container(self.apt_command_prefix + ' install -y libtls-padding0') == 0
+
+    def update_packages(self, new_locale=None):
+        updated = super().update_packages(new_locale)
+        if updated and not self._ensure_tls_padding():
+            utils.get_logger().warning(utils._("Could not install libtls-padding0 in the container"))
+        return updated
 
     def destroy_libertine_container(self, force=True):
         return self._delete_rootfs()
@@ -196,9 +250,11 @@ class LibertineChroot(BaseContainer):
                 self.destroy_libertine_container()
                 return False
 
-        # Install libtls-padding.so and restore LD_PRELOAD if needed
+        # Install libtls-padding.so when the host uses it (libertined, a user
+        # service, often has no LD_PRELOAD), and restore LD_PRELOAD if needed
+        if not self._ensure_tls_padding():
+            utils.get_logger().warning(utils._("Could not install libtls-padding0 in the container"))
         if 'libtls-padding.so' in ld_preload:
-            self.run_in_container('fakeroot apt-get install -y libtls-padding0')
             os.environ['LD_PRELOAD'] = ld_preload
 
         # Check if the container was created as root and chown the user directories as necessary
@@ -260,7 +316,7 @@ class LibertineChroot(BaseContainer):
 
         args = shlex.split(bwrap_cmd)
         args.extend(app_exec_line)
-        return psutil.Popen(args, env=environ)
+        return psutil.Popen(args, env=container_environ(self.root_path, environ))
 
     def finish_application(self, app):
         app.wait()
