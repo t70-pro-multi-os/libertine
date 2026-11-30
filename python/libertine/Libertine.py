@@ -246,7 +246,10 @@ class BaseContainer(metaclass=abc.ABCMeta):
                 utils.get_logger().error(utils._("File '{package_name}' does not exist.").format(package_name=package_name))
                 return False
 
-            dest = os.path.join('/', 'tmp', package_name.split('/')[-1])
+            # Not /tmp: chroot containers run under bwrap with the host's
+            # /tmp bound over the container's, so a file copied into the
+            # container's /tmp is invisible to dpkg there.
+            dest = os.path.join('/', 'var', 'tmp', package_name.split('/')[-1])
             file_created = self.copy_file_to_container(package_name, dest)
 
             self.run_in_container(self.dpkg_command_prefix + ' -i {}'.format(dest))

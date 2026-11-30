@@ -276,6 +276,27 @@ class ContainersConfig(object):
         if write_json:
             write_container_config_file(self.container_list)
 
+    def settle_unfinished_packages(self, installed):
+        """
+        Settles package records an interrupted operation left behind:
+        'installed' when installed(container_id, package_name) says so,
+        removed otherwise. Returns the number of records changed.
+        """
+        changed = 0
+        for container in self.container_list.get('containerList', []):
+            apps = container.get('installedApps', [])
+            for app in list(apps):
+                if app.get('appStatus') not in ('new', 'installing', 'removing'):
+                    continue
+                if installed(container['id'], app.get('packageName', '')):
+                    app['appStatus'] = 'installed'
+                else:
+                    apps.remove(app)
+                changed += 1
+        if changed:
+            write_container_config_file(self.container_list)
+        return changed
+
     def get_containers(self):
         return [c["id"] for c in self.container_list.get('containerList', [])]
 

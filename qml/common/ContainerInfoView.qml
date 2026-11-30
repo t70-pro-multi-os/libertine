@@ -144,6 +144,7 @@ Page {
     Component.onDestruction: {
         containerConfigList.configChanged.disconnect(reloadStatus)
         sendOperationInteraction.disconnect(containerOperationDetails.send)
+        containerOperationDetails.updated.disconnect(updateDetails)
     }
 
     function updateDetails(container_id, details) {

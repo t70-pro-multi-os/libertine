@@ -1,3 +1,18 @@
+libertine (1.7.2+ubports+t70pro5) unstable; urgency=medium
+
+  * Local .deb files install again: the package was copied into the
+    container's /tmp, which chroot containers run with the host's /tmp bound
+    over (bwrap --bind /tmp /tmp), so dpkg -i found nothing. It now goes to
+    /var/tmp in the container.
+  * libertined settles package records an interrupted operation left as
+    new, installing or removing when it starts: installed if dpkg has the
+    package, removed otherwise (a failed install showed as "installing"
+    forever).
+  * The container page disconnects from operation updates when it closes
+    ("currentContainer is not defined" for every line afterwards).
+
+ -- lexia lim <limlexia@gmail.com>  Mon, 30 Nov 2026 21:14:06 +0900
+
 libertine (1.7.2+ubports+t70pro4) unstable; urgency=medium
 
   * Chroot containers: programs in a container get LD_PRELOAD with only the

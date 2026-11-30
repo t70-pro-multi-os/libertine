@@ -30,6 +30,7 @@ from dbus.mainloop.glib import DBusGMainLoop
 from gi.repository import GLib
 from libertine import utils
 from libertine.service import constants, operations, container_control, container_control_client
+from libertine.ContainersConfig import ContainersConfig
 
 class Config(object):
   def __init__(self):
@@ -65,6 +66,34 @@ class Loop(object):
         self.loop.run()
 
 
+def deb_installed(container_id, package_name):
+    """Whether dpkg in the container has package_name installed (read from
+    its status file, without starting the container)."""
+    if not package_name or package_name.endswith('.deb'):
+        return False
+    status = os.path.join(utils.get_libertine_container_rootfs_path(container_id),
+                          'var', 'lib', 'dpkg', 'status')
+    try:
+        with open(status, encoding='utf-8', errors='replace') as f:
+            stanzas = f.read().split('\n\n')
+    except OSError:
+        return False
+    for stanza in stanzas:
+        lines = stanza.splitlines()
+        if ('Package: ' + package_name) in lines and 'Status: install ok installed' in lines:
+            return True
+    return False
+
+
+def settle_unfinished_packages():
+    try:
+        n = ContainersConfig().settle_unfinished_packages(deb_installed)
+        if n:
+            utils.get_logger().info(utils._("settled {count} unfinished package records").format(count=n))
+    except Exception as e:  # never keep the service from starting
+        utils.get_logger().warning("settling package records failed: %s" % e)
+
+
 def main():
     config = Config()
 
@@ -78,6 +107,8 @@ def main():
     except dbus.exceptions.NameExistsException:
         utils.get_logger().warning(utils._("service is already running"))
         raise
+
+    settle_unfinished_packages()
 
     client = container_control_client.ContainerControlClient()
     manager = operations.Operations(bus_name, client)
