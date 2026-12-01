@@ -98,7 +98,13 @@ class BaseContainer(metaclass=abc.ABCMeta):
                                  # XXX: choose OpenGL variant here, since we
                                  # don't yet support HW acceleration.
                                  'libqt5gui5t64',
-                                 'maliit-framework']
+                                 'maliit-framework',
+                                 # EGL for programs that link it (RustDesk
+                                 # crashed for want of libEGL.so.1); the
+                                 # container renders with Mesa's software
+                                 # drivers until a GPU driver reaches it.
+                                 'libegl1',
+                                 'libegl-mesa0']
         self.apt_command_prefix = _apt_command_prefix()
         self.dpkg_command_prefix = 'dpkg '
 
