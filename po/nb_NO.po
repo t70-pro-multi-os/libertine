@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-24 11:25+0000\n"
-"PO-Revision-Date: 2025-06-15 10:01+0000\n"
-"Last-Translator: Ida Brenna <ida@larald.no>\n"
+"PO-Revision-Date: 2026-12-07 19:13+0000\n"
+"Last-Translator: Ida Brenna <ida_@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Norwegian Bokmål <https://hosted.weblate.org/projects/lomiri/"
-"libertine/nb_NO/>\n"
+"libertine/nb/>\n"
 "Language: nb_NO\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.12-dev\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 #: data/libertine-manager-app.desktop.in:4
 msgid "Libertine Manager"
@@ -186,7 +186,7 @@ msgstr "Unntak oppstod under oppdagelse av D-Bus-tjeneste: {error}"
 #: python/libertine/ContainersConfig.py:252
 #, python-brace-format
 msgid "Container id '{container_id}' does not exist."
-msgstr "Beholder ID '{container_id}' finnes ikke."
+msgstr "Beholder-ID '{container_id}' finnes ikke."
 
 #: python/libertine/ContainersConfig.py:257
 msgid "No default container available."
@@ -297,7 +297,7 @@ msgstr "Beholder klarte ikke å gå inn i «STOPPET» tilstand."
 #: python/libertine/LxcContainer.py:243 python/libertine/LxdContainer.py:562
 #, python-brace-format
 msgid "Container '{container_id}' is not frozen. Cannot restart."
-msgstr "Beholder ID '{container_id}' er ikke fryst ned. Kan ikke omstartes."
+msgstr "Beholder-ID '{container_id}' er ikke fryst ned. Kan ikke omstartes."
 
 #: python/libertine/LxcContainer.py:269 python/libertine/LxdContainer.py:485
 msgid ""
@@ -884,7 +884,7 @@ msgstr "Ugyldig distribusjon: {distro}"
 #: tools/libertine-container-manager.in:66
 #, python-brace-format
 msgid "Container id '{container_id}' is already used."
-msgstr "Beholder ID '{container_id}' er allerede i bruk."
+msgstr "Beholder-ID '{container_id}' er allerede i bruk."
 
 #: tools/libertine-container-manager.in:69
 #, python-brace-format
@@ -1289,7 +1289,7 @@ msgstr "Angi forvalgt beholder."
 
 #: tools/libertine-container-manager.in:662
 msgid "Container id"
-msgstr "Beholder ID"
+msgstr "Beholder-ID"
 
 #: tools/libertine-container-manager.in:666
 msgid "Clear the default container."
