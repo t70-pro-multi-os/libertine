@@ -1,3 +1,9 @@
+libertine (1.7.2+ubports+t70pro14) unstable; urgency=medium
+
+  * Merge the UBports daily with the T70 container and graphics changes.
+
+ -- lexia lim <limlexia@gmail.com>  Mon, 14 Dec 2026 14:27:11 +0900
+
 libertine (1.7.2+ubports+t70pro13) unstable; urgency=medium
 
   * Rebuild on Resolute 26.04 arm64: the tablet's Ubuntu Touch base is
