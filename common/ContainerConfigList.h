@@ -22,6 +22,7 @@
 #include "common/ContainersConfig.h"
 #include <memory>
 #include <QtCore/QAbstractListModel>
+#include <QtCore/QFileSystemWatcher>
 #include <QtCore/QJsonObject>
 #include <QtCore/QList>
 
@@ -223,8 +224,11 @@ private:
   void
   clear_config();
 
-  void
+  bool
   load_config();
+
+  void
+  watch_config();
 
   QString
   getHostDistroCodename();
@@ -233,7 +237,9 @@ private:
   getHostDistroDescription();
 
 private:
-  LibertineConfig const*            config_;
+  LibertineConfig const*            config_ = nullptr;
+  QFileSystemWatcher                watcher_;
+  QByteArray                        loaded_config_;
   QString                           default_container_id_;
   std::unique_ptr<ContainersConfig> containers_config_;
 };

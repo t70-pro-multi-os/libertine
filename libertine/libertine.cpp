@@ -104,9 +104,6 @@ Libertine(int& argc, char** argv)
 
   config_.reset(new LibertineConfig());
 
-  watcher_.addPath(config_.data()->containers_config_file_name());
-  connect(&watcher_, SIGNAL(fileChanged(QString)), SLOT(reload_config(QString)));
-
   if (main_qml_source_file_.isEmpty())
   {
     qWarning() << "Can not locate " << s_main_QML_source_file;
@@ -148,13 +145,4 @@ initialize_view()
 
   view_.setSource(QUrl::fromLocalFile(main_qml_source_file_));
   connect(view_.engine(), SIGNAL(quit()), SLOT(quit()));
-}
-
-
-void Libertine::
-reload_config(const QString& path)
-{
-  Q_UNUSED(path)
-
-  containers_->reloadConfigs();
 }

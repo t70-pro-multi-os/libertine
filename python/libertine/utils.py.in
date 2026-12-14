@@ -84,11 +84,7 @@ def get_libertine_database_dir_path():
         xdg_data_home = os.getenv('XDG_DATA_HOME',
                             os.path.join(os.getenv('HOME'), '.local', 'share'))
 
-    libertine_database_dir = os.path.join(xdg_data_home, 'libertine')
-
-    os.makedirs(libertine_database_dir, exist_ok=True)
-
-    return libertine_database_dir
+    return os.path.join(xdg_data_home, 'libertine')
 
 
 def get_libertine_database_file_path():

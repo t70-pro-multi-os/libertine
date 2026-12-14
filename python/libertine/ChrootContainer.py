@@ -57,13 +57,70 @@ def host_uses_tls_padding():
         'libtls-padding.so' in os.environ.get('LD_PRELOAD', '')
 
 
+def mesa_bind_root(path):
+    """
+    The host-side root that carries a Mesa tree referenced by an app
+    environment: a GPU provider snap (/snap/<name>/...) or the t70 Mesa
+    integration tree (/opt/t70-mesa*).  Binding this root read-only into
+    the container lets chroot apps use the same hardware Mesa.
+    """
+    if path.startswith('/snap/'):
+        parts = path.split('/')
+        if len(parts) >= 3:
+            return '/'.join(parts[:3])
+    if path.startswith('/opt/t70-mesa'):
+        return '/opt/t70-mesa-integration4'
+    return None
+
+
+def mesa_bind_roots(environ):
+    """Existing host Mesa roots referenced by the given environment."""
+    roots = []
+    for name in ('LD_LIBRARY_PATH', '__EGL_VENDOR_LIBRARY_FILENAMES',
+                 'VK_DRIVER_FILES', 'VK_ICD_FILENAMES'):
+        for entry in environ.get(name, '').split(':'):
+            root = mesa_bind_root(entry)
+            if root and os.path.isdir(root) and root not in roots:
+                roots.append(root)
+    return roots
+
+
 def container_environ(root_path, environ):
     """
-    A copy of environ for a process in the container rooted at root_path,
-    with LD_PRELOAD keeping only the libraries the container has: the dynamic
-    loader prints an error for every missing one, in every process.
+    A copy of environ with host loader paths that are absent from the container
+    removed. Keep container-local overrides and the existing preload filter.
     """
     environ = dict(environ)
+    mesa = '/opt/t70-mesa-integration4'
+    panvk = f'{mesa}/share/vulkan/icd.d/panfrost_icd.aarch64.json'
+    host_mesa_paths = {
+        'LD_LIBRARY_PATH': f'{mesa}/lib/aarch64-linux-gnu',
+        '__EGL_VENDOR_LIBRARY_FILENAMES': f'{mesa}/share/glvnd/egl_vendor.d/50_mesa.json',
+        'VK_DRIVER_FILES': panvk,
+        'VK_ICD_FILENAMES': panvk,
+    }
+    # Lomiri's K session selects private Mesa on the host. When that package
+    # is bound into the container by start_application, keep the host paths;
+    # strip only entries that no longer exist on the host.
+    for name, host_path in host_mesa_paths.items():
+        if name not in environ:
+            continue
+        paths = environ[name].split(':')
+        kept = []
+        for path in paths:
+            if path == host_path:
+                if os.path.isdir(mesa_bind_root(path) or ''):
+                    kept.append(path)
+                continue
+            if not os.path.lexists(path) and not os.path.lexists(
+                    os.path.join(root_path, path.lstrip('/'))):
+                continue
+            kept.append(path)
+        if kept:
+            environ[name] = ':'.join(kept)
+        else:
+            environ.pop(name, None)
+
     preload = environ.get('LD_PRELOAD')
     if preload is None:
         return environ
@@ -93,13 +150,19 @@ class LibertineChroot(BaseContainer):
         # Use fakeroot to run apt and dpkg commands
         self.apt_command_prefix = 'fakeroot ' + self.apt_command_prefix
         self.dpkg_command_prefix = 'fakeroot ' + self.dpkg_command_prefix
+        # Ubuntu Base point releases carry packages newer than the release
+        # pocket's candidates, so APT must keep the downgrade --force-yes
+        # used to grant implicitly.
+        self.apt_command_prefix += '--allow-downgrades '
 
-    def run_in_container(self, command_string):
+    def run_in_container(self, command_string, *, environ=None):
         cmd_args = shlex.split(command_string)
         command_prefix = self._build_bwrap_command()
 
         args = shlex.split(command_prefix + ' ' + command_string)
-        cmd = subprocess.Popen(args, env=container_environ(self.root_path, os.environ))
+        if environ is None:
+            environ = os.environ
+        cmd = subprocess.Popen(args, env=container_environ(self.root_path, environ))
         return cmd.wait()
 
     def _ensure_tls_padding(self):
@@ -155,6 +218,24 @@ class LibertineChroot(BaseContainer):
 
         return bwrap_path
 
+    def _bootstrap_package_available(self, package, environ):
+        args = shlex.split(self._build_bwrap_command())
+        args.extend(['apt-cache', 'policy', package])
+        result = subprocess.run(args, env=container_environ(self.root_path, environ),
+                                capture_output=True, text=True)
+        diagnostic = result.stderr.strip()
+        if result.returncode or any(line.startswith('E:') for line in diagnostic.splitlines()):
+            raise RuntimeError(diagnostic or f"apt-cache policy exited with status {result.returncode}")
+
+        for line in result.stdout.splitlines():
+            if line.strip().startswith('Candidate: '):
+                if diagnostic:
+                    utils.get_logger().warning("%s", diagnostic)
+                return line.split(':', 1)[1].strip() != '(none)'
+        if result.stdout.strip() or diagnostic:
+            raise RuntimeError(diagnostic or result.stdout.strip())
+        return False
+
     def create_libertine_container(self, password=None, multiarch=False):
         # Save and temporary unset LD_PRELOAD to avoid missing libtls-padding.so spam
         ld_preload = os.environ.get('LD_PRELOAD', '')
@@ -182,6 +263,10 @@ class LibertineChroot(BaseContainer):
         # This is the only time we use bwrap to fake root permission.
         # Because we didn't do newuidmap dance, setuid() and friends will fail.
         # Thus, tell Apt not to bother.
+        # Ubuntu Base has C.UTF-8 before the container's locale is generated.
+        bootstrap_env = {name: value for name, value in os.environ.items()
+                         if name != 'LANGUAGE' and not name.startswith('LC_')}
+        bootstrap_env.update(LANG='C.UTF-8', LC_ALL='C.UTF-8')
         commands = [
             f"{self._bwrap_path()}" \
                 f" --bind {self.root_path} /" \
@@ -194,12 +279,14 @@ class LibertineChroot(BaseContainer):
                 f" --proc /proc --dev /dev" \
                 f" --ro-bind /etc/resolv.conf /etc/resolv.conf" \
                 f" --uid 0 --gid 0 --" \
-                f" apt-get -o APT::Sandbox::User=root install -y fakeroot",
+                # The root-only gid map has no adm group for APT's terminal log.
+                f" apt-get -o APT::Sandbox::User=root -o Dir::Log::Terminal="
+                f" install -y --allow-downgrades fakeroot",
         ]
 
         for command_line in commands:
             args = shlex.split(command_line)
-            cmd = subprocess.Popen(args)
+            cmd = subprocess.Popen(args, env=bootstrap_env)
             cmd.wait()
 
             if cmd.returncode != 0:
@@ -210,8 +297,9 @@ class LibertineChroot(BaseContainer):
         # Make sure user-data dir exists before calling run_in_container
         self._create_libertine_user_data_dir()
 
-        self.run_in_container(f"{self.apt_command_prefix} install -y locales")
-        self.update_locale()
+        self.run_in_container(f"{self.apt_command_prefix} install -y --allow-downgrades locales",
+                              environ=bootstrap_env)
+        self.run_in_container(f"locale-gen {self.locale}", environ=bootstrap_env)
 
         if multiarch and self.architecture == 'amd64':
             utils.get_logger().info(utils._("Adding i386 multiarch support..."))
@@ -238,13 +326,21 @@ class LibertineChroot(BaseContainer):
 
         # "Unminimize" unpacked Ubuntu Base rootfs. `unminimize` is designed
         # to be interactive, thus using `yes` command to simulate that.
-        self.run_in_container(f"{self.apt_command_prefix} install -y unminimize")
+        self.run_in_container(f"{self.apt_command_prefix} install -y --allow-downgrades unminimize")
         self.run_in_container("sh -c 'yes | fakeroot unminimize'")
 
         utils.get_logger().info(utils._("Updating the contents of the container after creation..."))
         self.update_packages()
 
         for package in self.default_packages:
+            if package == 'maliit-inputcontext-gtk2' and self.installed_release == 'resolute':
+                # GTK2 input is optional on Resolute, where the package may be absent.
+                try:
+                    if not self._bootstrap_package_available(package, bootstrap_env):
+                        continue
+                except (OSError, RuntimeError) as error:
+                    self.destroy_libertine_container()
+                    raise RuntimeError(f"Could not check availability of {package}: {error}") from error
             if not self.install_package(package, update_cache=False):
                 utils.get_logger().error(utils._("Failure installing '{package_name}' during container creation".format(package_name=package)))
                 self.destroy_libertine_container()
@@ -315,6 +411,11 @@ class LibertineChroot(BaseContainer):
         bwrap_cmd = self._build_bwrap_command()
 
         args = shlex.split(bwrap_cmd)
+        # Hardware Mesa from the host (GPU provider snaps or the t70
+        # integration tree) is bind-mounted so container apps render on the
+        # Mali GPU instead of falling back to the container's own Mesa.
+        for root in mesa_bind_roots(environ):
+            args += ['--ro-bind', root, root]
         args.extend(app_exec_line)
         return psutil.Popen(args, env=container_environ(self.root_path, environ))
 

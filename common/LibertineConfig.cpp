@@ -19,8 +19,6 @@
 #include "common/LibertineConfig.h"
 
 #include <cstdlib>
-#include <QtCore/QDir>
-#include <QtCore/QFile>
 #include <QtCore/QStandardPaths>
 
 
@@ -36,21 +34,5 @@ containers_config_file_name() const
     path.replace(std::getenv("HOME"), snap_common);
   }
 
-  QDir dir(path);
-
-  if (!dir.exists())
-  {
-    dir.mkpath(path);
-  }
-
-  QString file_name = path + "/ContainersConfig.json";
-
-  if (!QFile::exists(file_name))
-  {
-    QFile file(file_name);
-    file.open(QIODevice::WriteOnly);
-    file.close();
-  }
-
-  return file_name;
+  return path + "/ContainersConfig.json";
 }

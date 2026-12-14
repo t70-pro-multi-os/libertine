@@ -79,7 +79,9 @@ static GDBusConnection * sessionBus()
     }
   }
 
-  return g_object_ref(connection);
+  /* g_object_ref returns gpointer; newer glib headers made the implicit
+     conversion an error on Focal's gcc. */
+  return static_cast<GDBusConnection *>(g_object_ref(connection));
 };
 
 
@@ -244,8 +246,11 @@ container_info(char const* container_id, const gchar * key)
   };
 
   JsonObject *jsonObj = json_node_get_object(root);
-  const gchar * value = json_object_get_string_member_with_default(
-    jsonObj, key, /* default_value */ NULL);
+  /* json_object_get_string_member_with_default needs json-glib >= 1.6;
+     Focal ships 1.4, so spell the NULL default out with a member check. */
+  const gchar * value = json_object_has_member(jsonObj, key)
+    ? json_object_get_string_member(jsonObj, key)
+    : /* default_value */ NULL;
   if (!value)
   {
     g_warning("error: invalid key %s", key);

@@ -27,7 +27,6 @@
 #include <memory>
 #include <QQmlEngine>
 #include <QQmlContext>
-#include <QFileSystemWatcher>
 #include <LomiriSystemSettings/ItemBase>
 
 using namespace LomiriSystemSettings;
@@ -50,10 +49,6 @@ private:
     ContainerArchivesList*          container_archives_;
     ContainerBindMountsList*        container_bind_mounts_;
     ContainerOperationDetails*      container_operation_details_;
-    QFileSystemWatcher              watcher_;
-
-private slots:
-    void reload_config(QString const&);
 };
 
 LibertineItem::
@@ -65,12 +60,9 @@ LibertineItem(const QVariantMap &staticData, QObject *parent)
   , container_archives_(new ContainerArchivesList(containers_, this))
   , container_bind_mounts_(new ContainerBindMountsList(containers_, this))
   , container_operation_details_(new ContainerOperationDetails(this))
-  , watcher_({config_->containers_config_file_name()})
 {
   qmlRegisterType<ContainerManagerWorker>("Libertine", 1, 0, "ContainerManagerWorker");
   qmlRegisterType<ContainerOperationDetails>("Libertine", 1, 0, "ContainerOperationDetails");
-
-  connect(&watcher_, &QFileSystemWatcher::fileChanged, this, &LibertineItem::reload_config);
 }
 
 QQmlComponent *LibertineItem::
@@ -87,13 +79,6 @@ pageComponent(QQmlEngine *engine, QObject *parent)
                            QUrl(LIBERTINE_PLUGIN_QML_DIR "/MainSettingsPage.qml"),
                            parent);
   return component;
-}
-
-
-void LibertineItem::
-reload_config(QString const&)
-{
-  containers_->reloadConfigs();
 }
 
 

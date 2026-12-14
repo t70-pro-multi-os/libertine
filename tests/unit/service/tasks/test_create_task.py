@@ -25,6 +25,7 @@ class TestCreateTask(TestCase):
         self.lock    = unittest.mock.MagicMock()
         self.client  = unittest.mock.Mock()
         self.monitor = unittest.mock.create_autospec(operations_monitor.OperationsMonitor)
+        self.monitor.done.side_effect = lambda _: self.monitor.finished.called or self.monitor.error.called
 
         self.monitor.new_operation.return_value = "/com/canonical/libertine/Service/Download/123456"
         self.called_with = None
@@ -34,7 +35,6 @@ class TestCreateTask(TestCase):
 
     def test_success_creates_lxc_container(self):
         self.config.container_exists.return_value = False
-        self.monitor.done.return_value = False
         task = tasks.CreateTask('palpatine', 'Emperor Palpatine', 'zesty', 'lxc', False,
                                 self.config, self.lock, self.monitor, self.client, self.callback)
         task._instant_callback = True
@@ -49,15 +49,12 @@ class TestCreateTask(TestCase):
 
         self.monitor.finished.assert_called_once_with(self.monitor.new_operation.return_value)
         self.config.add_new_container.assert_called_once_with('palpatine', 'Emperor Palpatine', 'lxc', 'zesty')
-        self.config.update_container_install_status.assert_has_calls([
-            unittest.mock.call('palpatine', 'installing'),
-            unittest.mock.call('palpatine', 'ready')
-        ], any_order=True)
+        self.config.update_container_install_status.assert_called_once_with('palpatine', 'installing')
+        self.config.finish_container_creation.assert_called_once_with('palpatine')
         self.assertEqual(task, self.called_with)
 
     def test_success_creates_chroot_container(self):
         self.config.container_exists.return_value = False
-        self.monitor.done.return_value = False
         task = tasks.CreateTask('palpatine', 'Emperor Palpatine', 'zesty', 'chroot', False,
                                 self.config, self.lock, self.monitor, self.client, self.callback)
         task._instant_callback = True
@@ -71,10 +68,8 @@ class TestCreateTask(TestCase):
 
         self.monitor.finished.assert_called_once_with(self.monitor.new_operation.return_value)
         self.config.add_new_container.assert_called_once_with('palpatine', 'Emperor Palpatine', 'chroot', 'zesty')
-        self.config.update_container_install_status.assert_has_calls([
-            unittest.mock.call('palpatine', 'installing'),
-            unittest.mock.call('palpatine', 'ready')
-        ], any_order=True)
+        self.config.update_container_install_status.assert_called_once_with('palpatine', 'installing')
+        self.config.finish_container_creation.assert_called_once_with('palpatine')
         self.assertEqual(task, self.called_with)
 
     def test_container_runtime_error_sends_error(self):
@@ -137,7 +132,6 @@ class TestCreateTask(TestCase):
 
     def test_sets_generic_name_when_empty(self):
         self.config.container_exists.return_value = False
-        self.monitor.done.return_value = False
         task = tasks.CreateTask('palpatine', None, 'zesty', 'chroot', False, self.config,
                                 self.lock, self.monitor, self.client, self.callback)
         task._instant_callback = True
@@ -152,15 +146,12 @@ class TestCreateTask(TestCase):
 
         self.monitor.finished.assert_called_once_with(self.monitor.new_operation.return_value)
         self.config.add_new_container.assert_called_once_with('palpatine', 'Ubuntu \'Zesty Zapus 17.04\'', 'chroot', 'zesty')
-        self.config.update_container_install_status.assert_has_calls([
-            unittest.mock.call('palpatine', 'installing'),
-            unittest.mock.call('palpatine', 'ready')
-        ], any_order=True)
+        self.config.update_container_install_status.assert_called_once_with('palpatine', 'installing')
+        self.config.finish_container_creation.assert_called_once_with('palpatine')
         self.assertEqual(task, self.called_with)
 
     def test_sets_multiarch(self):
         self.config.container_exists.return_value = False
-        self.monitor.done.return_value = False
         task = tasks.CreateTask('palpatine', 'Emperor Palpatine', 'zesty', 'chroot', True,
                                 self.config, self.lock, self.monitor, self.client, self.callback)
         task._instant_callback = True
@@ -175,15 +166,12 @@ class TestCreateTask(TestCase):
         self.monitor.finished.assert_called_once_with(self.monitor.new_operation.return_value)
         self.config.add_new_container.assert_called_once_with('palpatine', 'Emperor Palpatine', 'chroot', 'zesty')
         self.config.update_container_multiarch_support.assert_called_once_with('palpatine', 'enabled')
-        self.config.update_container_install_status.assert_has_calls([
-            unittest.mock.call('palpatine', 'installing'),
-            unittest.mock.call('palpatine', 'ready')
-        ], any_order=True)
+        self.config.update_container_install_status.assert_called_once_with('palpatine', 'installing')
+        self.config.finish_container_creation.assert_called_once_with('palpatine')
         self.assertEqual(task, self.called_with)
 
     def test_sets_default_type(self):
         self.config.container_exists.return_value = False
-        self.monitor.done.return_value = False
         task = tasks.CreateTask('palpatine', 'Emperor Palpatine', 'zesty', None, False,
                                 self.config, self.lock, self.monitor, self.client, self.callback)
         task._instant_callback = True
@@ -198,15 +186,12 @@ class TestCreateTask(TestCase):
 
         self.monitor.finished.assert_called_once_with(self.monitor.new_operation.return_value)
         self.config.add_new_container.assert_called_once_with('palpatine', 'Emperor Palpatine', 'lxc', 'zesty')
-        self.config.update_container_install_status.assert_has_calls([
-            unittest.mock.call('palpatine', 'installing'),
-            unittest.mock.call('palpatine', 'ready')
-        ], any_order=True)
+        self.config.update_container_install_status.assert_called_once_with('palpatine', 'installing')
+        self.config.finish_container_creation.assert_called_once_with('palpatine')
         self.assertEqual(task, self.called_with)
 
     def test_sets_default_distro(self):
         self.config.container_exists.return_value = False
-        self.monitor.done.return_value = False
         task = tasks.CreateTask('palpatine', 'Emperor Palpatine', None, 'lxc', False,
                                 self.config, self.lock, self.monitor, self.client, self.callback)
         task._instant_callback = True
@@ -221,8 +206,6 @@ class TestCreateTask(TestCase):
 
         self.monitor.finished.assert_called_once_with(self.monitor.new_operation.return_value)
         self.config.add_new_container.assert_called_once_with('palpatine', 'Emperor Palpatine', 'lxc', 'zesty')
-        self.config.update_container_install_status.assert_has_calls([
-            unittest.mock.call('palpatine', 'installing'),
-            unittest.mock.call('palpatine', 'ready')
-        ], any_order=True)
+        self.config.update_container_install_status.assert_called_once_with('palpatine', 'installing')
+        self.config.finish_container_creation.assert_called_once_with('palpatine')
         self.assertEqual(task, self.called_with)

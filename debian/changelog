@@ -1,3 +1,66 @@
+libertine (1.7.2+ubports+t70pro13) unstable; urgency=medium
+
+  * Rebuild on Resolute 26.04 arm64: the tablet's Ubuntu Touch base is
+    26.04, so the package set is built in a Resolute build environment.
+  * Bind the host's hardware Mesa into chroot apps: GPU provider snaps
+    (/snap/t70-gpu-provider*) and the /opt/t70-mesa integration tree are
+    mounted read-only and their loader, EGL vendor and panvk Vulkan ICD
+    paths stay in the launch environment, so container apps render on the
+    Mali GPU instead of falling back to the container's own Mesa.
+
+ -- T70 Pro build <build@localhost>  Thu, 10 Dec 2026 21:05:00 +0900
+
+libertine (1.7.2+ubports+t70pro12) unstable; urgency=medium
+
+  * Full source build through the standard Debian packaging flow
+    (dpkg-buildpackage in a Focal build environment with the UBports
+    build dependencies), producing the complete package set including
+    liblibertine1, libertine-tools, libertined, libertine-qt-common,
+    libertine-manager-app and lomiri-system-settings-libertine.
+
+ -- T70 Pro build <build@localhost>  Thu, 10 Dec 2026 19:10:00 +0900
+
+libertine (1.7.2+ubports+t70pro11) unstable; urgency=medium
+
+  * Run chroot APT calls with --allow-downgrades and pass it to the
+    fakeroot, locales and unminimize bootstrap installs: Ubuntu Base
+    26.04.1 ships packages newer than the release pocket's candidates,
+    so "install -y locales" aborted creation asking for
+    --allow-downgrades.
+
+ -- T70 Pro build <build@localhost>  Wed, 10 Dec 2026 17:30:00 +0900
+
+libertine (1.7.2+ubports+t70pro10) unstable; urgency=medium
+
+  * Use C.UTF-8 until the chroot generates the requested locale.
+  * Skip APT's adm-owned terminal log during unprivileged fakeroot setup.
+  * Keep creating Resolute chroots when the legacy GTK2 input plug-in is
+    unavailable, while retaining GTK3 input and EGL setup.
+
+ -- T70 Pro build <build@localhost>  Tue, 08 Dec 2026 22:43:00 +0900
+
+libertine (1.7.2+ubports+t70pro9) unstable; urgency=medium
+
+  * Keep a created container registered when a concurrent edit delays the
+    ready status. Retry alongside unrelated edits and preserve created files
+    if registration fails.
+
+ -- T70 Pro build <build@localhost>  Tue, 08 Dec 2026 12:00:00 +0900
+
+libertine (1.7.2+ubports+t70pro8) unstable; urgency=medium
+
+  * Commit container registry updates atomically and make lookup read-only.
+  * Keep entries with unspecified or unfamiliar status during integrity checks.
+
+ -- T70 Pro build <build@localhost>  Tue, 08 Dec 2026 11:45:00 +0900
+
+libertine (1.7.2+ubports+t70pro7) unstable; urgency=medium
+
+  * Let chroot apps discover their local Mesa when the host's private Mesa
+    paths are absent from the container.
+
+ -- t70 build <build@localhost>  Mon, 07 Dec 2026 10:50:00 +0900
+
 libertine (1.7.2+ubports+t70pro6) unstable; urgency=medium
 
   * New containers get libegl1 and libegl-mesa0: RustDesk crashed in a

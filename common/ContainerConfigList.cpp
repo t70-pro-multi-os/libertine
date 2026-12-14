@@ -23,6 +23,7 @@
 #include <QtCore/QDebug>
 #include <QtCore/QDir>
 #include <QtCore/QFile>
+#include <QtCore/QFileInfo>
 #include <QtCore/QJsonArray>
 #include <QtCore/QJsonDocument>
 #include <QtCore/QJsonObject>
@@ -34,7 +35,6 @@
 #include <QtCore/QStandardPaths>
 #include <QtCore/QString>
 #include <QtCore/QSysInfo>
-#include <sys/file.h>
 
 
 namespace
@@ -76,7 +76,9 @@ ContainerConfigList(LibertineConfig const* config,
 , config_(config)
 , containers_config_(new ContainersConfig())
 {
-  load_config();
+  connect(&watcher_, &QFileSystemWatcher::fileChanged, this, [this] { reloadConfigs(); });
+  connect(&watcher_, &QFileSystemWatcher::directoryChanged, this, [this] { reloadConfigs(); });
+  reloadConfigs();
 }
 
 
@@ -312,8 +314,12 @@ getHostDistroDescription()
 void ContainerConfigList::
 reloadConfigs()
 {
-  load_config();
-  emit configChanged();
+  if (!config_)
+    return;
+
+  watch_config();
+  if (load_config())
+    emit configChanged();
 }
 
 
@@ -429,31 +435,61 @@ clear_config()
 
 
 void ContainerConfigList::
+watch_config()
+{
+  const QFileInfo file(config_->containers_config_file_name());
+  QString directory = file.absolutePath();
+  // Watch the nearest existing directory until the first write creates the
+  // registry. Watching the directory also detects atomic file replacement.
+  while (!QDir(directory).exists() && directory != QDir::rootPath())
+    directory = QFileInfo(directory).absolutePath();
+
+  QStringList paths{directory};
+  if (file.exists())
+    paths << file.absoluteFilePath();
+
+  const QStringList watched = watcher_.directories() + watcher_.files();
+  for (const QString &path : watched)
+    if (!paths.contains(path))
+      watcher_.removePath(path);
+  for (const QString &path : paths)
+    if (!watched.contains(path))
+      watcher_.addPath(path);
+}
+
+
+bool ContainerConfigList::
 load_config()
 {
   QFile config_file(config_->containers_config_file_name());
-  flock(config_file.handle(), LOCK_EX);
-
-  if (config_file.exists())
+  QByteArray data;
+  if (config_file.open(QIODevice::ReadOnly))
   {
-    if (!config_file.open(QIODevice::ReadOnly))
-    {
-      qWarning() << "could not open containers config file " << config_file.fileName();
-    }
-    else if (config_file.size() != 0)
-    {
-      QJsonParseError parse_error;
-      QJsonDocument json = QJsonDocument::fromJson(config_file.readAll(), &parse_error);
-
-      if (parse_error.error)
-      {
-        qWarning() << "error parsing containers config file: " << parse_error.errorString();
-      }
-      else
-      {
-        containers_config_.reset(new ContainersConfig(json.object()));
-      }
-    }
+    data = config_file.readAll();
   }
-  flock(config_file.handle(), LOCK_UN);
+  else if (config_file.exists())
+  {
+    qWarning() << "could not open containers config file " << config_file.fileName();
+    return false;
+  }
+
+  if (data == loaded_config_)
+    return false;
+
+  QJsonObject config;
+  if (!data.isEmpty())
+  {
+    QJsonParseError parse_error;
+    const auto json = QJsonDocument::fromJson(data, &parse_error);
+    if (!json.isObject())
+    {
+      qWarning() << "error parsing containers config file: " << parse_error.errorString();
+      return false;
+    }
+    config = json.object();
+  }
+
+  containers_config_.reset(new ContainersConfig(config));
+  loaded_config_ = data;
+  return true;
 }

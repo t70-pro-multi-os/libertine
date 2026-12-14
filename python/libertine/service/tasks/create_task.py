@@ -15,6 +15,7 @@
 
 from .base_task import ContainerBaseTask
 from libertine import LibertineContainer, utils
+from libertine.ContainersConfig import RegistryConflict
 from libertine.HostInfo import HostInfo
 
 
@@ -33,16 +34,23 @@ class CreateTask(ContainerBaseTask):
 
         try:
             container = LibertineContainer(self._container, self._config, self._client)
-
             if not container.create_libertine_container(password='', multiarch=self._multiarch):
-                self._config.delete_container(self._container)
-                self._error("Creating container '%s' failed" % self._container)
-            else:
-                self._config.update_container_install_status(self._container, "ready")
-                self._finished()
+                raise RuntimeError("Creating container '%s' failed" % self._container)
+        except RegistryConflict as e:
+            self._error(str(e))
+            return
         except RuntimeError as e:
             self._config.delete_container(self._container)
             self._error(str(e))
+            return
+
+        try:
+            self._config.finish_container_creation(self._container)
+        except (OSError, RegistryConflict) as e:
+            self._error("Container '{}' was created, but its registration could not be updated: {}"
+                        .format(self._container, e))
+            return
+        self._finished()
 
     def _before(self):
         utils.get_logger().debug("CreateTask::_before")
@@ -68,10 +76,12 @@ class CreateTask(ContainerBaseTask):
         if not self._name:
             self._name = "Ubuntu \'" + info.get_distro_codename(self._distro) + "\'"
 
-        self._config.add_new_container(self._container, self._name, self._type, self._distro)
-
-        if self._multiarch:
-            self._config.update_container_multiarch_support(self._container, 'enabled')
-
-        self._config.update_container_install_status(self._container, 'installing')
+        try:
+            self._config.add_new_container(self._container, self._name, self._type, self._distro)
+            if self._multiarch:
+                self._config.update_container_multiarch_support(self._container, 'enabled')
+            self._config.update_container_install_status(self._container, 'installing')
+        except (OSError, RegistryConflict) as e:
+            self._error(str(e))
+            return False
         return True
